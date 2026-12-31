@@ -168,3 +168,29 @@ From `design/MUSTS.md` and the explorer's table in `review_board/design_r1/explo
 | Mesh, number of terms, film and drawing export | Not agreed | Dropped in the design review |
 
 **Expected complaints:** heavy rain costs more than 9 ms a picture; "no river moved" may be felt as a let-down; nobody has yet listened to the sound; no real visitor has tried it.
+
+## Does any single drop matter? (31 December, 07:26)
+
+One numbered drop left out at a time, the storm run to its end, the rivers compared by the page's own measure (`evidence/one_drop_out.txt`; tool: `tools/onedrop.mjs`). The same storm run twice differs by 0 every time.
+
+| Land | Cells | Drops tried | Rivers exactly unchanged | Largest share moved | Other rain moves |
+|---|---|---|---|---|---|
+| The page's own, first 100 drops, on the chip | 768 | 100 | 93 | .15% | 36% |
+| The page's own, drops from anywhere in the storm | 768 | 50 | 46 | .26% | 36% |
+| The page's own, first 100 | 256 | 100 | 94 | .35% | 36% |
+| Eight smooth lands (the page's own is one), first 100 | 128 | 800 | 775 | .40% | 31 to 39% |
+| Three rough lands (.6), first 60 | 128 | 180 | 180 | 0 | 9 to 13% |
+
+- **No single drop tried moved as much as 1 river in 100.** 1,230 storms. The few drops that did anything differ from grid to grid, so none can be offered as "the one that mattered".
+- Not tried: other storms than number 7, rough land at 768 cells, other lands at 768.
+- **Next copy** (lead's decision): the two drops on the ridge come first and are what "almost the same" means here. One drop left out follows as a finding: "One drop fewer. The rivers do not notice.", and once that has been seen: "Two drops on a ridge do."
+
+## Decisions (More and step 5, 31 December, 07:26)
+
+- **Planet and Clouds** move the slider to .6 when the land is smoother than .45; Undo brings the carved land back. The other pictures leave the land alone.
+- **While another picture is shown everything waits:** the storm, and also the drawn water. The drawing follows the model with a delay, and had gone on settling behind the picture, so thin rills were gone on return (difference 10 of 255; now the same as at rest, limit .05).
+- **The panel** is refreshed as it opens, so no button looks alive that is not.
+- **Heavy rain, 25 s, 2560x1440, alone:** 10.5 to 10.9 ms a picture (12.4 at worst in other runs tonight). Live through the whole minute: 4,138 pictures, 1,140 of them in the rain, none late. 9 ms stands for release.
+- **Tried for the rain and left out:** coarser drops, grains and sheen save nothing measurable. About 2.7 ms is each pixel's ray finding the land. Rays that stop early save 1.1 ms but move far slopes by 7 to 11 pixels; longer steps along the slope and an exact crossing cost what they save. Light worked out in quarters saves .25 ms of its own pass, hardly seen in the total.
+- **Sound** is built, silent, when the world opens: no gap at the first press.
+- **Planted faults:** 32, all noticed on the frozen copy. Six got past the tests at first, among them a wrong share of rivers moved and a left-out drop that fell all the same.

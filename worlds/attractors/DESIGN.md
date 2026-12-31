@@ -85,7 +85,7 @@ Drag turns it. Press places a grain; *Almost the same* lets it go again with a t
 
 ### Step 4: one number, and the bench
 
-- **One table of sand, two views.** *The tree*: a curtain of grains crosses as the dial r turns from 2.8 to 4, and each grain falls where one answer lies. Ochre for odd steps, green for even, so the colours keep to their own branches until the bands merge. *One value*: the cobweb and the pulse side by side, sharing one height, so the two beads move together. The rule is a brass wire, "the same again" a steel one, the steps are sand.
+- **One table of sand, two views.** *The tree*: a curtain of grains crosses as the dial r turns from 2.8 to 4, and each grain falls where one answer lies. Ochre for odd steps, green for even, so the colours keep to their own branches until the bands merge. *One value*: see "One value" below (until stage 3: the cobweb and the pulse side by side). The rule is a brass wire, "the same again" a steel one, the steps are sand.
 - **Worked out in 64 bits, poured by the chip.** `number.mjs` reads the sand back and compares it with the rule.
 - **Hand.** Press the tree: that place on the dial opens as one value. Press the cobweb or the pulse: a new value starts there. "Almost the same": two values, a ten thousandth apart.
 - **Sound.** One pluck a step, higher as the value is higher: four values make a four-note figure.
@@ -154,7 +154,17 @@ The brass line waits for the sand: it stands where the dial was .87 s before, th
 
 **Into the tree.** INTENDED. A press goes five times closer; near a clean window it frames the small copy of the tree in it. "The tree inside the tree" finds the widest copy in view. Where a copy lies follows from the round through the top of the hump (`model/copies.js`). Down to 2e-8 wide. Close in, each column's sand is shared out among the answers that fall in view.
 
-**One value** INTENDED: it is the pulse right across the bed; the cobweb is there when asked for. One to eighty values; a press adds one.
+**One value.** (Stage 3; seen in films, suites still to run.) Twenty-four values that begin a ten thousandth apart, each poured as a ridge right across the bed. Where a ridge turns is where the value is; the swing between two turns is only the way there and means nothing. They run as one line, part, and fill the bed; a hand smooths it, and they start side by side again from where the first had come to. The cobweb is there when asked for. One to eighty values; a press adds one.
+
+**The tree's first columns.** (Stage 3.) The dial starts at 28 by choice, not by rule, so over the first 16 of 640 columns the sand thickens along a wandering line, with spilt grains before it. There the depth is not the count; `crown-check.mjs` compares from column 26 on. Every other edge is the rule's.
+
+**Dust that must come down.** Each grain lets go at its own moment within 2.3 s. When the dial's tree took over in the middle of that, the clock was held and some grains hung in the air for good. Now it runs on to its end. `left.mjs` counts them: up to 161,890 left standing before, none after.
+
+**Typing.** From a press into the number box until Enter, Escape or leaving it, nothing else writes there, and the sweep stops. `typed.mjs`: 2 of 20 before, 20 of 20 after.
+
+**The bed's fineness** in the closing descent is full: 8.9 ms a frame against 6.8 at half (alone, by turns). At half the cells showed as squares. A live run at 2560x1440 through the whole tree, the descent and the way back: 4,441 frames, none late (longest 16.8 ms).
+
+**On a phone** the tree lies deeper on the bed (580 rows, not 400), so that it fills the width and the upper two thirds; papers are only as wide as their words. At both ends of the dial the dust is wider than the room beside the tree: the eye goes along with it, two thirds of what is wanting, and draws back for the rest; at 330 the tree loses a little at its left.
 
 **Kept.** INTENDED. Grains, pairs, points and views are in the state, so undo and links carry them. A walk along a dial is one undo.
 

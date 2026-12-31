@@ -7,6 +7,10 @@ export const SHOTS = [[0, [.03, .315, -.47], [-.06, .100, .05], 2.15], [6, [.05,
 export const LAST = [[-.02, .400, -.56], [-.08, .085, .03], 2.15];
 /** From above, for the flat pictures. */
 export const ABOVE = [[0, 1.12, -.36], [0, 0, -.01], 2.15];
+/** Beside the ball. */
+export const BESIDE = [[.06, .80, -.98], [.05, .20, .02], 2.15];
+/** What each picture does to the land: painted over, height, edge, ball, and the lamp's height and turn. */
+export const LOOKS = { sand: [0, 1, 1, 0, 14, 166], planet: [0, 0, 0, 1, 47, 174], clouds: [1, 0, 0, 0, 34, 160], mountain: [1, 1.25, 1, 0, 14, 166], map: [1, 0, 1, 0, 14, 166] };
 export const RELEASE = 30.6, SECOND = 1.1, FALL = .45, DROP_FROM = .055;
 export const along = (keys, t) => { let i = keys.length - 1; while (i > 0 && keys[i][0] > t) i--; const a = keys[i], b = keys[i + 1]; return b ? mix(a[1], b[1], (t - a[0]) / (b[0] - a[0])) : a[1]; };
 // smooth through the keys, still at the first and the last

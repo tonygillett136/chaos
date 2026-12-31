@@ -21,6 +21,7 @@ export const FAULTS = {
   wrong_count: ['ui.js', "g.n.toLocaleString('en-GB')", "(g.n + 1).toLocaleString('en-GB')", 'the hops are counted wrongly', 'guard', 'dice'],
   die_deaf: ['ui.js', 'stage.choose(i); refresh();', 'refresh();', 'pressing a face of the dice does nothing', 'guard', 'dice'],
   stays_soft: ['world.js', 'near = far; gauge.lighter();', 'near = far;', 'when the eye draws off the picture stays soft', 'guard', 'fineness'],
+  wrong_deal: ['shaders.js', '(h & 1048575u) < d.gate', '(h & 1048063u) < d.gate', 'the chip now and then deals another word than the model', 'chip', ''],
   crumples: ['stage.js', 'const YIELD = 3.4', 'const YIELD = 99', 'a pull to the left is followed all the way out', 'hand', ''],
   no_limit: ['stage.js', 'reach: GENTLE, ', '', 'the joints bend as far as they are pulled', 'hand', ''],
 };

@@ -1,0 +1,5 @@
+// Pictures at its own pace. node film.mjs desk|phone
+import{launch,page,say,DESK,PHONE}from'./lib.mjs';import{setup}from'./setup.mjs';const b=await launch(),k=process.argv[2]??'desk';
+try{const p=await page(b,k==='phone'?PHONE:DESK,{init:setup});let at=0;const to=async(sec,n)=>{await p.waitForTimeout(Math.max(0,(sec-at)*1000));at=sec;await p.screenshot({path:`shots/${k}_${n}.png`});say(n,await p.evaluate(()=>[+s().t.toFixed(1),s().mode,s().look,P().chip.step,words(),s().level]))};
+for(const x of[1,5,9,14,20,26,31,36,44])await to(x,'a'+String(x).padStart(2,0));await p.evaluate(()=>press('more'));at=0;await to(2,'b_more');for(const v of['mountain','map','planet','clouds']){await p.evaluate(v=>press(v),v);at=0;await to(5,'c_'+v)}
+await p.evaluate(()=>{press('sand')});at=0;await to(3,'d_sand');await p.evaluate(()=>press('less'));at=0;await to(4,'e_less1');await p.evaluate(()=>rest());await to(6,'e_less2');await p.evaluate(()=>{press('more')});at=0;await to(2,'f');say('errs',[p.errs,await p.evaluate(()=>ERR())])}finally{await b.close()}

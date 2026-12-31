@@ -1,0 +1,5 @@
+// "pair 3 s" of skip.mjs again, with a control: the same picture twice without leaving anything out. The falling dust moves on at every drawing, so here it is held still.
+import{launch,page,say,DESK,ATT}from'./lib.mjs';import{setup}from'./setup.mjs';const b=await launch();
+try{const p=await page(b,DESK,{url:ATT+'?still=1',init:setup});say('held still',await p.evaluate(async()=>{const w=T.world,q=P(),pic=q.picture,run=async s=>{for(let i=0,m=Math.round(s*60);i<m;i++){w.frame(1/60);if(i%6===5)await T.device.queue.onSubmittedWorkDone()}},rows=[];
+const cmp=async(k,hold)=>{const L=pic.life,was=[L.dt,L.old,L.falling];if(hold){L.dt=0;L.old=0;L.falling=false}const one=async h=>{pic.look.hide=h;pic.frame(0);return pic.seen()},A=await one(false),B=await one(false),C=await one(true),d=(x,y)=>{let n=0;for(let i=0;i<x.length;i++)if(x[i]!==y[i])n++;return n};delete pic.look.hide;[L.dt,L.old,L.falling]=was;rows.push([k,hold?'held':'not held','control '+d(A,B),'left out '+d(B,C)])};
+await run(12);q.same();for(const s of[1,1,1,1.5]){await run(s);await cmp('pair',true)}await cmp('pair',false);return{rows,errs:ERR()}}))}finally{await b.close()}

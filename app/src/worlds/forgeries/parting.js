@@ -1,5 +1,5 @@
 // The worker: everything about the land that takes longer than a picture. It keeps the ground the storm falls on; each question brings the chip's cells as they are.
-import { drain, channels, moved } from './model/rivers.js'; import { twin, ridges, findEdge } from './model/almost.js'; import { ground, measureH } from './model/land.js'; import { shores, ruler } from './model/coast.js'; import { level, paint } from './paint.js';
+import { drain, channels, moved } from './model/rivers.js'; import { twin, ridges, findEdge } from './model/almost.js'; import { ground, measureH } from './model/land.js'; import { shores, ruler } from './model/coast.js'; import { level, paint, thumbs } from './paint.js';
 const smooth = (path, n, times = 14) => { let p = path.map(i => [(i % n + .5) / n, (Math.floor(i / n) + .5) / n]); for (let k = 0; k < times; k++) p = p.map((q, i) => i && i < p.length - 1 ? [(p[i - 1][0] + 2 * q[0] + p[i + 1][0]) / 4, (p[i - 1][1] + 2 * q[1] + p[i + 1][1]) / 4] : q); return p; };
 const even = (p, step) => { const o = [p[0]]; let left = step; for (let i = 1; i < p.length; i++) { let [ax, ay] = p[i - 1]; const [bx, by] = p[i]; for (let l = Math.hypot(bx - ax, by - ay); l >= left; l = Math.hypot(bx - ax, by - ay)) { ax += (bx - ax) * left / l; ay += (by - ay) * left / l; o.push([ax, ay]); left = step; } left -= Math.hypot(bx - ax, by - ay); } return o; };
 export const STEP = 1 / 1024, RULERS = [1 / 8, 1 / 16, 1 / 32, 1 / 64, 1 / 128];
@@ -13,7 +13,8 @@ const JOBS = {
   part: (h, q) => part(h, q.n, q.near, q.touched, q.here),
   hold(h, { n }) { const d = drain(h, n), m = channels(d); held = { m, lines: lines(d, m, n) }; return true; },
   compare(h, { n }) { if (!held) return null; const d = drain(h, n), m = channels(d); return { moved: moved(held.m, m, n), was: held.lines, now: lines(d, m, n) }; },
-  view: (h, { n, show }) => paint(show, level(h, n, tilt), n),
+  view(h, { n, show }) { const z = level(h, n, tilt); return { rgba: paint(show, z, n), middle: z.middle }; },
+  thumbs: (h, { n }) => thumbs(h, n, tilt),
   shore(h, { n }) { const c = shores(level(h, n, tilt), n, 0)[0]; if (!c) return null; return RULERS.map(r => { const q = ruler(c, r); return { r, length: q.length, marks: q.marks }; }); },
   rough(h, { n, rained }) { const D = a => 3 - measureH(a, n).H; return { before: raw ??= D(land), after: rained ? D(h) : null }; },
 };

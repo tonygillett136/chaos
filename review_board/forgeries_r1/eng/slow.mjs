@@ -1,0 +1,3 @@
+// Does the fineness come back; and three busy spells one after another. node slow.mjs
+import{launch,page,say,DESK}from'./lib.mjs';import{setup}from'./setup.mjs';const b=await launch();
+try{const p=await page(b,DESK,{init:setup});say('level and size: before; after 8 slow s; then every 8 s',await p.evaluate(async()=>{await nap(1500);window.SLOW=false;const L=()=>[s().level,size()],o=[L()];const f=()=>{requestAnimationFrame(f);const t=performance.now();while(window.SLOW&&performance.now()-t<32);};f();for(let k=0;k<2;k++){SLOW=true;await nap(8000);o.push(L());SLOW=false;for(let i=0;i<7;i++){await nap(8000);o.push(L());if(!s().level)break}o.push('--')}return{o,errs:ERR()}}))}finally{await b.close()}

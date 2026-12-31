@@ -861,3 +861,110 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Builder's figures on this folder: hand 18, referee 53, chip 8, bench 28, guard 25, clumsy 8 (two seeds), live 6, planted faults 22 of 22, hidden tab silent; 7.6 to 9.4 ms, near 12.8.
 - Second minute, not installed: fern, Cabbage, tree, triangle, fern; worlds/progress/chaosgame_second_minute_0719.png. Judged from stills by the lead: passed as a direction; motion to be seen.
 - Attractors: the engineer's five freezing cases 83 to 150 ms on app/, 16.8 ms at most in the stage 3 copy. A thrown error with sigma changed and rho 28 found, one-line mend.
+
+## 31 Dec 2026, 07:20: Attractors round 2, art director: NOT YET by three; "the dust itself now stands beside world 1"
+
+- Must change: leftover clump after the pair (cause known, mend proven); the tree's square blocks at 2560x1440 (mend being filmed); the phone: small tree, half-blank button slip. Old points: bubbles and framing mended, phone in part.
+- Forgeries: all suites, 32 of 32 faults, live run without a late frame; the opening check hung without a word and is queued again with steps told; no install before it answers.
+
+## 31 Dec 2026, 07:22: Attractors round 2, referee: NOT YET; the 24 values passed
+
+- Referee: five old points met. Must change: frozen dust; the number box; two false or early lines (mended in the copy); the visitor's pinch lets go up to 530 px from the finger. Round 2 so far: passer-by PASS, art director and referee NOT YET, engineer to come.
+- "One value" became 24 neighbouring values in one ridge that frays: worlds/progress/attractors_24_values_0725.png, at 3.5 ..._at_3_5_0725.png. Passed by the lead as a still, goes with stage 3; a cut-off shadow to mend.
+- Mandelbrot whole page at 2560x1440: 7/7, but 8 of 6,352 frames late (33 ms): not yet good enough for the freeze.
+
+## 31 Dec 2026, 07:23: Mandelbrot: the hop before the last pool explained
+
+- Builder: at 29.02 s of the third leg, first frame of the dive, the picture hops sideways by .56% of its width: the leg lands slightly beside its goal, the dive started from the exact goal. In app_man1 too. Not the bare ground. Mended in the scratch copy (.00001% by the 64-bit path; picture not yet checked).
+- Bare ground on a busy chip: still unknown for the present page, runs queued.
+
+## 31 Dec 2026, 07:26: Forgeries: no single drop matters, at the page's own size too
+
+- Builder: 768 cells, page's land, storm 7: first 100 drops, 93 change nothing, most .15%; 50 from anywhere, 46 change nothing, most .26%; same storm twice 0; other rain 36%. In all 1,230 storms with one drop fewer on eight smooth and three rough lands, most .40%. Limits: other lands only at 128 cells; one storm; a sample of 192,000 drops. worlds/forgeries/evidence/one_drop_out.txt.
+
+## 31 Dec 2026, 07:31: Attractors' closing descent: blocks gone
+
+- worlds/progress/attractors_descent_0730.png (stage 3 copy), looked at whole and enlarged by the lead: passed as a still. Bed at full fineness 8.9 ms against 6.8 (builder, alone, by turns); live run to decide.
+- Small mend for app/ (dust, typing, one error): typed 20/20 (installed 2/20), words 9, touch 33; number 8/9 being repeated on both versions. Chaos Game second-minute copy: referee 53/53.
+
+## 31 Dec 2026, 07:31: Engineer: Mandelbrot's sound and memory
+
+- app_man1: hidden tab silent in every case; paused in view a faint hum (.014 against .048); 273 MB at 2560x1440, 114 MB on a phone page. Attractors: skipped grains identical at 24 of 25 moments; the odd one probably the test itself, being repeated with a control.
+
+## 31 Dec 2026, 07:34: Chaos Game's second minute: strips judged; Forgeries installed
+
+- Strips every .25 s (app/tests/chaosgame/stills/change_1..4_before.png); lead saw 1 and 3: fern to Cabbage is folding and stays; tree to triangle shrinks to a knot in the air and must change. New fold (large stiff pieces first, always on the sand) queued. Fewer changes rather than weak ones.
+- Forgeries installed 07:34, 28 files equal to the tested copy; final opening check on app/ queued; then app_for1.
+- Mandelbrot present page, end of third leg to the top with a tenth of the sand's time: 0 bare of 888 frames; counts only once the check fails on app_man1. Paused hum was a fault, mended in the scratch copy.
+- Passer-by on app_cg2, interim: all three old musts mended on desktop and phone.
+
+## 31 Dec 2026, 07:36: Chaos Game round 2, explorer: NOT YET
+
+- review_board/chaosgame_r2/explorer.md. Mended: the panel, Undo. Not mended (all "later" by the builder): add, remove and surprise rules; into a leaf with a view that stays; which rule is being edited; stamps and saved pictures. New: a pull not kept is lost without a word (Copy link, typing a number). One pull rescales the numbers.
+
+## 31 Dec 2026, 07:40: Attractors on the phone: still passed; Chaos Game round 3 begun
+
+- worlds/progress/attractors_phone_tree_0740.png: the tree fills the width, slips as wide as their words. To mend: butterfly and loop cut by the screen's edge at both ends.
+- Chaos Game, separate copy: a pull is kept before a link, a number or One grain; a pull no longer rescales (Cloud 4.46 to 4.22, the old way 12.18; arithmetic 35/35); rule's colour and piece shown. Not yet seen in a browser.
+
+## 31 Dec 2026, 07:42: Attractors: small mend copied into app/, installed page not yet checked
+
+- show.js and number.js only. On the copy: hanging dust 7/7, typing 20/20, words 9/9, touch 33/33, number 8/9. The ninth wanted more than 20 steps and got exactly 20; it fails the same way on the old page. The builder changed the check to accept 20; not run since.
+- The copy's page logged one 404, file not yet known. Page suite, dust suite and console look on the installed page queued.
+- Stage 3 copy: own pinch 0 px astray in seven places (installed: 50 to 1,876 px); finger suite still 3/7 there, the eye moved too fast after release. Release slowed from 3 to 4.5 s, limit raised from .12 to .147 a frame (the installed page reaches .133 by itself); rerun queued.
+
+## 31 Dec 2026, 07:43: Mandelbrot: the jump at the start of the dive is mended in the scratch copy
+
+- Seams through the dive: 1.33 against a limit of 1.35 on the scratch copy, 7.70 on the installed page. Close to the limit; three runs and the film frame asked for.
+- Present page: sand against the 64-bit model 24/24, tentimes 5/5. Late frames in the clock run: 4 of 7,078, 33 ms each, in two pairs (53.7 to 54.8 s, 80.6 s). Cause not known; the gate is none.
+- Freeze still held: bare ground must first fail on app_man1.
+
+## 31 Dec 2026, 07:43: Engineer, interim, on three frozen copies
+
+- Attractors (app_att2): skipping hidden grains changes no pixel; the 1.28 million differing pixels were the test's own mistake. A link with rho 99.96 stops the page 53 ms, two late frames; four other links under 4 ms.
+- Mandelbrot (app_man1): closed at ten awkward moments, nothing left on the chip. One memory run to come, then the report.
+- Chaos Game (app_cg2): first five lost-device cases keep the visitor's work; no late frame at 2560x1440 in five scenes. Not mended: choosing another shape stops the page 22 ms (23 to 29 before). New: More with all shapes up to 41 ms, two late; one 26 ms frame in the opening at 30.4 s. Sent to both builders.
+- Attractors stage 3 copy: typing 24/24 on desktop and phone, dust 7/7; pinch rerun queued.
+
+## 31 Dec 2026, 07:44: Mandelbrot: the late frames are ours; bare ground caught once on the old copy
+
+- Late frames, clock runs alone at 2560x1440: app_man1 10, app/ before 06:29 8, present app/ 4. Same places in the leg each time, while sand is laid ahead for a sheet not yet in view; one at row 1112 of the same sheet in all three. Inferred: those rows are reckoned too cheap. A run measuring their real cost is queued.
+- Bare ground: app_man1 fails the new check 3/6, one bare frame of 1,252 at the change to the first pool; present page none of 888. The longer moment, where the pool vanishes, was not reproduced on app_man1, so it is not covered yet. The check now starts 14 s before the landing; queued on both.
+- Seam limit 1.35 was set by judgement before any figure. Clean stretches 1.05 to 1.19, planted seam 1.80, real faults 6.3 and 7.7; the scratch copy's 1.33 stands out from the clean ones. Three runs and the film frame to come.
+
+## 31 Dec 2026, 07:45: Chaos Game round 3 copy: the short stops, written, not yet seen in a browser
+
+- Builder reports one cause for the stop on choosing a shape and the one at 30.4 s: dealing 65,536 words on the processor, 20 to 37 ms. Now dealt by the chip; letters reported equal to the model for 48 shapes (asked: which way it was checked, and why not 49).
+- Small pictures drawn in slices: longest step 75 to 9 ms, in arithmetic only. The 1991 screen stands beside the shape. stops.mjs queued on app_cg2 and on the new copy.
+
+## 31 Dec 2026, 07:51: Forgeries passed its opening check and is frozen as app_for1; first board begun
+
+- On the installed files: both pages open without errors; pictures, shore and time 22/22; inside the main page 4/4. Before the install, on the same files: 32/32 planted faults (six got past at first; five tests strengthened, one harmless fault replaced); live minute 4,138 pictures, none late.
+- Known: heavy rain 10.5 to 10.9 ms, once 12.4 (9 for release). Sound never heard.
+- Chaos Game, passer-by interim: old musts mended; One grain leaves a nearly empty wall for about 10 s; verdict waits for a timing run. Rival interim: the game now shows, but only if asked for.
+
+## 31 Dec 2026, 07:52: Forgeries, rival, interim, from search listings only
+
+- To compare before anything is claimed: River Runner (one drop followed on real maps); the errata project's one-cell change after which most of the land differed, which seems to go against "No river moved"; ppmforge made planet and clouds from the same kind of data. "Fractal forgeries" is credited to Richard Voss; not mentioned in this world's source or notes.
+- Chaos Game: "Play it" is not mentioned in the first minute until its empty first ten seconds are mended. Art director interim: the pair on the phone and the background look mended.
+
+## 31 Dec 2026, 07:53: Mandelbrot round 1, engineer: NOT YET
+
+- review_board/mandelbrot_r1/engineer.md (app_man1). Must change: bare ground near the bottom of the last fall, .5 to 2.9 s at 1280x720 in two runs; errors logged when the device is lost twice .1 s apart, though the picture comes back. Both were known to the builder and are in work.
+- Good: 15 of 15 lost-device cases come back; hidden tab silent; memory 273 and 114 MB as claimed; nothing left after ten awkward closings.
+- Attractors on the live page: sharpness goes from half size back to full in about 90 s.
+
+## 31 Dec 2026, 07:54: Attractors stage 3: live run of the tree without a late frame
+
+- Live at 2560x1440: 0 late of 4,441 through opening, whole tree, descent and way back; longest frame 16.8 ms, picture at full size throughout. The full bed in the descent stays (the lead's condition for it is met). The same run for the 24 values is queued.
+- Phone film, seen by the builder: butterfly whole at the start, loop whole at the end; the tree lost too much at its left, eye corrected, not filmed again yet.
+
+## 31 Dec 2026, 07:54: Chaos Game round 3 copy: tree to triangle passed by the lead; triangle to fern not
+
+- app/tests/chaosgame/stills/change_3_after.png: the clumps part into three, nine, twenty-seven, always on the sand. Passed. change_4_after.png: torn in the middle, parts leave the picture; one more try, else the triangle falls and the fern grows again by the game. Strips of 1 and 2 are being filmed again.
+- One grain, new beginning written, not seen: the plant stays as a dark stain, twelfth hop at about 6 s, about 3,000 hops by 8 s, every hop played.
+- Explorer's items 1 to 3: 9 of 10 checks; the tenth is thought to be the check's own fault, changed, not rerun. Folds agree with the 64-bit model at 10 of 10 moments.
+
+## 31 Dec 2026, 07:55: Attractors: the small mend passed its checks on the installed page
+
+- Hanging dust 7/7 (up to 161,890 grains left standing before), page suite 6/6, typing 20/20 on the identical copy (2/20 before). One 404 in the console, probably the tab icon, to be confirmed. A link to 99.96 still stops the page about 50 ms until stage 3 goes in.

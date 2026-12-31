@@ -15,7 +15,8 @@ struct U {
   hand: vec4f,      // where on the screen the hand points (0..1, y down; -1: nowhere), how many falling drops are the hand's, how damp all the sand is by now
   under: vec4f,     // where on the map the hand rains, how many new drops, brightness of the whole picture
   pig: array<vec4f, 8>,  // the first one's w: pictures between two workings-out of the land, in pairs
-  // skin 0, beds 1-4, laid-down sand 5, table 6, -. The others' w: picture moved right (1) and up (2) in half heights, how much of the land is painted over by one of the four views (3)
+  // skin 0, beds 1-4, laid-down sand 5, table 6, -. The others' w: picture moved right (1) and up (2) in half heights, how much of the land is painted over by a view (3), whether the land has an edge (4), how large the ball is (5), the table's tilt (6), the middle height (7)
+  more: vec4f,      // how long ball and clouds have been moving, 1: clouds, -, -
 };
 @group(0) @binding(0) var<uniform> u: U;
 `;
@@ -68,7 +69,7 @@ const GROUND = (n, filtered, more = 9) => /* wgsl */`
 @group(1) @binding(0) var smp: sampler; @group(1) @binding(1) var land: texture_2d<f32>; @group(1) @binding(2) var soil: texture_2d<f32>; @group(1) @binding(${more}) var top: texture_2d<f32>; @group(1) @binding(${more + 1}) var film: texture_2d<f32>;
 const N = ${n}.; const C = ${1 / n};
 fn uv(p: vec2f) -> vec2f { return vec2f(p.x + .5, .5 - p.y); }
-fn out(p: vec2f) -> f32 { if (max(abs(p.x), abs(p.y)) < .445) { return 0.; } let q = max(abs(p) - .470 - .014 * sin(p.yx * 17. + 2. * sin(p.yx * 9.) + p.xy * 4.) - .004 * sin(p.yx * 61. + 3. * sin(p.yx * 23.)), vec2f(0.)); return length(q); } // the heap's edge wanders
+fn out(p: vec2f) -> f32 { if (max(abs(p.x), abs(p.y)) < .445) { return 0.; } let q = max(abs(p) - .470 - .014 * sin(p.yx * 17. + 2. * sin(p.yx * 9.) + p.xy * 4.) - .004 * sin(p.yx * 61. + 3. * sin(p.yx * 23.)), vec2f(0.)); return length(q) * u.pig[4].w; } // the heap's edge wanders
 fn on(p: vec2f) -> vec2f { return .992 - abs(.992 - (.008 + abs(uv(p) - .008))); } // past the edge the land goes on as its own mirror image
 fn groundAt(p: vec2f) -> f32 { let q = on(p); ${filtered ? 'return textureSampleLevel(land, smp, q, 0.).r;' : 'let a = q * N - .5; let b = floor(a); let f = a - b; let i = vec2i(b); return mix(mix(textureLoad(land, i, 0).r, textureLoad(land, i + vec2i(1, 0), 0).r, f.x), mix(textureLoad(land, i + vec2i(0, 1), 0).r, textureLoad(land, i + vec2i(1, 1), 0).r, f.x), f.y);'} }
 fn topAt(p: vec2f) -> f32 { let q = on(p); ${filtered ? 'return textureSampleLevel(top, smp, q, 0.).r;' : 'let a = q * N - .5; let b = floor(a); let f = a - b; let i = vec2i(b); return mix(mix(textureLoad(top, i, 0).r, textureLoad(top, i + vec2i(1, 0), 0).r, f.x), mix(textureLoad(top, i + vec2i(0, 1), 0).r, textureLoad(top, i + vec2i(1, 1), 0).r, f.x), f.y);'} }
@@ -80,6 +81,7 @@ fn levelAt(p: vec2f) -> vec2f { let d = textureSampleLevel(film, smp, on(p), 0.)
 fn fallen(p: vec2f, h: f32, o: f32) -> f32 { return h - .72 * o - .004 * min(1., o * 24.) * (1. + sin(p.x * 23. + 2.6 * sin(p.y * 17.)) * sin(p.y * 19. + 2.2 * sin(p.x * 13.))); }
 fn high(p: vec2f) -> f32 { let o = out(p); let h = groundAt(p) * u.view.w; if (o <= 0.) { return h; } return max(fallen(p, h, o), u.tgt.w); }
 fn lamp() -> vec3f { return u.lamp.xyz; }
+const BALL = vec3f(-.05, .36, .04); fn ballR() -> f32 { return .27 * u.pig[5].w; }
 fn moved() -> vec2f { return vec2f(u.pig[1].w, u.pig[2].w); }
 `;
 /** Light on the land: how much of the lamp reaches each place, and how open it is to the room. The upper and the lower half take turns. */
@@ -185,6 +187,24 @@ fn layer(p: vec2f, high0: f32, cut: f32, r: f32, r2: f32) -> vec3f {
   if (f < .16 + .34 * h.x && h.y > .22) { return u.pig[3].rgb; } if (f > .66 && f < .66 + .16 * h.x && h.y < .55) { return u.pig[4].rgb; } return mix(u.pig[2].rgb, u.pig[1].rgb, .55 * step(.5, h.y));
 }
 // far-off sand, for mirrors: no grains
+// ---- the planet: a ball over the sand. Its hills are the land's own heights, levelled; the map goes twice round, and near its two sides, an eighth of its width, each height is mixed with the one across the join, as paint.js does for the colours
+fn levelled(q: vec2f) -> f32 { return groundAt(vec2f(q.x - .5, .5 - q.y)) - u.pig[6].w * (1. - q.y) - u.pig[7].w; }
+fn joint(x: f32) -> f32 { return .5 * (1. - smoothstep(0., .03, min(x, 1. - x))); }
+fn bodyOf(n: vec3f) -> vec3f { let a = u.more.x * .11; let v = vec3f(n.x, n.y * .90 + n.z * .436, n.z * .90 - n.y * .436); return vec3f(v.x * cos(a) - v.z * sin(a), v.y, v.x * sin(a) + v.z * cos(a)); }
+fn placeOn(b: vec3f) -> vec2f { return vec2f(fract(atan2(b.x, b.z) / 3.14159265), acos(clamp(b.y, -1., 1.)) / 3.14159265); }
+fn swellAt(b: vec3f) -> f32 { let q = placeOn(b); var h = levelled(q); let w = .5 * (1. - smoothstep(0., .125, min(q.x, 1. - q.x))); if (w > 0.) { h = mix(h, levelled(vec2f(1. - q.x, q.y)), w); } return max(h, 0.) * smoothstep(0., .16, min(q.y, 1. - q.y)); }
+fn radius(n: vec3f) -> f32 { return ballR() * (1. + min(.16 * swellAt(bodyOf(n)), .022)); }
+fn ballHit(o: vec3f, d: vec3f) -> f32 { let R = ballR(); if (R < .002) { return 1e9; } var t = sphere(o, d, BALL, R * 1.03); if (t > 1e8) { return 1e9; } for (var i = 0; i < 64; i++) { let q = o + d * t - BALL; let l = length(q); if (l > R * 1.04) { return 1e9; } let g = l - radius(q / l); if (g < .0003) { return t; } t += max(g * .5, .0004); } return 1e9; }
+fn ballShade(p: vec3f) -> f32 { let R = ballR(); if (R < .002) { return 1.; } let o = p - BALL; let k = dot(o, lamp()); if (k > 0.) { return 1.; } let q = sqrt(max(dot(o, o) - k * k, 0.)); let pen = .012 - .06 * k; return smoothstep(R * 1.03 - pen, R * 1.03 + pen, q); }
+fn ball(p: vec3f, d: vec3f, px: f32) -> vec3f {
+  let R = ballR(); let n0 = normalize(p - BALL); let b = bodyOf(n0); let a = abs(b); var f: vec2f; if (a.y > a.x && a.y > a.z) { f = b.xz; } else if (a.x > a.z) { f = b.zy; } else { f = b.xy; }
+  let L = lot(f * R, px); let r = hs(L.g.id + vec2f(7000., 300.)); let vis = clamp(L.w / px * .62 - .55, 0., 1.); let c2 = f - L.g.off * L.w / R * vis; var m = b; if (a.y > a.x && a.y > a.z) { m = vec3f(c2.x, b.y, c2.y); } else if (a.x > a.z) { m = vec3f(b.x, c2.y, c2.x); } else { m = vec3f(c2, b.z); } m = normalize(m);
+  let q = placeOn(m); let s = textureSampleLevel(painting, smp, q, 0.).rgb; var alb = s * s; let h = swellAt(m); if (min(q.y, 1. - q.y) < .080 + (r.y - .5) * .02 + .25 * h) { alb = u.pig[4].rgb; } alb *= (1. + (r.x - .5) * .45 * vis) * mix(1., .5 + .56 * smoothstep(0., .34, L.g.gap), vis);
+  let t1 = normalize(cross(vec3f(0., 1., 0.02), n0)); let t2 = cross(n0, t1); let e = max(.008, 1.5 * px / R); let g = vec2f(radius(normalize(n0 + t1 * e)) - radius(normalize(n0 - t1 * e)), radius(normalize(n0 + t2 * e)) - radius(normalize(n0 - t2 * e))) / (2. * e * R); let broad = normalize(n0 - 5. * (t1 * g.x + t2 * g.y));
+  let n = normalize(broad + (t1 * (L.g.off.x + r.x - .5) + t2 * (L.g.off.y + r.y - .5)) * .7 * vis); let l = lamp(); let sun = max(dot(n, l), 0.) * smoothstep(-.03, .16, dot(n0, l));
+  return alb * (WARM * u.lamp.w * .9 * sun + COOL * u.tune.y * .30 * (.5 + .5 * n.y) + vec3f(.9, .6, .38) * .30 * max(-n0.y, 0.) * smoothstep(1., -.4, n0.x)); // the night side has the room's faint light and a little from the sand
+}
+fn cloudAt(p: vec2f) -> f32 { let q = fract(uv(p) + vec2f(u.more.x * .0045, 0.)); var k = textureSampleLevel(painting, smp, q, 0.).a; let w = vec2f(joint(q.x), joint(q.y)); if (w.x > 0.) { k = mix(k, textureSampleLevel(painting, smp, vec2f(1. - q.x, q.y), 0.).a, w.x); } if (w.y > 0.) { k = mix(k, textureSampleLevel(painting, smp, vec2f(q.x, 1. - q.y), 0.).a, w.y); } return k; }
 fn plain(p: vec3f) -> vec3f {
   if (out(p.xz) > .2) { return vec3f(.02, .017, .014); } var n: vec3f; if (out(p.xz) > 0.) { n = normalAt(p.xz, C * 1.5); } else { n = sloped(p.xz); } let L = lightOn(p.xz); let a = landAt(p.xz); let alb = layer(p.xz, a.x * u.view.w, textureSampleLevel(soil, smp, uv(p.xz), 0.).x, .5, .5) * mix(1., u.soil.w, a.w);
   return alb * (WARM * u.lamp.w * fallAt(p.xz) * max(dot(n, lamp()), 0.) * L.x + COOL * u.tune.y * L.y);
@@ -205,18 +225,21 @@ fn sand(at: vec3f, d: vec3f, px: f32) -> vec3f {
   let p = at; let l = lamp(); let gw = u.look.x; let own = clamp(gw / px * .62 - .55, 0., 1.); /* how well the true grains can be seen */ let picked = lot(p.xz, px); let G = picked.g; let vis = clamp(picked.w / px * .62 - .55, 0., 1.); let r = hs(G.id + vec2f(7000., 300.)); let r2 = hs(G.id + vec2f(91., 5000.)); let L = landAt(p.xz); let o = out(p.xz); var broad: vec3f; if (o > 0.) { broad = normalAt(p.xz, max(C * 1.2, px)); } else { broad = sloped(p.xz); }
   let away = step(1e-5, o); let S = textureSampleLevel(soil, smp, on(p.xz), 0.); let mid = mix(p.xz, p.xz - G.off * picked.w, vis);
   // a bead's way: a groove with a soft bank, its floor dusted with the bead's own metal. trod: 0 outside, 1 along the middle
-  let mine = textureSampleLevel(track, smp, uv(p.xz - G.off * picked.w * .3 * vis), 0.).xy * (1. - away); let trod = max(mine.x, mine.y);
+  let mine = textureSampleLevel(track, smp, uv(p.xz - G.off * picked.w * .3 * vis), 0.).xy * (1. - away) * (1. - u.pig[5].w) * step(max(abs(p.x), abs(p.z)), .5); let trod = max(mine.x, mine.y); let sky0 = u.more.y * u.pig[3].w; if (sky0 > 0.) { let e = .006; let g = vec2f(cloudAt(p.xz + vec2f(e, 0.)) - cloudAt(p.xz - vec2f(e, 0.)), cloudAt(p.xz + vec2f(0., e)) - cloudAt(p.xz - vec2f(0., e))) / (2. * e); broad = normalize(broad - vec3f(g.x, 0., g.y) * .045 * sky0); } // clouds are a little heaped, thickest where the land is highest
   if (trod > .004) { let e = max(.0007, .7 * px); let g = vec2f(way(p.xz + vec2f(e, 0.)) - way(p.xz - vec2f(e, 0.)), way(p.xz + vec2f(0., e)) - way(p.xz - vec2f(0., e))) / (2. * e); let rise = g * mix(.0034, -.0030, smoothstep(.16, .40, trod)); broad = normalize(vec3f(broad.x / broad.y - rise.x, 1., broad.z / broad.y - rise.y)); }
   let thick = (.05 + .5 * S.w) * (1. - away) * own; let big = loose(p.xz, thick); let on = big.w > 0.;
   var n = normalize(broad + (vec3f(G.off.x, 0., G.off.y) * .95 + vec3f(r.x - .5, 0., r.y - .5) * .85) * vis); if (on) { n = normalize(broad * (sqrt(max(1. - dot(big.xy, big.xy), 0.)) + .15) + vec3f(big.x, 0., big.y)); }
   let table = o > .5 || (o > 0. && at.y < u.tgt.w + .0006); var alb = layer(p.xz, L.x * u.view.w, S.x * (1. - away), mix(.5, r2.x, vis), mix(.5, r.y, vis)); if (table) { alb = u.pig[6].rgb; }
-  let over0 = u.pig[3].w * (1. - away); if (over0 > 0.) { let q = textureSampleLevel(painting, smp, uv(mid), 0.).rgb; alb = mix(alb, q * q, mix(over0, step(r2.x, over0 * 1.001), vis)); } // one of the four views, laid grain by grain
+  let over0 = u.pig[3].w * (1. - away); if (over0 > 0.) { let q = textureSampleLevel(painting, smp, uv(mid), 0.).rgb; var c = q * q;
+    if (u.more.y > 0.) { let k = cloudAt(mid); let few = k * k * 1.15; c = mix(mix(c, u.pig[4].rgb, .10 * k), vec3f(.80, .77, .71), mix(min(few, 1.), step(r.x, few), vis)); } // white grains lie thinner and thinner towards a cloud's edge
+    alb = mix(alb, c, mix(over0, step(r2.x, over0 * 1.001), vis)); }
+  if (u.pig[5].w > 0.) { alb = mix(alb, u.pig[0].rgb, u.pig[5].w); } // one of the four views, laid grain by grain
   alb *= .92 + .16 * dust(p.xz * 7. + 3.); if (on) { alb = mix(u.pig[0].rgb, u.pig[5].rgb, big.z) * (.8 + .4 * fract(big.z * 17.)); } else { alb *= (1. + (r2.y - .5) * .5 * vis) * mix(1., .5 + .56 * smoothstep(0., .34, G.gap), vis); }
   let brass = mine.x > mine.y; let leaf = select(STEEL, BRASS, brass); let soft = max(.09, px / .0052 * .7); let rim = select(.50, .42, brass); let gilt = smoothstep(rim - soft, rim + soft, trod + (r.y - .5) * .12 * vis); alb *= mix(1., .55, smoothstep(.10, .45, trod));
   // a grain is wet or it is not: each darkens at its own moment
-  let soaked = select(L.w, 0., table) * (1. - over0); let wet = mix(soaked, smoothstep(-.12, .12, soaked - (.12 + .7 * r.x)), vis); let depth = L.z * u.view.w * (1. - away) * (1. - over0);
+  let soaked = select(L.w, 0., table) * (1. - over0) * (1. - u.pig[5].w); let wet = mix(soaked, smoothstep(-.12, .12, soaked - (.12 + .7 * r.x)), vis); let depth = L.z * u.view.w * (1. - away) * (1. - over0);
   alb = pow(alb, vec3f(mix(1., 1.15, wet))) * mix(1., u.soil.w, wet);
-  let R = lightOn(p.xz); var lit = R.x * beadShade(at) * mix(1., .10, smoothstep(0., .06, o)); let sun = max(dot(n, l), 0.) * smoothstep(-.02, .10, dot(broad, l)); let fall = fallAt(p.xz);
+  let R = lightOn(p.xz); var lit = R.x * beadShade(at) * ballShade(at) * mix(1., .10, smoothstep(0., .06, o)); let sun = max(dot(n, l), 0.) * smoothstep(-.02, .10, dot(broad, l)); let fall = fallAt(p.xz);
   if (!on && thick > .02) { let toward = normalize(l.xz); lit *= 1. - .75 * step(.02, loose(p.xz + toward * gw * .8, thick).w); } // loose grains throw shadows
   let hv = normalize(l - d); let nh = max(dot(n, hv), 0.); let sheen = mix(pow(nh, 60.) * step(.93, r.x) * 1.5, pow(nh, 160.) * 1.4, wet) * vis * (1. - away);
   let bounce = vec3f(.9, .6, .38) * .16 * R.y; var c = alb * (WARM * u.lamp.w * fall * sun * lit + COOL * u.tune.y * R.y * (exp(-14. * o) * .88 + .12) * (.5 + .5 * n.y) + bounce * exp(-14. * o)) + vec3f(1., .9, .72) * sheen * lit * fall;
@@ -245,13 +268,14 @@ struct Seen { @location(0) light: vec4f, @builtin(frag_depth) z: f32 };
   let pxa = 1. / (.5 * R.y * u.cam.w); var best = 1e9; var hit = -1; for (var i = 0; i < 2; i++) { let b = bd[i]; if (b.w > 0.) { let h = sphere(o, d, b.xyz, b.w); if (h < best) { best = h; hit = i; } } }
   var t = 1e9; if (d.y < .3) { let near = textureLoad(ahead, vec2i(at.xy) / 8, 0).r; if (near < 6.99) { t = walk(o, d, max(near * .998, startOf(o, d)), 7., 60, pxa * .6, true); if (t < 7.) { let q = o + d * t; if (out(q.xz) <= 0.) { let s = textureSampleLevel(film, smp, on(q.xz), 0.); if (s.x <= 0.) { t += clamp((q.y - topAt(q.xz) * u.view.w) / max(u.view.w * dot(vec2f(s.z, -s.w), d.xz) - d.y, .08), 0., 6. * pxa * t); } } } } }
   if (hit >= 0 && best < t) { let b = bd[hit]; let p = o + d * best; let n = normalize(p - b.xyz); let rd = reflect(d, n); let m = select(STEEL, BRASS, hit == 0); let fr = pow(1. - max(dot(-d, n), 0.), 5.); var c = room(rd); let h = walk(p, rd, .001, .7, 26, .004, false); if (h < .7) { c = plain(p + rd * h) * 1.3; } return Seen(vec4f(min(c * mix(m, vec3f(1.), fr), vec3f(30.)), best), depthOf(best * along)); }
+  if (u.pig[5].w > .001) { let h = ballHit(o, d); if (h < t) { return Seen(vec4f(min(ball(o + d * h, d, h * pxa), vec3f(30.)), h), depthOf(h * along)); } }
   if (t > 6.9) { return Seen(vec4f(GLOOM, 6.), 0.); }
   // the last part of the way is over single grains: their domes are real, so they stand against each other at a low view
   let px = t * pxa; var p = o + d * t; let gw = u.look.x; let vis = clamp(gw / px * .62 - .55, 0., 1.); let L = landAt(p.xz);
   let near = smoothstep(.35, .6, vis); // only where a grain is wide enough for its height to show
   if (near > 0. && L.z * u.view.w < .0022) { let thick = (.05 + .5 * textureSampleLevel(soil, smp, uv(p.xz), 0.).w * step(out(p.xz), 0.)) * vis; let amp = gw * vis * near; let heaped = thick > .08; let run = amp * u.look.y / max(-d.y, .12); let ny = high(p.xz); var n3: vec3f; if (out(p.xz) > 0.) { n3 = normalAt(p.xz, C); } else { n3 = sloped(p.xz); } let slope = -n3.xz / n3.y;
     var a = t - run; var was = 1.; for (var i = 0; i < 3; i++) { let q = o + d * a; let base = ny + dot(slope, q.xz - p.xz); let gap = q.y - base - max(grain(q.xz).dome * u.look.y, select(0., loose(q.xz, thick).w, heaped)) * amp; if (gap < 0.) { a -= run / 2.5 * clamp(-gap / max(was - gap, 1e-7), 0., 1.); break; } was = gap; a += run / 2.5; } t = min(a, t); p = o + d * t; }
-  return Seen(vec4f(mix(min(sand(p, d, px), vec3f(30.)), GLOOM, smoothstep(.7, 4., t) * step(.5, out(p.xz))), t), depthOf(t * along));
+  return Seen(vec4f(mix(min(sand(p, d, px), vec3f(30.)), GLOOM, max(smoothstep(.7, 4., t) * step(.5, out(p.xz)), (1. - u.pig[4].w) * smoothstep(1.3, 3., t))), t), depthOf(t * along));
 }`;
 /** Carried grains, and rain on its way down: little cards facing the eye. Drop k comes down exactly where, and when, the model lets drop k fall. */
 export const BITS = (n, filtered) => SHARED(n, filtered) + HASH2 + /* wgsl */`
@@ -262,7 +286,7 @@ fn put(p: vec3f, half0: vec2f, q: vec2f) -> vec4f { let E = eye(); let v = p - E
   let a = g[i]; let q = vec2f(f32(v & 1u), f32(v >> 1u)) * 2. - 1.; let p = vec2f(a.x - .5, .5 - a.y); if (a.z <= 0.) { return V(vec4f(0., 0., -1., 1.), q, vec4f(0.), vec2f(0.)); }
   let L = landAt(p); let E = eye(); let at = vec3f(p.x, L.y * u.view.w + u.look.x * .12, p.y); let z = max(dot(at - E.o, E.f), NEAR); let size = u.look.x * (.34 + .26 * fract(a.w * 91.)) * .5 * u.view.y * u.cam.w / z; let r = max(size, .9);
   let R = lightOn(p); let kind = fract(a.w * 37.); let c = mix(mix(u.pig[0].rgb, u.pig[5].rgb, smoothstep(.3, .9, kind)), u.pig[1].rgb, step(.82, kind));
-  let shown = smoothstep(0., .5, a.z) * (1. - smoothstep(2.5 + 5. * a.w, 3. + 5. * a.w, a.z)) * min(1., size / .9) * step(.0012, L.z) * (1. - u.pig[3].w);
+  let shown = smoothstep(0., .5, a.z) * (1. - smoothstep(2.5 + 5. * a.w, 3. + 5. * a.w, a.z)) * min(1., size / .9) * step(.0012, L.z) * (1. - u.pig[3].w) * (1. - u.pig[5].w);
   return V(put(at, vec2f(r), q), q, vec4f(c * .8, shown), vec2f(R.x * beadShade(at) * fallAt(p), R.y));
 }
 @fragment fn grainOf(v: V) -> @location(0) vec4f { let d = dot(v.q, v.q); if (d > 1.) { discard; } let E = eye(); let n = normalize(E.r * v.q.x + E.up * v.q.y - E.f * sqrt(1. - d)); return vec4f(v.c.rgb * (WARM * u.lamp.w * v.k.x * max(dot(n, lamp()), 0.) + COOL * u.tune.y * v.k.y * .8 + .05), v.c.a * (1. - smoothstep(.6, 1., d))); }

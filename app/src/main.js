@@ -10,3 +10,5 @@ const host = await createHost({ first: 'pendulum', needs: { features: ['float32-
   forgeries: { title: 'Fractal Forgeries', short: 'Forgeries', load: () => import('./worlds/forgeries/world.js') },
 } });
 window.HOST = host; if (host.name === 'pendulum' && host.world) window.W1 = { ...host.world.parts, world: host.world, mode91: host.old, close: host.close };        // for the tests
+
+const trying = new URLSearchParams(location.search).get('doortrial'); if (trying) { const { trial } = await import('./engine/doors/trial.js'); window.TRY = () => trial({ gpu: host.gpu, go: () => host.go('chaosgame'), world: () => host.world, mode: trying, bed: document.getElementById('bed') }); }        // a trial, met by nobody without ?doortrial= in the address

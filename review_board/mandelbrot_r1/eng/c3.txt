@@ -1,1 +1,8 @@
 == hidden.mjs
+[slot] waited 758 s
+* never asked for ["",null]
+* on {"seen":0.048152,"hidden":0,"hidden 10 s":0,"contextHidden":"running","jump":0.27,"again":0.021464}
+* on, then off, then hidden and shown ["running","running",null]
+* asked for, and hidden at once {"hidden":0,"on":"Sound"}
+* stopped, hidden {"going":0.047865,"stopped":0.014344,"stopped, hidden":0}
+done
