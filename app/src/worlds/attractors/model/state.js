@@ -3,7 +3,7 @@ import{obj,num,one,list,no}from'../../../engine/store.js';import{defaultRules}fr
 /** Ranges the controls may offer and links may carry. Lorenz cannot run away anywhere in these (tests/visits.mjs). */
 export const LIMITS={s:[1,30],r:[0,400],b:[.2,8],xy:[-150,150],z:[-20,460],grains:12,points:80,gap:[1e-12,5],dust:[0,4194304],size:[.01,30],seed:[0,1e9],pace:[0,8],dial:[0,4],unit:[0,1],zoom:1e-9,yaw:[-360,360],tilt:[0,85]};
 export const initial=()=>({v:1,show:'lorenz',rules:defaultRules(),grains:[],dust:{on:true,...OPENING.pinch},turn:{yaw:0,tilt:22.5},nudge:{gap:1e-3,way:0},
- map:{curve:'logistic',r:3.9,beside:false,look:'sweep',view:{r0:2.8,r1:4,x0:0,x1:1},points:[{id:1,x:.3}],plane:{what:'henon',a:1.776}},held:null,strip:false,pace:OPENING.pace});
+ map:{curve:'logistic',r:3.9,beside:false,look:'sweep',view:{r0:2.8,r1:4,x0:0,x1:1},points:Array.from({length:24},(_,i)=>({id:i+1,x:+(.3+i*1e-4).toFixed(4)})),plane:{what:'henon',a:1.776}},held:null,strip:false,pace:OPENING.pace});
 const whole=(v,name,r)=>Number.isInteger(num(v,name,r))?v+0:no(name+' is not a whole number');
 const ids=(a,name)=>new Set(a.map(q=>q.id)).size===a.length?a:no(name+' share a number');
 const ID=[1,Number.MAX_SAFE_INTEGER],L=LIMITS;
@@ -36,4 +36,4 @@ export function lookAt(s,r,x,wide,tall=wide/1.2){const fit=(c,w,[a,b])=>{w=clip(
 /** Grains that did not change are shared between undo steps. */
 const share=(next,old)=>{const m=new Map(old.grains.map(g=>[g.id,g]));next.grains=next.grains.map(g=>{const o=m.get(g.id);return o&&o.x===g.x&&o.y===g.y&&o.z===g.z&&o.twin===g.twin?o:g});return next};
 /** The definition for createStore() in worlds/shared/store.js. The state is small, so a link carries it whole; the lists are trimmed by the actions above, so undo brings back what they pushed out. */
-export const world={name:'attractors',version:1,check,initial,share,worth:s=>s.grains.length>0||s.map.points.length>1};
+export const world={name:'attractors',version:1,check,initial,share,worth:s=>s.grains.length>0||s.map.points.length!==24};

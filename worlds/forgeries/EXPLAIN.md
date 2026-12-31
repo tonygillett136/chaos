@@ -1,6 +1,6 @@
 # Fractal Forgeries: what's going on here?
 
-Two stories. The page shows the first with the sand, the rain and the five views, and the second while the shore is being measured. Everything below the line "Not for the page" is for us.
+Two stories. The page shows the first with the sand, the rain and the four views (Sand, Planet, Mountain and Map), and the second while the shore is being measured. Everything below the line "Not for the page" is for us.
 
 # Story 1: hills and rivers
 
@@ -43,7 +43,7 @@ For the rain, the sand is divided into 768 × 768 cells. The page keeps count of
 
 A real landscape takes far longer, and has rock of different hardness, plants, and hills that rise while they are worn down. What you have here is closer to a sand table in a classroom, where you can see how the process works.
 
-In CHAOS: The Software, the 1991 program by Autodesk on which this site is based, the hills came from waves in the same way, and it could show them as a mountain, clouds, a planet or a map. The rain, the rivers and the drops are our addition. On our planet the back is a mirror image of the front.
+In CHAOS: The Software, the 1991 program by Autodesk on which this site is based, the hills came from waves in the same way, and it could show them as a mountain, clouds, a planet or a map. This page shows the mountain, the planet and the map, but not the clouds. The rain, the rivers and the drops are our addition. On our planet the back is a mirror image of the front.
 
 To read next: *The Science of Fractal Images*, edited by Heinz-Otto Peitgen and Dietmar Saupe, in which Voss and others explain how it is done.
 

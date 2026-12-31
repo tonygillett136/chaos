@@ -8,6 +8,7 @@ import { createStrip } from './strip.js';
 import { createWords } from '../../../engine/ui/words.js';
 import { createDraft } from '../../../engine/ui/draft.js';
 import { createFilms } from '../../../engine/ui/films.js';
+import { BUTTON } from '../../../engine/text.js';
 import { L, LOW, SLIP, NOTES, cards, num, placeText, turnWords } from './lines.js';
 import { run as swingOut } from '../model/physics.js';
 import { kind, sign, cap } from './names.js';
@@ -29,20 +30,21 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const showOf = () => typeof show === 'function' ? show() : show;
 
   // ---------- the pieces on the page, in tab order
-  const ground = el('div', 'mp-ground', { tabindex: '0', role: 'application', 'aria-label': 'The bed of sand', 'aria-describedby': 'mp-h1' });
+  const ground = el('div', 'mp-ground', { tabindex: '0', role: 'application', 'aria-label': 'Sand with magnets under it. Press on it to let a weight go.', 'aria-describedby': 'mp-h1' });
   const over = el('div', 'mp-over'), ink = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); ink.setAttribute('class', 'mp-ink'); ink.setAttribute('aria-hidden', 'true');
   const hand = el('div', 'mp-hand', { 'aria-hidden': 'true' }), app = el('div', '', { role: 'application', 'aria-label': 'Weight and magnets' });
   const bob = el('button', 'mp-spot mp-bob', { type: 'button', 'aria-describedby': 'mp-h2' }); bob.innerHTML = '<i></i>'; app.append(bob);
-  const tags = el('div', 'mp-tags', { role: 'group', 'aria-label': 'From the last start' }), tSame = el('button', 'mp-tag', { type: 'button', 'aria-keyshortcuts': 'P' }), tOver = el('button', 'mp-tag', { type: 'button', 'aria-keyshortcuts': 'N' }); tSame.textContent = 'Almost the same'; tags.append(tSame, tOver);   // first the one that shows two weights part
-  const loupe = el('div', 'mp-loupe', { role: 'slider', tabindex: '0', 'aria-label': 'Direction of the nudge', 'aria-valuemin': '0', 'aria-valuemax': '7' }), lsvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), lcap = el('span', 'mp-lcap', { 'aria-hidden': 'true' }); lsvg.setAttribute('viewBox', '-60 -60 120 120'); lsvg.setAttribute('aria-hidden', 'true'); loupe.append(lsvg, lcap);
-  const wire = el('div', 'mp-wire', { role: 'slider', tabindex: '0', 'aria-label': 'Wipe between held and now', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-orientation': 'horizontal' }); wire.innerHTML = '<b class="l">held</b><b class="r">now</b><i></i>';
-  const stamps = el('div', 'mp-stamps', { role: 'group', 'aria-label': 'Stamps' });
-  const line = el('button', 'mp-line', { type: 'button', 'aria-describedby': 'mp-h3' }), foot = el('div', 'mp-foot'), quiet = el('div', 'mp-quiet mp-paper', { role: 'group', 'aria-label': 'Controls' }), bMap = el('button', 'mp-tag mp-map', { type: 'button', 'aria-keyshortcuts': 'M' }), bFall = el('button', 'mp-tag mp-fall', { type: 'button' }), bKeep = el('button', 'mp-tag mp-keep', { type: 'button' }); bKeep.textContent = 'Keep this'; bKeep.hidden = bFall.hidden = true;
-  const q = t => { const b = el('button', 'mp-b', { type: 'button' }); b.textContent = t; quiet.append(b); return b; }, bPause = q('Pause'), bSound = q('Sound'), bLook = q('More'); bPause.setAttribute('aria-keyshortcuts', 'Space'); bLook.setAttribute('aria-keyshortcuts', 'L'); bLook.setAttribute('aria-expanded', 'false'); bLook.setAttribute('aria-controls', 'mp-strip');
-  const roll = el('div', 'mp-strip mp-paper', { id: 'mp-strip', role: 'region', 'aria-label': 'More' }); roll.hidden = true;
+  const tags = el('div', 'mp-tags', { role: 'group', 'aria-label': 'Try the last start again' }), tSame = el('button', 'mp-tag', { type: 'button', 'aria-keyshortcuts': 'P' }), tOver = el('button', 'mp-tag', { type: 'button', 'aria-keyshortcuts': 'N' }); tSame.textContent = BUTTON.tiny; tags.append(tSame, tOver);   // first the one that shows two weights part
+  const loupe = el('div', 'mp-loupe', { role: 'slider', tabindex: '0', 'aria-label': 'Direction of the tiny change', 'aria-valuemin': '0', 'aria-valuemax': '7' }), lsvg = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), lcap = el('span', 'mp-lcap', { 'aria-hidden': 'true' }); lsvg.setAttribute('viewBox', '-60 -60 120 120'); lsvg.setAttribute('aria-hidden', 'true'); loupe.append(lsvg, lcap);
+  const wire = el('div', 'mp-wire', { role: 'slider', tabindex: '0', 'aria-label': 'Move the line between the held layout and the current one', 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-orientation': 'horizontal' }); wire.innerHTML = '<b class="l">held</b><b class="r">now</b><i></i>';
+  const stamps = el('div', 'mp-stamps', { role: 'group', 'aria-label': 'Saved layouts' });
+  const line = el('button', 'mp-line', { type: 'button', 'aria-describedby': 'mp-h3' }), foot = el('div', 'mp-foot'), quiet = el('div', 'mp-quiet mp-paper', { role: 'group', 'aria-label': 'Controls' }), bMap = el('button', 'mp-tag mp-map', { type: 'button', 'aria-keyshortcuts': 'M' }), bFall = el('button', 'mp-tag mp-fall', { type: 'button' }), bKeep = el('button', 'mp-tag mp-keep', { type: 'button' }); bKeep.textContent = 'Save this moment'; bKeep.hidden = bFall.hidden = true;
+  const q = t => { const b = el('button', 'mp-b', { type: 'button' }); b.textContent = t; quiet.append(b); return b; }, bPause = q(BUTTON.pause), bSound = q(BUTTON.sound), bLook = q(BUTTON.more); bPause.setAttribute('aria-keyshortcuts', 'Space'); bLook.setAttribute('aria-keyshortcuts', 'L'); bLook.setAttribute('aria-expanded', 'false'); bLook.setAttribute('aria-controls', 'mp-strip');
+  const roll = el('div', 'mp-strip mp-paper', { id: 'mp-strip', role: 'region', 'aria-label': BUTTON.more }); roll.hidden = true;
   const live = el('div', 'mp-sr', { 'aria-live': 'polite', role: 'status' }), help = el('div', '', { hidden: '' });
-  help.innerHTML = '<p id="mp-h1">Arrows move the view when you are close in. Plus and minus go closer and farther.</p><p id="mp-h2">Arrows move it, Shift for farther, Alt for finer. Enter lets go.</p><p id="mp-h3">Opens the row of controls.</p><p id="mp-h4">Arrows move it. Enter guesses while a weight is swinging, or opens its own row. Delete removes it.</p>';
+  help.innerHTML = '<p id="mp-h1">Use the arrow keys to move the view when you are zoomed in, and plus and minus to zoom.</p><p id="mp-h2">Use the arrow keys to move the weight, with Shift for larger steps and Alt for smaller ones. Press Enter to let it go.</p><p id="mp-h3">Opens the row of controls.</p><p id="mp-h4">Use the arrow keys to move the magnet. Press Enter to guess while a weight is swinging, or to open the settings of the magnet. Press Delete to remove it.</p>';
   foot.append(bFall, bMap, quiet, roll); over.append(app, tags, loupe, wire); box.append(title, ground, ink, hand, over, bKeep, foot, stamps, line, live, help); root.append(box);
+  const rows = new ResizeObserver(() => box.style.setProperty('--foot', `${foot.offsetHeight || 48}px`)); rows.observe(foot); signal.addEventListener('abort', () => rows.disconnect());
 
   // ---------- state, and changes that are still in the hand
   let dead = false, paused = false, open = false, page = 'numbers', magnet = null, magnetOnly = false, throwOn = false, letters = true, drops = 0;
@@ -81,7 +83,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     const rx = a ? Math.min(60, Math.max(NEAR, Math.abs(a[0] - p[0]))) : NEAR, ry = b ? Math.min(60, Math.max(NEAR, Math.abs(b[1] - p[1]))) : NEAR, k = Math.hypot((sx - p[0]) / rx, (sy - p[1]) / ry); if (k <= 1 && k < d) { d = k; best = m.id; } } return best; }
   let picking = false, pickNext = null;
   function preview(x, y) { pickNext = [x, y]; if (picking) return; picking = true; (async () => { while (pickNext) { const p = pickNext; pickNext = null; const r = await picture.pick(...p).catch(() => null); if (hand.classList.contains('on')) held = r ? { x: r.x, y: r.y } : null; } picking = false; })(); }
-  function handAt(x, y, up = 0) { hand.classList.add('on'); hand.style.transform = `translate(${x}px,${y - up}px)`; hand.classList.toggle('up', up > 4); preview(x, y - up); }
+  function handAt(x, y, up = 0) { hand.classList.add('on'); hand.style.transform = `translate(${x}px,${y - up}px)`; hand.classList.toggle('up', up > 4); preview(x, y - up); if (W.text) { const r = line.getBoundingClientRect(); if (x > r.left - 40 && x < r.right + 40 && y - up > r.top - 40 && y - up < r.bottom + 40) W.say(''); } }
   const handOff = () => { hand.classList.remove('on', 'up'); held = null; pickNext = null; arrow(null); };
 
   // ---------- letting go
@@ -109,20 +111,20 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   function rested(run) { if (run.held) return; lastStop = performance.now(); if (guess?.start === run.start) { const g = guess; guess = null; mark(null); return tell(L.guess(g.said, run.lies)); } if (mine.has(run.start.id)) announce(L.lies(run.lies)); sync(); }
   const crossed = new Set();                                                // ended under rules that changed on the way, so never compared
   function ended(run) {
-    const s = run.start, got = run.end; if (run.held) { const id = +String(s.id).slice(4); heldEnds.set(id, got); if (ends.has(id)) tell(`Now: ${L.ended(ends.get(id))} ${L.heldAlso(got)}`, 'keep', 8000); return; }
+    const s = run.start, got = run.end; if (run.held) { const id = +String(s.id).slice(4); heldEnds.set(id, got); if (ends.has(id)) tell(L.both(ends.get(id), got), 'keep', 8000); return; }
     const before = times.get(store.state.starts.slice(0, Math.max(0, store.state.starts.findIndex(t => t.id === s.id))).findLast(t => !tagged(t) && times.has(t.id))?.id), took = got === 'moving' ? null : run.t; if (took != null) times.set(s.id, took); const look = open && !magnetOnly && took != null;
     lastStop = performance.now(); if (guess && guess.start === s) { const g = guess; guess = null; ends.set(s.id, got); run.mixed ? crossed.add(s.id) : crossed.delete(s.id); mark(null); return tell(L.guess(g.said, got) + (look ? L.twinTook(took) : '')); }
     run.mixed ? crossed.add(s.id) : crossed.delete(s.id); if (!mine.has(s.id) && !store.state.starts.some(t => t.id === s.id)) return; ends.set(s.id, got);
-    const t = store.state.starts.find(t => t.id === s.id), extra = (look && tagged(t) ? L.twinTook(took) : '') + (heldEnds.has(s.id) ? ' ' + L.heldAlso(heldEnds.get(s.id)) : ''); if (!t) return;
+    const t = store.state.starts.find(t => t.id === s.id), extra = (look && tagged(t) ? L.twinTook(took) : '') + (heldEnds.has(s.id) ? L.heldAlso(heldEnds.get(s.id)) : ''); if (!t) return;
     if (duo && (s.id === duo.a || s.id === duo.t)) {
       const [a, w] = [duo.a, duo.t].map(id => store.state.starts.find(z => z.id === id)); if (!a || !w || bent(a) || bent(w)) duo = null;
-      else { if (ends.has(a.id) && ends.has(w.id)) { const d = duo; duo = null; tell(`${L.apart(d.grains)}. ${L.instead(ends.get(w.id), ends.get(a.id))}${open && !magnetOnly && times.has(a.id) && times.has(w.id) ? L.bothTook(times.get(a.id), times.get(w.id)) : ''}`, 'compare', 12000); } return sync(); }
+      else { if (ends.has(a.id) && ends.has(w.id)) { const d = duo; duo = null; tell(`${L.second(d.grains)} ${L.instead(ends.get(w.id), ends.get(a.id))}${open && !magnetOnly && times.has(a.id) && times.has(w.id) ? L.bothTook(times.get(a.id), times.get(w.id)) : ''}`, 'compare', 12000); } return sync(); }
     }
     if (sent.has(t.id)) { const q = sent.get(t.id), w = `${q.moved} ${L.instead(got, bent(t) ? null : q.from)}${extra}`; tell(w, 'compare', 10000); }
     else if (tagged(t)) { const b = store.state.starts.slice(0, store.state.starts.indexOf(t)).findLast(x => !tagged(x)), [, size, turn] = t.tag.split(':'), was = b?.r === t.r && !bent(t) && !bent(b) ? ends.get(b.id) : null;   // an ending under other rules is not a fair comparison
-      say(L.again(was, got) + extra, 'compare', 8000); announce(`${size ? `${num(+size)} ${turn == null ? '' : turnWords(+turn)}: ` : ''}${L.again(was, got)}${extra}`); }
+      say(L.again(was, got) + extra, 'compare', 8000); announce(`${size ? `The start was moved by ${num(+size)}${turn == null ? '' : ` ${turnWords(+turn)}`}. ` : ''}${L.again(was, got)}${extra}`); }
     else if (look) tell(L.took(got, took, before) + extra, 'notes', 12000);
-    else if (got === 'none' || got === 'moving' || extra) tell(L.ended(got) + extra); else announce(`Settled on ${kind(got).name}.`);
+    else if (got === 'none' || got === 'moving' || extra) tell(L.ended(got) + extra); else announce(L.ended(got));
     sync();
   }
   const offs = [sim.on('caught', ended), sim.on('none', ended), sim.on('moving', ended), sim.on('rested', rested), sim.on('woken', () => sync()), store.on('change', changed), store.on('stamps', () => sync())];
@@ -187,7 +189,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   // ---------- the measuring tools. One at a time; pressing again stops it.
   function stopJob() { if (!job) return; const j = job; job = null; try { j.cancel?.(); } catch { /* already over */ } }
   async function run(name, start) {
-    if (job?.name === name) { stopJob(); if (name === 'edge') tell(L.edgeStop); return sync(); } if (!experiments) return tell(L.failed); stopJob(); settle(); touch(); const j = job = { name }; sync();
+    if (job?.name === name) { stopJob(); return sync(); } if (!experiments) return tell(L.failed); stopJob(); settle(); touch(); const j = job = { name }; sync();
     try { const h = start(j); j.cancel = () => h?.cancel?.(); const r = await (h?.promise ?? h?.result ?? h); if (job !== j || dead) return; job = null; return r; } catch (e) { if (job === j) { job = null; if (e?.name !== 'AbortError') tell(L.failed); } } finally { if (!dead) sync(); }
   }
   // Answers in words go on the card above the row, where they push nothing aside; graphs go in the row.
@@ -222,7 +224,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const falling = () => !!showOf()?.falling, canFall = () => !!(experiments?.dive && showOf()?.fall); let fallEnd = -1e9, fell = false, ran = null;
   // ran: where a fall runs out of pattern, {r: the rules, w: how wide it is there}. The offer holds only while both are still so; undo, a zoom or another table ends it.
   const diving = () => fell || falling() || job?.name === 'dive', outAt = () => !!ran && !falling() && ran.r === rulesKey(state().rules) && Math.abs(width(state().view) / ran.w - 1) < .01, slips = () => outAt() && state().rules.g > SLIP;
-  const fallWord = () => diving() ? 'Stop' : slips() ? L.slip : 'Fall in';
+  const fallWord = () => diving() ? 'Stop' : slips() ? L.slip : L.dive;
   async function fallIn() {
     if (falling()) { touch(); return sync(); } if (performance.now() - fallEnd < 500) return; if (job?.name !== 'dive' && slips()) edit('friction', s => { s.rules.g = SLIP; }); if (job?.name !== 'dive') ran = null; if (W.text.startsWith(L.plainer)) say(''); if (state().map.show !== 'all') askMap('all');
     const near = target() ?? base(), slow = setTimeout(() => { if (job?.name === 'dive') tell(L.diving, 'map', 0); }, 250), r = await run('dive', () => experiments.dive(store.state.rules, { near: near ? { x: near.x, y: near.y } : null, from: 10, to: MINW }));
@@ -247,17 +249,16 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   function undo() { settle(); const r = store.canUndo; if (!store.undo()) return tell(L.nothingBack, 'keep'); forget(); tell(L.undone(r), 'keep', 3000); sync(); }
   function redo() { settle(); const r = store.canRedo; if (!store.redo()) return tell(L.nothingFwd, 'keep'); tell(L.redone(r), 'keep', 3000); sync(); }
   function forget() { const s = new Set(store.state.starts.map(t => t.id)); for (const r of [...sim.runs]) { const id = r.held ? +String(r.id).slice(4) : r.id; if (Number.isInteger(id) && !s.has(id)) sim.remove(r.id); } if (magnet != null && !find(magnet)) closeMagnet(false); stopJob(); }
-  function stamp() { settle(); store.stamp(); stampedAt = store.state.starts.length; tell(L.stamped, 'keep', 2500); sync(); }
+  function stamp() { settle(); store.stamp(); listed = true; stampedAt = store.state.starts.length; tell(L.stamped, 'keep', 2500); sync(); }
   function hold() { settle(); if (store.state.held) { save('let go of the held one', s => { s.held = null; }); return tell(L.heldEnd, 'keep', 3000); } wipe = phone.matches ? 0 : .5; save('hold', s => { s.held = { rules: copy(s.rules), map: copy(s.map) }; }); tell(phone.matches ? L.heldPhone : L.held, 'keep'); }
   function swap() { if (!store.state.held) return; if (phone.matches) { wipe = wipe > .5 ? 0 : 1; push(); announce(wipe ? 'Held.' : 'Now.'); return sync(); } settle(); save('swap', s => { const h = s.held; s.held = { rules: s.rules, map: s.map }; s.rules = h.rules; s.map = h.map; }); }
   function reset() { settle(); touch(); store.commit('start again', () => initialState()); tell(L.reset, 'keep'); kept = null; forget(); sync(); }
   // The link to one moment: everything as it is, but only this pair beside its start, so that opening it lets the two go together.
   function copyMoment() { const p = split(); return copyLink(p && (s => ({ ...s, strip: false, starts: s.starts.filter((q, i) => i <= s.starts.findIndex(z => z.id === p[0].id) || q.id === p[1].id) }))); }
-  async function copyLink(only) { settle(); try { const url = location.href.replace(/#.*$/, '') + '#' + linkNow(typeof only === 'function' ? only : undefined); try { await navigator.clipboard.writeText(url); tell(L.linkCopied, 'keep'); } catch { history.replaceState(history.state, '', url); tell(L.linkFail, 'keep'); } } catch { tell(L.failed); } }
+  async function copyLink(only) { settle(); try { const url = location.href.replace(/#.*$/, '') + '#' + linkNow(typeof only === 'function' ? only : undefined); try { await navigator.clipboard.writeText(url); tell(L.linkCopied, 'keep'); } catch { history.replaceState(history.state, '', url); tell(L.linkFail, 'keep', 12000); } } catch { tell(L.failed); } }
   function describe() {
-    const s = state(), m = s.rules.magnets.map(m => `${kind(m.id).name}${m.q < 0 ? ', which pushes' : ''}`), r = moving(), b = base(), run = b && sim.runs.findLast(r => r.id === b.id), end = b && ends.get(b.id);
-    let last = ''; if (end != null) last = ` The last one let go ${end === 'moving' || end === 'none' ? L.did(end) : `stopped on ${L.place(end)}`}${run?.woken ? run.lies === null ? ', and is on its way again' : run.lies === end ? ', and came back to it' : run.lies === 'moving' ? ', and was still moving when we stopped watching' : `, and now lies on ${L.place(run.lies)}` : ''}.`;
-    tell(`${m.length} ${m.length === 1 ? 'magnet' : 'magnets'}: ${m.join(', ')}. ${r.length ? `${r.length} swinging${paused ? ', paused' : ''}.` : 'All is still.'}${last}`, 'notes', 12000);
+    const b = base(), run = b && sim.runs.findLast(r => r.id === b.id);
+    tell(L.scene({ magnets: state().rules.magnets, swinging: moving().length, paused, last: b ? ends.get(b.id) : null, woken: !!run?.woken, lies: run?.lies }), 'notes', 12000);
   }
 
   // ---------- time
@@ -268,7 +269,8 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   let noteSeen = null, atNote = false;   // the row opens at a note about a chosen pair the first time, and after that where it was left
   function setOpen(o) { if (o === open) return; open = o; if (!o) { films.cancel(true); films.forget(); } if (o && !magnetOnly && noteNow() && noteNow() !== noteSeen) { noteSeen = noteNow(); page = 'notes'; atNote = true; api.note = 0; } else if (!o && atNote) { atNote = false; if (page === 'notes') page = 'numbers'; } if (!o) { magnet = null; magnetOnly = false; if (page === 'magnet' || page === 'keys' || page === 'clip') page = 'numbers'; throwOn = false; } sync(); }
   const openPage = p => { magnet = p === 'magnet' ? magnet : null; magnetOnly = false; setOpen(true); page = p; if (p === 'map' && low()) tell(L.anyGrey, 'notes', 9000); sync(); };
-  const setMap = m => edit(m.show ? 'the map' : m.by ? 'the colours' : 'two alike', s => { Object.assign(s.map, m); }) ?? tell(m.show === 'all' && state().rules.g < .045 ? L.grey : m.show === 'all' && low() ? `${L.map.all} ${L.anyGrey}` : m.show ? L.map[m.show] : m.by ? L[m.by] : '', 'map', 4000);
+  const allSaid = () => state().map.by === 'time' ? L.time : L.map.all;
+  const setMap = m => edit(m.show ? 'the map' : m.by ? 'the colours' : 'two alike', s => { Object.assign(s.map, m); }) ?? tell(m.show === 'all' && state().rules.g < .045 ? L.grey : m.show === 'all' && low() ? `${allSaid()} ${L.anyGrey}` : m.show === 'all' ? allSaid() : m.show ? L.map[m.show] : m.by ? L[m.by] : '', 'map', 4000);
   // The map takes a few seconds to fill or clear. Until then a second press is taken as impatience, not as a change of mind.
   // The wait runs on the show's clock, which stands still while paused.
   const MAPWAIT = 4.5, SEEN = 1.8; let mapWait = 0, mapTo = null; const mapBusy = () => mapWait > 0 && state().map.show === mapTo;
@@ -282,15 +284,15 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const strip = createStrip(roll, api);
 
   // ---------- drawing the overlay. `sync` after a change; `place` every frame, because the camera moves.
-  let stampKey = '', hush = performance.now(), side = null, sideFor = null, stoppedAt = 0;
+  let stampKey = '', listed = false, hush = performance.now(), side = null, sideFor = null, stoppedAt = 0;
   function sync() {
     if (dead) return; const s = state();
     for (const [id, b] of spots) if (!find(id)) { b.remove(); spots.delete(id); }
     for (const m of s.rules.magnets) { const b = spots.get(m.id) ?? spot(m.id), t = `${cap(kind(m.id).name)} magnet${m.q < 0 ? ', pushes' : ''}`; if (b.getAttribute('aria-label') !== t) b.setAttribute('aria-label', t); b.classList.toggle('chosen', marked === m.id || magnet === m.id); }
-    const a = aimNow(); bob.setAttribute('aria-label', `Weight, ready at ${num(a.x)}, ${num(a.y)}`);
-    bPause.textContent = paused ? 'Go on' : 'Pause'; bSound.setAttribute('aria-pressed', sound1); bSound.hidden = !sound; bLook.setAttribute('aria-expanded', open && !magnetOnly); box.classList.toggle('open', open); box.classList.toggle('is-paused', paused); roll.hidden = !open; if (open) strip.sync(page);
-    bMap.hidden = !drops || open; const asked = mapBusy(), all = (s.map.show === 'all') !== asked; asked ? bMap.setAttribute('aria-pressed', 'true') : bMap.removeAttribute('aria-pressed'); bMap.textContent = all ? 'Only mine' : phone.matches ? 'Whole map' : 'The whole map';
-    const b = base(); tags.hidden = !b || open && (page === 'compare' || page === 'clip'); bFall.hidden = open || s.map.show !== 'all' || mapBusy() || !canFall(); bFall.textContent = fallWord(); box.classList.toggle('slips', slips()); bKeep.hidden = open || !clipOf() || !split(); box.classList.toggle('keeping', !bKeep.hidden); tSame.textContent = job?.name === 'pair' && job.slow ? 'Stop looking' : 'Almost the same'; tOver.textContent = L.over(grains(state().nudge.size)); loupe.hidden = !b || !open || (page !== 'numbers' && page !== 'compare'); if (!loupe.hidden) drawLoupe(b);
+    const a = aimNow(); bob.setAttribute('aria-label', `The weight is ready at ${num(a.x)}, ${num(a.y)}`);
+    bPause.textContent = paused ? BUTTON.play : BUTTON.pause; bSound.setAttribute('aria-pressed', sound1); bSound.hidden = !sound; bLook.setAttribute('aria-expanded', open && !magnetOnly); box.classList.toggle('open', open); box.classList.toggle('is-paused', paused); roll.hidden = !open; if (open) strip.sync(page);
+    bMap.hidden = !drops || open; const asked = mapBusy(), all = (s.map.show === 'all') !== asked; asked ? bMap.setAttribute('aria-pressed', 'true') : bMap.removeAttribute('aria-pressed'); bMap.textContent = all ? L.onlyMine : phone.matches ? L.wholeMapShort : L.wholeMap;
+    const b = base(); tags.hidden = !b || open && (page === 'compare' || page === 'clip'); bFall.hidden = open || s.map.show !== 'all' || mapBusy() || !canFall(); bFall.textContent = fallWord(); box.classList.toggle('slips', slips()); bKeep.hidden = open || !clipOf() || !split(); box.classList.toggle('keeping', !bKeep.hidden); tSame.textContent = job?.name === 'pair' && job.slow ? L.stopLook : BUTTON.tiny; tOver.textContent = L.over(grains(state().nudge.size)); loupe.hidden = !b || !open || (page !== 'numbers' && page !== 'compare'); if (!loupe.hidden) drawLoupe(b);
     wire.hidden = !s.held; box.classList.toggle('swap', !!s.held && phone.matches); wire.setAttribute('aria-valuenow', Math.round(wipe * 100)); wire.setAttribute('aria-valuetext', phone.matches ? (wipe > .5 ? 'held' : 'now') : `${Math.round(wipe * 100)} per cent held`);
     drawStamps(); place();
   }
@@ -301,8 +303,8 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     lsvg.innerHTML = `<circle r="58" class="rim"/><circle r="55" class="glass"/>${g}<path class="reach" d="M0 0L${d[0] * 34} ${-d[1] * 34}"/><path class="head" d="M40 0 31-4.5V4.5Z" transform="rotate(${-n.turn * 45})"/>${sm(0, 0, ends.get(b.id), 4)}`; lcap.textContent = num(n.size); loupe.setAttribute('aria-valuenow', n.turn); loupe.setAttribute('aria-valuetext', `${num(n.size)} ${turnWords(n.turn)}`);
   }
   function drawStamps() {
-    const all = store.stamps.slice(-6), k = JSON.stringify(all.map(s => s.id)); stamps.hidden = all.length < 2; if (k === stampKey) return; stampKey = k; const off = store.stamps.length - all.length;
-    stamps.replaceChildren(...all.map((s, i) => { const t = s.state, b = el('button', 'mp-stamp', { type: 'button', 'aria-label': `Stamp ${off + i + 1}: ${t.rules.magnets.length} magnets, friction ${num(t.rules.g)}, ${t.starts.length} let go` }), c = el('canvas', '', { width: 124, height: 96 }); paintStamp(c, t); b.append(c); on(b, 'click', () => { settle(); touch(); store.restore(s.id); forget(); tell(L.restored, 'keep'); sync(); }); return b; }));
+    const all = store.stamps.slice(-6), k = JSON.stringify(all.map(s => s.id)); stamps.hidden = all.length < (listed ? 1 : 2); if (k === stampKey) return; stampKey = k; const off = store.stamps.length - all.length;
+    stamps.replaceChildren(...all.map((s, i) => { const t = s.state, b = el('button', 'mp-stamp', { type: 'button', 'aria-label': `Saved layout ${off + i + 1}: ${t.rules.magnets.length} magnet${t.rules.magnets.length === 1 ? '' : 's'}, friction ${num(t.rules.g)}, ${t.starts.length} weight${t.starts.length === 1 ? '' : 's'} let go` }), c = el('canvas', '', { width: 124, height: 96 }); paintStamp(c, t); b.append(c); on(b, 'click', () => { settle(); touch(); store.restore(s.id); forget(); tell(L.restored, 'keep'); sync(); }); return b; }));
   }
   function paintStamp(c, s) {
     const g = c.getContext('2d'), X = x => 62 + x * 25, Y = y => 48 - y * 21; g.fillStyle = '#8d8072'; g.fillRect(0, 0, 124, 96);
@@ -312,10 +314,10 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   }
   const at = (e, p, show = true) => { const v = show && p && Number.isFinite(p[0]) && Number.isFinite(p[1]); if (v) e.style.transform = `translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px)`; e.classList.toggle('off', !v); };
   function arrow(a, b) { box.classList.toggle('throwing', !!a); throwLine = a && [a, b]; } let throwLine = null;
-  // The two tags stand clear of the hills, so a guess is never caught by one, and of the start itself, so a second press near the same place is never caught by a button.
+  // The two tags stand clear of the words and of the hills, so a guess is never caught by one, and of the start itself, so a second press near the same place is never caught by a button.
   function placeTags(p, W, H) {
-    const w = tags.offsetWidth || 150, h = tags.offsetHeight || 96, gap = loupe.hidden ? 34 : 74, floor = H - (H - foot.offsetTop) - 8, hills = magnets().map(m => project(m.x, m.y)).filter(Boolean);
-    const spotsAt = { r: [p[0] + gap, p[1] - h / 2], l: [p[0] - gap - w, p[1] - h / 2], a: [p[0] - w / 2, p[1] - gap - h], b: [p[0] - w / 2, p[1] + gap], bb: [p[0] - w / 2, p[1] + gap + 56], aa: [p[0] - w / 2, p[1] - gap - h - 56], rb: [p[0] + gap, p[1] + gap], lb: [p[0] - gap - w, p[1] + gap], ra: [p[0] + gap, p[1] - gap - h], la: [p[0] - gap - w, p[1] - gap - h] }, cost = ([x, y]) => (Math.max(0, 8 - x) + Math.max(0, x + w - W + 8) + Math.max(0, 8 - y) + Math.max(0, y + h - floor)) * 50 + hills.filter(k => k[0] > x - 22 && k[0] < x + w + 22 && k[1] > y - 22 && k[1] < y + h + 22).length * 300;
+    const w = tags.offsetWidth || 150, h = tags.offsetHeight || 96, gap = loupe.hidden ? 34 : 74, floor = H - (H - foot.offsetTop) - 8, hills = magnets().map(m => project(m.x, m.y)).filter(Boolean), papers = [line.classList.contains('on') && line, !bKeep.hidden && bKeep].filter(Boolean).map(e => [e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]);
+    const spotsAt = { r: [p[0] + gap, p[1] - h / 2], l: [p[0] - gap - w, p[1] - h / 2], a: [p[0] - w / 2, p[1] - gap - h], b: [p[0] - w / 2, p[1] + gap], bb: [p[0] - w / 2, p[1] + gap + 56], aa: [p[0] - w / 2, p[1] - gap - h - 56], rb: [p[0] + gap, p[1] + gap], lb: [p[0] - gap - w, p[1] + gap], ra: [p[0] + gap, p[1] - gap - h], la: [p[0] - gap - w, p[1] - gap - h] }, cost = ([x, y]) => (Math.max(0, 8 - x) + Math.max(0, x + w - W + 8) + Math.max(0, 8 - y) + Math.max(0, y + h - floor)) * 50 + hills.filter(k => k[0] > x - 22 && k[0] < x + w + 22 && k[1] > y - 22 && k[1] < y + h + 22).length * 300 + papers.filter(r => r[0] < x + w + 6 && r[2] > x - 6 && r[1] < y + h + 6 && r[3] > y - 6).length * 400;
     if (!side || sideFor !== base()?.id || cost(spotsAt[side]) >= 300 && Object.values(spotsAt).some(s => cost(s) < 300)) { side = Object.keys(spotsAt).reduce((a, b) => cost(spotsAt[b]) < cost(spotsAt[a]) ? b : a); sideFor = base()?.id; }
     const [x, y] = spotsAt[side]; return [Math.min(W - w - 8, Math.max(8, x)), Math.min(floor - h, Math.max(8, y))];
   }
@@ -378,8 +380,8 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const typing = t => t?.matches?.('input:not([type=radio]):not([type=checkbox]),select,textarea,[contenteditable]'); let byMouse = null;
   on(document, 'pointerdown', e => { wake(); byMouse = e.target.closest?.('button') ?? null; }, { capture: true }); on(document, 'pointermove', e => wake(e), { passive: true }); on(document, 'focusin', () => wake());
   function sizeNudge(k) {
-    const was = state().nudge.size, now = Math.min(.1, Math.max(1e-12, +(was * k).toPrecision(6))), t = L.over(grains(now)); edit('nudge size', s => { s.nudge.size = now; }, 'step');
-    tell(open ? `Nudge ${num(now)}.` : now === was ? `${t}.` : `${now < was ? 'Smaller' : 'Bigger'}: ${t.toLowerCase()}.`, 'numbers', 2500);
+    const was = state().nudge.size, now = Math.min(.1, Math.max(1e-12, +(was * k).toPrecision(6))); edit('nudge size', s => { s.nudge.size = now; }, 'step');
+    tell(open ? L.sizeNow(now) : L.sized(now, was, grains(now)), 'numbers', 2500);
   }
   const LETTERS = { p: () => pairUp(), n: () => nudge(), e: () => findEdge(), a: () => { const id = addMagnet(document.activeElement === bob ? aimNow() : undefined); if (id != null) spots.get(id)?.focus({ preventScroll: true }); }, h: hold, '\\': swap, s: stamp, m: cycleMap, t: () => setMap({ by: state().map.by === 'time' ? 'winner' : 'time' }), l: () => { setOpen(!open || magnetOnly); if (open && magnet != null) openPage('numbers'); }, 0: reset, '?': () => { openPage('keys'); strip.first(); },
     '[': () => sizeNudge(.1), ']': () => sizeNudge(10) };

@@ -1,13 +1,14 @@
 // The page: which worlds there are, in the order of the keys 1 to 6, and which comes first.
 import { createHost } from './engine/host.js';
+import { TITLE } from './engine/text.js';
 
 const host = await createHost({ first: 'pendulum', needs: { features: ['float32-filterable'] }, worlds: {
-  pendulum: { title: 'Magnets and a pendulum', short: 'Magnets', load: () => import('./worlds/pendulum/world.js') },
-  toy: { title: 'Toy Universes', short: 'Toy Universes', load: () => import('./worlds/toy/world.js') },
-  attractors: { title: 'Strange Attractors', short: 'Attractors', load: () => import('./worlds/attractors/world.js') },
-  mandelbrot: { title: 'The Mandelbrot Sets', short: 'Mandelbrot', load: () => import('./worlds/mandelbrot/world.js') },
-  chaosgame: { title: 'The Chaos Game', short: 'Chaos Game', load: () => import('./worlds/chaosgame/world.js') },
-  forgeries: { title: 'Fractal Forgeries', short: 'Forgeries', load: () => import('./worlds/forgeries/world.js') },
+  pendulum: { ...TITLE.pendulum, load: () => import('./worlds/pendulum/world.js') },
+  toy: { ...TITLE.toy, load: () => import('./worlds/toy/world.js') },
+  attractors: { ...TITLE.attractors, load: () => import('./worlds/attractors/world.js') },
+  mandelbrot: { ...TITLE.mandelbrot, load: () => import('./worlds/mandelbrot/world.js') },
+  chaosgame: { ...TITLE.chaosgame, load: () => import('./worlds/chaosgame/world.js') },
+  forgeries: { ...TITLE.forgeries, load: () => import('./worlds/forgeries/world.js') },
 } });
 window.HOST = host; if (host.name === 'pendulum' && host.world) window.W1 = { ...host.world.parts, world: host.world, mode91: host.old, close: host.close };        // for the tests
 

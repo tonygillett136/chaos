@@ -75,7 +75,7 @@ const F = SOUND ? [
   // the runaway camera: the cause alone, with the limits taken away; and each limit alone
   ['show', '...(c && onBed(c) ? [c] : [])', '...(c ? [c] : [])', 'the camera never leaves the bed', ['v = inBounds(v = fit(s.view, s.must, wide, film ? 0.05 : 0)) ? v : fit(HIGH, hillsOf(HOME), wide)', 'v = fit(s.view, s.must, wide, film ? 0.05 : 0)'], ['if (!base.every(Number.isFinite))', 'if (1); else if (0)'], ['must = must.filter(onBed); ', '', 'frame']],
   ['show', "e.kind === 'commit' && here && mode === null && !film) afresh();", 'false) afresh();', 'Start again always restores'], ['show', 'S.want = FULL; S.quick = true; yield () => S.fill >= FULL;', '', 'a film ends on the whole map'], ['words', 'w < GRAIN ?', 'w < 0 ?', 'closer than one grain'],
-  ['words', "'Again. Almost.',\n  map", "'Again. Almost!',\n  map", 'lines are short and plain'],
+  ['words', "almost the same place.',\n  map", "almost the same place!',\n  map", 'lines are short and plain'],
 ].filter(f => !process.argv[2] || SOUND || f[3].includes(process.argv[2]));   // or only the faults whose check has these words in its name
 /** The file that holds a piece of a part: the show's own, or the engine's half of it. */
 const HALF = { frame: 'camera', travel: 'travel', sound: 'bus', hand: 'hand', clip: 'clip' }, home = (app, part, text) => [`${app}/src/worlds/pendulum/show/${part}.js`, ...(HALF[part] ? [`${app}/src/engine/show/${HALF[part]}.js`] : [])].find(p => { if (!fs.existsSync(p)) return false; const s = fs.readFileSync(p, 'utf8'); return typeof text === 'string' ? s.includes(text) : text.test(s); }) ?? `${app}/src/worlds/pendulum/show/${part}.js`;

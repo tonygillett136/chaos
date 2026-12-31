@@ -12,7 +12,9 @@ export function count(R,{from=[1,1,20],settle=300,look=60,tol=1e-4}={}){const p=
  const v=velocity(p,R),still=v[0]*v[0]+v[1]*v[1]+v[2]*v[2]<1e-6;return{k:still?0:repeat(tops,{tol}),heights:still?0:repeat(tops,{tol,heights:true}),still,tops}}
 const solve=(A,b)=>{const n=b.length;for(let i=0;i<n;i++){let m=i;for(let j=i+1;j<n;j++)if(Math.abs(A[j][i])>Math.abs(A[m][i]))m=j;[A[i],A[m]]=[A[m],A[i]];[b[i],b[m]]=[b[m],b[i]];for(let j=i+1;j<n;j++){const f=A[j][i]/A[i][i];for(let k=i;k<n;k++)A[j][k]-=f*A[i][k];b[j]-=f*b[i]}}for(let i=n-1;i>=0;i--){for(let k=i+1;k<n;k++)b[i]-=A[i][k]*b[k];b[i]/=A[i][i]}return b};
 /** Close an orbit exactly by Newton's method from a guess {p,T}. `times` is what a small push along it is multiplied by in one round: between -1 and 1 it is stable; at -1 it doubles; at +1 it is born or splits in two. */
-export function close(g,R,h=STEP){let p=[...g.p],T=g.T,e=1,q;for(let it=0;it<25;it++){const n=Math.max(1,Math.floor(T/h)),d=T/n;q=Float64Array.of(...p,1,0,0,0,1,0,0,0,1);for(let i=0;i<n;i++)stepTangent(q,R,d,3);
+export function close(g,R,h){const it=closing(g,R,h);let r;do r=it.next();while(!r.done);return r.value}
+/** The same, a pause after each round of Newton's, so that a page can go on drawing. */
+export function*closing(g,R,h=STEP){let p=[...g.p],T=g.T,e=1,q;for(let it=0;it<25;it++){if(it)yield;const n=Math.max(1,Math.floor(T/h)),d=T/n;q=Float64Array.of(...p,1,0,0,0,1,0,0,0,1);for(let i=0;i<n;i++)stepTangent(q,R,d,3);
   const r=[0,1,2].map(i=>p[i]-q[i]);e=Math.hypot(...r);const v=velocity(q,R),v0=velocity(p,R);if(e<1e-10||it===24)break;
   const A=[0,1,2].map(i=>[...[0,1,2].map(j=>q[3+3*j+i]-(i===j?1:0)),v[i]]);A.push([...v0,0]);const s=solve(A,[...r,0]);let c=1;const m=Math.hypot(s[0],s[1],s[2]);if(m>2)c=2/m;for(let i=0;i<3;i++)p[i]+=c*s[i];T+=c*s[3];if(!(T>0)||!Number.isFinite(e))return null}
  return e<1e-8?{p,T,times:q[3]+q[7]+q[11]-1,error:e}:null}

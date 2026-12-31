@@ -1420,3 +1420,70 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 
 - 200 s live run repeated: 0 late of 12,001, 1,501 and 2,701; load 4 before, 13 after. Inside a leaf 5/5. 47 of 47 planted faults caught, three checks mended first. Brief: review_board/chaosgame_r3/BRIEF.md. --first is now Attractors' alone.
 - Attractors: "Save picture" was the test's own limit: on a page standing still it takes 1.1 s, on a running one .08 s; three repeats of the same steps gave the picture each time.
+
+## 31 Dec 2026, 11:13: Toy Universes, round 2: the rival: NOT YET
+
+- "The best-looking spiral waves I have found, by a long way", but nothing new after 17 s; the first cut is lost in the crowd; "Swimmers" is two things; Eat, Hodge, NLUKY, Tube arrive as rubble. Better elsewhere: Arrhythmia Lab (a reason and an ending), Reentry (one spiral alone), Distill's lizard, Lenia.
+- Lead agrees after looking at the stills. New minute asked for: one long wave alone, cut large, the storm, then the storm ended by one act on the whole bed (too weak, then strong enough), one clean wave. Only if the rule really does it: to be measured first.
+- Referee's points recounted by the builder: all reproduced; DETAILS 8 to 98% depending on the moment (18% was one moment).
+
+## 31 Dec 2026, 11:17: Toy Universes: one press on the whole bed ends the spirals, measured, not faked
+
+- 64-bit model, 30 moments on three beds (10, about 24, about 50 spirals); one push raises every cell by the same amount, then the ordinary rule. .1 to .34: 0 of 30 end still (at .34 the bed almost empties, then the spirals return each time); .35: 3; .36: 15; .38, .4, .7: 30 of 30, still after 100 to 135 steps; 1: 0 of 30, every cell sticks at the top (never used).
+- A clean wave sent 60 steps after stillness crosses all 304 cells on three beds of three; sent at once it breaks. One long wave cut in the middle gives two spirals, still two after 1,200 steps.
+- Decided: .34 for the weak press, .7 for the strong one and the visitor's button; the heart sentence at the strong press only (three papers and a Max Planck page, read by the explanations writer). Four rules looked like rubble because shown after 20 to 170 steps; they need 120 to 1,000.
+
+## 31 Dec 2026, 11:23: Toy Universes: the new minute seen, the arc stands
+
+- Pictures every 3 s, desktop and phone, unpolished (worlds/progress/toy_1123_*.jpg). One wave, cut large, two spirals; the storm; the light press leaves the print of every spiral and a few heaps; the spirals return; the strong press; stillness; one cream wave; then small waves and mazes. Passed by the lead as an arc.
+- To mend: captions over empty sand among the small waves, the last wave too long, later cuts crowded at the right edge, speckled mazes, the heart sentence must begin while spirals are in sight. Guard on the show's bed: .34 leaves 20 to 24 spirals from 8, .7 leaves none, in 64 and 32 bits; not yet read from the chip.
+
+## 31 Dec 2026, 11:25: Forgeries: the straight edge is a true shadow; softened; picture closed
+
+- Shadow of the ridge to the west, confirmed by a separate exact ray on the same land. The page's own search stopped after .32 of the map (wrong on .9% of the land), now about half. Long shadows end softer than this lamp would make them: a choice, in DESIGN.md. Passed with the phone's pictures (worlds/progress/forgeries_1127_*.jpg). Left: suites, planted faults, timings.
+- Toy captions written; "Try a tiny change" is in four worlds (not in Mandelbrot, "Two Julia sets", nor the Chaos Game).
+
+## 31 Dec 2026, 11:41: the queue was unfair; Toy round 2 closed early; six worlds open
+
+- One run of the lead's waited 4,789 s while others came through in minutes: a file lock lets in anybody. slot.py now gives tickets (tested with 14 commands, one dying while it waited, one alone, one first). Runs already waiting keep the old way.
+- All six worlds open with the new prepare.js, no errors, pictures looked at.
+- Toy Universes gets a new first minute, so the reviewers of app_toy2 write up what they have seen and withdraw runs not started.
+
+- The passer-by on the new Toy minute (stills): holds to 51 s, "I would show a friend this" of the light push; would leave at 57 to 60 s. Decided: heart line while spirals turn; mazes before the small waves; at most 4 s without anything moving.
+
+## 31 Dec 2026, 11:43: World 1's new words installed (c314695fbd56)
+
+- wonder 16/16, touch one 98/0 on the copy; after the install text 8/8, show 214/214, units 69/69. The lead opened all six worlds in a browser after it: no errors, new captions seen. smoke, worlds, touch faults 11 to 52 and the panel still to come before app_r7.
+- Toy round 2: art director NOT YET (first 116 s only: the left cut end never curls, the caption says both do). Engineer: Toy's suites noticed none of five planted faults (foot buttons may not wrap; two buttons invisible; Copy link empty; every starting pattern one wave; Sound never shows on); one run to confirm that they show. Both with the builder.
+- Mandelbrot: labels 29/29, undo 14/14 (old copy fails), double loss clean with the new prepare.js (first round).
+
+## 31 Dec 2026, 11:44: Toy Universes, round 2: the explorer: NOT YET; the push confirmed by a separate run
+
+- Seed 48, 10 spiral ends: up to .28 no change, .32 makes 28 to 46 ends, .35 0 to 4, .45 to .8 still, 1 leaves movement. Two presses 8 cells apart start two lasting spirals only if the second comes 192 to 216 steps after the first.
+- Into the next set: strength of the push, Undo to the same storm, choosing a rule keeps the cells (MUSTS.md; 1991 did), paused press shown, starts that suit the rule, the count, a view from above. After the board: press twice, tiny change for a push, one cell, width of the cut.
+- Round 2 of Toy so far: referee, rival, art director, explorer NOT YET; passer-by and engineer to come.
+
+## 31 Dec 2026, 11:45: Mandelbrot: high counts pass, 13 of 13
+
+- Typed place to lamp up: Seahorse Valley 1.4 s at 500, 4.7 s at 5,000; deep spiral 1.5 and 2.6; Elephant Valley 1.0 and 1.3; the black neck 8.2 s at 5,000, 11.8 s at 200,000. No late frame. Jobs up to 68 ms on the map, 1 to 8 ms in the middle. The old picture stands meanwhile. Final full run now with --first.
+
+## 31 Dec 2026, 11:45: the push checked by the referee in a separate C model
+
+- Eight beds, 48 trials a size, 64 bits: .02 to .34 never still; .35 15 of 48; .36 27; .38 to .97 all still; 1 sticks. Builder's limits hold. A wave 60 steps after stillness broke in 5 of 144, 90 steps after in 0 of 144: 90 it is. "A light push stops almost every wave" untrue as a rule: caption to speak of this push only.
+
+## 31 Dec 2026, 11:47: Attractors installed; softer magnet shapes passed by the lead from pictures
+
+- Attractors' set is in app/, byte for byte the tested copy (builder's report); touch, combos and words still to run on the installed page before app_att3 is frozen.
+- Softer shapes: .36 of a groove's depth instead of .56, rounded corners, no colour spilling on to them. Pictures at 1280, close, with the map, 390 looked at: passed. In run2 11 of 13 checks passed (star and arrow not round enough; mended since, run queued). Install after the panel.
+
+- Toy, 11:50: everything asked for the next set is written in the scratch copy, model checks pass (Undo of a push cell for cell; 11 of 15 rule changes go on moving, 4 get a new start), nothing seen in a browser yet. Stills allowed to the front once. The paused press must fail on app_toy2 too.
+- Mandelbrot: labels 29/29 with the new sentence; grey/black 11 of 12 (phone: 15 points found, more than 20 needed; the check's clearance changed, to be run again).
+
+## 31 Dec 2026, 11:53: app_att3 frozen, Strange Attractors to the board for round 3; Toy round 2: passer-by NOT YET, narrowly
+
+- Frozen copy equals app/src; opened by the lead at 1280x720 for 95 s and one press: no errors, nothing loaded from outside the copy, pictures good. Timings, finger, freezing and live runs were NOT repeated after the shared code changed at 11:41: engineer to time it afresh.
+- The passer-by on Toy: empty second half mended; same picture for 14 s under "Your turn"; "both versions look the same everywhere" after cutting a small wave.
+- World 1: touch faults 11 to 20: 9 of 10 caught. Fault 19 shows that "words never lie over the offers" was never really tested; new check queued. Panel faults 11 to 13 caught; 4 and 10 to come.
+- Decided: in narrow windows World 1's camera steps back until the marks round the mounds are whole.
+- Toy: 7 of 30 changes between six rules end still and get a new start; "There was no wave there" gone from all 18 rules without waves.
+- The six reviewers may use --first, one run each at a time, for app_cg3 and app_att3.

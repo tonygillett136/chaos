@@ -14,9 +14,9 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | 13 s, channels form | The channels that draw more water grow. | The channels that collect more water grow into rivers. |
 | 20.5 s, valleys | Nobody drew these valleys. Water did. | The rain carved these river valleys. |
 | 31 s, two drops on a ridge | Two drops, let go side by side. | Two drops start side by side on top of a ridge. |
-| 40 s, both have stopped; rivers and hill are known to be true | Almost the same start. Two different rivers. | The two drops started side by side and ended up in different rivers, with a hill between them. |
-| 40 s, only rivers is true | Almost the same start. Two different rivers. | The two drops started side by side and ended up in different rivers. |
-| 40 s, the rivers test is not true or not known | (same) | The two drops started side by side and ended up far apart. (Only if they are at least a quarter of the width apart. Otherwise no line.) |
+| 40 s, the silver drop is still running; rivers and hill are known to be true | Almost the same start. Two different rivers. | The two drops started side by side and are now in different rivers, with a hill between them. |
+| 40 s, only rivers is true | Almost the same start. Two different rivers. | The two drops started side by side and are now in different rivers. |
+| 40 s, the rivers test is not true or not known | (same) | The two drops started side by side and are now far apart. (Only if they are at least a quarter of the width apart. Otherwise no line.) |
 | 47 s, the sand becomes a ball | The same land, bent into a ball. | The same sand is bent into a ball, and a sea is added. |
 | 53 s, only when they reach the sea well apart | Two drops, two shores. | The two drops reached the sea in different places. |
 | 61 s | Your turn. Hold to make rain. Tap to drop one. | Your turn. Hold to make it rain, or {click} to let go of one drop. |
@@ -86,16 +86,16 @@ A line is made of two sentences. The first says what was done, the second what c
 
 | Where | Old words | New words |
 |---|---|---|
-| Group | One land, five pictures | Five ways to see this sand |
-| Its buttons | Sand, Planet, Clouds, Mountain, Map | unchanged |
+| Group | One land, five pictures | Four ways to see this sand |
+| Its buttons | Sand, Planet, Clouds, Mountain, Map | Sand, Planet, Mountain, Map |
 | Chosen: sand | The land as it lies. | This is the sand itself. |
 | Chosen: planet | Your land again, bent into a ball. | These are the same hills, bent into a ball. |
-| Chosen: clouds | The higher the sand, the thicker the cloud. | These are the same hills shown as clouds. Higher sand gives thicker cloud. |
+| (Not in this set, because Clouds is left out.) Chosen: clouds | The higher the sand, the thicker the cloud. | These are the same hills shown as clouds. Higher sand gives thicker cloud. |
 | Chosen: mountain | These heights again, coloured from sea to snow. | These are the same hills in the colours of a mountain range, from blue sea to white snow. |
 | Chosen: map | These heights again, as a map in bands. | This is a map of the same hills. Each colour is one range of heights. |
 | Note, planet | Added to the ball: a sea, a pole, and a mirrored half. | The sea and the pole were added. The back of the ball is a mirror image of the front. |
-| Note, clouds on smooth sand | Rougher sand makes better clouds. | Rougher sand looks more like clouds. |
-| Button there | Rougher sand | Use rougher sand |
+| (Not in this set, because Clouds is left out.) Note, clouds on smooth sand | Rougher sand makes better clouds. | Rougher sand looks more like clouds. |
+| (Not in this set, because Clouds is left out.) Button there | Rougher sand | Use rougher sand |
 | Group | Roughness | Roughness |
 | Ends of the slider | smooth, rough | unchanged |
 | Button | Other sand | Different sand |

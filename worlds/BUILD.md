@@ -71,7 +71,7 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: Attractors, until app_att3 is frozen.
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3 and app_att3 (one run each at a time), and Mandelbrot, until app_man2 is (one turn at a time each).
 
 ## A check says what it saw (31 December)
 
@@ -80,3 +80,5 @@ A check of layout first asserts that the thing it measures is there: exactly the
 **A press on the caption** (31 Dec). Either it does something (World 1: opens its page) and the pointer shows a hand, or it goes through to the sand. Never nothing.
 
 **Timings and the load** (31 Dec). `--alone` keeps others off the graphics chip, not off the processor, and Tony works on this Mac too. slot.py now prints the load before and after every `--alone` run. A timing that fails with a load above 8 is repeated, never explained away; one that passes counts. Never stop or slow a program that is not ours. All our own processor work runs at `nice -n 10`, at most two at once per builder while the load is above 15.
+
+**The queue is fair now** (31 Dec, 11:45): whoever asks first goes first; `--first` still goes ahead. Until then a lock let in anybody, and one run waited 80 minutes while younger ones passed. Before you queue a run, take out those it replaces.

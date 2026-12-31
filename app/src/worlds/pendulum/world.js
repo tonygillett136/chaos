@@ -12,7 +12,7 @@ import { createPicture } from './picture/picture.js';
 import { createMode91 } from './x1991/mode91.js';
 
 export const world = { name: 'pendulum', title: 'Magnets and a pendulum', old1991: createMode91, open: openPendulum };
-const NO_MAP = 'The map could not be made for these magnets. The weights still swing truly.';
+const NO_MAP = 'The map could not be drawn for these magnets. The swinging weights are still correct.';
 
 async function openPendulum({ canvas, root, link = '', gpu = null, old: mode91 = null, onFail = () => {} }) {
   const store = createStore(), asked = link ? store.fromLink(link) : null, sim = createSim(store.state.rules), sound = createSound();

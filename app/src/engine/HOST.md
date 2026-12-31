@@ -67,6 +67,10 @@ Destroying one thing yourself with `thing.destroy()` is fine at any time. Pipeli
 `leave` returns `{ side, count, buffer, camera: { eye, tx, tz, lens }, lamp: { height, turn } }`: `count` grains of 32 bytes each in `buffer` (usage STORAGE and COPY_SRC, on the shared device, given out of its scope): `vec4f(x, height, y, width)`, width 0 meaning no grain here, then `vec4f(r, g, b, 1)`, linear light before the lamp.
 The host then disposes the old world, opens the new one with `arriving = { from, bitmap, grains }`, and holds the old picture on the page until the new world is `ready`. The new world may move those grains to places of its own; the host destroys the buffer when that world closes, or sooner if it calls `arriving.done()`. `grains` can be `null` (the device was lost, or that world gives none): open plainly.
 
+## Words
+
+`engine/text.js` holds everything that is the same in every world, as decided in `worlds/shared/WORDS.md`: `BUTTON` (button names), `SAY` (short replies), `PAGE` (what the page itself says), `LINK` (links that cannot be opened), `TITLE` (names of the worlds), `click()` ("click" or "tap"). Take a word from there and do not write it a second time; change it there and it changes everywhere. A world's own sentences stay in the world.
+
 ## Links, store, undo
 
 `engine/store.js`. The host reads only the name before the first dot. No link, or a name it does not know: the first world, which refuses the link in words.

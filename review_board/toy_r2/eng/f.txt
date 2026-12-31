@@ -1,0 +1,8 @@
+[slot] waited 4402 s
+-- panel
+30 of 30 passed (30 expected)
+-- bench
+21 of 21 passed (21 expected)
+-- touch
+20 of 20 passed (20 expected)
+done

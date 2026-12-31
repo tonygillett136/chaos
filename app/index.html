@@ -22,9 +22,9 @@ html,body{margin:0;height:100%;overflow:hidden;background:#4a3f36}
 </style>
 <canvas id="bed" aria-hidden="true"></canvas>
 <div id="controls"></div>
-<div id="starting" role="status"><div>Getting the sand ready.</div></div>
+<div id="starting" role="status"><div>Preparing the sand.</div></div>
 <div id="sorry" role="alert" hidden></div>
-<noscript>This page needs JavaScript.</noscript>
-<script>addEventListener('error', e => { if (e.target?.tagName === 'SCRIPT') document.querySelector('#starting>div').textContent = 'The page could not load. Please try again.'; }, true);</script>
+<noscript>This page needs JavaScript. Please switch it on in your browser.</noscript>
+<script>addEventListener('error', e => { if (e.target?.tagName === 'SCRIPT') document.querySelector('#starting>div').textContent = 'The page could not be loaded. Please reload it.'; }, true);</script>
 <script type="module" src="src/main.js"></script>
 </html>

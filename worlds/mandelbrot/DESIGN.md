@@ -156,3 +156,15 @@ Asked for by the lead, to be done once the first board's list is green:
 - **A pause is silent** within half a second (`tests/mandelbrot/hush.mjs`). The tone had a floor.
 - **Bare ground is counted in every frame** (`tests/mandelbrot/through.mjs`), through the dive and the change to the first pool.
 - **Every word stands in `words.js`.**
+- **Black says one thing: these numbers never run away.** The ground of a dust set is dark grey sand. It turns grey only when it is proven that c is outside; undecided stays black (`ground.mjs`; the page without grey fails it).
+- **High counts, measured on an M4 [M].** One Julia set, eight rows a job: 1 ms at 5,000, 19 at 200,000. The map's jobs do not grow with the count, for no grain may cost over 5,000 leaps, not even at rest. So 200,000 stays the most a visitor can type.
+- **Jobs of about 8 ms.** A Julia set over 500 iterations comes first with 500, then in strips behind it. The map's jobs are sized from the dearest row, corrected by what the last ones took. Cut too small they made the black neck at -0.75 take 19 s; now 8.2 s at 5,000 and 11.8 s at 200,000.
+- **A chip that is too slow** (one Julia strip over 120 ms, or two map jobs running) gives the count up, shows a picture with fewer and says so.
+- **A point that comes back to exactly where it was goes round for ever**, so a Julia set's black is not counted to the end: 0 of 3.3 million values differ, for six c.
+- **The page's own reckoning can stop it too.** What a sheet will cost took 280 ms at 200,000, for it counted its samples to the end; now 7.
+- **The last picture stands** while a typed place is worked out, and after 1.5 s a sentence says why. After a link, or Go back, it is dark.
+- **One Undo** brings back the place left by Restart, Two Julia sets, Compare, a Julia set or a 1991 picture (`undo.mjs`).
+- **The field "size of the change" shows the distance of the two markers**, and both numbers over the sets have the same decimals. With the panel open the camera steps back, so that both sets are whole.
+- **A check of fit names the buttons it must see** (`labels.mjs`), and `opens.mjs` builds the page and presses every button without a browser, in a second.
+
+After the freeze also: a rough picture first, sharpened while it is looked at.

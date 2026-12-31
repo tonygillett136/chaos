@@ -2,7 +2,7 @@
 
 **NOT YET, by a little.** The bed that died and the loose verdicts of last time are gone. What is left is four small untruths about what is on the screen, all cheap to mend.
 
-How I looked: the page's own stage and model run on the processor at 60 frames a second, with my own counts beside the page's. **I have not yet seen this version in a browser:** my two runs with pictures have stood in the queue since about 10:23. This report will be amended when they have run.
+How I looked: the page's own stage and model run on the processor at 60 frames a second, with my own counts beside the page's. **I never saw this version in a browser.** My two picture runs were taken out of the queue at the coordinator's request, because the first minute is being replaced.
 
 ## My list of last time
 
@@ -52,7 +52,29 @@ How I looked: the page's own stage and model run on the processor at 60 frames a
 
 ## Not checked
 
-- The picture itself: whether the captions fit what is seen at their moment, whether the mazes look square, how the panel and its small pictures look. All of that waits for the two queued runs.
+- The picture itself: whether the captions fit what is seen at their moment, whether the mazes look square, how the panel and its small pictures look. The two picture runs were withdrawn.
 - The sound and chip suites, and the long, sharp, lost and jump parts of the guard. Not repeated after the change of words, by the builder or by me.
 - The claims suite: I started it once outside the queue by mistake. It was cut off at 110 s before its first check, so it says nothing. It may have slowed other people's timings between about 10:21 and 10:23.
 - Phone, links, undo, speed of drawing.
+
+## Added afterwards: one push on every cell
+
+My own program (Barkley's rule written again in C, 64 bits), not the page's. Eight beds of my own (2 to 48 spiral ends), six random moments each, so 48 trials for each size of push. Then 5,000 steps. "Still" means no cell above .1.
+
+| Push | Came to rest | Fewest active cells afterwards, as a share of before (middle trial) | Active at once after the push |
+|---|---|---|---|
+| .02 to .12 | 0 of 48 | .93 to .95 | 25 to 29% |
+| .20 | 0 | .85 | 38% |
+| .30 | 0 | .66 | 58% |
+| .32 | 0 | .45 | 61% |
+| .34 | 0 | .02 | 64% |
+| .35 | 15 | under .01 | 66% |
+| .36 | 27 | 0 | 67% |
+| .38 to .97 | 48 of 48 at each of nine sizes | 0 | 69 to 100% |
+| 1 | 0: every cell sticks at the top | | 100% |
+
+- The builder's limits are confirmed. I also find rest at .8, .9 and .97, beyond the .7 the builder names.
+- What comes back at .32 and .34 is seldom the same pattern: at .34 between a third and ten times as many spiral ends as before.
+- **The wave sent 60 steps after stillness does not always cross unbroken.** A straight wave over the full height, at a random place, after pushes of .38, .5 and .7: clean in 139 of 144. In 5 it broke, and in 3 of those it was still going 3,000 steps later. After 90 steps, 144 of 144 were clean. Wait 90.
+- **"A light push on all the sand stops almost every wave": not fair.** Up to .3 at least two thirds of the activity goes on in the middle trial, and up to .12 almost nothing changes. It is only so in a narrow band about .34, which is no light push: it sets off nearly two thirds of the sand at once.
+- **"A strong shock can stop them": fair**, and says less than was found, so long as the push stays below 1. Better as a pair: "A light push on all the sand changes little. A strong one sets off most of it at once, and then every wave is gone."

@@ -6,6 +6,7 @@
 //
 // createMode91({ root, onClose }) -> { open(layout), close(), dispose(), engine }.  layout: 1 to 7, or a file name.
 // While open, the element carries data-mode91-open, so the main page knows to leave the keyboard alone.
+import { click } from '../../../engine/text.js';
 import { Magnets91, W, H, MINX } from './magnets91.js';
 import { PALETTE, FILES } from './data91.js';
 import { hotspotAt } from './panel91.js';
@@ -14,7 +15,7 @@ import { FAULTS } from './faults91.js';
 // Steps a second, measured from the real program at 20,000 DOSBox cycles (thought to be about a 33 MHz 486): each step cost
 // 0.65 ms and each magnet 0.052 ms more. A 1991 machine ran at its own speed; there was no right one.
 export const pace = magnets => 1000 / (0.65 + 0.052 * magnets);
-const PACES = [['A slow 1991 PC', 0.3], ['A fast 1991 PC', 1], ['Ten times faster', 10], ['As fast as it will go', 0]];
+const PACES = [['A slow PC of 1991', 0.3], ['A fast PC of 1991', 1], ['Ten times faster', 10], ['As fast as possible', 0]];
 
 const CSS = `
 .x91{--paper:#e9e0cd;--ink:#1e1a15;--soft:#5d5344;--rule:#1e1a1540;--brass:#9a7430;position:fixed;inset:0;z-index:50;overflow:auto;background:#4a443d;color:var(--ink);
@@ -50,15 +51,15 @@ const h = (tag, props = {}, ...kids) => {
 
 const KEYLIST = [
   ['Enter', 'Let go of the bob or a magnet, or push the bob with the club'], ['Arrows', 'Move the club. O changes the size of the move'],
-  ['Space', 'Stop, then one step at a time. Shift Space runs again'], ['V', 'Turn the bob round'], ['R', 'Start again'], ['S', 'Hold the bob where it is'],
-  ['F3', 'Next layout'], ['0 to 9', 'A ring of that many magnets'], ['C, X, K', 'Charge, capture size, magnet size. With Shift, more'], ['B, G, F', 'Pull, Freq, friction. With Shift, more'],
-  ['D', 'Smaller ring. With Shift, larger'], ['+ and \u2212', 'Make magnets attract or repel'], ['H, I', 'Random places, random charges'], ['Insert, Delete', 'Add a magnet at the club, remove the one you hold'],
-  ['J', 'Basins on or off'], ['T, L', 'Kind of trace, length of trace'], ['A, E, Y, U', 'Force, method, friction law, reversible'], ['N', 'Keep this layout until you close the page'],
-  ['Comma, full stop', 'Slower, faster'], ['Alt R, Alt V', 'Clear the screen, sound'], ['Z, Ctrl Z', 'Basins: patience, and colour by time']];
+  ['Space', 'Stop, then one step at a time. Shift Space runs again'], ['V', 'Reverse the bob'], ['R', 'Restart'], ['S', 'Hold the bob in place'],
+  ['F3', 'Next layout'], ['0 to 9', 'A ring of that many magnets'], ['C, X, K', 'Less charge, capture size or magnet size, or more with Shift'], ['B, G, F', 'Less Pull, Freq or friction, or more with Shift'],
+  ['D', 'Smaller ring, or larger with Shift'], ['+ and \u2212', 'Make magnets attract or repel'], ['H, I', 'Random places, random charges'], ['Insert, Delete', 'Add a magnet at the club, remove the magnet you are holding'],
+  ['J', 'Basins on or off'], ['T, L', 'Change the kind and the length of the trace'], ['A, E, Y, U', 'Force, method, friction law, reversible'], ['N', 'Keep this layout until you close the page'],
+  ['Comma, full stop', 'Slower, faster'], ['Alt R, Alt V', 'Clear the screen, sound'], ['Z, Ctrl Z', 'Basins: how long to wait, and colour by time']];
 
 export function createMode91({ root, onClose = null, seed = null } = {}) {
   const el = h('section', { className: 'x91', hidden: true, 'aria-label': 'Magnets and Pendulum, 1991 version' });
-  const canvas = h('canvas', { width: W, height: H, tabIndex: 0, role: 'application', 'aria-label': 'The 1991 screen. Enter lets the bob go, arrow keys move the club, Space stops. Tab leaves.' });
+  const canvas = h('canvas', { width: W, height: H, tabIndex: 0, role: 'application', 'aria-label': 'The 1991 screen. Press Enter to let the bob go, the arrow keys to move the club, Space to stop, and Tab to leave.' });
   const ctx = canvas.getContext('2d', { alpha: false }), img = ctx.createImageData(W, H), px = new Uint32Array(img.data.buffer);
   const pal = Uint32Array.from(PALETTE, c => 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16));
   let g = null, raf = 0, last = 0, budget = 0, speed = 1, clock = 0, crop = 0, opener = null, audio = null, lastState = '', pushedAt = -1e9, lastNote = null, dead = false;
@@ -70,8 +71,8 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   const layout = pick('Layout', [...[1, 2, 3, 4, 5, 6, 7].map(n => [String(n), n]), ...Object.keys(FILES).map(n => [n, n])], v => load(v));
   const go = btn('Let go', () => press('Enter')), stop = btn('Stop', () => press(g.stopped ? 'Run' : 'Stop'));
   const pacePick = pick('Speed', PACES.map(([t], i) => [t, i]), v => { speed = PACES[v][1]; budget = 0; }); pacePick.s.value = 1;
-  const row = h('div', { className: 'x91-paper x91-row' }, layout.row, go, stop, btn('Step', () => press('Step')), btn('Turn round', () => press('v')),
-    btn('Start again', () => press('r')), pacePick.row, btn('Close', () => shut()));
+  const row = h('div', { className: 'x91-paper x91-row' }, layout.row, go, stop, btn('One step', () => press('Step')), btn('Reverse', () => press('v')),
+    btn('Restart', () => press('r')), pacePick.row, btn('Close', () => shut()));
 
   const nums = [['Charge', 'charge', () => g.samecharges === false ? '' : g.chargeunit], ['Cap', 'cap', () => g.xsection], ['Rad', 'rad', () => g.magnetradius],
     ['Pull', 'pull', () => g.centerpull], ['Freq', 'freq', () => g.freq], ['Friction', 'fric', () => +g.friction.toFixed(4)]].map(([t, what, get]) => {
@@ -82,25 +83,25 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   const force = pick('Force', [['Inverse square', 0], ['Inverse linear', 1]], flip('forcetype', 'a'));
   const calc = pick('Method', [['Lively', 0], ['Physical', 1]], flip('rkflag', 'e'));
   const law = pick('Friction law', [['None', 0], ['Linear', 1], ['Square', 2]], v => { v = +v; if (!v) g.setNumber('fric', 0); else if (!g.frictiontype) { press('F'); if (v === 2) press('y'); } else if (g.frictiontype !== v) press('y'); });
-  const trace = pick('Trace', [['None', 0], ['Lines', 1], ['Lines and bobs', 2], ['Lines, fading', 3], ['Lines and bobs, fading', 4]], v => { for (let i = (+v - g.tracetype + 5) % 5; i > 0; i--) press('T'); });
+  const trace = pick('Trace', [['None', 0], ['Lines', 1], ['Lines and bobs', 2], ['Fading lines', 3], ['Fading lines and bobs', 4]], v => { for (let i = (+v - g.tracetype + 5) % 5; i > 0; i--) press('T'); });
   const tick = (label, field, key) => { const c = h('input', { type: 'checkbox', onchange: () => { if (key === 'Alt+V') wake(); press(key); } }); return { c, field, row: h('label', {}, label, c) }; };
   const ticks = [tick('Reversible', 'reversibleflag', 'u'), tick('Basins', 'basinflag', 'j'), tick('Sound', 'soundflag', 'Alt+V')];
   const clockBox = h('input', { type: 'text', inputMode: 'numeric', onchange: () => { const v = +clockBox.value; if (Number.isInteger(v) && v >= 0 && v < 65536) { clock = v; load(layout.s.value); } else clockBox.value = clock; } });
-  const switches = h('details', {}, h('summary', {}, 'Numbers and switches'), h('div', { className: 'x91-body' }, nums.map(n => n.row), force.row, calc.row, law.row, trace.row, ticks.map(t => t.row),
-    h('label', {}, 'Clock number', clockBox),
-    h('p', { className: 'soft' }, 'Layouts 4 and 7 were placed by the PC\u2019s clock. The same number gives the same places.'),
-    btn('Add a magnet at the club', () => press('Insert')), btn('Remove the one you hold', () => press('Delete'))));
-  const keys = h('details', {}, h('summary', {}, 'Keys'), h('div', { className: 'x91-body' }, h('p', { className: 'soft' }, 'They work when the picture is selected.'),
+  const switches = h('details', {}, h('summary', {}, 'Settings'), h('div', { className: 'x91-body' }, nums.map(n => n.row), force.row, calc.row, law.row, trace.row, ticks.map(t => t.row),
+    h('label', {}, 'Starting number', clockBox),
+    h('p', { className: 'soft' }, 'In 1991 the clock of the PC decided where the magnets of layouts 4 and 7 went. The same starting number always gives the same places.'),
+    btn('Add a magnet at the club', () => press('Insert')), btn('Remove the magnet you are holding', () => press('Delete'))));
+  const keys = h('details', {}, h('summary', {}, 'Keys'), h('div', { className: 'x91-body' }, h('p', { className: 'soft' }, `${click() === 'tap' ? 'Tap' : 'Click'} the picture first, and then these keys work.`),
     h('table', {}, h('tbody', {}, KEYLIST.map(([a, b]) => h('tr', {}, h('td', {}, a), h('td', {}, b)))))));
-  const faults = h('details', {}, h('summary', {}, `Faults kept from 1991 (${FAULTS.length})`), h('div', { className: 'x91-body' }, h('dl', {}, FAULTS.map(f => [h('dt', {}, f.name), h('dd', {}, f.text)]))));
-  const about = h('details', {}, h('summary', {}, 'How close is it?'), h('div', { className: 'x91-body' },
-    h('p', {}, 'Picture for picture, it matched the 1991 program in every run we stopped and compared. That includes a finished basin map, almost four million steps long.'),
-    h('p', {}, 'Speed cannot be matched. The original ran as fast as its PC allowed.'),
-    h('p', {}, 'Left out: the help pages, menus, palettes and picture files. Those buttons open the lists here instead.')));
+  const faults = h('details', {}, h('summary', {}, `Faults of the 1991 program that we kept (${FAULTS.length})`), h('div', { className: 'x91-body' }, h('dl', {}, FAULTS.map(f => [h('dt', {}, f.name), h('dd', {}, f.text)]))));
+  const about = h('details', {}, h('summary', {}, 'How close is this to the original?'), h('div', { className: 'x91-body' },
+    h('p', {}, 'In every run that we stopped and compared, the picture was the same as in the 1991 program. One of them was a finished basin map, which takes almost four million steps.'),
+    h('p', {}, 'The speed cannot be the same, because the original ran as fast as each PC allowed.'),
+    h('p', {}, 'We left out the help pages, menus, palettes and picture files. Their buttons open the lists on this page instead.')));
   const note = h('div', { className: 'x91-paper x91-note' }), said = h('span', { role: 'status' }), steps = h('span', { className: 'soft' });
   const side = h('div', { className: 'x91-side x91-paper' }, h('div', { className: 'x91-head' }, h('h2', {}, 'Magnets and Pendulum, 1991'),
     h('p', { className: 'soft' }, 'By Josh Gordon, Rudy Rucker and John Walker, for Autodesk. From James Gleick\u2019s CHAOS: The Software. ',
-      h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source'), ', GPL version 3.')), switches, faults, keys, about);
+      h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source code'), ', GPL version 3.')), switches, faults, keys, about);
   const mainCol = h('div', { className: 'x91-main' }, canvas, row, note);
   el.append(h('style', {}, CSS), h('div', { className: 'x91-in' }, mainCol, side)); root.append(el);
   const show = d => { d.open = true; d.scrollIntoView({ block: 'nearest' }); d.querySelector('input,select,summary').focus(); };
@@ -200,13 +201,13 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   function paint() { const fb = g.fb; for (let i = 0; i < px.length; i++) px[i] = pal[fb[i]]; ctx.putImageData(img, -crop, 0); }
   function stateText() {
     if (g.basinsDone) return 'The basins are finished.';
-    if (g.stopped) return 'Stopped.';
-    if (g.clubflag === 0) return 'The bob is waiting. Let it go.';
+    if (g.stopped) return 'Stopped. Press Run to go on.';
+    if (g.clubflag === 0) return 'The bob is ready. Press Let go.';
     if (g.basinflag) return `Drawing basins, pass ${4 - Math.log2(g.basinstep)} of 4.`;
     if (g.clubflag === 2) return 'You are holding a magnet.';
     if (g.rollflag) return 'The bob is moving.';
     const i = g.magnet.slice(0, g.n).findIndex(m => m.x === g.ballx && m.y === g.bally);
-    return i >= 0 ? `Caught by magnet ${i + 1}. The club can knock it loose.` : 'Waiting.';
+    return i >= 0 ? `The bob is caught by magnet ${i + 1}. You can knock it loose with the club.` : 'Waiting.';
   }
   function sync() {
     const s = stateText(); if (s !== lastState) { said.textContent = s; lastState = s; }

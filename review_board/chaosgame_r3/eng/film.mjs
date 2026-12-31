@@ -1,0 +1,6 @@
+// Pictures at its own pace. node film.mjs desk|phone
+import{launch,page,say,DESK,PHONE}from'./lib.mjs';import{setup}from'./setup.mjs';const b=await launch(),k=process.argv[2]??'desk';
+try{const p=await page(b,k==='phone'?PHONE:DESK,{init:setup});let at=0;const to=async(s,n)=>{await p.waitForTimeout(Math.max(0,(s-at)*1000));at=s;await p.screenshot({path:`shots/${k}_${n}.png`});say(n,await p.evaluate(()=>[+S().t.toFixed(1),S().mode,S().game?.n??'',S().game?.state??'',words(),P().level]))};
+for(const s of k==='desk'?[2,10,18,27,34,40,52,64,72,80,90,100,104,108,112,118,128,146,162,170,178]:[2,18,27,40,64])await to(s,'a'+String(s).padStart(3,0));
+at=0;await p.evaluate(()=>press('Start game'));for(const s of[3,10,20,30,36])await to(s,'b'+String(s).padStart(2,0));at=0;await p.evaluate(()=>{const q=S().nearest(innerWidth*.45,innerHeight*.42,true);S().enter(q.at.x,q.at.y)});for(const s of[1,2,3,7])await to(s,'c'+s);
+at=0;await p.evaluate(()=>press('More'));await to(3,'d1');await p.evaluate(()=>choose('Shape',7));at=0;await to(5,'d2');await p.evaluate(()=>{press('Add a rule')});at=0;await to(3,'d3');await p.evaluate(()=>{press('1991 screen')});at=0;await to(4,'d4');say('errs',[p.errs,await p.evaluate(()=>ERR())])}finally{await b.close()}

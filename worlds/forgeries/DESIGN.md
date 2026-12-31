@@ -286,3 +286,10 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **A drop in deep water keeps to the river's bed.** Before, it took the straightest way over the water's nearly flat surface and crossed shallows that are drawn as sand, while the words said "river". Share of the ways lying in drawn water after they first reach it, by a processor model of the drawing: 1.00 and 1.00 at step 24 (before .84 and .94), .85 and 1.00 at step 400 or so (before .62 and .73). My earlier figure of 87 to 96% counted water too thin to be drawn.
 - **Clouds is left out of this set.** After a second try, white heaps on blue still read as snow or a coast. The button is gone, an old link to it opens the sand, and the code stays.
 - **Cost of the rain:** worst second 13.9 ms of 16.7 at 2560x1440, measured by the engineer on app_for1. Not measured again on this copy.
+
+## The upright edge, the running drops, and the phone (31 December, 11:21, working copy)
+
+- **Clouds are missing, and 1991 had them.** The 1991 program could show the same land as clouds. Ours read as snow after two tries, so this set shows four pictures and not five, and the explanation says so. The 1991 screen keeps its own.
+- **The straight upright edge at the foot of the lit hill** in the great valley is a true shadow: that of the ridge to the west, ending where the far wall begins to rise. An exact ray on the same land gives the same edge. The page's own search stopped after .32 of the map and was wrong on .9% of the land. It now reaches about half the map in the same 40 steps, and long shadows end more softly than a lamp of this size would make them. The softness is a choice.
+- **While the drops still run** the page says that they "are now in different rivers", and only once each has come into its river, with higher ground between them from there on. "Ended up" is kept for a visitor's pair that has stopped.
+- **On a phone** the picture moves a tenth of its width to the right while the two drops run, so that gold is longer in sight.

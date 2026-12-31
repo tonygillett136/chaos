@@ -1,13 +1,14 @@
 // The graphics device, checked shaders, and explicit bindings (layout 'auto' silently drops what a shader does not use).
+import { PAGE } from '../text.js';
 export class PictureError extends Error { constructor(reason, message) { super(message); this.reason = reason; } }
 
 /** needs: {features, limits}, wishes: what the graphics chip has not got is left out. */
 export async function openDevice({ features = [], limits = {} } = {}) {
   if (!navigator.gpu) throw isSecureContext
-    ? new PictureError('missing', 'This needs a browser with WebGPU.')
-    : new PictureError('insecure', 'This needs https: browsers only allow WebGPU on a secure page.');
+    ? new PictureError('missing', PAGE.noWebGPU)
+    : new PictureError('insecure', PAGE.notSecure);
   const adapter = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
-  if (!adapter) throw new PictureError('no-adapter', 'This browser has WebGPU, but could not reach the graphics chip.');
+  if (!adapter) throw new PictureError('no-adapter', PAGE.noChip);
   const timed = adapter.features.has('timestamp-query');
   const wanted = new Set([...(timed ? ['timestamp-query'] : []), ...features.filter(f => adapter.features.has(f))]), most = Object.fromEntries(Object.entries(limits).map(([k, v]) => [k, Math.min(v, adapter.limits[k] ?? 0)]).filter(q => q[1] > 0));
   const device = await adapter.requestDevice({ requiredFeatures: [...wanted], ...(Object.keys(most).length ? { requiredLimits: most } : {}) });

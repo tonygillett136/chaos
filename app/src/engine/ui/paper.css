@@ -94,17 +94,18 @@
 
 @media (min-width:1500px){.mp-tabs{display:flex}.mp-pickwrap{display:none}.mp{font-size:18px}.mp-num{width:78px}.mp-tabs .mp-b{padding:0 8px}}
 /* taking something away: everything in view, on as many rows as it needs */
+@media (min-width:1041px){.mp-strip:is([data-page=map],[data-page=compare]){height:auto;min-height:72px}.mp-strip:is([data-page=map],[data-page=compare]) .mp-page{height:auto;flex-wrap:wrap;padding:6px 7px;overflow:visible}.mp-strip:is([data-page=map],[data-page=compare]) .mp-gap{display:none}.mp-sel select{width:auto;max-width:150px}.mp.open .mp-quiet{height:auto;min-height:72px}.mp.open .mp-line{bottom:calc(var(--b) + 16px + var(--foot,72px))}}
 @media (max-width:1040px){
   .mp-take{height:auto;min-height:72px}.mp-take .mp-page{height:auto;flex-wrap:wrap;padding:6px 4px;overflow:visible}.mp-take .mp-gap{display:none}.mp-take .mp-page .mp-b{padding:0 9px}.mp-take .mp-save{order:-1}
-  .mp.open .mp-line{bottom:calc(var(--b) + 16px + var(--row,72px))}
+  .mp-line,.mp.open .mp-line{bottom:calc(var(--b) + 12px + var(--foot,48px))}.mp-keep{bottom:calc(var(--b) + 10px + var(--foot,48px))}.mp.keeping:not(.open) .mp-line{bottom:calc(var(--b) + 70px + var(--foot,48px))}
 }
 @media (max-width:720px){
   .mp{--m:12px;--b:max(14px,env(safe-area-inset-bottom));font-size:16px}
   .mp-foot{flex-wrap:wrap;gap:8px;justify-content:flex-end}.mp-quiet{padding:0 2px}.mp-quiet .mp-b{padding:0 10px}.mp-map{order:0;margin-right:auto;padding:0 8px;font-size:16px;min-width:6.4em}
-  .mp-line{bottom:calc(var(--b) + 60px);font-size:19px}
-  .mp.open .mp-foot{gap:8px}.mp-strip{order:0;flex:1 0 100%;clip-path:none!important;animation:none}.mp.open .mp-quiet{height:48px;border:0;clip-path:none}.mp.open .mp-line{bottom:calc(var(--b) + 68px + var(--row,72px))}
+  .mp-line{font-size:19px}
+  .mp.open .mp-foot{gap:8px}.mp-strip{order:0;flex:1 0 100%;clip-path:none!important;animation:none}.mp.open .mp-quiet{height:48px;border:0;clip-path:none}
   .mp-take .mp-save{flex:1 0 100%}
-  .mp-fall{order:0;font-size:16px}.mp-keep{bottom:calc(var(--b) + 58px)}.mp:is(.keeping,.slips):not(.open) .mp-line{bottom:calc(var(--b) + 116px)}
+  .mp-fall{order:0;font-size:16px}
   .mp-page{padding:0 8px}.mp select{padding-left:12px}.mp-note{min-width:300px;flex:0 0 330px;font-size:15px;line-height:1.2;order:-1}.mp-num input,.mp select{font-size:18px}
   .mp-stamps{left:6px}.mp-stamp{width:64px;height:48px}.mp-stamp canvas{width:54px;height:38px}
 }

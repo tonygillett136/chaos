@@ -23,6 +23,7 @@
 // Reading a grid back from the graphics chip takes some frames, so ask for it at the press and commit at the release.
 
 // ---------- checking: anything unknown or out of range is an error, never a guess
+import { LINK } from './text.js';
 export const no = m => { throw new TypeError(m); };
 export const obj = (o, name, keys) => { if (o === null || typeof o !== 'object' || Array.isArray(o)) no(name + ' is not an object'); for (const k of Object.keys(o)) if (!keys.includes(k)) no(name + ' has an unknown field: ' + k); return o; };
 export const num = (v, name, [a, b]) => typeof v === 'number' && v >= a && v <= b ? v + 0 : no(name + ' is out of range'); // + 0 turns minus nought into nought
@@ -46,14 +47,14 @@ const whole = d => { obj(d, 'definition', [...NEED, ...MAY]); for (const k of NE
 export function encodeLink(world, state) { const { name, version, check, pack: short = s => s } = whole(world); return seal(name, version, pack(JSON.stringify(short(check(state))))); }
 /** Never throws over a link. {ok:true,state} or {ok:false,why:'empty'|'world'|'version'|'damaged',say}; with 'world', also world: the name of the one it belongs to. */
 export function decodeLink(world, link) {
-  const { name, version, check, unpack: long = s => s, longest = 2e6 } = whole(world), bad = (why, say) => ({ ok: false, why, say }), damaged = bad('damaged', 'This link is damaged, so it was not opened.');
+  const { name, version, check, unpack: long = s => s, longest = 2e6 } = whole(world), bad = (why, say) => ({ ok: false, why, say }), damaged = bad('damaged', LINK.damaged);
   try {
     let t = typeof link === 'string' ? link.trim() : ''; const h = t.indexOf('#'); if (h >= 0) t = t.slice(h + 1);
-    if (!t) return bad('empty', 'This link is empty.'); if (t.length > longest) return damaged;
+    if (!t) return bad('empty', LINK.empty); if (t.length > longest) return damaged;
     const m = /^([a-z][a-z0-9-]{0,23})\.(\d{1,6})\.(.*)$/s.exec(t); if (!m) return damaged;
     const p = /^([0-9a-z]{14})\.([\w-]+)$/.exec(m[3]), sound = !!p && seal(m[1], m[2], p[2]) === t;
-    if (m[1] !== name) return sound ? { ...bad('world', `This link belongs to another world, ${m[1]}, so it was not opened here.`), world: m[1] } : damaged;
-    if (m[2] !== String(version)) return bad('version', 'This link was made by a different version, so it was not opened.');
+    if (m[1] !== name) return sound ? { ...bad('world', LINK.other(m[1])), world: m[1] } : damaged;
+    if (m[2] !== String(version)) return bad('version', LINK.version);
     return sound ? { ok: true, state: check(long(JSON.parse(unpack(p[2])))) } : damaged;
   } catch { return damaged; }
 }

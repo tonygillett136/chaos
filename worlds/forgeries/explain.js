@@ -55,7 +55,7 @@ export default {
           "The roughness is a sum of many waves of different lengths, added to the dunes. Random numbers decide the exact height of each wave, but on average the short waves are lower than the long ones. How much lower decides the roughness, which is given as a fractal dimension between 2 for a smooth surface and 3. The slider here goes up to 2.5. At the beginning there are only the broad dunes and some faint wind ripples.",
           "For the rain, the sand is divided into 768 × 768 cells. The page keeps count of the water and the sand in every cell. Water flows towards lower cells, fast water picks up sand, slow water lets it fall, and slopes that are too steep slide.",
           "A real landscape takes far longer, and has rock of different hardness, plants, and hills that rise while they are worn down. What you have here is closer to a sand table in a classroom, where you can see how the process works.",
-          "In CHAOS: The Software, the 1991 program by Autodesk on which this site is based, the hills came from waves in the same way, and it could show them as a mountain, clouds, a planet or a map. The rain, the rivers and the drops are our addition. On our planet the back is a mirror image of the front."
+          "In CHAOS: The Software, the 1991 program by Autodesk on which this site is based, the hills came from waves in the same way, and it could show them as a mountain, clouds, a planet or a map. This page shows the mountain, the planet and the map, but not the clouds. The rain, the rivers and the drops are our addition. On our planet the back is a mirror image of the front."
         ],
         "read": [
           {

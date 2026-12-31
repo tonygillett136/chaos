@@ -1,48 +1,49 @@
-// Every sentence the show puts on screen, in one place. At most one at a time, twelve words or fewer.
+// Every sentence the show puts on screen, in one place, decided in worlds/pendulum/WORDS.md. At most one at a time.
 // Each has an event it belongs to, and goes when that event is over (see show.js).
 import { GRAIN } from '../../../engine/bed/grains.js';
+import { click } from '../../../engine/text.js';
+const cap = s => s[0].toUpperCase() + s.slice(1);
 export const OPENING = {
-  where: 'Where will it stop?',
-  again: 'Again. Almost.',
-  map: 'Let go here, and this colour is where it stops.',
-  meet: 'Three colours meet here.',
-  side: 'One grain to the side.',
-  turn: 'Your turn.',
-  slip: 'Less friction. Finer pattern.',
+  where: 'Which magnet will the weight stop at?',
+  again: 'The weight starts again from almost the same place.',
+  map: 'The colours form a map. Each one shows which magnet a weight stops at if it starts there.',
+  meet: 'All three colours meet at this point.',
+  side: 'This weight starts one grain of sand to the side.',
+  get turn() { return `Your turn. ${cap(click())} anywhere to let a weight go.`; },
+  slip: 'With less friction, the pattern becomes finer.',
 };
 
 // One line for the layout, one for the pair. tests/show/show.mjs checks what each claims.
 export const DEMO = {
-  four: ['A fourth hill.', 'Again. Almost.'],
-  unequal: ['One hill pulls harder.', 'Almost the same place.'],
-  two: ['Two hills, nearly even.', 'One grain along.'],
-  pusher: ['The middle one pushes.', 'One grain away.'],
-  slippery: ['Less friction. It takes its time.', 'The same path, for a while.'],
-  six: ['Six hills now.', 'The next grain along.'],
-  cluster: ['Three hills, close together.', 'Again, one grain over.'],
-  row: ['Five in a row.', 'Nearly the same start.'],
-  pushpull: ['Two pull. Two push.', 'One grain between them.'],
-  thick: ['More friction. A calmer map.', 'Even here, there is an edge.'],
+  four: ['There is a fourth magnet.', 'The weight starts again from almost the same place.'],
+  unequal: ['One magnet pulls harder than the others.', 'This weight starts in almost the same place.'],
+  two: ['There are two magnets, almost equally strong.', 'This weight starts one grain to the side.'],
+  pusher: ['The magnet in the middle pushes the weight away.', 'This weight starts one grain to the side.'],
+  slippery: ['With less friction, the weight swings for longer.', 'For a while, both weights follow almost the same path.'],
+  six: ['There are six magnets.', 'This weight starts one grain to the side.'],
+  cluster: ['Three magnets stand close together.', 'This weight starts one grain to the side.'],
+  row: ['Five magnets stand in a row.', 'This weight starts in almost the same place.'],
+  pushpull: ['Two of these magnets pull, and two push.', 'The two weights start one grain apart.'],
+  thick: ['With more friction, the map is simpler.', 'Two weights that start on either side of an edge still end apart.'],
 };
 
 // When a fall is over.
-export const FALL = { closer: (n, w) => `${n.toLocaleString('en-GB')} times closer.${w < GRAIN ? ` This whole view would fit across one grain of the map about ${(+(GRAIN / w).toPrecision(2)).toLocaleString('en-GB')} times.` : ''}` };
+export const FALL = { closer: (n, w) => `Magnified ${n.toLocaleString('en-GB')} times.${w < GRAIN ? ` This whole view would fit about ${(+(GRAIN / w).toPrecision(2)).toLocaleString('en-GB')} times across a single grain of the full map.` : ''}` };
 
 // For a screen reader: events only.
 export const HEARD = {
-  demo: 'The demonstration is playing. Your own sand is kept.',
-  back: 'Your sand is back as you left it.',
-  yours: 'The demonstration has stopped. This layout is yours now. Undo brings the last one back.',
-  fell: n => `Stopped, ${n.toLocaleString('en-GB')} times closer.`,
-  caught: n => `Settled on hill ${n}.`,
+  demo: 'The demonstration is playing. Your own layout is saved.',
+  back: 'Your own layout is back as you left it.',
+  yours: 'The demonstration has stopped. You can change this layout now. Undo brings back the one before.',
+  fell: n => `Stopped, magnified ${n.toLocaleString('en-GB')} times.`,
 };
 
-// Look closer: how the pairs were chosen, said plainly.
+// More, under Notes: how the pairs were chosen, said plainly.
 const n = v => v.toLocaleString('en-GB');
 export const CHOSEN = {
-  opening: 'These two starts were chosen, not found by luck. They are one grain apart, picked by a search because they stay together for a while and then part. Most neighbouring grains end on the same hill.',
-  meet: 'The crossing is the exact middle of the ring. These two starts were chosen because the endings differ there.',
-  split: 'These two starts were chosen. They are neighbouring grains, let go at the same moment, and were picked because they part and stop on different hills.',
-  fall: 'This place was chosen. A search kept it because all three colours are still there at every tenfold step on the way in.',
-  demo: (s, p) => `These two starts were chosen. We tried ${n(s.tried)} pairs of neighbouring grains in this layout; ${n(s.differ)} ended on different hills. This pair was kept because it stays together for ${p.part.toFixed(1)} seconds before it parts. The bobs after it are random starts, kept if they settle soon and on different hills.`,
+  opening: 'We did not find these two starting points by luck. A search picked them, one grain apart, because the two weights stay together for a while and then separate. Most neighbouring grains lead to the same magnet.',
+  meet: 'The colours meet at the exact middle of the ring of magnets. We chose these two starting points because they lead to different magnets.',
+  split: 'We chose these two starting points. The points are neighbouring grains, and the weights are let go at the same moment but stop at different magnets.',
+  fall: 'A search chose this place, because all three colours are still there each time the view is magnified another ten times.',
+  demo: (s, p) => `We tried ${n(s.tried)} pairs of neighbouring grains in this layout, and ${n(s.differ)} of them led to different magnets. We kept this pair because the weights stay together for ${p.part.toFixed(1)} seconds before they separate. The weights that follow start at random places. We kept those that stop soon and at different magnets.`,
 };

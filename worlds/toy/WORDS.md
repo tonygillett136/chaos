@@ -2,18 +2,25 @@
 
 Old words are quoted exactly from the version being prepared on 31 December. Buttons that all worlds share are decided in `worlds/shared/WORDS.md`.
 
-Words used throughout: **wave** (the raised, coloured sand that moves), **small wave** (one of the moving pieces under high crowding), **spiral**, **rest**. "Swimmers" is only the name in the lists of rules and starting patterns. Not used: wake, crowd, mind, bed, curl as a noun, pinch, grain as a measure, brass.
+Words used throughout: **wave** (the raised, coloured sand that moves), **small wave** (one of the moving pieces under high crowding), **spiral**, **rest**. "Swimmers" is only the name in the list of rules. Not used: wake, crowd, mind, bed, curl as a noun, pinch, grain as a measure, brass.
 {drag} needs no second version: "drag" is right for mouse and finger.
 
 ## The shows (`scenes.js`)
 
 | When | Old words | New words |
 |---|---|---|
-| 1.6 s, a blue wave moves | Each wave wakes the sand ahead, then has to rest. | Each wave sets off the sand in front of it. The sand behind it then rests for a while. |
-| 6.2 s, the wave has been cut | Cut one, and both its ends curl up. | When a wave is cut, both of the cut ends curl up. |
-| 11.6 s, spirals everywhere | Nobody steers. Each patch of sand only watches its neighbours. | Nothing directs these spirals. Each patch of sand only reacts to its neighbours. |
-| 17 s | Your turn. Draw a finger through it. | Your turn. Drag across a wave to cut it. |
-| 35 s, another cut | Cut again, and it heals into more curls. | After another cut, the ends curl up and make more spirals. |
+| Show 1: one wave crosses flat sand | Each wave wakes the sand ahead, then has to rest. | Each wave sets off the sand in front of it. The sand behind it then rests for a while. |
+| The wave has been cut | Cut one, and both its ends curl up. | When a wave is cut, both ends curl up. |
+| Two more cuts | After more cuts, the ends curl up and make more spirals. | More cuts make more spirals. |
+| The visitor's turn | Your turn. Draw a finger through it. | Your turn. Drag across a wave to cut it. |
+| After the light push, a few heaps still move | The whole bed was pressed lightly. Almost everything stopped. | This push stops almost every wave, but not all of them. |
+| The heaps open into rings and spirals | A few waves were left, and the spirals came back. | The few pieces that survive grow into even more spirals. |
+| Spirals still turn, then the hard push stops them | (fixed) | In some dangerous heart rhythms, waves of electricity turn like this. A strong shock can stop them. |
+| One new wave crosses the still sand | The sand has rested. One new wave crosses it without breaking. | All the sand has rested, so a new wave can cross it unbroken. |
+| Show 2: one small wave travels alone | Under another rule, only small waves can live. Each one travels on its own. | Under a different rule, only small waves survive, and each one travels on its own. |
+| It is cut | This one is cut from front to back. | This small wave is cut from front to back. |
+| Two are left | (as below) | Both halves have survived, so there are two small waves instead of one. |
+| The next small wave is in view | Your turn. Try to cut one from front to back. | Your turn. Try to cut a small wave from front to back. |
 | 1991 mazes, 1.4 s | An older rule, from 1991. The same sand builds square mazes. | This rule from the 1991 program builds mazes with square corners. |
 | Mazes, 12 s | Cut a maze, and it closes over the cut. | When the maze is cut, the pattern grows back over the gap. |
 | Mazes, 18 s | Your turn. Draw a finger through it. | Your turn. Drag across the maze to cut it. |
@@ -26,9 +33,14 @@ Words used throughout: **wave** (the raised, coloured sand that moves), **small 
 | Cut a swimmer | Cut from nose to tail, and both halves can live. | If you cut a small wave from front to back, both halves can survive. |
 | Cut where nothing moves | Nothing was awake there. Cut across a wave. | There was no wave there. Drag across a raised part to cut it. |
 | Two swimmers from one | Two now. Both halves have grown whole. | Both halves have survived, so there are two small waves instead of one. |
-| Swimmers chosen | Small waves that swim. Cut one from nose to tail. | Swimmers are small waves that travel on their own. Try cutting one from front to back. |
+| Swimmers chosen, once there is at least one small wave (before that, no line) | Small waves that swim. Cut one from nose to tail. | Swimmers are small waves that travel on their own. Try cutting one from front to back. |
 | Press: a ring starts (only if active cells still differ from the same pattern run without the press) | A pinch of sand, and a ring runs out. | You started a new wave, which spreads out as a ring. |
 | Press: nothing came of it (only if no active cell differs from the same pattern run without the press; in all other cases no line) | It went out. Sand that has just fired must rest. | Your wave died out. Try a place where the sand is flat. |
+| After "Stop all waves", when all is still | (none) | All the waves have stopped. Press anywhere on the sand to start a new one. |
+| Push, some seconds later, the number has changed | (none) | There were ${a} spirals before the push, and now there are ${b}. (a is 1: "There was 1 spiral before the push, ..." b is 1: "... and now there is 1." b is 0 while waves still move: "... and now there are none.") |
+| Push, the same number as before | (none) | There are ${a} spirals, as many as before the push. (1: There is 1 spiral, as before the push.) |
+| Push, nothing is left | (none) | The line after "Stop all waves". |
+| A rule is chosen and everything stops under it | (none) | Everything stopped under this rule, so a new pattern has started. |
 | Nothing moves any more | Nothing here moves any more. Would you like a fresh start? | Everything has stopped moving. Press New pattern to start again. |
 | Press: another swimmer | One more. If they meet, they may not survive. | You added another small wave. If two small waves meet, one may disappear. |
 | "Try a tiny change" | Same cut, six grains to one side. Brass marks what changes. | The same cut was made again, slightly to one side. Gold marks what is different. |
@@ -67,9 +79,14 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 | Group | Its numbers | Change the rule |
 | Note before a number is touched | Touch a number to see what it does. | Choose a number to see what it does. Some values stop all movement. Undo brings it back. |
 | Raising "crowding" a lot | Turned up slowly. | The pattern will change slowly. |
+| Group | (none) | Push all the sand |
+| Its number | (none) | Strength (spoken: Strength of the push, from 0.1 to 0.8) |
+| Help for the number, under Spirals with its own numbers | (none) | At 0.1, almost nothing changes. Near 0.34, a few waves survive and make more spirals. From 0.4, all waves stop. |
+| Help for the number, under any other rule or numbers | (none) | How hard all the sand is pushed at once. |
+| Its button | (none) | Push |
 | Group | How the bed starts | Starting pattern |
 | Menu | Start with / choose a start | Start with / Choose a pattern |
-| Its entries | A ridge, A handful, Coarse static, 1991 static, Swimmers, Square, Diamond, Ring, One cell | One long wave, A few short waves, Random patches, Random cells (under Spirals and Swimmers: Small random patches), Swimmers, Square, Diamond, Ring, One cell |
+| Its entries | A ridge, A handful, Coarse static, 1991 static, Swimmers, Square, Diamond, Ring, One cell | One long wave, A few short waves, Random patches, Random cells, Four small waves (only under Swimmers), Square, Diamond, Ring, One cell |
 | Button | Shuffle | New pattern |
 | Group | Time | Speed |
 | Buttons | Step, Slower, Faster | One step, Slower, Faster |
@@ -105,7 +122,8 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 | Where | Old words | New words |
 |---|---|---|
 | Foot | Pause / Go on | Pause / Play |
-| Foot, after a cut or press | Almost the same | Try a tiny change |
+| Foot, after a cut | Almost the same | Try a tiny change |
+| Foot, when spirals fill the sand | (none) | Stop all waves |
 | Foot, while the difference is shown | Back to the colours | Stop comparing |
 | Foot, when all has stopped | A fresh start | New pattern |
 | The picture, for screen readers | A bed of sand in which waves run. Drag to cut them. Press for a pinch of sand. Z undoes. | Coloured waves moving through sand. Drag across a wave to cut it, or press to raise a little sand, which can start a new wave. Press Z to undo. |
@@ -118,3 +136,5 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 4. How long a higher crowding takes depends on the size of the change and on the speed, so the line gives no time.
 5. Halves of a small wave are still growing when the line about them appears, so it does not say "full size".
 6. "Swimmers" is explained once, in the line that appears when the rule is chosen.
+7. The button keeps the shared name "Try a tiny change". The caption after it says what was changed.
+8. Each rule offers only the starting patterns that suit it. "Random cells" gives every cell its own number, "Random patches" gives a block of cells the same one. Where only blocks are offered, the name is "Random patches".

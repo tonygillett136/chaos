@@ -1,4 +1,4 @@
-import { SAY } from './say.js';
+import { SAY } from '../text.js';
 /** A picture or a film of the moment: made here, saved by the visitor's own press, never sent.
  *  clip(): engine/show/clip.js's, or null; name: what the file is called; say, tell: the words; synced(): the controls should follow. */
 export function createFilms({ clip, name, say, tell, synced }) {

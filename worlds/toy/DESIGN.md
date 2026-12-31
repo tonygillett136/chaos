@@ -175,3 +175,56 @@ If untouched after that, the number is turned up over 20 s and the bed tears int
 | Engineer 3 | Hiss in a hidden tab | Done; not tried in a really hidden tab |
 | Engineer 4 (lead) | Undo after a lost chip; 1.7 MB left | Done |
 | Engineer 5 (lead) | Tests miss faults; load from the live page | Done: `planted.mjs`, `PAGE=` |
+
+## The storm and the push (31 December, for the board's third round)
+
+Not installed when this was written. Numbers are from the 64-bit model unless it says otherwise.
+
+**The first minute.** One long wave alone, cut in the middle: two spirals. Two more cuts, wide apart. "Your turn." Then all the sand is pushed at once, at .335: under 1% still moves, and the few pieces left grow into 26 to 30 spirals where there were 6. A second push at .7 ends them all. When the sand has recovered, one clean wave crosses. Then the mazes of 1991, and the small waves last.
+
+**The push** raises u by the same amount in every cell, 1 at most, and touches nothing else. Nothing is wiped. The event is `{do:'push', s}`.
+
+| Push | Still in the end, of 30 (three beds, ten moments) |
+|---|---|
+| .3, .32, .34 | 0 |
+| .35 | 3 |
+| .36 | 15 |
+| .38, .4, .7 | 30 |
+| 1 | Not a fair trial: a cell at exactly 1 sticks there. Never offered |
+
+- The referee ran a model of their own in C and reports the same limits: 48 trials a strength, never still up to .34, always still from .38 to .97.
+- In the show the 32-bit model gives the same number of spirals as the 64-bit one after the push at .335 (26, 28 and 30 on three runs), and none after .7. The chip itself has not been read back after a push.
+- A wave sent too early after the push breaks into new spirals. The referee: 60 steps after all is still, 5 of 144 broke; after 90, none of 144. The suite asks for 90.
+- "All the waves have stopped. Press anywhere ..." waits until v is .05 or less everywhere, 6 to 7 seconds in the suite. After that a press gave a whole ring in 3 of 3 places, on three beds. Said as soon as all is still, only 0 or 1 of 3 (planted fault `calm_early`).
+
+**Choosing a rule** keeps the cells, as in 1991. All 30 changes between the six named rules were run, one bed each, 8 seconds after the start: 23 go on moving and 7 stop. Where everything stops, the page lays that rule's own start and says "Everything stopped under this rule, so a new pattern has started."; one Undo goes back past both. The sentence came for exactly these seven (`truth.mjs`, stops), where the model by itself also stops:
+
+| From | To | Still after, in steps (looked at every 100) |
+|---|---|---|
+| Spirals | Eat | 100 |
+| Swimmers | Eat | 200 |
+| NLUKY | Eat | 500 |
+| Tube | Eat | 600 |
+| Hodge | Swimmers | 100 |
+| Eat | Swimmers | 100 |
+| Tube | Swimmers | 100 | 
+
+Another bed, or another moment, may decide differently; the page goes by what the sand does, not by this list.
+
+ Spirals to Swimmers is turned up over 960 steps, because switched at once nothing survives.
+
+**Starts.** Each rule offers only those that go on living under it, and no two that are the same (`SUITS` in `model/begin.js`; the suite runs every one).
+
+**Colour.** The storm is red until the push at .335. What survives grows back in three pigments, by families that lie close together. The clean wave is cream, the small waves blue. The active cells of each small heap change pigment in place once, at 40.4 s; the rest of the colour comes with the sand they lift.
+
+**The heart.** One caption, at the strong push only, in the science writer's words. Its sources are in the writer's report and are not yet listed in this project's papers: to be added before the set goes in.
+
+### After the board, no code yet
+
+1. Press twice, with the wait as a number. The explorer's model gives two lasting spirals only between 192 and 216 steps for a second press 8 cells away, and between 234 and 276 for one 20 cells away. I have not repeated it.
+2. "Try a tiny change" for a push: a little weaker, a little later.
+3. One cell changed by a press, when close and paused.
+4. The width of the cut.
+5. Joined edges.
+6. A push only under the hand.
+

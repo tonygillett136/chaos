@@ -14,8 +14,24 @@ def take(name,how,wait=False):
     except BlockingIOError:f.close();return None
 t0=time.time();held=[]
 long=gate=None
+T=os.path.join(D,'tickets');os.makedirs(T,exist_ok=True)
+def older(me):
+    for n in sorted(os.listdir(T)):                 # names begin with the time, so the oldest comes first
+        if n>=me:return False
+        try:f=open(os.path.join(T,n))
+        except OSError:continue
+        try:fcntl.flock(f,fcntl.LOCK_SH|fcntl.LOCK_NB)
+        except BlockingIOError:return True          # its owner lives and waits
+        finally:f.close()
+        try:os.unlink(os.path.join(T,n))            # its owner is gone
+        except OSError:pass
+    return False
+if not first:                                       # a lock alone lets anybody in, not whoever came first (31 Dec: one waited 80 minutes while others passed)
+    me=f'{t0:017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
+    while older(me):time.sleep(.3)
 while not first:
     gate=take('gate',fcntl.LOCK_EX,True)            # one at the door at a time, so whoever waits to be alone gets a turn
+    if ticket:os.unlink(os.path.join(T,me));ticket.close();ticket=None
     if not alone:break
     free=take('long',fcntl.LOCK_EX)                 # a long run is on: wait outside, not in the doorway (31 Dec: one shut out 20 others)
     if free:free.close();break

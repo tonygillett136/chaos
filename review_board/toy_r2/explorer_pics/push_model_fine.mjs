@@ -1,0 +1,6 @@
+const M='/Volumes/SSD1/code/research/chaos/app_toy2/src/worlds/toy/';const{replay,advance,act,cloneBed}=await import(M+'model/bed.js');const{PRESETS}=await import(M+'model/rules.js');const{tips}=await import(M+'model/excitable.js');
+const mk=(how,seed=1,block=20)=>replay({size:[304,171],wrap:true,t:0,log:[{t:0,do:'rule',rule:PRESETS.Ripples,over:0},{t:0,do:'start',how,seed,block}]});
+const push=(b,s)=>{for(let i=0;i<b.f.u.length;i++)b.f.u[i]=Math.min(1,b.f.u[i]+s)},end=b=>{const n=tips(b.f,b.rule).length,l=b.f.u.some(v=>v>.1);return l?n+' ends':'still'};
+const base=mk('ridges',48,5);advance(base,1200);for(const s of[.22,.25,.28,.3,.32,.35,.45,.6,.8]){const o=[];for(const d of[0,70,140]){const b=cloneBed(base);advance(b,d);push(b,s);const w0=0;advance(b,10);let hot=0;for(const v of b.f.u)hot+=v>.5;advance(b,1500);o.push(end(b)+' ('+Math.round(100*hot/b.f.u.length)+'% raised)')}console.log('push',s,o.join(' | '))}
+for(const off of[8,20]){const o=[];for(let d=180;d<=300;d+=6){const b=mk('blank',1,1);act(b,{do:'draw',pts:[[152,85]],w:9});advance(b,d);act(b,{do:'draw',pts:[[152+off,85]],w:9});advance(b,3000);o.push(d+':'+end(b))}console.log('second press',off,o.join('  '))}
+{const b=mk('blank',1,1);act(b,{do:'draw',pts:[[152,85]],w:9});advance(b,3000);console.log('one press alone',end(b))}
