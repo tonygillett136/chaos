@@ -14,3 +14,30 @@
 * B on the way back {"stateSays":"dust","dial":"","rho":141.55,"auto":true,"table":0,"buttons":"Almost the same/One number/Undo/Pause/Sound/More","t":[-1,0.29],"gen":11,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":10681,"odd":0,"sand":0,"words":"","errs":[],"unh":[]}
 * B number typed in the tree then lost [{"before":[91004,160,"160","crown"]},{"stateSays":"crown","dial":"160","rho":160,"auto":false,"table":0.99,"buttons":"The simplest rule/Back to the dust/Undo/Pause/Sound/More","t":[4.14,5.32],"gen":10,"hold":false,"rule":160,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":14289,"odd":0,"sand":91004,"words":"160. A loop. Its tops repeat, at 2 heights.","errs":[],"unh":[]}]
 == lost.mjs C
+[slot] waited 1414 s
+* C number typed while away [{"away":true},{"stateSays":"crown","dial":"160","rho":160,"auto":false,"table":1,"buttons":"The simplest rule/Back to the dust/Undo/Pause/Sound/More","t":[2.92,4.4],"gen":10,"hold":false,"rule":160,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":12246,"odd":0,"sand":90976,"words":"160. A loop. Its tops repeat, at 2 heights.","errs":[],"unh":[]}]
+* C simplest rule stopped [{"before":[4584,[3.632,3.632]]},{"stateSays":"sweep","dial":"28,10,2.666666666667","rho":44.28,"auto":true,"table":1,"buttons":"One value/Back to the dust/Undo/Go on/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":44.27786670067238,"steps":[0,0],"pen":[2.837,3.701],"pass":0,"threads":[],"pair":false,"paused":true,"grains":9843,"odd":0,"sand":7811,"words":"Then no pattern holds.","errs":[],"unh":[]}]
+* C almost the same just pressed {"stateSays":"dust","dial":"","rho":28,"auto":true,"table":0,"buttons":"Back to the dust/One number/Undo/Pause/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[[3446,true],[3450,true]],"pair":true,"paused":false,"grains":24544,"odd":0,"sand":0,"words":"They should part on the dotted stretch.","errs":[],"unh":[]}
+* C twice {"stateSays":"crown","dial":"95.41","rho":95.41,"auto":true,"table":1,"buttons":"The simplest rule/Back to the dust/Undo/Pause/Sound/More","t":[2.55,3.47],"gen":10,"hold":false,"rule":95.4080748132315,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":28302,"odd":0,"sand":52754,"words":"","errs":[],"unh":[]}
+* C five [[[198.6,32],[163,18],[198.6,32],[198.6,32],[198.6,32]],{"stateSays":"crown","dial":"142.54","rho":142.54,"auto":true,"table":0.99,"buttons":"The simplest rule/Back to the dust/Undo/Pause/Sound/More","t":[4.13,4.76],"gen":10,"hold":false,"rule":142.53916925237732,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":29579,"odd":0,"sand":79483,"words":"","errs":[],"unh":[]}]
+== film.mjs desk
+[slot] waited 636 s
+a_dust ["A pinch of dust, half ochre, half green.",28,0,1]
+b1 ["Sand marks the top of every swing.",28,0.42,1]
+b2 ["Sand marks the top of every swing.",28,0.97,1]
+b3 ["",54.7,1,1]
+b4 ["",127.1,1,1]
+b5 ["",214.2,1,1]
+b6 ["The storm has calmed into one loop.",330,0.99,1]
+b7 ["",330,1,1]
+b8 ["",330,1,1]
+c1 ["",330,0.76,1]
+c2 ["",330,0.36,1]
+c3 ["",330,0,1]
+c4 ["",330,0,1]
+c5 ["",330,0,1]
+c6 ["",330,0,1]
+d1 ["They should part on the dotted stretch.",330,0,1]
+d2 ["Now they part, on the dotted stretch.",330,0,1]
+errs [[],[]]
+== skip.mjs

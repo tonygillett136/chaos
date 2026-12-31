@@ -28,3 +28,4 @@ __pycache__/
 app/tests/*/snaps/
 prototypes/*/results/
 bench/results/
+app_cg2/

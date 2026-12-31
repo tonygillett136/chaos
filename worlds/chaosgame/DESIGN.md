@@ -130,11 +130,14 @@ Seeds 21 and 22 of `tests/chaosgame/clumsy.mjs` did not finish. Each cause was m
 | Rival 3 | Weights and Undo out of sight | Done [referee, bench] |
 | Rival 4 | The second minute repeats the first | Partly: it is never nearly still between 37 and 62 s [referee]. Pouring one of the 48 after the first minute comes later |
 | Rival 5 | The other shapes are poor relations | Partly: a chosen shape stands alone [referee]. Whether it fills the space and arrives as handsomely as the fern is not measured |
-| Engineer 1 | Fineness never climbs back | In the candidate; see below |
-| Engineer 2 | The suites notice none of 11 faults | In the candidate; see below |
-| Engineer 3 | `quiet` does not quieten | In the candidate; see below |
-| Engineer 4 | A lost chip throws an error | In the candidate; see below |
+| Engineer 1 | Fineness never climbs back | Done, also when the eye draws off [guard, 12 made-up machines] |
+| Engineer 2 | The suites notice none of 11 faults | Done: 22 faults planted one at a time, 22 caught. Three were missed at first; the checks were mended, and one fault, harmless by now, was planted in the old page's own form |
+| Engineer 3 | `quiet` does not quieten | Done, and a hidden tab too: not one sample leaves the page [guard]. The same check fails on `app_cg1` three times out of three |
+| Engineer 4 | A lost chip throws an error | Done [guard: three lost chips, told of the loss as the main page tells it] |
 | Engineer 5 | Choosing a plant of 1991 stops the page for up to 23 ms | Later: no frame was late; see below |
+
+### The second minute (its own copy, not in `app/` before round 2 is frozen)
+From 61 s the red plant falls and its sand comes to the fern; from 70.5 s the rules lean, and the fern becomes the Cabbage of 1991, a tree, the triangles, and the fern again, ten seconds' rest at each. The same grains all the way: each has a word for either shape, as alike as the weights allow, and goes over once, in its own moment (`become.js`). Shapes without a stem stand a little in the sand. Two faults found on the way: words for the next shape were lost whenever a picture was left out, so later shapes were fans; and at 68.5 s 10.9% of the grains leapt home at once, now 0.7%, as while they fall.
 
 ### The night's mends, and one thing thrown out
 - **The page did not open** for a while on 31 December: two mistakes in the shader, both put into `app/` before they had been seen in a browser. Since then a change is made in a copy, and only a copy that has passed every suite is put in.

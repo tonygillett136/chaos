@@ -15,7 +15,7 @@ export const FAULTS = {
   never_sharper: ['gauge.js', 'tier--; since = grown = now;', 'since = grown = now;', 'the picture never gets its fineness back', 'guard', 'fineness'],
   hiss: ['world.js', "sound.veil('hidden', document.hidden)", '0', 'a hidden tab goes on sounding', 'guard', 'ear'],
   not_quiet: ['world.js', "sound.veil('quiet', !!v);", '', 'the host asks for quiet and the sound goes on', 'guard', 'ear'],
-  lost_throws: ['world.js', 'if (!gpu) return Promise.resolve();', '', 'a lost chip throws an error nobody catches', 'guard', 'lost'],
+  lost_throws: ['world.js', 'if (!gpu) return Promise.resolve();', "if (!gpu) return Promise.reject(Error('no chip'));", 'a lost chip throws an error nobody catches', 'guard', 'lost'],
   undo_dead: ['ui.js', "b('Undo', () => stage.undo())", "b('Undo', () => {})", 'Undo does nothing', 'guard', 'controls'],
   link_no_window: ['model/state.js', 'window:checkWindow(s.window)', 'window:null', 'a link forgets which part of a set was shown', 'guard', 'links'],
   wrong_count: ['ui.js', "g.n.toLocaleString('en-GB')", "(g.n + 1).toLocaleString('en-GB')", 'the hops are counted wrongly', 'guard', 'dice'],

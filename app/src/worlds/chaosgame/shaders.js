@@ -72,6 +72,7 @@ export const PLACE = U + MAP + /* wgsl */`
 fn mixed(n0: u32) -> u32 { let n = n0 * 747796405u + 2891336453u; let w = ((n >> ((n >> 28u) + 4u)) ^ n) * 277803737u; return (w >> 22u) ^ w; }
 fn count_(v: vec2f) { let c = cos(u.sit.w); let s = sin(u.sit.w); let b = u.sit.xy + u.sit.z * vec2f(c * v.x - s * v.y, s * v.x + c * v.y); let g = vec2i(floor(b / GRAIN + PLAN * .5)); if (g.x >= 0 && g.y >= 0 && g.x < PLAN && g.y < PLAN) { atomicAdd(&plan[g.y * PLAN + g.x], 1u); } }
 fn outside(v: vec2f) -> bool { return v.x < u.win.x || v.y < u.win.y || v.x > u.win.z || v.y > u.win.w; }
+fn letter_(a: vec2u, b: vec2u, k: i32) -> u32 { return (select(b, a, k < 8)[(k % 8) / 4] >> u32((k % 4) * 8)) & 255u; }
 fn dice(g: u32, turn: u32, k: u32) -> u32 { return mixed(mixed(mixed(g ^ 1u) + turn) + k); }
 @compute @workgroup_size(64) fn main(@builtin(global_invocation_id) q: vec3u) {
   let i = q.x + q.y * 4194240u; if (i >= u32(u.size.z)) { return; }
@@ -81,9 +82,10 @@ fn dice(g: u32, turn: u32, k: u32) -> u32 { return mixed(mixed(mixed(g ^ 1u) + t
   var j0 = i; var v = vec4f(0.); for (var again0 = 0u; again0 < 8u; again0++) { j0 = i + again0 * 1048576u; v = vec4f(u.seat.xy, 0., 0.); for (var k = ${PICKS - 1}; k >= 0; k--) { v = through(table[dice(j0, u32(k), 0xA11u) % ${WORDS}u + pack], v); } if (!outside(v.xy)) { break; } }
   // stalk or leaf? 0 the plant's own stalk, 1 a leaf's, 2 neither. The stalk is a line, and how thickly the game strews it depends on the plant's
   // shape; here its grains are spread evenly along the same line, so that it is a stalk from end to end. The set of points is the same.
+  let word0 = letters[dice(j0, 0u, 0xA11u) % ${WORDS}u + pack]; let word1 = letters[dice(j0, 1u, 0xA11u) % ${WORDS}u + pack]; // its first sixteen letters, dealt once
   let stem = i32(u.stem.x); let main = u32(u.stem.y); var kind = 2.;
   if (stem >= 0) { var leaves = 0; var w = array<u32, 16>();
-    for (var k = 0; k < 16; k++) { let l = (letters[dice(j0, u32(k / 8), 0xA11u) % ${WORDS}u + pack][(k % 8) / 4] >> u32((k % 4) * 8)) & 255u; w[k] = l;
+    for (var k = 0; k < 16; k++) { let l = letter_(word0, word1, k); w[k] = l;
       if (l == u32(stem)) { if (leaves < 2) { kind = f32(leaves); let t = h2(vec2u(i, 4242u)).x; let top = through(maps[main], vec4f(0.)); v = top * t; for (var j = k - 1; j >= 0; j--) { v = through(maps[w[j]], v); } } break; }
       if (l != main) { leaves++; if (leaves > 1) { break; } } } }
   // Thrown: down from the hand, then home by its own choices, one leap for each turn of the game, each leap shorter and quicker than the last.
@@ -99,7 +101,7 @@ let e1 = h2(vec2u(i, 991u)); let e2 = h2(vec2u(i, 555u)); let n = f32(i);
     let shift = select(vec3f(0.), twinAt(), two.x > 0.); let heap0 = select(0., .085 * max(0., 1. - .42 * length(g) * (.8 + .4 * e1.y / .045)) * (.55 + .45 * fract(e2.x * 61.)), stays); let to = select(u.sit.xy + u.hand.xy + u.hand.z * g, u.twin.yz + select(.21, .062, stays) * g - u.twin2.xy, !own && !again); let w0 = downn(vec3f(to.x - u.sit.x, ground(to + shift.xz) - shift.y + heap0, to.y - u.sit.y)) / (u.sit.z * select(1., u.focus.w, two.x > 0.)); let p0 = vec4f(w0.x, w0.z, w0.y, .5);
     if (stays && age >= FLY) { spot[i] = vec4f(p0.xyz, e2.x * .9 + 6.); return; } // a few stay where they fell, to show where that was
     if (turns < TURNS) {
-      let k = i32(turns); let f = fract(turns); var h0 = p0; var h1 = p0; for (var j = k; j >= 0; j--) { let l = (letters[dice(j0, u32(j / 8), 0xA11u) % ${WORDS}u + pack][(j % 8) / 4] >> u32((j % 4) * 8)) & 255u; h1 = through(maps[l], h1); if (j < k) { h0 = through(maps[l], h0); } }
+      let k = i32(turns); let f = fract(turns); var h0 = p0; var h1 = p0; for (var j = k; j >= 0; j--) { let l = letter_(word0, word1, j); h1 = through(maps[l], h1); if (j < k) { h0 = through(maps[l], h0); } }
       var q = mix(h0, h1, f); let leap = distance(h0.xyz, h1.xyz); q = mix(q, v, smoothstep(6., TURNS - 1., turns)); let hop = 4. * f * (1. - f) * min(leap * .3, 1.8) * (.25 + 1.5 * fract(e2.y * 53.)) * select(1., 1.7 * exp(-1.6 * dot(g, g)), k == 0); let up1 = downn(vec3f(g.x * hop * .5, hop, g.y * hop * .3)); q += vec4f(up1.x, up1.z, up1.y, 0.);
       if (age < FLY) { let e = 1. - age / FLY; let side = select(-1., sign(to.x - u.sit.x + .001), !own && !again); let w = downn(vec3f(side * 4.6 * e + (.9 * e - .5) * e * g.x * 1.6, 9. * e * (1.45 - .45 * e), 1.2 * e)); q = vec4f(p0.x + w.x, p0.y + w.z, p0.z + w.y, .5); }
       spot[i] = vec4f(q.xyz, clamp(v.w, 0., 1.) * .99 + 6.); return;
@@ -112,7 +114,7 @@ let e1 = h2(vec2u(i, 991u)); let e2 = h2(vec2u(i, 555u)); let n = f32(i);
     let o = select(4, 0, leaf); v = vec4f(dot(u.deep[o].xyz, vec3f(v.xy, 1.)), dot(u.deep[o + 1].xyz, vec3f(v.xy, 1.)), dot(u.deep[o + 2], v) + u.deep[o + 3].x, v.w);
     if (v.z * cos(u.lamp2.w) + v.y * sin(u.lamp2.w) < -.02 || dot(v.xy, v.xy) > 900.) { spot[i] = vec4f(0., 0., 0., -1.); return; } // under the sand
   }
-  if (u.thrown.x > 0.) { v.w = f32(letters[dice(j0, 0u, 0xA11u) % ${WORDS}u + pack][0] & 255u) / 32.; }
+  if (u.thrown.x > 0.) { v.w = f32(word0.x & 255u) / 32.; }
   spot[i] = vec4f(v.xyz, clamp(v.w, 0., 1.) + 2. * kind + select(0., 16., u.thrown.x > 0.)); count_(v.xy); // 16 more: coloured by its rule
 }`;
 // The sand counted from above, smoothed at two widths: near (a few grains) and broad. One pass each way.

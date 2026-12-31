@@ -151,7 +151,7 @@ export const STYLE = String.raw`/* The controls belong to the same table as the 
 .cg-card{min-width:0;padding:2px 0;border:0;background:none;cursor:pointer;text-align:center;font-size:15px!important;line-height:19px;touch-action:manipulation}.cg-card canvas{display:block;width:100%;height:auto;aspect-ratio:168/120;background:#4a3527;box-shadow:1px 1px 3px #0006}.cg-card span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cg-card:hover canvas,.cg-card:focus-visible canvas{outline:2px solid var(--ink)}.cg-card[aria-pressed=true] canvas{outline:3px solid var(--brass)}
 .cg-mend{display:flex;align-items:center;min-height:48px;padding:0 6px;order:1;flex:none}
-.mp-note{display:block;margin:4px 2px 0!important;font-style:italic;color:var(--soft);font-size:15px!important}
+.mp-note{display:block;margin:4px 2px 0!important;min-width:0!important;font-style:italic;color:var(--soft);font-size:15px!important}
 @media (max-width:720px){.mp-strip{left:0;width:auto;max-height:calc(45vh - 62px)}.cg-shelf{grid-template-columns:repeat(4,1fr)}.cg-shelf:not(.all) .cg-card:nth-child(9){display:none}.cg-mend .mp-b,.mp-quiet .mp-b{padding:0 8px!important}.mp.open .mp-line{bottom:calc(var(--b) + 66px + var(--sheet,0px))}
  .mp:has(.cg-mend:not([hidden])):not(.open) .mp-line{bottom:calc(var(--b) + 116px)}}
 @media (min-width:721px){.mp.open .mp-line{bottom:var(--b)}.mp.open .cg-dice{left:calc(50% - 170px)}}

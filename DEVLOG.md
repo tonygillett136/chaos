@@ -822,3 +822,42 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Left out: reference/, frozen copies, working pictures and films, raw timings (they list running programs), MORNING.md.
 - **This log, the designs and the reviews are now public.** Nothing private in them. Only the lead commits and pushes.
 - Open: whether the licence covers the SYSTEM72.FNT letter shapes in x1991/data91.js; said in the README.
+
+## 31 Dec 2026, 07:02: Attractors round 2: stray dust at the end of the tree; others
+
+- Reported by two reviewers separately, cause unknown: referee, a thick curl below the loop at 330; art director, a second clump beside the pen on the phone after the pair. Sent to the builder. Art director also: the tree's sand breaks into square blocks in the closing view at 2560x1440. Better: grains near the eye, the close shot, the shadow clear of the buttons.
+- Mandelbrot: black 6/6, lost 13/13 with the stricter measure, clumsy 6/6; 40 of 44 planted faults caught, 4 to run. Chaos Game: guard 25/25, 21 of 22 faults. Attractors stage 3 copy: all 11 of the engineer's faults noticed. World 1 speed after the engine split unchanged (0 late of 310 drawn twice).
+
+## 31 Dec 2026, 07:05: Engineer, interim: Attractors app_att2 and Mandelbrot app_man1
+
+- Attractors: 16 of 16 lost-device cases clean. Must change: typing 313.36, 317.47, 229.79, letting go at 316 and Undo hold the page 110 to 156 ms (gap of 100 to 150 ms between frames). Mended in the stage 3 copy, unproven. Smaller: aim() every frame with sigma or beta changed.
+- Stray dust: builder's reading: the clock for older dust stands at 1 s over the tree while grains let go at 0 to 2.3 s. One-file mend, to be installed only if left.mjs fails on app/ and passes on the copy.
+- Mandelbrot app_man1: one bright frame at 96.49 s (160 of 255 between frames at 9) and a jump at 93.7 to 94.2 s; a device lost twice within .1 s logs an error but comes back. Builder asked whether the black suite can see these.
+
+- 07:05: all six worlds opened in turn on app/index.html, keys 1 to 6, no errors, nothing pressed inside them (lead's own run).
+
+## 31 Dec 2026, 07:09: Referee on Attractors: will be NOT YET, by two faults; Forgeries' tests complete
+
+- Referee, live on app_att2: about 31,200 of 60,000 grains read back hang still if "One number" is opened 1.2 s after a press (same cause as the builder found, independently); six of seven numbers typed during the sweep are lost because the dial rewrites the box. Both sent to the builder.
+- Forgeries, frozen copy: 32 of 32 planted faults caught; chip against the exact model 20/20 with the left-out drop; 768 cells, first 50 drops: 46 change nothing, most .11%, other rain 36%. Left: steady figures and a clean opening of both pages, then the first board.
+- Mandelbrot: the black suite sees the single bright frame of app_man1 and passes on the present files; the half-second jump at 93.7 s it cannot see; the engineer's script is to run on both.
+
+## 31 Dec 2026, 07:09: "One value": first still not passed
+
+- worlds/progress/attractors_one_value_0720.png and ..._hand_0720.png: the pouring sand and the smoothing hand are good, the single line looks like a graph. Decision: the page becomes 24 neighbouring values running as one ridge that frays; at 3.5 they stay together. If its film does not convince, "One value" stays out of stage 3.
+
+## 31 Dec 2026, 07:17: Attractors: hanging dust proven and mended (not yet installed)
+
+- left.mjs reads 199,936 grains back: installed app/ leaves up to 161,890 hanging (tree opened while the first pinch bursts, or after another rule), 145,330 when opened 1.2 s after a press, 7,392 after a pair; the mended copy 0 in all seven cases. 1 of 7 against 7 of 7. Goes in after the typing mend's check.
+- Chaos Game installed 07:08; opening check queued. "lost_throws" was missed in its first form at 06:56; later form counted by the builder.
+
+## 31 Dec 2026, 07:18: Mandelbrot: the bright moment of app_man1 is bare ground
+
+- Engineer, two runs of app_man1 at 1280x720, pictures review_board/mandelbrot_r1/eng/shots/jumps.png: only blank beige ground for .5 to 2.9 s near the foot of the last fall. Likely the fall does not wait for its sheet when the chip is busy (not proven). Builder asked to test the present page there with the chip busy.
+- Present page: the seams suite fails at 29.02 s of the third leg (sharp change between two frames); a probe is queued. Memory 6/6. Freeze held.
+
+## 31 Dec 2026, 07:19: Chaos Game installed and frozen as app_cg2: round 2, all six reviewers
+
+- Builder's figures on this folder: hand 18, referee 53, chip 8, bench 28, guard 25, clumsy 8 (two seeds), live 6, planted faults 22 of 22, hidden tab silent; 7.6 to 9.4 ms, near 12.8.
+- Second minute, not installed: fern, Cabbage, tree, triangle, fern; worlds/progress/chaosgame_second_minute_0719.png. Judged from stills by the lead: passed as a direction; motion to be seen.
+- Attractors: the engineer's five freezing cases 83 to 150 ms on app/, 16.8 ms at most in the stage 3 copy. A thrown error with sigma changed and rho 28 found, one-line mend.

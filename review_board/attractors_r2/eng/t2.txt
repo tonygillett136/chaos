@@ -1,1 +1,6 @@
 == typed.mjs
+[slot] waited 1380 s
+load 3.6
+typed {"size":"1280x720","o":{"tree 313.36":{"handler ms":155.9,"late":"1 of 141","longest":150,"script mid/most":[0.3,0.7]},"tree 229.79":{"handler ms":109.8,"late":"1 of 145","longest":100,"script mid/most":[0.4,3]},"tree 200":{"handler ms":23.8,"late":"0 of 150","longest":17,"script mid/most":[0.3,0.7]},"tree 160":{"handler ms":21.6,"late":"0 of 150","longest":17,"script mid/most":[0.3,0.6]},"tree 317.47":{"handler ms":154.5,"late":"1 of 142","longest":150,"script mid/most":[0.4,2.7]},"dial let go at 316":{"handler ms":155.6,"late":"1 of 142","longest":150,"script mid/most":[0.3,0.7]},"undo":{"handler ms":154.7,"late":"1 of 141","longest":150,"script mid/most":[0.4,0.7]},"fields":["rho, the push 313.36","sigma 10","beta 2.666666666667"],"dust rho 313.36":{"handler ms":0,"late":"0 of 180","longest":17,"script mid/most":[0.1,0.3]},"dust, beta 2.6":{"handler ms":22.8,"late":"0 of 239","longest":17,"script mid/most":[1.5,2.5]},"dust, sigma 30":{"handler ms":23.7,"late":"0 of 240","longest":17,"script mid/most":[1.5,3.8]},"left alone after":{"handler ms":0,"late":"0 of 179","longest":17,"script mid/most":[1.5,3.6]}},"errs":[]}
+page errors []
+done
