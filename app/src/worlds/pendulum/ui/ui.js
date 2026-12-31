@@ -20,7 +20,7 @@ const copy = o => structuredClone(o), same = (a, b) => JSON.stringify(a) === JSO
 const el = (tag, cls, attrs = {}) => { const e = document.createElement(tag); if (cls) e.className = cls; for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
 const REACH = 4.4, MAGR = 3, QUIET = 4000, IDLE = 60000, RINGS = 56;
 
-export function createUI({ root, store, sim, picture, show = null, sound = null, experiments = null, mode91 = null, clip = null, links = true, idle = IDLE }) {
+export function createUI({ root, store, sim, picture, show = null, sound = null, experiments = null, mode91 = null, clip = null, links = true, idle = IDLE, alone = () => () => {} }) {
   const ac = new AbortController(), signal = ac.signal, on = (t, n, f, o = {}) => t.addEventListener(n, f, { signal, ...o });
   const phone = matchMedia('(max-width: 720px)'), box = el('main', 'mp'), title = el('h1', 'mp-sr'); title.textContent = 'Magnets and Pendulum';
   let css = document.querySelector('link[data-mp]'); if (!css) { css = el('link', '', { rel: 'stylesheet', href: new URL('./ui.css', import.meta.url).href, 'data-mp': '' }); document.head.append(css); } css.media = 'all';          // off again when the world closes: other worlds use some of the same names
@@ -134,8 +134,9 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   // What the notes have to say first, before the notes that are always there.
   const standing = () => [...cards(noteNow() ?? ''), ...(low() ? [state().rules.g > 0 ? `${L.lowMap} ${L.anyGrey}` : L.anyGrey] : [])].filter(Boolean), notes = () => [...standing(), ...NOTES.map(t => typeof t === 'function' ? t(state().rules) : t)];
   function stale() { const a = store.state.starts, k = rulesKey(store.state.rules); if (a.length && a.every(s => s.mixed || s.r !== k)) tell(L.stale, 'notes', 12000); }   // a link whose marks cannot swing again
-  function changed(e) { doubt(); if (e?.label === 'link' && e.kind === 'commit') stale(); if (e?.label === 'link' && e.kind === 'commit') { open = store.state.strip; magnet = null; page = 'numbers'; } push(); if (!links) return sync(); clearTimeout(changed.t); changed.t = setTimeout(() => { try { if (!dead) history.replaceState(history.state, '', '#' + linkNow()); } catch { /* a link that cannot be made is not worth an interruption */ } }, 250); sync(); }
+  function changed(e) { if (!ours) next = null; doubt(); if (e?.label === 'link' && e.kind === 'commit') stale(); if (e?.label === 'link' && e.kind === 'commit') { open = store.state.strip; magnet = null; page = 'numbers'; } push(); if (!links) return sync(); clearTimeout(changed.t); changed.t = setTimeout(() => { try { if (!dead) history.replaceState(history.state, '', '#' + linkNow()); } catch { /* a link that cannot be made is not worth an interruption */ } }, 250); sync(); }
 
+  let next = null, ours = false;          // what 'Show me' still has to do once the map is complete; anything else the visitor does ends it
   const linkNow = (only = s => s) => encodeLink(only({ ...store.state, starts: store.state.starts.map(s => bent(s) && !s.mixed ? { ...s, mixed: true } : s), strip: open && !magnetOnly }));   // opening a drawer is not an undo step, but a link remembers it
 
   // ---------- magnets
@@ -267,7 +268,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
 
   // ---------- the row at the foot
   let noteSeen = null, atNote = false;   // the row opens at a note about a chosen pair the first time, and after that where it was left
-  function setOpen(o) { if (o === open) return; open = o; if (!o) { films.cancel(true); films.forget(); } if (o && !magnetOnly && noteNow() && noteNow() !== noteSeen) { noteSeen = noteNow(); page = 'notes'; atNote = true; api.note = 0; } else if (!o && atNote) { atNote = false; if (page === 'notes') page = 'numbers'; } if (!o) { magnet = null; magnetOnly = false; if (page === 'magnet' || page === 'keys' || page === 'clip') page = 'numbers'; throwOn = false; } sync(); }
+  let shutMore = null; function setOpen(o) { if (o === open) return; open = o; if (o) shutMore = alone(() => setOpen(false)); else shutMore?.(); if (!o) { films.cancel(true); films.forget(); } if (o && !magnetOnly && noteNow() && noteNow() !== noteSeen) { noteSeen = noteNow(); page = 'notes'; atNote = true; api.note = 0; } else if (!o && atNote) { atNote = false; if (page === 'notes') page = 'numbers'; } if (!o) { magnet = null; magnetOnly = false; if (page === 'magnet' || page === 'keys' || page === 'clip') page = 'numbers'; throwOn = false; } sync(); }
   const openPage = p => { magnet = p === 'magnet' ? magnet : null; magnetOnly = false; setOpen(true); page = p; if (p === 'map' && low()) tell(L.anyGrey, 'notes', 9000); sync(); };
   const allSaid = () => state().map.by === 'time' ? L.time : L.map.all;
   const setMap = m => edit(m.show ? 'the map' : m.by ? 'the colours' : 'two alike', s => { Object.assign(s.map, m); }) ?? tell(m.show === 'all' && state().rules.g < .045 ? L.grey : m.show === 'all' && low() ? `${allSaid()} ${L.anyGrey}` : m.show === 'all' ? allSaid() : m.show ? L.map[m.show] : m.by ? L[m.by] : '', 'map', 4000);
@@ -315,11 +316,13 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const at = (e, p, show = true) => { const v = show && p && Number.isFinite(p[0]) && Number.isFinite(p[1]); if (v) e.style.transform = `translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px)`; e.classList.toggle('off', !v); };
   function arrow(a, b) { box.classList.toggle('throwing', !!a); throwLine = a && [a, b]; } let throwLine = null;
   // The two tags stand clear of the words and of the hills, so a guess is never caught by one, and of the start itself, so a second press near the same place is never caught by a button.
+  const ROOF = 68; let under = { right: 0, bottom: 0 };          // so much of the window lies under the page of explanation
   function placeTags(p, W, H) {
-    const w = tags.offsetWidth || 150, h = tags.offsetHeight || 96, gap = loupe.hidden ? 34 : 74, floor = H - (H - foot.offsetTop) - 8, hills = magnets().map(m => project(m.x, m.y)).filter(Boolean), papers = [line.classList.contains('on') && line, !bKeep.hidden && bKeep].filter(Boolean).map(e => [e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]);
-    const spotsAt = { r: [p[0] + gap, p[1] - h / 2], l: [p[0] - gap - w, p[1] - h / 2], a: [p[0] - w / 2, p[1] - gap - h], b: [p[0] - w / 2, p[1] + gap], bb: [p[0] - w / 2, p[1] + gap + 56], aa: [p[0] - w / 2, p[1] - gap - h - 56], rb: [p[0] + gap, p[1] + gap], lb: [p[0] - gap - w, p[1] + gap], ra: [p[0] + gap, p[1] - gap - h], la: [p[0] - gap - w, p[1] - gap - h] }, cost = ([x, y]) => (Math.max(0, 8 - x) + Math.max(0, x + w - W + 8) + Math.max(0, 8 - y) + Math.max(0, y + h - floor)) * 50 + hills.filter(k => k[0] > x - 22 && k[0] < x + w + 22 && k[1] > y - 22 && k[1] < y + h + 22).length * 300 + papers.filter(r => r[0] < x + w + 6 && r[2] > x - 6 && r[1] < y + h + 6 && r[3] > y - 6).length * 400;
+    W -= under.right;
+    const w = tags.offsetWidth || 150, h = tags.offsetHeight || 96, gap = loupe.hidden ? 34 : 74, floor = Math.min(foot.offsetTop, H - under.bottom) - 8, hills = magnets().map(m => project(m.x, m.y)).filter(Boolean), papers = [line.classList.contains('on') && line, !bKeep.hidden && bKeep].filter(Boolean).map(e => [e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight]);
+    const spotsAt = { r: [p[0] + gap, p[1] - h / 2], l: [p[0] - gap - w, p[1] - h / 2], a: [p[0] - w / 2, p[1] - gap - h], b: [p[0] - w / 2, p[1] + gap], bb: [p[0] - w / 2, p[1] + gap + 56], aa: [p[0] - w / 2, p[1] - gap - h - 56], rb: [p[0] + gap, p[1] + gap], lb: [p[0] - gap - w, p[1] + gap], ra: [p[0] + gap, p[1] - gap - h], la: [p[0] - gap - w, p[1] - gap - h] }, cost = ([x, y]) => (Math.max(0, 8 - x) + Math.max(0, x + w - W + 8) + Math.max(0, ROOF - y) + Math.max(0, y + h - floor)) * 50 + hills.filter(k => k[0] > x - 22 && k[0] < x + w + 22 && k[1] > y - 22 && k[1] < y + h + 22).length * 300 + papers.filter(r => r[0] < x + w + 6 && r[2] > x - 6 && r[1] < y + h + 6 && r[3] > y - 6).length * 400;
     if (!side || sideFor !== base()?.id || cost(spotsAt[side]) >= 300 && Object.values(spotsAt).some(s => cost(s) < 300)) { side = Object.keys(spotsAt).reduce((a, b) => cost(spotsAt[b]) < cost(spotsAt[a]) ? b : a); sideFor = base()?.id; }
-    const [x, y] = spotsAt[side]; return [Math.min(W - w - 8, Math.max(8, x)), Math.min(floor - h, Math.max(8, y))];
+    const [x, y] = spotsAt[side]; return [Math.min(W - w - 8, Math.max(8, x)), Math.min(floor - h, Math.max(ROOF, y))];
   }
   let wasDemo = false;
   function place() {
@@ -419,8 +422,25 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     if (!idled && !busy && !D.busy && now - lastMove > idle && !moving().some(r => mine.has(r.start.id)) && !store.state.held && !showOf()?.playing) { idled = true; showOf()?.idle?.(); }
     if (falling() !== fell) { fell = !fell; if (!fell) fallEnd = Math.max(fallEnd, now - 400); if (!fell && outAt()) tell(`${L.plainer}${slips() ? ` ${L.slipperier}` : ''}`, 'map'); box.classList.toggle('falling', fell); sync(); }
     if (open && page === 'notes') { const k = standing().join(); if (k !== stood) { stood = k; api.note = 0; sync(); } }
+    then();
     place(); raf = requestAnimationFrame(loop); };
   open = !!store.state.strip; line.tabIndex = -1; push(); doubt(); if (links) stale(); sync(); raf = requestAnimationFrame(loop);
-  return { say, announce, dispose() { dead = true; stopJob(); films.dispose(); ac.abort(); G.dispose(); cancelAnimationFrame(raf); for (const t of [markTimer, changed.t]) clearTimeout(t); D.dispose(); W.dispose(); offs.forEach(f => typeof f === 'function' && f()); box.remove(); css.media = 'not all'; },
+  // ---------- what the page of explanation can show. Each starts from the arrival's rules, whole view, and is one step to undo; the visitor's own state is under it.
+  const PAIR = [[-1.4130757709479542, 0.9832085226501718], [-1.4064880354065712, 0.9795433047617409]], PATCH = [[-1.2, -1], [-1.1945, -1]], EDGE = { x: -1.2580019391461361, y: 2.04388298398664, to: .01, g: .13 };          // the first is OPEN.split of show/show.js, the last SLICK of model/questions.js; worlds/pendulum/EXPLAIN.md says how each ends
+  function pairOf(s, two) { const id = s.starts.reduce((a, t) => Math.max(a, Number(t.id) || 0), 0) + 1, r = rulesKey(s.rules), [a, t] = two, d = [t[0] - a[0], t[1] - a[1]]; s.starts.push({ id, x: a[0], y: a[1], vx: 0, vy: 0, r }, { id: id + 1, x: t[0], y: t[1], vx: 0, vy: 0, r, tag: `pair:${+Math.hypot(...d).toPrecision(3)}:${eighth(d)}` }); }
+  function dropLast() { const [a, t] = store.state.starts.slice(-2); for (const s of [a, t]) { mine.add(s.id); sim.drop({ ...s }); } drops++; guess = null; mark(null); result = null; twin = t.id; duo = { a: a.id, t: t.id, grains: grains(Math.hypot(t.x - a.x, t.y - a.y)) }; hush = performance.now(); showOf()?.pair?.(a, t); tell(L.twin(duo.grains), 'compare', 0); sync(); }
+  /** two: a pair to let go, at once or, with after, when the map is complete. */
+  function lay({ g = .2, show = 'all', by = 'winner', two = null, after = null }) {
+    touch(); settle(); stopJob(); next = null; if (paused) setPaused(false); const rules = { ...initialState().rules, g }, fresh = show === 'all' && (state().map.show !== 'all' || !same(rules, state().rules)); if (!same(rules, state().rules)) autoStamp();
+    ours = true; try { save('shown', s => { s.rules = rules; s.view = { x: 0, y: 0, w: null }; s.map = { show, by, merge: null }; s.held = null; if (two && !after) pairOf(s, two); }); } finally { ours = false; }
+    if (fresh) { mapTo = 'all'; mapWait = MAPWAIT; } if (two && !after) dropLast(); else if (show === 'all') tell(allSaid(), 'map', 6000); if (after) next = { after, from: performance.now(), wait: fresh ? 4500 : 600 }; sync();
+  }
+  function then() { if (!next || paused || dead) return; const t = performance.now() - next.from; if (t < next.wait || picture.exact === false && t < 15000) return; const { after } = next; next = null; ours = true; try { after(); } finally { ours = false; } }
+  const acts = {
+    pair: () => lay({ show: 'drops', two: PAIR }), patch: () => lay({ two: PATCH }), time: () => lay({ by: 'time' }),
+    friction: () => lay({ g: .7, two: PAIR, after: () => { store.amend(s => pairOf(s, PAIR)); dropLast(); } }),
+    edge: () => lay({ g: EDGE.g, after: () => showOf()?.fall?.({ x: EDGE.x, y: EDGE.y, to: EDGE.to, join: true }) }),
+  };
+  return { acts, inset(c) { under = c; }, setPaused, say, announce, dispose() { dead = true; stopJob(); films.dispose(); ac.abort(); G.dispose(); cancelAnimationFrame(raf); for (const t of [markTimer, changed.t]) clearTimeout(t); D.dispose(); W.dispose(); offs.forEach(f => typeof f === 'function' && f()); box.remove(); css.media = 'not all'; },
     time: dt => { if (paused) return 0; if (mapWait > 0 && (mapWait -= dt) <= 0) sync(); return dt * (store.state.speed ?? 1); }, get paused() { return paused; }, get bob() { if (!held) return null; const s = [held.x, held.y, 0, 0]; return { id: 'hand', start: held, p: s, s, frac: 0, done: false, end: null, t: 0, path: [], a: 1 }; }, get wipe() { return wipe; }, setShow: s => { show = s; }, setMode91: m => { mode91 = m; sync(); }, setClip: c => { clip = c; sync(); } };
 }

@@ -11,14 +11,14 @@ import { createClip } from '../../engine/show/clip.js';
 import { createPicture } from './picture/picture.js';
 import { createMode91 } from './x1991/mode91.js';
 
-export const world = { name: 'pendulum', title: 'Magnets and a pendulum', old1991: createMode91, open: openPendulum };
+export const world = { name: 'pendulum', title: 'Magnets and a pendulum', old1991: createMode91, open: openPendulum, explain: () => import('./explain.js') };
 const NO_MAP = 'The map could not be drawn for these magnets. The swinging weights are still correct.';
 
-async function openPendulum({ canvas, root, link = '', gpu = null, old: mode91 = null, onFail = () => {} }) {
+async function openPendulum({ canvas, root, link = '', gpu = null, old: mode91 = null, alone = () => () => {}, onFail = () => {} }) {
   const store = createStore(), asked = link ? store.fromLink(link) : null, sim = createSim(store.state.rules), sound = createSound();
   let show = null, ui = null, dead = false, muted = false, recut = false;
   const picture = await createPicture(canvas, { gpu, onFail(where, error) { if (where !== 'map') return onFail(where, error); console.error(where, error); ui?.say(NO_MAP); } });
-  ui = createUI({ root, store, sim, picture, show: () => show, sound, experiments, mode91 });
+  ui = createUI({ root, store, sim, picture, show: () => show, sound, experiments, mode91, alone });
   show = createShow({ store, sim, picture, ui, sound, root });
   const clip = createClip({ canvas, show, sim, store, sound }); ui.setClip?.(clip);
 
@@ -51,6 +51,7 @@ async function openPendulum({ canvas, root, link = '', gpu = null, old: mode91 =
     quiet(q) { if (q && sound.on) { sound.disable(); muted = true; } else if (!q && muted) { muted = false; sound.enable(); } },
     openLink(l) { show.touched(); const r = store.fromLink(l); if (r.ok) replay(); else ui.say(r.say); return r; },
     say: t => ui.say(t),
+    explain: { story: () => 'magnets', show: ui.acts, inset: c => { show.inset(c); ui.inset(c); }, pause: { on: () => ui.paused, set: ui.setPaused } },
     /** Stop, and hand over the grains as they lie. */
     async leave({ grains = 4e5 } = {}) { sound.disable(); const left = await picture.freeze({ grains, buffer: true }); if (!left) return null; const { side, count, buffer, camera, lamp } = left.grains; return { bitmap: left.bitmap, grains: { side, count, buffer, camera, lamp } }; },
     dispose() { if (dead) return; dead = true; off?.(); clip.dispose(); sound.disable(); sound.dispose?.(); show.dispose(); ui.dispose(); experiments.stopAll(); picture.dispose(); },

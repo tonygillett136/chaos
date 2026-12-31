@@ -15,3 +15,9 @@ Your job is to find what is wrong, not to approve. Claims made by the builder an
 Rules: every browser command goes through `python3 tools/slot.py --max SECONDS -- cmd` (timings with `--alone`); launch through `app_att3/tests/ui/lib.mjs`. The queue for the chip can be long: plan few runs, each with many pictures. One command per turn, no waiting loops. No command over about two minutes. Change nothing outside your own report and scratch folder. Nothing is published, nothing goes into git.
 
 Write `review_board/attractors_r3/<your name>.md`: PASS or NOT YET first; then the list of last time; then what must change now, most important first, each with how you saw it (time, size, steps, picture); then wishes, kept apart. Say what you did not check. Reply in ten lines at most.
+
+## Added 31 December, 12:05: two faults the builder has found since the freeze
+
+Both are in app_att3, found with a stand-in and not yet seen on the screen, and mended in the next set. Count them as faults of this copy; no need to look for their cause.
+1. "Try a tiny change" straight after "Coming to rest", "Single loop" or another rho: for .3 to 1 time unit the two grains fly under the old number, so they part at the wrong time and the dotted forecast is wrong. At rho 28 it is right.
+2. Move the rho slider, go back to 3D, choose Butterfly, press "Change one number" again: the brass line stays where it was and nothing sweeps.

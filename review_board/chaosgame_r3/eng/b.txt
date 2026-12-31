@@ -1,0 +1,19 @@
+[slot] waited 273 s
+empty page [MB, objects, listeners] [0,0,14]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,14,0,0],["sound",0,0,14,0,0],["two plants",0,0,14,0,0],["a leaf held",0,0,14,0,0],["more",0,0,14,0,0],["link",0,0,14,0,0],["one grain",0,0,14,0,0],["being mended",0,0,14,0,0],["no device",0,0,14,0,0],["reading back",0,0,14,0,0],["copied a moment ago",0,0,14,0,0]]
+heap before, after [[2.2,1.5],[3.3,17.7]]
+errs [[],null]
+to Attractors and back ten times [first, second, tenth] [[[198.6,32,22],[130.3,18,23],264],[[198.6,32,22],[130.3,18,23],267],[[198.6,32,22],[130.3,18,23],263],{"made":1,"lost":0},[],""]
+heap [[2.8,1.6],[7.1,4.1]]
+errs []
+2560x1440 graphics MB [now, peak, objects] {"show":[163.6,163.6,18],"two plants":[163.6,163.6,18],"another":[163.6,163.6,18]}
+  heap [used, arrays] [3,1.5]
+phone graphics MB [now, peak, objects] {"show":[135.1,135.1,18],"two plants":[135.1,135.1,18],"another":[135.1,135.1,18]}
+  heap [used, arrays] [3.1,1.5]
+* never asked for ["",false]
+* on {"seen":0.0124,"hidden":0.000492,"hidden 10 s":0.000492,"contextHidden":"suspended","jump":0.27,"again":0.012131}
+* on, then off, then hidden and shown ["suspended","suspended",false]
+* asked for, and hidden at once {"hidden":0,"on":true}
+* stopped, hidden {"going":0.011886,"stopped":0.009337,"stopped, hidden":0.000334}
+* sharp {"before, after 9 slow s, then every 8 s":[[0,"1280x720"],[3,"640x360"],[3,"640x360"],[3,"640x360"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"]],"now":{"late":"0 of 180","longest":17,"at":[]}}
+done

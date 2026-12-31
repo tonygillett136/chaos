@@ -1,0 +1,9 @@
+[slot] waited 3228 s
+link put off until the next set
+undo put off until the next set
+sharp {"level before, after 5 slow s, then every 6 s":[0,1,0,0,0,0,0],"canvas":1280}
+toy.html {"heard, seen":0.04388,"hidden 2 to 5 s":0.0006,"hidden 13 to 16 s":0.0006,"context":"suspended","on":true,"show moved on by, 0.3 s after":0.37,"heard again":0.04291,"level":[0,0]}
+  errs []
+real page {"heard, seen":0.04458,"hidden 2 to 5 s":0.00074,"hidden 13 to 16 s":0.00074,"context":"suspended","on":true,"show moved on by, 0.3 s after":0.37,"heard again":0.04128,"level":[0,0]}
+  errs []
+done

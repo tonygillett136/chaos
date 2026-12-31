@@ -3,6 +3,7 @@ import { createDevice } from './gpu/device.js';
 import { shortList } from './gpu/keep.js';
 import { createStrip } from './worlds.js';
 import { createPreparer } from './prepare.js';
+import { createExplain } from './explain.js';
 import { PAGE, BUTTON } from './text.js';
 
 /** worlds: {name: {title, load: () => import(its world.js)}}, in the order of the keys 1, 2, 3...; first: the one to open when no link says otherwise. needs: what any of them may want of the graphics device, which is opened once for all. doors: ask the world that is left for its picture and its grains. The page has #bed, #controls, #starting and #sorry.
@@ -12,9 +13,11 @@ export async function createHost({ worlds, first, needs = {}, doors = false }) {
   let world = null, name = '', old = null, dev = null, away = false, raf = 0, stopped = false, moving = null, letGo = null, late = 0, slow = 0, ahead = null; const been = new Set();      // away: the 1991 screen is open, so the sand waits; moving: on the way to another world; letGo: destroys the grains the last world handed over; slow: frames that came late; ahead: builds the other worlds' shaders; been: worlds that have opened
   const named = link => { const n = /^([a-z][a-z0-9-]*)\./.exec(link)?.[1]; return n && Object.hasOwn(worlds, n) ? n : null; }, plain = link => /^[a-z][a-z0-9-]*\.$/.test(link) ? '' : link;
   const ears = new AbortController(), on = (t, e, f) => t.addEventListener(e, f, { signal: ears.signal });
-  const quiet = () => { strip.hide(away); world?.quiet(document.hidden || away); };
+  /** Only one page of paper is open at a time: whoever opens one says how to shut it, and the one that was open is shut. */
+  let shutOther = null; const alone = f => { const was = shutOther; shutOther = f; was?.(); return () => { if (shutOther === f) shutOther = null; }; };
+  const quiet = () => { strip.hide(away); explain.hide(away); world?.quiet(document.hidden || away); };
   const mode91 = { open(layout) { away = true; quiet(); old.open(layout); }, close() { old.close(); away = false; quiet(); } };
-  const strip = createStrip({ worlds, go: n => { go(n); }, signal: ears.signal });
+  const strip = createStrip({ worlds, go: n => { go(n); }, signal: ears.signal }), explain = createExplain({ alone, signal: ears.signal });
 
   function box(text) {
     note.hidden = true; const box = document.createElement('div'), p = document.createElement('p'); p.textContent = text; box.append(p);
@@ -22,7 +25,7 @@ export async function createHost({ worlds, first, needs = {}, doors = false }) {
     $('sorry').replaceChildren(box); $('sorry').hidden = false; box.querySelector('button')?.focus({ preventScroll: true });
   }
   /** No world can be shown: say so in words, put the controls out of reach, and offer the version that needs no graphics chip. */
-  function sorry(text) { stopped = true; cancelAnimationFrame(raf); root.inert = true; root.style.visibility = 'hidden'; strip.hide(true); try { world?.quiet(true); } catch (e) { console.error(e); } box(text); }
+  function sorry(text) { stopped = true; cancelAnimationFrame(raf); root.inert = true; root.style.visibility = 'hidden'; strip.hide(true); explain.hide(true); try { world?.quiet(true); } catch (e) { console.error(e); } box(text); }
   /** This world cannot be shown: say so, and leave the way to the others open. */
   function unwell(text) { console.warn(text); put(false); box(text); }
   /** The graphics chip keeps refusing what it is sent, or a world says that it cannot go on. Never silent. */
@@ -46,7 +49,7 @@ export async function createHost({ worlds, first, needs = {}, doors = false }) {
   function shut() { put(true); }
   /** all: its 1991 screen too. Whatever a world leaves on the page or in its head goes with it, even if it stumbles on the way out. */
   function put(all) {
-    const w = world; world = null; try { w?.dispose(); } catch (e) { console.error(e); errors.push(String(e.message)); } if (all) { old?.dispose(); old = null; } away = false; letGo?.(); root.replaceChildren();
+    const w = world; world = null; explain.use(null); shutOther = null; try { w?.dispose(); } catch (e) { console.error(e); errors.push(String(e.message)); } if (all) { old?.dispose(); old = null; } away = false; letGo?.(); root.replaceChildren();
     for (const s of document.head.querySelectorAll('style,link[rel=stylesheet]')) if (!styles.has(s)) s.remove(); canvas.removeAttribute('style'); canvas.classList.remove('up');
   }
   const styles = new Set(document.head.querySelectorAll('style,link[rel=stylesheet]'));
@@ -55,8 +58,8 @@ export async function createHost({ worlds, first, needs = {}, doors = false }) {
     name = next; strip.at(next); const made = (await worlds[next].load()).world; if (stopped) return; old = made.old1991?.({ root: document.body, onClose: () => { away = false; quiet(); } }) ?? null; document.title = made.title;
     dev ??= createDevice({ canvas, errors, onFail, needs: { features: [...(needs.features ?? []), ...(made.needs?.features ?? [])], limits: { ...needs.limits, ...made.needs?.limits } }, furnish: g => world?.furnish(g) });
     const gpu = await dev.when(); if (stopped) return; if (!gpu) throw Object.assign(Error(PAGE.lost), { reason: 'lost' }); let opened = null; dev.canvas(); if (arriving && gpu !== arriving.gpu) arriving = { ...arriving, grains: null };
-    try { opened = await made.open({ canvas, root, link, gpu, arriving, get calm() { return matchMedia('(prefers-reduced-motion: reduce)').matches; }, old: old && mode91, go, onFail(where, error) { if (!stopped && (!opened || opened === world)) onFail(where, error); } }); } catch (e) { if (dev.gpu === gpu || stopped || again > 2) throw e; errors.push(String(e.message)); root.replaceChildren(); old?.dispose(); return open(next, link, arriving, again + 1); }          // the device went while the world was being made: once more, on the next one
-    if (stopped) return opened?.dispose(); if (!opened) throw Error(next + ' opened nothing'); world = opened; been.add(next);       // closed while it was being made
+    try { opened = await made.open({ canvas, root, link, gpu, arriving, alone, get calm() { return matchMedia('(prefers-reduced-motion: reduce)').matches; }, old: old && mode91, go, onFail(where, error) { if (!stopped && (!opened || opened === world)) onFail(where, error); } }); } catch (e) { if (dev.gpu === gpu || stopped || again > 2) throw e; errors.push(String(e.message)); root.replaceChildren(); old?.dispose(); return open(next, link, arriving, again + 1); }          // the device went while the world was being made: once more, on the next one
+    if (stopped) return opened?.dispose(); if (!opened) throw Error(next + ' opened nothing'); world = opened; been.add(next); explain.use(made.explain && opened.explain ? { words: made.explain, ...opened.explain } : null);       // closed while it was being made
     if (dev.gpu !== gpu) await world.furnish(dev.gpu); quiet();          // lost while the world was being made
   }
   /** Through a door to another world. One at a time: asked again on the way, it only answers when the first is done. */

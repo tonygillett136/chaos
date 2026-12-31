@@ -90,6 +90,8 @@ export function createStore(world, first) {
     /** Bytes of saved grids held now; never above the budget. */
     get bytes() { return bytes(); },
     commit: (label, fn, kept) => step(label, fn, take(kept)),
+    /** Change the state as part of the last step, so that one undo takes back both. */
+    amend(fn) { const draft = thaw(state), out = fn(draft), next = freeze(share(check(trim(out === undefined ? draft : out).state), state)); if (!past.length || same(next, state)) return false; future = []; go(next, past.at(-1).label, 'commit'); return true; },
     stamp: (label = '', kept) => mark(label, take(kept)),
     undo: kept => move(past, future, 'undo', kept), redo: kept => move(future, past, 'redo', kept),
     /** Go to a stamp. What you leave becomes a stamp itself, if it is worth it. */

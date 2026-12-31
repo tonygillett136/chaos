@@ -71,7 +71,7 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3 and app_att3 (one run each at a time), and Mandelbrot, until app_man2 is (one turn at a time each).
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3 and app_att3 (one run each at a time), Mandelbrot until app_man2, and World 1 until app_r7, Toy Universes until app_toy3, Forgeries until app_for2 (one turn at a time each).
 
 ## A check says what it saw (31 December)
 
@@ -82,3 +82,10 @@ A check of layout first asserts that the thing it measures is there: exactly the
 **Timings and the load** (31 Dec). `--alone` keeps others off the graphics chip, not off the processor, and Tony works on this Mac too. slot.py now prints the load before and after every `--alone` run. A timing that fails with a load above 8 is repeated, never explained away; one that passes counts. Never stop or slow a program that is not ours. All our own processor work runs at `nice -n 10`, at most two at once per builder while the load is above 15.
 
 **The queue is fair now** (31 Dec, 11:45): whoever asks first goes first; `--first` still goes ahead. Until then a lock let in anybody, and one run waited 80 minutes while younger ones passed. Before you queue a run, take out those it replaces.
+
+**One of the three turns belongs to the ordinary queue** (31 Dec, 12:20): `--first` goes ahead for the other two. Before, runs with `--first` followed each other so closely that 28 ordinary runs stood still for an hour.
+
+**A planted fault counts as caught only when a check names it** (31 Dec, 12:35). A run that ends in a time-out, a crash or a page that never starts prints STOPPED and is not a catch. World 1 found four such cases among 52. Every builder: look through your list for them before the next brief and say how many there were.
+
+**The shared engine closes** (31 Dec, 12:40): `app/src/engine` gets one more install from World 1 and then stays as it is until app_man2, app_for2 and app_toy3 are frozen. After a change that cannot reach your world, repeat only opening, words and one live minute, and say so in the brief.
+- Since 12:35 on 31 Dec, `--first` is first come, first served among itself as well. Take a waiting run out of the queue when a newer one replaces it.

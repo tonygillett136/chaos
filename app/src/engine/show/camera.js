@@ -60,3 +60,16 @@ export function fit(view, must, shape, foot = 0) { // foot: room kept free at th
   }
   return make();
 }
+
+/** Paper covers part of the window, `right` and `bottom` pixels of it: how to change a fitted view so that all of `must` is seen in the rest. Gives [times the lens, x, z to move eye and target]. */
+export function beside(v, must, W, V, { right = 0, bottom = 0 }) {
+  if (!right && !bottom) return [1, 0, 0]; must = must.filter(onBed); const wide = W / V, u = [...v], pad = .05, l = -wide + pad, r = wide - 2 * right / V - pad, low = -1 + 2 * bottom / V + pad, top = 1 - pad;
+  const move = (X, Y) => { const A = axes(u), w = A.l / u[5], h = Math.hypot(A.f[0], A.f[2]), y = Y * w / -A.f[1]; const x = A.r[0] * X * w + A.f[0] / h * y, z = A.r[2] * X * w + A.f[2] / h * y; u[0] += x; u[3] += x; u[2] += z; u[4] += z; };
+  move(right / V, -bottom / V);          // what was in the middle of the window is in the middle of the rest; then only as far as it must
+  for (let turn = 0; turn < 80; turn++) {
+    const A = axes(u); let a = 99, b = -99, c = 99, d = -99; for (const p of must) { const q = ball(u, p[0], p[1], p[2], p[3], A); a = Math.min(a, q[0]); b = Math.max(b, q[1]); c = Math.min(c, q[2]); d = Math.max(d, q[3]); }
+    const big = Math.max((b - a) / (r - l), (d - c) / (top - low)); if (big > 1) { u[5] /= Math.min(big, 1.5) * 1.002; continue; }
+    const x = b > r ? b - r : a < l ? a - l : 0, y = d > top ? d - top : c < low ? c - low : 0; if (Math.abs(x) + Math.abs(y) < 1e-4) break; move(x, y);
+  }
+  return [u[5] / v[5], u[3] - v[3], u[4] - v[4]];
+}

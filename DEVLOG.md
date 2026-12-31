@@ -1487,3 +1487,80 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Decided: in narrow windows World 1's camera steps back until the marks round the mounds are whole.
 - Toy: 7 of 30 changes between six rules end still and get a new start; "There was no wave there" gone from all 18 rules without waves.
 - The six reviewers may use --first, one run each at a time, for app_cg3 and app_att3.
+
+## 31 Dec 2026, 11:56: Toy's new minute seen in stills
+
+- Opening on the phone passed (one wave, figure of eight, push, prints). Three colours inside one ring patchy: one colour per region instead. The survivors stand in even rows on the desktop: builder to look for a moment that leaves 5 to 9 uneven pieces with one large spiral. worlds/progress/toy_1152_*.jpg.
+
+- World 1, 11:57: the phone's "hills only" view does not exist on the page (the 33 px were from a calculation script); with the first three magnets the resting view already shows every mark whole. Decided: the low close shot of the opening stays and may cut a mark; elsewhere the camera steps back, at most 12%. `pair`: 12 older checks pass, the new one was badly placed and is rewritten; words clear of the offers still unproven.
+
+- 12:03: the reviewers' runs at the front hold the ordinary queue (oldest 45 min); World 1's panel, asked for, goes first until it is in. Toy: the opening cut is symmetrical, so survivors stand in rows; two extra distant cuts being searched.
+
+- Attractors, 12:04: builder found two faults in app_att3 while making "Show me" (tiny change right after another rho; second press on "Change one number" does nothing after Butterfly). Mended in the scratch copy, told to the board in the brief. "Show me" 61/61 without a browser, 7 of 7 planted faults seen.
+
+## 31 Dec 2026, 12:04: Chaos Game round 3: rival NOT YET, one new fault
+
+- A finished dark fern lies on the sand at 2 jumps, so the single grain seems to colour in a stencil (lead looked at the still: true, and worse than round 2's bare sand). To go; the turn from scatter to fern gets 6 to 7 s. Going into a leaf, second minute, untouched visitor: mended. Work starts in the scratch copy, install when all six have reported.
+
+## 31 Dec 2026, 12:08: Attractors stage 4 approved: "stir the sand" (Hénon, then Yorke)
+
+- Instead of plotting points, a bed of two colours of sand is carried by the rule (worlds/attractors/STAGE4.md, stills in worlds/progress/attractors_stage4_*.jpg; drawn by a small program, not by our lamp). Next: one still in the page, cost, 32 against 64 bits. The horseshoe of 1991 is left out. "Show me" 61/61 without a browser, not yet seen on screen.
+
+- Chaos Game r3, 12:10: explorer NOT YET by one thing, the same dark fern; all five earlier points mended. "Surprise me" must not push out saved shapes. Two of six in.
+
+- Chaos Game r3, 12:11: referee NOT YET by a little: "NaN times smaller" at Fern 1991's stalk; an untrue closing sentence when a rule is added mid-game; going into a part of a close-up set shows the same close-up. Leaves are exact in 48 of 49 sets. Three of six in.
+
+## 31 Dec 2026, 12:16: Toy's new show passed from stills
+
+- worlds/progress/toy_round3_*.jpg: opening, both pushes, uneven survivors, mazes passed by the lead; small waves accepted as the rule makes them, 20 s at most. Picture closed; suites, faults, live minute next, --first once World 1's panel is in. Then app_toy3.
+
+## 31 Dec 2026, 12:16: check of all builders; the ordinary queue had stopped
+
+- All alive. 28 ordinary runs had stood still, the oldest 56 min, because the --first runs left no gap. slot.py: --first now has two of the three turns, the third belongs to the ordinary queue (tested with 25 commands; runs that already wait keep the old way). World 1's five sizes for the panel wait at the front.
+
+## 31 Dec 2026, 12:20: Attractors round 3: rival NOT YET
+
+- Untouched, the page runs the same act three times in 113 s; the tree and the two grains never appear. Decided: act 2 the number climbs and the butterfly draws its tree, act 3 two grains part. Also: the first pair is a chosen one, so no "as expected"; "looks almost like the whole tree" 6 s too early; rho is heating, not heat; the followed grain's line is lost. Hénon waits behind this.
+- Toy: 37 of 37 truth checks on the closed set, 40 files with checksums; browser suites start when World 1's panel is in.
+
+- Chaos Game, 12:21: mends for rival, explorer and referee written in the scratch copy (bare sand, six near jumps, 10 to 100,000 jumps in 6.6 s; no NaN in 49 sets, 60 surprises, 400 altered shapes; close-up sets whole inside). The referee's three fail on app_cg3 and pass now. Nothing seen on a screen yet.
+
+- Chaos Game, 12:23: game from bare sand passed from desktop stills (26, 104, 423, 1,715 jumps a second apart: scatter, perhaps a plant, the fern); wish: nearer from 26 to 7,000 jumps. worlds/progress/chaosgame_1222_*.jpg. Phone to come.
+
+## 31 Dec 2026, 12:26: "What's going on here?" is on the page in World 1; Chaos Game: art director PASS
+
+- Panel installed (83fb0074e296): touch 232/0, five sizes 79/0 on the copy; the lead opened the real page on a desktop and a phone window, opened the panel, pressed the first "Show me", closed it: works, no errors. smoke and worlds on the real tree running. The softer shapes and the step back may go first now, then app_r7.
+- Chaos Game round 3: art director PASS ("going into a leaf: the best new thing in any of these worlds"); rival, explorer, referee NOT YET; passer-by and engineer to come.
+- Attractors: show in three acts written (cloud; the heating rises and the tree is drawn; two grains), first pair now random (99% parted within 16 s of 4,000), stills queued.
+
+- Attractors round 3, 12:27: explorer PASS if three untrue sentences are corrected (r = 3.5644 repeats every 8; "no small copy" after the third; rho 100.5, sigma 30, beta .2: some starts never repeat). 946 of 947 readings checked were right.
+
+- 12:27: World 1's "50 of 50" touch faults included at least three that ended in a stop and not in a named check; fault 52 broke the page itself. Being mended; new rule for all worlds in worlds/BUILD.md.
+
+- Forgeries, 12:28: on the final set no browser suite had run yet (first turn after 55 min, stopped on a fault in the test). 26 suite parts and the rain timing now go first; app_for2 is frozen after them, the 58 faults run beside.
+
+- Attractors round 3, 12:29: referee NOT YET by a small repair: the number box keeps the old number on a second press (4 of 4); the jolt measure skipped the frame of the release, where .178 was found against a limit of .0393 (so our "largest .0282" was wrong). Mend the motion, not the limit. Three of six in: rival and referee NOT YET, explorer PASS with three sentences.
+
+- Mandelbrot, 12:30: 25 of 34 suites had run, 5 failed: one fault of the page (black neck at 200,000: 12.4 s, chip idle between batches, mended), three faults of checks, and the opening at 2560x1440 with 419 late frames, measured beside other runs; to be measured alone next, cause not yet known. Shared engine closes after World 1's next install.
+
+- 12:33: slot.py: --first has a line of its own, first come first served (World 1's smoke had waited since 12:24 while younger ones passed); tested with 17 commands, one alone, one killed while waiting. World 1's camera limit is 13%, its last install touches no shared file.
+
+- Attractors, 12:37: explorer's and referee's points built in the scratch copy, each failing on app_att3 without a browser: 56 places beside splits right (before 5 wrong, 31 open), copies four deep, release jolt .025 at 11 places with the limit unchanged at .0393. A browser ran outside the queue between 12:31 and 12:33: timings from then are not used.
+
+## 31 Dec 2026, 12:38: engineer, interim on app_cg3: pictures left out are not seen by the late-frame check
+
+- Going into a leaf at 2560x1440: 739 of 961 pictures drawn, 390 of 481 while pulling inside one; the page skips a picture when two already wait for the chip. Control to come. If it holds, every world's "no late frame" has to be read again with drawn pictures beside it.
+- Mended on app_cg3: choosing all 49 shapes (longest press 6.0 ms), lost device 16 of 16, no memory left after 11 closings, 0 late of 8,160 in the show.
+
+- Mandelbrot, 12:38: the opening alone on the chip at 2560x1440: 7 of 7; 6,359 frames, 1 late (33 ms), full size throughout; zoom out 783 frames, 0 late; load 4.3 to 6.1. Shared with other runs earlier: 419 late. On a chip shared with another heavy program the page also runs slower. The gate asks for none late: quiet run this evening stays.
+
+- Engineer, 12:39: from reading the code, the rule that leaves out pictures is only in The Chaos Game's world.js, line 40, not in the shared engine; the other worlds draw on every frame, so a slow chip shows as late frames there (still to be counted). Counter review_board/chaosgame_r3/eng/drawn.mjs, to be proven with a planted fault first. Proposed limit, accepted by the lead: under 1 in 100 left out is fine, 2 to 5 counts like late frames, over 5 or two in a row must change.
+
+- Toy, 12:41: test runs had written five text files into app/src/worlds/toy from 12:28 to 12:41 through an old link; removed (checked by the lead: equal to app_toy2). Paused press fails on app_toy2, passes now; 11 of 11 "Show me" faults caught by name; 1991 rules 14 of 14. Ten browser turns left.
+
+## 31 Dec 2026, 12:44: Attractors: the show in three acts, seen in stills and approved
+
+- 40 to 71 s the heating rises and the butterfly draws its tree; 72 to 90 s two grains part; then again. To mend: sand raining over the two grains (78 to 88 s), dotted line alone at 74 s, tree too small on the desktop. worlds/progress/attractors_1245_*.jpg.
+- The lead's doubt about alone.mjs (looking after 2 s instead of 6) led to a real fault: sentences of a pair that parted early were cut short. Mended, 6 s back.
+
+- 12:47: state: Chaos Game's leaf cost on the chip; Attractors' timings alone next at the door; 31 ordinary runs and 4 front runs wait. All builders alive.

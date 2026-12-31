@@ -1,0 +1,38 @@
+[slot] waited 501 s
+-- guard.mjs
+26 of 26 passed (26 expected)
+-- own.mjs
+FAIL a surprise is another shape 
+FAIL and what was one's own is stamped before it goes 0
+FAIL a rule less 7 -> 7 
+14 of 17 passed (17 expected)
+-- labels.mjs
+     lines: 2: Each grain of sand moves to its own place in the plant. | 2: When one leaf is pulled, the whole plant changes. | 2: Press Start game to let a single grain draw this fern. | 2: You pulled one part, and the whole plant changed. | 2: A single grain jumps from place to place. Dice choose the rule for each jump. | 2: A single grain again, this time with different rules. | 2: Each jump is random, but togethe
+     lines: 2: Each grain of sand moves to its own place in the plant. | 2: Every leaf is a small copy of the whole plant. | 2: When one leaf is pulled, the whole plant changes. | 2: Your turn. Drag a leaf to bend the plant. | 2: Press Start game to let a single grain draw this fern. | 2: The same sand now follows different rules. | 2: It springs back unless you press Keep shape. | 2: You pulled one part, and the who
+20 of 20 passed (20 expected)
+-- over.mjs
+node:internal/url:1486
+    throw new ERR_INVALID_FILE_URL_HOST(platform);
+          ^
+
+TypeError [ERR_INVALID_FILE_URL_HOST]: File URL host must be "localhost" or empty on darwin
+    at getPathFromURLPosix (node:internal/url:1486:11)
+    at fileURLToPath (node:internal/url:1510:63)
+    at finalizeResolution (node:internal/modules/esm/resolve:243:12)
+    at moduleResolve (node:internal/modules/esm/resolve:860:10)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    at onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:643:36) {
+  code: 'ERR_INVALID_FILE_URL_HOST',
+  input: 'file://undefined/stage.js',
+  module: 'file:///private/tmp/claude-501/s/596039168403/scratchpad/cg3copy/app_cg3/tests/chaosgame/over.mjs'
+}
+
+Node.js v22.17.1
+-- round.mjs
+     dearest frame of arithmetic 3.0 ms
+21 of 21 passed (21 expected)
+done

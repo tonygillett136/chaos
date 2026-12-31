@@ -67,6 +67,21 @@ Destroying one thing yourself with `thing.destroy()` is fine at any time. Pipeli
 `leave` returns `{ side, count, buffer, camera: { eye, tx, tz, lens }, lamp: { height, turn } }`: `count` grains of 32 bytes each in `buffer` (usage STORAGE and COPY_SRC, on the shared device, given out of its scope): `vec4f(x, height, y, width)`, width 0 meaning no grain here, then `vec4f(r, g, b, 1)`, linear light before the lamp.
 The host then disposes the old world, opens the new one with `arriving = { from, bitmap, grains }`, and holds the old picture on the page until the new world is `ready`. The new world may move those grains to places of its own; the host destroys the buffer when that world closes, or sooner if it calls `arriving.done()`. `grains` can be `null` (the device was lost, or that world gives none): open plainly.
 
+## "What's going on here?"
+
+The host shows the button for a world that exports `explain: () => import('./explain.js')` beside `open`, and whose `opened.explain` is
+
+| | |
+|---|---|
+| `story()` | the name of the story that fits the picture now. Asked again while the page is open; if it changes, the reader is offered the other one. `null` when there is no story for it: the button is then hidden |
+| `show: { name: () => {} }` | what each "Show me" does. Use the acts a visitor has, as one step that Undo takes back. A thing to try whose name is missing here is not shown |
+| `inset({ right, bottom })` | so many pixels of the window are covered by the page, 0 when it is shut. Step back and aside so that nothing is cut off |
+| `pause: { on(), set(on) }` | optional: puts Pause in the head of the page on a phone, where the page covers the world's own button |
+
+`explain.js` is plain data, written in `worlds/<world>/explain.js` and copied from there: `export default { name: { title, parts: [{ head, text, tries, read, video, closed }] } }`. `text`: a list of paragraphs, or `{ formula }` for a line of its own. `tries`: `[{ title, text, show }]`, all three needed: the title stands in bold above the text, and an entry without one is refused with an error. `read`: `[{ text, url }]`. `video`: `{ src, poster, words }`, or left out. `closed`: folded up at first. Marks: `*italic*`, `**bold**`, `_{below}`, `^{above}`; never HTML.
+
+`open` is given `alone(shut)`. Call it when your own row of controls opens; it shuts whatever else is open and gives back a function to call when yours is shut.
+
 ## Words
 
 `engine/text.js` holds everything that is the same in every world, as decided in `worlds/shared/WORDS.md`: `BUTTON` (button names), `SAY` (short replies), `PAGE` (what the page itself says), `LINK` (links that cannot be opened), `TITLE` (names of the worlds), `click()` ("click" or "tap"). Take a word from there and do not write it a second time; change it there and it changes everywhere. A world's own sentences stay in the world.

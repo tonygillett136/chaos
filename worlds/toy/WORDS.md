@@ -9,7 +9,7 @@ Words used throughout: **wave** (the raised, coloured sand that moves), **small 
 
 | When | Old words | New words |
 |---|---|---|
-| Show 1: one wave crosses flat sand | Each wave wakes the sand ahead, then has to rest. | Each wave sets off the sand in front of it. The sand behind it then rests for a while. |
+| Show 1: one wave crosses flat sand | Each wave wakes the sand ahead, then has to rest. | A long wave is moving across the sand. |
 | The wave has been cut | Cut one, and both its ends curl up. | When a wave is cut, both ends curl up. |
 | Two more cuts | After more cuts, the ends curl up and make more spirals. | More cuts make more spirals. |
 | The visitor's turn | Your turn. Draw a finger through it. | Your turn. Drag across a wave to cut it. |
@@ -18,12 +18,12 @@ Words used throughout: **wave** (the raised, coloured sand that moves), **small 
 | Spirals still turn, then the hard push stops them | (fixed) | In some dangerous heart rhythms, waves of electricity turn like this. A strong shock can stop them. |
 | One new wave crosses the still sand | The sand has rested. One new wave crosses it without breaking. | All the sand has rested, so a new wave can cross it unbroken. |
 | Show 2: one small wave travels alone | Under another rule, only small waves can live. Each one travels on its own. | Under a different rule, only small waves survive, and each one travels on its own. |
-| It is cut | This one is cut from front to back. | This small wave is cut from front to back. |
+| It is cut | This one is cut from front to back. | This small wave is cut in two, from front to back. |
 | Two are left | (as below) | Both halves have survived, so there are two small waves instead of one. |
 | The next small wave is in view | Your turn. Try to cut one from front to back. | Your turn. Try to cut a small wave from front to back. |
 | 1991 mazes, 1.4 s | An older rule, from 1991. The same sand builds square mazes. | This rule from the 1991 program builds mazes with square corners. |
 | Mazes, 12 s | Cut a maze, and it closes over the cut. | When the maze is cut, the pattern grows back over the gap. |
-| Mazes, 18 s | Your turn. Draw a finger through it. | Your turn. Drag across the maze to cut it. |
+| Mazes, 18 s | Your turn. Draw a finger through it. | Your turn. Drag to cut the maze. |
 
 ## After the visitor does something (`words.js`, YOURS and HEARD)
 
@@ -35,15 +35,16 @@ Words used throughout: **wave** (the raised, coloured sand that moves), **small 
 | Two swimmers from one | Two now. Both halves have grown whole. | Both halves have survived, so there are two small waves instead of one. |
 | Swimmers chosen, once there is at least one small wave (before that, no line) | Small waves that swim. Cut one from nose to tail. | Swimmers are small waves that travel on their own. Try cutting one from front to back. |
 | Press: a ring starts (only if active cells still differ from the same pattern run without the press) | A pinch of sand, and a ring runs out. | You started a new wave, which spreads out as a ring. |
-| Press: nothing came of it (only if no active cell differs from the same pattern run without the press; in all other cases no line) | It went out. Sand that has just fired must rest. | Your wave died out. Try a place where the sand is flat. |
+| Press: nothing came of it (only if no active cell differs from the same pattern run without the press; for other cases see the next row) | It went out. Sand that has just fired must rest. | Your wave died out. Try a place where the sand is flat. |
 | After "Stop all waves", when all is still | (none) | All the waves have stopped. Press anywhere on the sand to start a new one. |
 | Push, some seconds later, the number has changed | (none) | There were ${a} spirals before the push, and now there are ${b}. (a is 1: "There was 1 spiral before the push, ..." b is 1: "... and now there is 1." b is 0 while waves still move: "... and now there are none.") |
 | Push, the same number as before | (none) | There are ${a} spirals, as many as before the push. (1: There is 1 spiral, as before the push.) |
 | Push, nothing is left | (none) | The line after "Stop all waves". |
 | A rule is chosen and everything stops under it | (none) | Everything stopped under this rule, so a new pattern has started. |
 | Nothing moves any more | Nothing here moves any more. Would you like a fresh start? | Everything has stopped moving. Press New pattern to start again. |
+| Press among waves, no ring, but the pattern differs from the one without the press | (none) | Your press changed the waves that were already there. |
 | Press: another swimmer | One more. If they meet, they may not survive. | You added another small wave. If two small waves meet, one may disappear. |
-| "Try a tiny change" | Same cut, six grains to one side. Brass marks what changes. | The same cut was made again, slightly to one side. Gold marks what is different. |
+| "Try a tiny change" | Same cut, six grains to one side. Brass marks what changes. | Your cut was repeated slightly to one side. Gold marks what is different. |
 | A link is opened | Running it again, from its beginning. | Opening the link. The pattern runs again from the beginning. |
 | Screen reader, first touch | The show has stopped. The bed is yours, as it lies. | The show has stopped. You can change this pattern now. |
 | Screen reader, show restarts | The show starts again. Undo brings your bed back. | The show has started again. Undo brings your own pattern back. |
@@ -52,7 +53,7 @@ Words used throughout: **wave** (the raised, coloured sand that moves), **small 
 
 | Case | Old words | New words |
 |---|---|---|
-| `healed` | Healed. After ${s} seconds the two cuts agree everywhere. | After ${s} seconds, both versions look the same everywhere. |
+| `healed` | Healed. After ${s} seconds the two cuts agree everywhere. | After ${s} seconds, the tiny change makes no difference any more. |
 | Two different counts | After ${s} seconds, ${a} ${what} here, ${b} after the other cut. | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the shifted one. |
 | A share, 1% or more | After ${s} seconds, ${n} grains in 100 differ. | After ${s} seconds, ${n}% of the pattern is different. |
 | A share under 1% | After ${s} seconds, under 1 grain in 100 differs. | After ${s} seconds, less than 1% of the pattern is different. |
@@ -74,6 +75,7 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 | Group | Six rules | Choose a rule |
 | Cards | Ripples, Swimmers, Hodge, NLUKY, Eat, Tube | Spirals, Swimmers, Hodge, NLUKY, Eat, Tube (the last four are names from 1991) |
 | Menu | More rules | More rules from 1991 |
+| Line under that menu | (none) | Names such as Hodge, Tube, Alarm and MaxEat come from the 1991 program. |
 | Menu, group | Files and settings of 1991 | Files and settings of 1991 |
 | Menu, the visitor's own numbers | your own / your own ${title} | Your own rule / Your own ${title} rule |
 | Group | Its numbers | Change the rule |

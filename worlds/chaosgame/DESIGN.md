@@ -188,3 +188,23 @@ What is checked says so in brackets, by the suite's name; the rest is a decision
 - **A shape chosen from inside a leaf.** Found by `clumsy.mjs` on a phone: after "Dragon" only sand on the floor was left. One leaf in, the choice took back the leaf, and the stage then travelled out of the old plant's leaf by the new plant's rules, and left out the pour. Now the new shape is poured at once, as from anywhere else. It could happen on any size of screen; the second frozen copy has no leaves to go into. `choose.mjs` chooses five shapes from one leaf in, two leaves in and on the way in, at both sizes, and holds what is seen against the same choice made outside.
 - **Pixels given back when the eye draws off.** The distance the eye is held against was the one at which the picture had last given way. If the eye came nearer after that, by itself or by hand, drawing off again could go unnoticed, and the picture stayed soft for 20 s or more. The nearest distance since then is now the one that counts. The old check stood on the very edge of this (1.26 against 1.25), so it passed or failed by a few frames; it now waits until the eye stands still, and a second check covers the case itself.
 - **A press on the caption** goes through to the sand; before, it was caught and did nothing. `hand.mjs` presses it with a mouse and with a finger.
+
+## After the board's round 3 (31 December)
+
+In a scratch copy until all six have spoken. Checks: `first`, `parts`, `saves`, `told`, `told_seen` in `app/tests/chaosgame/`.
+
+- **Bare sand before the first jump.** The dark sand that lay where the shape stood is gone: rival and explorer both read it as a stencil. This takes back "One grain, and the stain" above. When a game begins, the old plant blows away in 1.3 s, and from the first landing on nothing lies there that the grain has not laid.
+- **So that the wall is not empty.** The eye comes to the start and the first ten landings, which are worked out beforehand from the same dice (the dice are not chosen for it). The grain and its first landings are larger, and a line in the sand joins the last four landings, each fainter. From about 100 to 7,000 jumps, while one searches for the shape, the whole of it fills the part of the glass that is free of words, dice and buttons. Then the eye draws back before the shape gets up.
+- **Pace.** Six single jumps, then faster. From 10 to 100,000 jumps the number grows by the same factor every second, about 4.1, for 6.6 s [model].
+- **Surprise me saves nothing by itself.** A shape the visitor made is still saved before another takes its place, but only while there are fewer than six, and what was saved with the button is always shown first.
+- **A flat rule is not entered.** A part is entered only if the way in can be undone: not flattened (one stretch less than a hundred times the other) and at most 1,000 times smaller in one step. A press on a flat stalk goes to the nearest part that can be entered, as on our own fern. If there is none, the page says so.
+- **Inside a part, a close-up set is shown whole**, as in the game. From a real close-up the eye first draws back for a second.
+- **"Drew the same shape"** is said only if the shape has not been changed since the grain was put down.
+- **The art director's four.** "The sand forms the fern again" comes when the fern stands (56.6 s of the round, before: 51.5 s), and on the way home from the Nautilus the last pieces join sooner. The plant one has left goes from the picture a second sooner after the way into a leaf. How much smaller a leaf is, is said in a whole sentence. The finished shapes sway two and a half times as far.
+- **Beside the page of explanation** the buttons stand clear of it, two plants fit in what is left, and on a phone the 1991 screen waits until it is shut.
+
+### Wishes, for after the board
+
+- More opens at the shapes; the three slips of paper inside a leaf on the phone; the second added rule lands away from the first (art director).
+- **"Never the same rule twice"** as a choice for the dice (explorer): on four corners it makes new shapes. To look up first: what the 1991 program and the literature have on it. Nothing has been looked up yet.
+- **An outline of the whole to cover while a rule is added or moved** (explorer): Barnsley's way of building a shape from copies of itself.

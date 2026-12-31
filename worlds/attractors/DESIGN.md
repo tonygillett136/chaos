@@ -201,7 +201,7 @@ Installed as one set, 42 files, compared byte for byte with the copy that was te
 **Faults of `app_att2` that the board had not reported, mended:** the same note played again when the hand smoothed the sand; presses refused at extreme numbers (35 of 200 without a browser); the sand did not obey a link opened from the tree (sand at 99.96, setting 28.5).
 
 **Measures we changed, so judge them too.**
-- After a pinch is let go the eye might first go at most .12 a frame, then .147; two phone places read .151 and .155 and failed both. The rule is now about jolts, not speed: at most .0393 on the desktop and .0325 on the phone, the largest found in motions of `app_att2` that had passed. The page's own largest is .0282.
+- After a pinch is let go the eye might first go at most .12 a frame, then .147; two phone places read .151 and .155 and failed both. The rule is now about jolts, not speed: at most .0393 on the desktop and .0325 on the phone, the largest found in motions of `app_att2` that had passed. The page's own largest is .0282. **Not true as it stood:** the measure began one frame too late and never saw the letting go itself, where the referee measured .178 (see "After the referee and the explorer").
 - A pinch may leave the finger for .4 s only within 60 px of the edge, or 15% of the width if that is less. At 60 px on the desktop only 14% of the cloud was in sight for .13 s.
 
 **The dial's stop.** Longest gap between frames 16.8 ms; `app_att2` in the same test 150 ms.
@@ -209,3 +209,44 @@ Installed as one set, 42 files, compared byte for byte with the copy that was te
 **Over budget.** The dive costs 9.9 to 10.0 ms at its dearest moment against a budget of 9; `app_att2` costs 10.0 to 10.2. Measured in turn, twice each, on a quiet machine.
 
 **The shared code changed on the day.** New shared sentences arrived in `app/src/engine` a minute before this set was installed. The timings and the finger, freezing and live runs were made with the shared code before that; the differences are words, the layout of another world's panel, and a more careful `prepare.js` (when `index.html` builds the other worlds ahead of time). After the change the page was opened alone and in `index.html`, and touch, page, left and typed were run again; the timings were not.
+
+## The six "Show me" (31 December, in a scratch copy, not installed)
+
+What each does is in `EXPLAIN.md`. Decisions:
+- Each is one change of the state, so one Undo. Each also lets the picture go again and sets the normal speed, because the text gives times ("about six seconds"); pause and speed are not part of the state, so Undo does not bring them back.
+- **The small copy** has its view in the state from the start, but the whole tree is shown first, until the gap with three values has been poured (8 to 12 s), and then the eye dives. If the visitor touches anything meanwhile, that is obeyed.
+- **The picture steps aside** by the number of pixels the host gives, not by a class: sideways on a wide window, upwards over the sheet on a phone. The tables of sand are fitted anew to the room that is left. The More panel now uses the same way.
+- A pair started again compares its time only with the start that was a thousand times further apart, never with itself.
+
+**Two faults of `app_att3` found on the way.** (1) Two grains let go right after another rho flew their first moments under the old number, since the sand in the air keeps its rule until it has fallen; they parted at the wrong time and off the dotted line. Now they wait until the air obeys 28. (2) After the slider had been used, "Change one number" opened later at rho 28 no longer swept by itself. Now it does.
+
+Tests: `shows.mjs` (no browser: six actions from nine places, both faults, seven planted faults), `after.mjs` (both faults on the screen, with real presses), `beside.mjs` (beside the page of explanation).
+
+## After the rival's round 3 (31 December, in the scratch copy, not installed)
+
+- **The page by itself has three acts.** 1: the cloud, as before (0 to 40 s). 2: the number rises by itself, 1.45 times as fast as behind the button, and the butterfly draws its tree (30.5 s). 3: two grains from a random place part (about 18 s). Then from the beginning, with the next cloud. Times from a run without a browser.
+- The show is not in the state: links, Undo and the panel see the ordinary page. The first press ends it and then does what it always does. Three exceptions: Pause holds the show and Sound plays along; a press on the moving slider takes it over where it stands. After a press the show stays away until nobody has touched the page for 90 s, and it never starts over a visitor's own numbers, grains or open panel.
+- **Every pair starts from a random place**, the first one too. Of 4,000 random pairs half had parted 7.1 s after the press, 90% after 10.5 s, 99% after 15.7 s, the slowest after 22.9 s; 89.6% parted on the dotted line. Only "Show me" keeps the chosen pair, because its text gives a time, and there the page says that it was chosen.
+- **A small copy** is called like the whole tree only when two of its splits lie in the sand. A small print of the whole tree with a frame stands beside it.
+- **A followed grain** has a line nearly twice as thick, flies faster, and the cloud grows thin round it (14% for 30 s, then about half).
+- The caption about the rule had never been visible in the first minute: the next one came too soon. It now stands in a silent gap at 23 s and names Lorenz.
+
+Test: `alone.mjs` (no browser): the times of the acts, the order and reading time of the captions, six buttons pressed in each act with the same result, Pause, a press on the sand.
+
+## After the referee and the explorer, round 3 (31 December, in the scratch copy, not installed)
+
+Figures marked P are from the processor alone, with the stand-in for the browser; what was seen in a browser is added when the queued runs are in.
+
+**The jolt at the letting go.** `finger.mjs` now measures from one second after the press right across the release, at the referee's places too; the limit is not raised. The stand-in shows the referee's figures on `app_att3` (P: .187 at 1220,560, he measured .178). There were two causes. Far from the wings the rule carries a cloud very fast, and the eye that keeps to it set off at that speed. The eye's planned drawing back also began at full speed. Both now follow one time that starts from rest and reaches its pace in half a second (`away` in `tour.js`), for one's own clouds only. P: the largest change of step is .0250 at eleven places on the desktop, limit .0393. The price: such a cloud starts a quarter of a second later than its rule would have it.
+
+**The number box.** Until something has been typed, a press takes the whole number, the second time as well. `typed.mjs` types four numbers one after another with only Enter and a press between them.
+
+**Beside a split of the logistic map** the page no longer waits for the values to settle. It closes the round exactly by Newton's method and takes the one that holds its neighbours; these humps have at most one (Singer, 1978). `sentences.mjs`, P: 56 places from a thousandth to a millionth beside six splits, none wrong, none left open (`app_att3`: 5 wrong, 31 left open); 400 other places against two million steps of the plain rule, none differ (`app_att3`: 9). Only at a split itself, to a part in ten million, does it say that it cannot tell.
+
+**A small copy in a small copy.** The page looked only at rounds of up to 40 steps (90 in very small views). It now also knows that a small tree has its own largest clean window at three times its steps. Pressing again and again ends in "You cannot zoom in any further here." If the search does come up empty it says that the page found none, not that there is none.
+
+**Where some starts end on a loop and others do not** (rho 100.5, sigma 30, beta .2) both are said.
+
+**Cheap wish:** 8/3 can be typed.
+
+**For later:** a mark to leave in the tree, with its r in print, and the gaps between three marks compared, so that a reader can find 4.669 for himself; the sine curve beside the logistic one, to find it again (`CURVES.sine` is there, no button reaches it); the name of the number that was changed before "At 100.5:".

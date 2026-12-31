@@ -1,6 +1,6 @@
 """Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
---first goes ahead of the queue: only for the world the lead has named (31 Dec); with --alone it takes the turns one by one as they fall free.
+--first goes ahead of the queue for two of the three turns: only for the world the lead has named (31 Dec); with --alone it takes the turns one by one as they fall free.
 --alone waits until nobody else has a turn (for timings), and prints the load of the whole computer before and after: other programs still run. Killed after --max seconds (default 300) so that nobody holds a turn for ever.
 Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
 import fcntl,os,signal,subprocess,sys,time
@@ -14,7 +14,7 @@ def take(name,how,wait=False):
     except BlockingIOError:f.close();return None
 t0=time.time();held=[]
 long=gate=None
-T=os.path.join(D,'tickets');os.makedirs(T,exist_ok=True)
+T=os.path.join(D,'tickets_first' if first else 'tickets');os.makedirs(T,exist_ok=True)
 def older(me):
     for n in sorted(os.listdir(T)):                 # names begin with the time, so the oldest comes first
         if n>=me:return False
@@ -26,9 +26,9 @@ def older(me):
         try:os.unlink(os.path.join(T,n))            # its owner is gone
         except OSError:pass
     return False
-if not first:                                       # a lock alone lets anybody in, not whoever came first (31 Dec: one waited 80 minutes while others passed)
-    me=f'{t0:017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
-    while older(me):time.sleep(.3)
+# a lock alone lets anybody in, not whoever came first (31 Dec: one waited 80 minutes while others passed); --first has a line of its own
+me=f'{t0:017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
+while older(me):time.sleep(.05 if first else .3)
 while not first:
     gate=take('gate',fcntl.LOCK_EX,True)            # one at the door at a time, so whoever waits to be alone gets a turn
     if ticket:os.unlink(os.path.join(T,me));ticket.close();ticket=None
@@ -38,11 +38,16 @@ while not first:
     gate.close();time.sleep(2)
 if alone:held=[take(f'slot{k}',fcntl.LOCK_EX,True) for k in range(3)]
 else:
+    def queue():                                    # does somebody of the ordinary queue stand at the door?
+        g=take('gate',fcntl.LOCK_SH)
+        if g:g.close()
+        return not g
     while not held:
-        for k in range(3):
+        for k in range(2 if first and queue() else 3):   # the third turn belongs to the ordinary queue (31 Dec: --first held 28 runs for an hour)
             f=take(f'slot{k}',fcntl.LOCK_EX)
             if f:held=[f];break
         else:time.sleep(.02 if first else .25)
+if ticket:os.unlink(os.path.join(T,me));ticket.close()      # --first: the next in its line may look for a turn
 if most>400 and not alone:long=take('long',fcntl.LOCK_SH,True)
 if gate:gate.close()
 w=time.time()-t0

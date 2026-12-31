@@ -9,17 +9,17 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | When | Old words | New words |
 |---|---|---|
 | .12 s | A pinch of dust, half gold, half green. | This small cloud of sand is half gold and half green. |
-| 2 s | One rule moves every grain. | Every grain follows the same rule. |
-| 3 s | It is torn over both wings. | The cloud is stretched until it covers both wings. |
+| 2 s | One rule moves every grain. | Every grain follows the same rule, published by Edward Lorenz in 1963. |
+| 3 s | It is torn over both wings. | The cloud is stretched until it reaches both wings. |
 | 5.2 s | Folded, and folded again. | The cloud of sand is stretched and folded, again and again. |
 | Neighbours far apart | Most grains that began side by side are far apart. | Most grains that started side by side are now far apart. |
 | Later, if no grain was followed | Hold a finger on the dust, and one grain draws its path. | Press and hold on the sand to follow a single grain. |
 | Rho 14, still moving | Every grain is winding in. | Every grain is spiralling in towards a point where it will rest. |
 | Rho 14, settled | Nearly every grain is at rest. | Nearly all the grains have come to rest. |
 | Rho 350 | The dust has found one loop. | The sand now runs along a single loop. |
-| Rho set to 28 | The butterfly again. | This is the butterfly shape again. |
-| Rho set to 14 | A lower dial. | The heat, rho, is now 14. |
-| Rho set to 350 | A much higher dial. | The heat, rho, is now 350. |
+| Rho set to 28 | The butterfly again. | This is Lorenz's butterfly again. |
+| Rho set to 14 | A lower dial. | Rho, the heating in Lorenz's model, is now 14. |
+| Rho set to 350 | A much higher dial. | Rho, the heating in Lorenz's model, is now 350. |
 
 ## After the visitor does something
 
@@ -41,6 +41,7 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | Third try | And a thousand times closer again. | The two grains start again, another thousand times closer together. |
 | The forecast | They should part on the dotted stretch. | The two grains will probably separate somewhere along the dotted line. |
 | They did | Now they part, on the dotted stretch. | The two grains separated on the dotted line, as expected. |
+| The fixed pair behind "Show me" separates | (none) | The two grains separated. We chose this pair because it separates soon. |
 | They did not | They part, but not on the dotted stretch. One pair in ten does that. | The two grains separated, but not on the dotted line. That happens to about one pair in ten. |
 | After the second or third | Parted. A thousand times closer lasted ${x} times as long. | Starting a thousand times closer kept the two grains together ${x} times as long. |
 | Afterwards, a closer start is possible | Same rule, two lives. Start them closer? | Both grains follow the same rule but go different ways. Press Start them closer to try again. |
@@ -54,24 +55,25 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | When | Old words | New words |
 |---|---|---|
 | Button | One number | Change one number |
-| Opens; 28 to 60 | Sand marks the top of every swing. | The heat, rho, rises from left to right. The sand marks how high the path climbs on each turn. |
+| Opens; 28 to 60 | Sand marks the top of every swing. | Rho, the heating in Lorenz's model, rises to the right. The sand marks the height of each turn. |
+| The page opens it by itself after the first minute | (none) | Rho, the heating in Lorenz's model, rises slowly. The sand marks the height of each turn. |
 | 105 | For a moment, the storm repeats itself. | For a moment, the path repeats itself. |
-| 147.5 | Order. Only a few heights are left. | The path repeats, and only a few heights are left. |
+| 147.5 | Order. Only a few heights are left. | The path repeats again, and reaches only a few heights. |
 | 156 | Now only two. | Only two heights are left. |
 | 167 | And the storm comes back. | The path becomes chaotic again. |
-| 216 | It calms again: eight heights. | The path settles again, on eight heights. |
-| 219 | Then four. | The eight heights have become four. |
+| 216 | It calms again: eight heights. | Delete: it stood too short a time to be read. |
+| 219 | Then four. | The path settles again, on four heights. |
 | 231 | Then two. | The four heights have become two. |
 | 329 | The storm has calmed into one loop. | The path has settled into a single loop. |
 | The sweep is over | Turn the dial, or type a number. | Your turn. Move the slider or type a number. |
 | The diagram did not load | The tree could not be fetched. | This diagram could not be loaded. |
-| Slider, visible name before the number | (none) | Heat (rho) (under the logistic map: Growth (r)) |
-| Slider, spoken name | The dial, rho / The dial r / The dial, r | Heat (rho) / Growth (r) / Growth (r) |
+| Slider, visible name before the number | (none) | Heating (rho) (under the logistic map: Growth (r)) |
+| Slider, spoken name | The dial, rho / The dial r / The dial, r | Heating (rho) / Growth (r) / Growth (r) |
 
 ### The answer under rho (`kinds.js`)
 
 It is shown after the number, now "${v}. ". New: "At ${v}: " followed by the sentence, which then begins with a small letter.
-${times} is "one height" or "${n} different heights".
+${times} is "one height" or "two different heights". Numbers up to twelve are written as words.
 
 | Case | Old words | New words |
 |---|---|---|
@@ -88,6 +90,7 @@ ${times} is "one height" or "${n} different heights".
 | still and storm | Some grains come to rest. Others storm on. | some grains come to rest, and others kept moving without repeating while we watched. |
 | storm and loop | Its tops settle, very slowly, on ${times}. | the path settles very slowly, with ${times} in the end. |
 | still and loop | Some grains come to rest. Others find a loop. | some grains come to rest, and others end up on a loop. |
+| storm and loop, both seen | (none) | some grains end up on a loop, and others kept moving without repeating while we watched. |
 | two loops, different counts | Two ends here: ${times}, or ${n}. | there are two possible endings, one with ${n0} heights and one with ${n1}. (For 1: "one height".) |
 | two loops, same count | Two different loops, each with ${times}. | there are two different loops, each with ${times}. |
 
@@ -101,13 +104,16 @@ ${times} is "one height" or "${n} different heights".
 | Opened from the tree of rho | The simplest rule that splits like this. | This is the logistic map, a much simpler rule that splits in a similar way. |
 | First split (stands 1.4 s) | One answer becomes two. | One value splits into two. |
 | Second | Then four. | Two split into four. |
-| Further | Eight, sixteen, faster and faster. | Then eight, then sixteen. |
+| Further | Eight, sixteen, faster and faster. | Each branch splits again and again. |
 | 3.62 | Then no pattern holds. | From here on, the values are mostly chaotic. |
 | 3.83 | And suddenly, only three. | Suddenly only three are left. |
 | Pressed near a small copy, or the button | Almost the whole tree again, ${n} times smaller. | This small part looks almost like the whole tree, but ${n} times smaller. |
+| The same, until two splits are on the sand | (none) | This view shows r from ${a} to ${b}. |
+| Label of the small print of the whole tree | (none) | The whole tree |
+| The range in the row of buttons | ${a} to ${b} | r from ${a} to ${b} |
 | Pressed elsewhere, or zoomed | From ${a} to ${b}. | This view shows r from ${a} to ${b}. |
 | At the limit | That is as close as this arithmetic can go. | You cannot zoom in any further here. |
-| No copy | No copy is in sight here. Go further out first. | There is no small copy in this view. Zoom out and try again. |
+| No copy | No copy is in sight here. Go further out first. | No small copy was found in this view. Zoom out and try again. |
 | Button | The tree inside the tree | Find a small copy |
 | Button | Further out | Zoom out |
 | Button, from the tree | One value | Follow one value |
@@ -115,7 +121,7 @@ ${times} is "one height" or "${n} different heights".
 | Button, from the tree of rho | The simplest rule | Logistic map |
 | Button | The cobweb | Cobweb plot |
 | Same button | The pulse | Plot over time |
-| Button | Back to the dust | Back to 3D |
+| Button | Back to the dust | Show flying sand |
 
 ### One value (`reading.js`, and after a press)
 
@@ -156,9 +162,9 @@ ${times} is "one height" or "${n} different heights".
 | Speed 2, 4 | Twice as fast. / Four times as fast. | Twice the normal speed. / Four times the normal speed. |
 | Speed, spoken value | ${speed} times | ${speed} times normal speed |
 | Group | Where to look | Choose a picture |
-| Pictures | The butterfly, Two still points, One loop | Butterfly, Coming to rest, Single loop |
-| Pictures | Its tree, The simplest rule, One value | Changing rho, Logistic map, One value |
-| Field names | rho, the push / sigma / beta | heat (rho) / sigma / beta |
+| Pictures | The butterfly, Two still points, One loop | Lorenz's butterfly, Coming to rest, Single loop |
+| Pictures | Its tree, The simplest rule, One value | The butterfly's tree, Logistic map, One value |
+| Field names | rho, the push / sigma / beta | heating (rho) / sigma / beta |
 | Not a number | That is not a number. | Please type a number. |
 | Out of range | It goes from ${a} to ${b}. | Please type a number from ${a} to ${b}. |
 | Note | Near 327 about two starts in a hundred never join the loop. | When rho is near 327, about two grains in a hundred never join the loop. |
@@ -194,4 +200,4 @@ ${times} is "one height" or "${n} different heights".
 ## Questions for the builder
 1. The first two splits stand for 1.4 s. The new lines are short enough, but 2 s would be kinder if the sand allows it.
 2. "Now it is mostly chaotic" stands from 3.62 to 3.74, where narrow windows exist: hence "mostly".
-3. "Butterfly" in "Back to 3D" is avoided on purpose, because the shape there may be a loop.
+3. "Show flying sand" does not say "butterfly", because the shape there may be a loop or a point.

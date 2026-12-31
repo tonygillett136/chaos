@@ -1,0 +1,5 @@
+// How long the full size takes to come back, on machines made up here. No browser.
+import{createGauge}from'../../../app_att3/src/worlds/attractors/gauge.js';
+const go=(name,cost,secs,beat=16.67)=>{const g=createGauge();let now=1000,was=0;const log=[];while(now<1000+secs*1e3){const s=(now-1000)/1e3,gap=Math.max(1,Math.ceil(cost(g.share,s)/beat-1e-6))*beat;now+=Math.min(gap,50);if(g.tick(now)!==was){was=g.tier;log.push(`${s.toFixed(0)}s:${g.share}${g.locked?' locked':''}`)}}console.log(name,'|',log.join('  '),'| end',g.share)};
+const quick=q=>4+6*q*q,busy=(...w)=>(q,s)=>w.some(([a,b])=>s>a&&s<b)?8+26*q*q:quick(q),hog=(...w)=>(q,s)=>w.some(([a,b])=>s>a&&s<b)?32:quick(q);
+go('sand slow for 8 s once',busy([5,13]),900);go('sand slow 8 s, three times, 3 min apart',busy([5,13],[190,198],[370,378]),2400);go('another program holds it up 8 s once',hog([5,13]),900);go('another program, 8 s every 3 min',hog([5,13],[190,198],[370,378],[550,558]),2400);go('4 s only',hog([5,9]),600);go('a just-too-slow machine',q=>7+11*q*q,1800);

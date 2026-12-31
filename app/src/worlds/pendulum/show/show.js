@@ -7,7 +7,7 @@ import { createHand } from '../../../engine/show/hand.js';
 import { createSim as realSim } from '../model/sim.js';
 import { SLICK } from '../model/questions.js';
 import { rulesKey, SPEED, defaultRules, run } from '../model/physics.js';
-import { fit, ball, seenAt, tied, onBed, inBounds, bounded, safeBox, axes, pathOf, hillsOf, BALL, PICTURE_WIDENS } from './frame.js';
+import { fit, beside, signsOf, ball, seenAt, tied, onBed, inBounds, bounded, safeBox, axes, pathOf, hillsOf, BALL, PICTURE_WIDENS } from './frame.js';
 import { GRAIN } from '../../../engine/bed/grains.js';
 import { BED, TENFOLD, between, below, decades, plain, stored, viewOfFork, lean } from './travel.js';
 export { lean };
@@ -101,6 +101,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     if (!move && !glide && (aim.name === 'high' || aim.name === 'wide' || aim.name === 'fork') && all.every(q => holds(base, q, true)) && marks.every(m => holds(base, m)) && long(to) < 1.12 * long(base)) return;
     goto(next, carry(to, paths, 0, paces(rest - 0.3), marks, m), 0.5, m);
   }
+  let aside = [1, 0, 0], asideTo = aside, asideFor = null, asideKey = ''; const covered = { right: 0, bottom: 0 }, inset = c => { Object.assign(covered, c); };
   function camera(dt) {
     reshape(); const was = base;
     if (mode === 'opening') { const i = PATH.findLastIndex(k => k[0] <= T), a = PATH[i], b = PATH[i + 1]; aim = a[1]; base = b && !calm() ? mix(fitted(a[1]), fitted(b[1]), ease((T - a[0]) / (b[0] - a[0]))) : fitted(a[1]); }
@@ -110,7 +111,10 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     if (!base.every(Number.isFinite)) { move = glide = null; aim = S_HIGH; base = fitted(aim); } else if (!inBounds(base)) base = bounded(base);
     if (dt > 0) speed = base.map((v, i) => Number.isFinite(was[i]) ? (v - was[i]) / dt : 0);
     const c = calm() ? base : lean(base, 1.146 * Math.sin(clock * 6.283 / 47));
-    cam = { eye: [c[0], c[1], c[2]], tx: c[3], tz: c[4], lens: c[5] / Math.min(1, wide / PICTURE_WIDENS) }; picture.setCamera(cam);
+    cam = { eye: [c[0], c[1], c[2]], tx: c[3], tz: c[4], lens: c[5] / Math.min(1, wide / PICTURE_WIDENS) };
+    // Part of the window is covered by paper: what has to stay in the picture is held in the rest of it.
+    { const key = [covered.right, covered.bottom, globalThis.innerWidth, globalThis.innerHeight].join(); if (aim !== asideFor || key !== asideKey) { asideFor = aim; asideKey = key; asideTo = beside(fitted(aim), [...aim.must, ...signsOf(store.state.rules)], globalThis.innerWidth, globalThis.innerHeight, covered); } const k = calm() ? 1 : 1 - Math.exp(-dt / .25); aside = aside.map((v, i) => v + (asideTo[i] - v) * k); const [near, x, z] = aside; if (!film && Math.abs(near - 1) + Math.abs(x) + Math.abs(z) > 1e-4) cam = { eye: [cam.eye[0] + x, cam.eye[1], cam.eye[2] + z], tx: cam.tx + x, tz: cam.tz + z, lens: cam.lens * near }; }
+    picture.setCamera(cam);
   }
 
   // ---------- letting go. A bob is set down, held for a moment, then dropped into whichever sim is showing.
@@ -184,7 +188,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     picture.setView?.(stored(d.at));
   }
   function land() { // where it is, once, as one step that can be undone
-    const v = stored(dive.at); dive = null; picture.setView?.(v); store.commit('fall', s => { s.view = v; if (s.map.show !== 'all') s.map.show = 'all'; });
+    const v = stored(dive.at), change = dive.join ? store.amend : f => store.commit('fall', f); dive = null; picture.setView?.(v); change(s => { s.view = v; if (s.map.show !== 'all') s.map.show = 'all'; });
     const n = BED / (v.w ?? BED), t = +n.toPrecision(2); if (n >= 2) { say(FALL.closer(t, v.w), after(v.w < GRAIN ? 9 : 6)); ui?.announce?.(HEARD.fell(t)); }
   }
   const up = () => high(store.state.rules, [...guests].filter(r => !r.done).flatMap(r => pathOf(r.start, r.rules ?? store.state.rules)));
@@ -332,11 +336,11 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
 
   // ---------- what others call
   const show = {
-    get playing() { return mode; }, get cam() { return cam; }, get note() { return note; }, get line() { return line; }, get time() { return T; }, get scene() { return demo?.scene?.name ?? null; },
+    inset, get playing() { return mode; }, get cam() { return cam; }, get note() { return note; }, get line() { return line; }, get time() { return T; }, get scene() { return demo?.scene?.name ?? null; },
     get demoSim() { return demo?.sim ?? null; },
     get falling() { return !!dive?.own; }, pair, studio, get landing() { return !!away; },
     // Falls towards a place, unaided, until the bed is `to` wide. Any touch stops it where it is. Either way the view is then written once.
-    fall({ x, y, to = 1e-4 }) { if (mode) show.touched(); here = true; letGo(); plunge({ x, y, to }, true); },
+    fall({ x, y, to = 1e-4, join = false }) { if (mode) show.touched(); here = true; letGo(); plunge({ x, y, to, join }, true); },
     // The page is ready. With starts already there (a link was opened) there is no opening.
     start() { sound?.attach?.(sim, store.state.rules); if (store.state.starts.length || here) { here = true; raise = true; base = fitted(aim = up()); } else { mode = 'opening'; T = 0; } show.tick(0); },
     // Any press, key or control. Call it before acting on it. Returns 'opening', 'yours', 'back' or null; after 'back' the press only ended the demo and must not let a bob go.

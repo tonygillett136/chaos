@@ -96,10 +96,10 @@ Each is one change of the state, so one Undo. Where the page already shows that 
 |---|---|---|---|
 | `butterfly.two` | Compare two grains | Flying sand, sigma 10, rho 28, beta 8/3, normal speed. The opening pair, `OPENING.twins.a`, gap 0.1 in the first direction | The paths part (5 units) after 3.95 units, 6.4 s |
 | `butterfly.cool` | Turn down the heat | No pair. The flying sand at rho 14, picture "Coming to rest" | Every grain spirals to one of two points |
-| `butterfly.sweep` | Raise the heat slowly | "Change one number", with rho set to 28 so that the sweep runs from its start | The full sweep; two heights near 156, four from about 219, two from about 231 |
+| `butterfly.sweep` | Raise the heat slowly | "Change one number", with rho set to 28 so that the sweep runs from its start | The full sweep; two heights near 156, four from about 219, two from about 231. Takes 35 s from 28 to 330 (builder) |
 | `tree.four` | Follow one population | "Follow one value", r = 3.5, one value, start 0.3 | About 0.383, 0.827, 0.501, 0.875, over and over |
 | `tree.many` | Follow 24 populations | "Follow one value", r = 3.9, 24 values from 0.3 upwards, 0.0001 apart | After 5 steps the values cover 0.05 of the range, after 12 steps 0.35, after 15 steps 0.86 |
-| `tree.copy` | Find a small copy of the picture | Logistic map, first the whole tree, then the view r 3.826816177118814 to 3.857361069360578, x 0.4341358774142308 to 0.5658409023429742 (`frameOf(copyAt(3, 3.8318740552833157))`) | The copy at the middle of the three values, in a view 39 times narrower than the whole tree |
+| `tree.copy` | Find a small copy of the picture | Logistic map, first the whole tree, then the view r 3.826816177118814 to 3.857361069360578, x 0.4341358774142308 to 0.5658409023429742 (`frameOf(copyAt(3, 3.8318740552833157))`) | The copy at the middle of the three values, in a view 39 times narrower than the whole tree. The whole tree is poured first, 8 to 12 s, until the gap with three values is there; then the view zooms in to the copy. The page itself gives the 39 (builder) |
 
 ## Sources
 
@@ -132,3 +132,5 @@ Checked = I ran it, or read it in the source named. Reported = a search result o
 | Sharkovsky 1964, a wider result | referee, from a summary | Reported |
 
 Hénon and Yorke: left out, because the builder says they are not finished and are hidden on the page.
+
+Later: a third story, `henon`, when the builder says that the picture stands. No words that promise mixing (each of five islands moves to the place of the next at every step and keeps its own sand; the chaotic part is only a thin rim), and one sentence that the rule gives the sand's place only after each whole step, and the movement between the steps is ours.

@@ -1,0 +1,14 @@
+[slot] waited 169 s
+[slot] load at the start: 7.7 7.0 6.5
+load 7.7
+big more {"size":"2560x1440","level":0,"depth":0,"late":"0 of 482","longest":17,"at":[],"pictures drawn of frames":[480,483],"script 50/99%":[1,6.1],"slowestScript":[[8.6,1.8],[6.2,1.4],[6.1,2.6],[6.1,3.6]],"errs":[]}
+big other {"size":"2560x1440","level":0,"depth":0,"late":"0 of 600","longest":17,"at":[],"pictures drawn of frames":[601,601],"script 50/99%":[0.4,0.8],"slowestScript":[[1.5,19],[1.1,19],[1,18.7],[1,18.8]],"errs":[]}
+big leaf {"size":"2560x1440","level":0,"depth":2,"late":"0 of 960","longest":17,"at":[],"pictures drawn of frames":[739,961],"script 50/99%":[0.8,1.6],"slowestScript":[[7,39.5],[1.7,29],[1.7,34.5],[1.7,34.8]],"errs":[]}
+big pull {"size":"2560x1440","level":0,"depth":2,"late":"0 of 480","longest":17,"at":[],"pictures drawn of frames":[390,481],"script 50/99%":[1.2,2.1],"slowestScript":[[2.4,44.9],[2.3,47.2],[2.1,48.9],[2.1,49.5]],"errs":[]}
+big twins {"size":"2560x1440","level":0,"depth":2,"late":"1 of 719","longest":33,"at":[[0.2,33.3]],"pictures drawn of frames":[700,720],"script 50/99%":[0.8,1.6],"slowestScript":[[2.5,58.8],[1.8,52.9],[1.8,55.1],[1.8,58.9]],"errs":[]}
+big near {"size":"2560x1440","level":0,"depth":2,"late":"0 of 360","longest":17,"at":[],"pictures drawn of frames":[361,361],"script 50/99%":[0.7,1.3],"slowestScript":[[1.5,65.6],[1.3,65.7],[1.3,65.8],[1.3,67.5]],"errs":[]}
+big grain {"size":"2560x1440","level":0,"depth":0,"late":"0 of 1920","longest":17,"at":[],"pictures drawn of frames":[1921,1921],"script 50/99%":[0.6,1.3],"slowestScript":[[2.6,70.5],[2.3,87.8],[1.6,94.5],[1.5,92.5]],"errs":[]}
+big opening {"size":"2560x1440","level":0,"depth":0,"late":"0 of 8160","longest":17,"at":[],"pictures drawn of frames":[8160,8161],"script 50/99%":[0.6,1.3],"slowestScript":[[2.2,225.4],[2,115.8],[1.9,171.7],[1.9,237]],"errs":[]}
+page errors []
+[slot] load at the end: 5.1 6.3 6.3
+done

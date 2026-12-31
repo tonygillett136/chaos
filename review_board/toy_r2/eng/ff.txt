@@ -1,0 +1,5 @@
+[slot] waited 3352 s
+ring asked for, came ring
+chosen in the menu: ring, came ridge
+foot [["New pattern",-161,-46,"0"],["Try a tiny chang",-38,109,"0"],["Undo",117,183,"1"],["PauseSoundMore",191,378,"1"]]
+./footfault.sh:kill:2: kill 73740 failed: no such process

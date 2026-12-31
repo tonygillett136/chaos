@@ -89,7 +89,7 @@ To read next: Peitgen, Jürgens and Saupe, *Chaos and Fractals*, whose sixth cha
 
 ## What each "Show me" does
 
-One change of the state each, so that one Undo brings the visitor's shape back. If the page already shows that state, the button starts it again. The game is not part of the state, but Undo ends it: set the shape in one step, then start the game. The builder tried this without a browser for the fern actions. Open point: before anything has been changed, Undo has nothing to undo and does not end the game; it should. The buttons are not built.
+One change of the state each, so that one Undo brings the visitor's shape back. If the page already shows that state, the button starts it again. The game is not part of the state, but Undo ends it: set the shape in one step, then start the game. The builder tried this without a browser for the fern actions. Before anything has been changed, Undo ends the game.
 
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
