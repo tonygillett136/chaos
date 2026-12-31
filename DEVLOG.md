@@ -1693,3 +1693,36 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Attractors, 14:55: by turns with the engineer's tool, load 9 to 14, BEFORE the cuts: tree's worst second app_att3 11.6 / 11.3, new 13.3 ms; way back 11.7 / 11.9 and 12.0. In a busy hour only "no dearer than app_att3 in the same run" can be tested. Cuts built, to be measured.
 
 - 14:59: app_for2 (Forgeries, round 2) and app_r7 (magnets, round 4) frozen; briefs in review_board/forgeries_r2 and world1_r4. Planted faults of Forgeries: 30 named, 2 stopped, 26 to run.
+
+- Attractors, 15:01: number box: cause proved on a bare box: the browser drops the selection after a click into a number already selected. Cure without a timer passed there for mouse and finger; on our page still to run.
+
+- Chaos Game, 15:01: install turn 3: deep 14, pulls 11, choose 14 clean; referee 49 of 53, hand 19 of 20: four checks probably out of date or missing the grain with the nearer eye (changed, each to be seen failing on a planted fault), one open: four hard pulls leave 28% of the spread, limit 30%. Diagnostic by turns with app_cg3 next.
+
+- Attractors, 15:06: full bed only on the sand passed by the lead (stairs nearly gone, no border seen), shadows of the lying sand every second frame passed by eight frames and by numbers (difference between frames the same within .01). Second lens touch-up ("gather2") dropped: it drew a ring round every loose grain. Left: numbers, number box, suites, install.
+
+- Magnets, 15:08: show's planted faults 113 of 113 (3 on a private copy after correcting where they are planted). app_for2 opens clean, 0 requests outside the copy.
+
+- app_r7, 15:11: smoke and worlds run on the frozen copy itself by the lead: see r7 results, no FAIL line.
+
+- Chaos Game, 15:20: the pull is the test's timing: 29/54/54% (new) and 54/43/43% (app_cg3); without a browser both sets agree exactly at eleven speeds, 28% at about 15 pictures a second. Three of the four changed checks caught their planted fault; the finger check pressed too early, corrected. Turn 4 clean (26, 28, 9, 8). Open: does the planted first_edge reach the browser at all? Turns 5 to 8, referee and hand again.
+
+- 15:22: Mandelbrot: end 6 of 6, dive_820 7 of 7, five seam stretches without a seam, flash script without errors; left dive_640, dive_420 and the timings alone. Toy: claims 4 of 6 and touch 11 of 13 (stopped at 13 of 20), seen by the lead in the result files, with the builder.
+
+- Attractors, 15:29: number box mended on our page (typed 28 of 28, mouse and finger, read after each key; number 9, combos 5). Cost by steps in one run, tree, mean / dearest ms: app_att3 13.8 / 15.6; full bed 16.0 / 17.4; bed on sand only 15.4; hidden grains out 15.0; shadows by turns 14.7. A slow hour of the chip (app_att3 had 8.0 two hours before). Still 6% over: two exact savings, else the eye back by 3 to 5%, then install.
+
+- Forgeries round 2, rival, 15:31: PASS, one thing before release: the share of rivers that moved cannot be seen in the picture, gold and silver are not explained. Sent to the builder.
+
+- Forgeries round 2, referee, 15:32: NOT YET for one sentence (the 37%): it counts every channel draining 1/400 of the land, "river" elsewhere means 1/20, by which 15 to 17% moved. All five faults of round 1 mended, checked with the referee's own ruler on up to eight lands.
+- Mandelbrot: dive_640 7 of 7, dive_420 8 of 8: all suites passed; timings alone next.
+
+- Chaos Game, 15:33: turn 5 found a true fault: on the way into a leaf the plant one leaves sweeps right across the picture at about 5 s and hides the new leaf (worlds/progress/chaosgame_1540_sweep_fault.jpg, frame 7). Found because the planted fault first_edge went unnoticed twice and the builder kept asking why. Holds the install. Cabbage: some grains far off, cause open.
+
+- Toy, 15:33: two true faults found by the last suites and mended (processor only so far): the page said "You cut a wave" when a stroke along the wave left nothing cut (now it counts loose ends after 1.6 s and says otherwise if there are none; 524 simulated strokes, never untrue); choosing Hodge jumped in one frame (now .9 s). Three others were the checks. All browser suites again, then the live minute.
+
+- Mandelbrot installed 15:36, 80 files byte for byte as tested. By turns at 2560x1440, old / new late frames: second fall 13 / 0, third fall 30 / 0. Grey ground no measurable cost (3.53 / 3.64 ms). Largest step between two frames 3.7, was 150. Closest call: seam at the start of the last dive 1.33, limit 1.35. Console being read, then app_man2.
+
+- 15:38: app_man2 (Mandelbrot, round 2) frozen, brief written; goes out when the installed page's console is read.
+
+- Attractors round 3, engineer, 15:40: NOT YET (by the two faults the builder reported), report nearly written; freeze on choosing a value mended, lost device 16 of 16, memory 0 MB left; new: faint level stripes in bare sand when the table opens. Sent on.
+
+- 15:45: Mandelbrot's installed page read, console empty over 130 s; app_man2 sent to all six (round 2).

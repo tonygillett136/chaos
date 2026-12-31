@@ -147,6 +147,20 @@ A line is made of two sentences. The first says what was done, the second what c
 | The box with the link | Link to this land | Link to this landscape |
 | No graphics support | This needs a browser with WebGPU. | See the shared list. |
 
+## For the next set: roughness up to 3.00
+
+Not on the page yet. These lines replace the present ones only when the builder says that the wider range is in.
+
+| Where | Present words | New words |
+|---|---|---|
+| Slider or button gives rougher sand | This sand is rougher. The same rain falls on it. | This sand is rougher, and it gets the same rain. |
+| "Different sand" | The sand has changed. The same rain falls on it. | The sand has changed, and it gets the same rain. |
+| Set dimension, spoken | Fractal dimension to make the sand with, from 2 to 2.50 | Fractal dimension to make the sand with, from 2 to 3 |
+| Dimension out of range | Please type a number from 2 to 2.50. | Please type a number from 2 to 3. |
+| Note, dry, more than 2.50 asked for and at least 0.10 less measured | You asked for ${q}, and the dry sand measures ${a}. | You asked for ${q}, and the dry sand measures ${a}. Our way of measuring gives low values for very rough sand. |
+| Note, dry, all other cases | You asked for ${q}, and the dry sand measures ${a}. | unchanged |
+| Explanation page, about the roughness | The slider here goes up to 2.5. | The slider here goes up to 3. |
+
 ## Questions for the builder
 1. `Drop two on a ridge`: if "a quarter apart or the best there is" gives a weak pair, the lines of `ended()` still hold.
 2. Settled: one drop and its line are gold, the other silver.

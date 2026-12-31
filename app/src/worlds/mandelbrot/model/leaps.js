@@ -1,16 +1,21 @@
 // Leaping along the orbit. While a difference stays small beside the orbit, many steps are one straight-line rule: after L steps, d becomes A d + B c. (Zhuoran's bilinear approximation, as described by Heiland-Allen.)
 // A closed orbit of 800 steps then costs a grain a dozen leaps a round, and deep copies come within reach.
 import { finish, FAR } from './field.js';
+import { drain } from './deep.js';
 /** How far a straight line may be from the truth, in one leap: the difference must be this much smaller than the orbit. */
 export const TRUST = 2 ** -20;
 /** The rules for one orbit. cmax: the farthest c lies from the orbit's own. Level l holds a rule of 2^l steps from every place m = 1 + j 2^l. In T: one head {.., .., .., first place of the level} for each level, then the rules, eight numbers each: A, B, reach. */
-export function leaps(ref, cmax, trust = TRUST) {
-  const { Z, n: end } = ref, levels = []; if (end < 200) return { T: new Float64Array(8), levels: 0, count: 0 };   // a short orbit gains nothing
-  let last = null; for (let l = 0; ; l++) { const k = l ? last.length >> 1 : Math.max(0, end - 1), now = new Array(k); if (k < 1) break;
-    for (let j = 0; j < k; j++) { if (!l) { const x = Z[2 * (j + 1)], y = Z[2 * (j + 1) + 1]; now[j] = [2 * x, 2 * y, 1, 0, trust * Math.hypot(x, y)]; continue; } const p = last[2 * j], q = last[2 * j + 1]; now[j] = [q[0] * p[0] - q[1] * p[1], q[0] * p[1] + q[1] * p[0], q[0] * p[2] - q[1] * p[3] + q[2], q[0] * p[3] + q[1] * p[2] + q[3], Math.min(p[4], Math.max(0, (q[4] - Math.hypot(p[2], p[3]) * cmax) / Math.hypot(p[0], p[1])))]; }
-    if (l) levels.push(now); last = now; }
-  const total = levels.reduce((a, v) => a + v.length, 0), T = new Float64Array(8 * (1 + total + 24)); let at = 24; levels.forEach((v, i) => { T[8 * i + 3] = at; v.forEach((r, j) => T.set(r, 8 * (at + j))); at += v.length; }); return { T, levels: levels.length, count: at };
+/** A little at a time: for an orbit of 200,000 it takes long enough to be seen. The table is laid out level by level; the first level comes straight from the orbit. */
+export function* leaping(ref, cmax, trust = TRUST) {
+  const { Z, n: end } = ref; if (end < 200) return { T: new Float64Array(8), levels: 0, count: 0 };   // a short orbit gains nothing
+  const sizes = []; let total = 0; for (let k = Math.max(0, end - 1) >> 1; k >= 1; k >>= 1) { sizes.push(k); total += k; }
+  const T = new Float64Array(8 * (1 + total + 24)), P = [0, 0, 0, 0, 0], Q = [0, 0, 0, 0, 0], read = (to, l, from, j) => { if (!l) { const x = Z[2 * (j + 1)], y = Z[2 * (j + 1) + 1]; to[0] = 2 * x; to[1] = 2 * y; to[2] = 1; to[3] = 0; to[4] = trust * Math.hypot(x, y); return; } const i = 8 * (from + j); for (let e = 0; e < 5; e++) to[e] = T[i + e]; };
+  let at = 24, before = 0, done = 0; for (let l = 0; l < sizes.length; l++) { T[8 * l + 3] = at; for (let j = 0; j < sizes[l]; j++) { if (++done % 4096 === 0) yield; read(P, l, before, 2 * j); read(Q, l, before, 2 * j + 1); const i = 8 * (at + j);
+      T[i] = Q[0] * P[0] - Q[1] * P[1]; T[i + 1] = Q[0] * P[1] + Q[1] * P[0]; T[i + 2] = Q[0] * P[2] - Q[1] * P[3] + Q[2]; T[i + 3] = Q[0] * P[3] + Q[1] * P[2] + Q[3]; T[i + 4] = Math.min(P[4], Math.max(0, (Q[4] - Math.hypot(P[2], P[3]) * cmax) / Math.hypot(P[0], P[1]))); }
+    before = at; at += sizes[l]; }
+  return { T, levels: sizes.length, count: at };
 }
+export const leaps = (...a) => drain(leaping(...a));
 /** A black grain settles into a cycle. Each time a grain starts again from the orbit's beginning its place is compared with one kept from before (kept at rounds 1, 2, 4, 8...); as near as this, against the farthest it has been, and it is taken to have come round. */
 export const SETTLED = 1e-4;
 /** As pixel64, with leaps. */
@@ -24,13 +29,16 @@ export function leap64(ref, table, ox, oy, max, unit = 1, far = FAR, enough = In
 }
 
 /** What a sheet will cost: thousandths of a second for a row of `across` grains, in each of 16 bands from the first row to the last, from 192 grains counted here. PACE: a leap on the chip of a Mac mini M4, in thousandths of a second, measured (tests/mandelbrot/lay.mjs); short orbits, without leaps, take half that a step. */
+/** No grain may cost more leaps than this, not even at rest: a strip of rows lasts as long as its longest grain, and while the chip is at it nothing else on the screen moves. */
+export const LONGEST = 5000;
 export const PACE = 1.9e-7, BANDS = 16;
 export function costs(ref, v, across, table = leaps(ref, Math.hypot(v.ox, v.oy) + v.w * .75)) {
   const co = Math.cos(v.turn), si = Math.sin(v.turn), out = new Float64Array(BANDS), [z, tu] = v.heart ?? [0, 0], a = Math.cos(tu) / z, b = Math.sin(tu) / z, each = PACE * (table.levels ? 1 : .5) * across;
   // A sheet of a dear place: its cap is a third more than what 98 in 100 of its grains that leave have need of, so that land is not taken for black, and black is not counted to the bitter end. (At rest it is laid again without any cap.)
-  const seen = []; for (let i = 0; i < BANDS; i++) for (let j = 0; j < 12; j++) { const x = ((j * .618 + i * .37) % 1 - .5) * v.w, y = ((i + (j + .5) / 12) / BANDS - .5) * v.w, X = v.ox + x * co - y * si, Y = v.oy + x * si + y * co; if (z && inHeart(X * a + Y * b, Y * a - X * b)) continue; const q = leap64(ref, table, X, Y, v.steps, v.w / across); seen.push([i, q.work, q.n]); }
-  if (v.heavy && !v.all) { const land = seen.filter(q => q[2]).map(q => q[1]).sort((a, b) => a - b); v.cap = Math.max(4000, 1.3 * (land[Math.floor(.98 * (land.length - 1))] ?? 0)); }
-  for (const [i, w] of seen) out[i] += Math.min(table.levels && !v.all ? v.cap ?? 4000 : 1e9, w) / 12 * each; return out.map(q => q + .006);
+  const seen = []; for (let i = 0; i < BANDS; i++) for (let j = 0; j < 12; j++) { const x = ((j * .618 + i * .37) % 1 - .5) * v.w, y = ((i + (j + .5) / 12) / BANDS - .5) * v.w, X = v.ox + x * co - y * si, Y = v.oy + x * si + y * co; if (z && inHeart(X * a + Y * b, Y * a - X * b)) continue; const q = leap64(ref, table, X, Y, v.steps, v.w / across, undefined, v.all ? LONGEST : Infinity); seen.push([i, q.work, q.n]); }
+  // Elsewhere it is 1.75 times that need, from 2,000 to 4,000: a strip of rows takes as long as its longest grain, however few the rows (measured: 11 thousandths of a second for a grain of 4,000), and that made frames late.
+  if (table.levels && !v.all) { const land = seen.filter(q => q[2]).map(q => q[1]).sort((a, b) => a - b), most = land[Math.floor(.98 * (land.length - 1))] ?? 0; v.cap = v.heavy ? Math.max(4000, 1.3 * most) : Math.min(4000, Math.max(2000, 1.75 * most)); }
+  for (const [i, w] of seen) out[i] += Math.min(table.levels && !v.all ? v.cap ?? 4000 : LONGEST, w) / 12 * each; return out.map(q => q + .006);
 }
 /** Well inside the big set's heart, or the disc beside it. */
 export const inHeart = (x, y) => { const l = Math.hypot(1 - 4 * x, 4 * y), p = Math.sqrt(Math.max(0, (l + 1 - 4 * x) / 2)), q = Math.sqrt(Math.max(0, (l - 1 + 4 * x) / 2)); return Math.hypot(1 - p, q) < .97 || Math.hypot(x + 1, y) < .2425; };

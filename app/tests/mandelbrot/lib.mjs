@@ -1,5 +1,5 @@
 import { createRequire } from 'module';
-const { chromium } = createRequire('/Volumes/SSD1/code/research/galaxy_collisions/package.json')('playwright-core');
+const { chromium } = createRequire(process.env.PLAYWRIGHT ?? new globalThis.URL('../../../../galaxy_collisions/package.json', import.meta.url))('playwright-core');
 export const URL = `http://127.0.0.1:${process.env.PORT ?? 8798}/${process.env.APP ?? 'app'}/mandelbrot.html`, DESK = { viewport: { width: 1280, height: 720 } }, PHONE = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 };
 export const launch = () => chromium.launch({ channel: 'chrome', headless: true, args: ['--enable-gpu', '--use-angle=metal', '--enable-unsafe-webgpu', '--autoplay-policy=no-user-gesture-required'] });
 export async function page(b, opts = DESK, hash = '', before = null) { const c = await b.newContext(opts), p = await c.newPage(), errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text())); if (before) await p.addInitScript(before); if (process.env.FAULT) await plant(c); await p.goto(URL + hash); await p.waitForFunction(() => window.T?.world?.ready, null, { timeout: 30000 }); return { p, errs, c }; }

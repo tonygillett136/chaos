@@ -1,0 +1,3 @@
+[slot] waited 365 s
+[slot] load at the start: 6.3 6.3 6.5
+     testing app_att3

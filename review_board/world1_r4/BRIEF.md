@@ -28,3 +28,6 @@ Your job is to find what is wrong, not to approve.
 Rules: every browser command goes through `python3 tools/slot.py --first --max SECONDS -- cmd` (one run at a time each; timings with `--alone`); launch through `app_r7/tests/ui/lib.mjs`. The queue can be long: plan few runs, each with many pictures. One command per turn, no waiting loops. No command over about two minutes, no browser outside the queue. Change nothing outside your own report and scratch folder. Nothing is published, nothing goes into git.
 
 Write `review_board/world1_r4/<your name>.md`: PASS or NOT YET first; then the list of last time; then what must change now, most important first, each with how you saw it (time, size, steps, picture); then wishes, kept apart. Say what you did not check. Reply in ten lines at most.
+
+## Added after the freeze
+- The show's planted faults: 113 of 113 caught, 110 on the installed files and 3 on a private copy after correcting how they are planted. Whoever runs `app_r7/tests/show/guards.mjs` gets 110 of 113 and three "NOT CAUGHT" lines: the list is out of date there, not the page.

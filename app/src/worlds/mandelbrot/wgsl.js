@@ -9,7 +9,7 @@ const BED = `const GRAIN = ${GRAIN}; const N = ${N}.; const NI = ${N}; const H =
 // A grain's record: log2 of the smooth count, distance to the set in grains, steps, 1 if it never left.
 const FIELD = BED + HASH + /* wgsl */`
 struct F { at: vec4f, turn: vec4f, how: vec4u, law: vec4f, pair: vec4f };            // offset of the bed's middle from the orbit's own c, x and y; how much of the plane one bed unit is; the same for one grain. cos, sin. most steps, orbit's length, first row
-// how.w = 1: not the Mandelbrot set but two Julia sets side by side. law: their two c's; pair: plane to a bed unit, how far each lies from the middle, plane to a grain.
+// how.w odd: not the Mandelbrot set but two Julia sets side by side, from the column of half of it (without its last bit). law: their two c's; pair: plane to a bed unit, how far each lies from the middle, plane to a grain.
 @group(0) @binding(0) var<uniform> f: F;
 @group(0) @binding(1) var<storage, read> Z: array<vec2f>;
 @group(0) @binding(2) var<storage, read_write> o: array<vec2f>;      // what is kept of a grain: grains to the set (-1: black), its smooth count
@@ -27,14 +27,14 @@ fn crumb(p: vec2f, me: vec4f) -> vec4f {
   return vec4f(0., 0., 0., 1.);
 }
 fn half(p: vec2f, right: bool) -> vec4f {
-  let c = select(f.law.xy, f.law.zw, right); let to = select(-f.pair.y, f.pair.y, right); var z = (p - select(vec2f(to, 0.), vec2f(0., -to), f.pair.w > 0.)) * f.pair.x + f.at.xy; var D = vec2f(f.pair.z, 0.); var q = dot(z, z);
-  for (var n = 1u; n <= f.how.x; n++) { D = 2. * vec2f(z.x * D.x - z.y * D.y, z.x * D.y + z.y * D.x); z = vec2f(z.x * z.x - z.y * z.y, 2. * z.x * z.y) + c; q = dot(z, z); if (q > 1e6) { let l = .5 * log(q); let nu = max(f32(n) + 1. - log2(l / .69314718), 1.); return vec4f(log2(nu), 2. * sqrt(q) * l / length(D), nu, 0.); } }
+  let c = select(f.law.xy, f.law.zw, right); let to = select(-f.pair.y, f.pair.y, right); var z = (p - select(vec2f(to, 0.), vec2f(0., -to), f.pair.w > 0.)) * f.pair.x + f.at.xy; var D = vec2f(f.pair.z, 0.); var q = dot(z, z); var kept = z;      // a point that comes back to exactly where it was goes round for ever: black, and there is no need to count to the end
+  for (var n = 1u; n <= f.how.x; n++) { D = 2. * vec2f(z.x * D.x - z.y * D.y, z.x * D.y + z.y * D.x); z = vec2f(z.x * z.x - z.y * z.y, 2. * z.x * z.y) + c; q = dot(z, z); if (q > 1e6) { let l = .5 * log(q); let nu = max(f32(n) + 1. - log2(l / .69314718), 1.); return vec4f(log2(nu), 2. * sqrt(q) * l / length(D), nu, 0.); } if (all(z == kept)) { break; } if ((n & (n - 1u)) == 0u) { kept = z; } }
   return vec4f(0., 0., 0., 1.);
 }
 @compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) g: vec3u) {
-  let row = g.y + f.how.z; let col = g.x + u32(f.law.w * (1. - f32(f.how.w))); if (col >= u32(NI) || row >= u32(NI)) { return; }
+  let row = g.y + f.how.z; let two = (f.how.w & 1u) == 1u; let col = g.x + select(u32(f.law.w), f.how.w >> 1u, two); if (col >= u32(NI) || row >= u32(NI)) { return; }
   let id = vec2f(f32(col), f32(row)) - N * .5; let p = (id + .5 + (hs(id) - .5) * ${JITTER}) * GRAIN;
-  if (f.how.w == 1u) { o[row * u32(NI) + col] = record(crumb(p, other(p))); return; }
+  if (two) { o[row * u32(NI) + col] = record(crumb(p, other(p))); return; }
   let c = f.at.xy + vec2f(p.x * f.turn.x - p.y * f.turn.y, p.x * f.turn.y + p.y * f.turn.x) * f.at.z;
   // well inside the small copy's own heart, or the disc beside it: black, without counting (tests/heart.mjs)
   if (f.law.z > 0.) { let q = vec2f(c.x * f.law.x - c.y * f.law.y, c.x * f.law.y + c.y * f.law.x); let r = vec2f(1. - 4. * q.x, -4. * q.y); let l = length(r); let root = vec2f(sqrt(max(0., .5 * (l + r.x))), sqrt(max(0., .5 * (l - r.x)))); if (length(vec2f(1. - root.x, root.y)) < .97 || length(q + vec2f(1., 0.)) < .2425) { o[row * u32(NI) + col] = vec2f(-1., 0.); return; } }
@@ -105,7 +105,7 @@ struct U {
   was: vec4f, wasCam: vec4f, wasTgt: vec4f,                 // where a place of this view lay one frame ago: turn(p) + zw; the camera then; how much of the new frame to take
   jog: vec4f,                                               // this frame's shift within a dot; height and length of the ripples
   bare: vec4f,                                              // the sand under the pigment
-  pig: array<vec4f, 3>, deep: vec4f,                        // far, middle, shore; the quiet blue of the valleys
+  pig: array<vec4f, 3>, deep: vec4f,                        // far, middle, shore; the quiet blue of the valleys. In the fourth places of pig: how far the first and the second Julia set are dust, and whether they lie one above the other
   ball: array<vec4f, 2>,                                    // two polished balls: place and radius (0: none)
   sheet: array<Sheet, ${LAYERS}>,                           // coarse to fine, each an octave finer than the last
   trail: array<vec4f, 32>,                                  // where the balls came down, two places in each, the last first (glass.y: how many places; glass.z: how many belong to one ball)
@@ -217,12 +217,24 @@ fn hall(d: vec3f) -> vec3f { let k = dot(d, lamp()); return mix(vec3f(.34, .29, 
 fn metal(o: vec3f, d: vec3f, i: i32, px: f32) -> vec3f {
   let b = u.ball[i]; let n = normalize(o - b.xyz); let r = reflect(d, n); let m = select(STEEL, BRASS, i == 1); let fr = pow(1. - max(dot(-d, n), 0.), 5.); var c: vec3f;
   let h = struck(o + n * .002, r); if (h.x < 1e8 && i32(h.y) != i) { let q = o + r * h.x; let n2 = normalize(q - u.ball[i32(h.y)].xyz); c = hall(reflect(r, n2)) * select(STEEL, BRASS, i32(h.y) == 1); }
-  else if (r.y < -.03) { let t = march(o + n * .002, r, .004); let q = o + r * min(t, 30.); if (t > 1e8) { c = hall(r); } else if (ht(q.xz) < 0.) { c = hall(vec3f(r.x, -r.y, r.z)) * u.glass.x + .003; } else { c = sand(q, max(t * .02, .004)); } }
+  else if (r.y < -.03) { let t = march(o + n * .002, r, .004); let q = o + r * min(t, 30.); if (t > 1e8) { c = hall(r); } else if (ht(q.xz) < 0.) { c = mix(hall(vec3f(r.x, -r.y, r.z)) * u.glass.x + .003, vec3f(.11), dusty(q.xz)); } else { c = sand(q, max(t * .02, .004)); } }
   else { c = hall(r); }
   let sun = smoothstep(-.1, 1., dot(n, lamp())) * shadow(o, lamp(), 0.);                                  // turned, not mirror bright: a little of the lamp lies on the metal itself
   return c * mix(m, vec3f(1.), fr) * (.82 + .18 * fr) + m * m * (vec3f(1., .87, .68) * 1.15 * sun + vec3f(.09, .10, .13));
 }
+// Black says one thing only: these numbers never run away. The ground between the crumbs of dust is therefore no glass but sand, dark grey, of the same grain and under the same lamp.
+fn dusty(p: vec2f) -> f32 { return select(u.pig[0].w, u.pig[1].w, select(p.x, -p.y, u.pig[2].w > 0.) > 0.); }
+fn grey(p: vec3f, px: f32) -> vec3f {
+  let l = lamp(); let G = choose(p.xz, px, 0., 0.); let S = u.sheet[G.i]; let big = exp2(S.how.y); let key = vec2f(97., 61.) * S.how.w; let r = hs(G.id + key + vec2f(7000., 300.)); let r2 = hs(G.id + key + vec2f(91., 5000.));
+  let vis = clamp(GRAIN * big * .95 / px - 1.05, 0., 1.); let n = normalize(vec3f((r.x - .5) * .62 + G.off.x * .85, 1., (r.y - .5) * .62 + G.off.y * .85) * vec3f(vis, 1., vis));
+  let sun = max(dot(n, l), 0.); var lit = 0.; if (sun > 0.) { lit = shadow(p + vec3f(0., .002, 0.), l, r.y - .5) * shade(p, l); }
+  let alb = .105 * (1. + (r2.y - .5) * .7 * vis) * mix(1., smoothstep(0., .34, G.gap) * .5 + .57, vis);
+  return alb * (vec3f(1., .95, .88) * 4.6 * sun * lit + vec3f(.50, .52, .56)) * fall(p.xz);
+}
 fn pool(p: vec3f, d: vec3f, px: f32) -> vec3f {
+  let dust = dusty(p.xz); if (dust >= 1.) { return grey(p, px); } let black = glassy(p, d, px); if (dust <= 0.) { return black; } return mix(black, grey(p, px), dust);
+}
+fn glassy(p: vec3f, d: vec3f, px: f32) -> vec3f {
   let r = vec3f(d.x, -d.y, d.z); let f = u.glass.x + (1. - u.glass.x) * pow(1. - r.y, 5.); let t = march(p + vec3f(0., .002, 0.), r, .004); var c: vec3f;
   let b = struck(p, r); if (b.x < t) { c = metal(p + r * b.x, r, i32(b.y), px) * .4; } else if (t > 1e8) { c = room(r); } else { let q = p + r * t; c = sand(q, max(px * 1.5, .002)); }
   return c * f + vec3f(.0035, .0035, .004);

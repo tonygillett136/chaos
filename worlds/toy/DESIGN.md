@@ -231,6 +231,10 @@ Another bed, or another moment, may decide differently; the page goes by what th
 
 **The mazes** open 350 steps old, on the stretch with the fewest loose scraps in 40 starts. **The small waves** open 480 steps old and the part lasts 20 s. Younger, a small wave stands on two legs like a table. Older, it is a slab: the rule makes it so, and the lead has accepted that.
 
+**What is said after a cut.** Until 31 December the page said "You cut a wave. Watch what the two ends do." as soon as five raised, moving cells were taken. Along the edge of a wave that was untrue: the sand closed again within about a second. Now the bed without the stroke runs beside it, as after a press, and 60 steps after the finger is lifted (about 1.6 seconds) the loose ends are counted on both. More ends than without the stroke: the sentence comes. As many, and none near the stroke: "That did not cut the wave. Drag all the way across it." Otherwise nothing. 524 strokes on the processor, desktop and phone: said 397 times and 108 times, never untrue; 233 strokes went right across a wave and none of them was told that it had not cut.
+
+**A rule chosen by name** is faded in over 0.9 s like every other sudden change. In the first version of this set the heights and colours changed in one frame (`guard.mjs`, jump).
+
 ### After the board, no code yet
 
 1. Press twice, with the wait as a number. The explorer's model gives two lasting spirals only between 192 and 216 steps for a second press 8 cells away, and between 234 and 276 for one 20 cells away. I have not repeated it.

@@ -275,7 +275,7 @@ The three acts are approved. Changed since the first strip (P: processor only, n
 
 **Browser runs of 31 December, afternoon, on the scratch copy.** `finger.mjs` 20 of 20 (`app_att3`: 12). At the letting go the eye's first step is .003 (`app_att3`: .188). Act 3: all sand lies 3 s after the fall begins, the grains come after 4.5 s, on both sizes. Still wrong there, and mended since:
 
-- **The number box, pressed a second time without leaving it,** kept the old digits behind the new ones ("229.653.04"). The browser undoes a selection only after the click. The earlier mend passed no browser run; this one takes hold at the press itself.
+- **The number box, pressed a second time without leaving it,** kept the old digits behind the new ones ("229.653.04"). Two mends of mine failed in the browser because the cause was guessed. Recorded then, and shown on a bare text box without our page: when a press lands in a number that is already selected, the browser drops the selection after the click, where no click handler sees it. Preventing the press does not help, and on the phone it brings the fault. Now nothing is selected at the moment of the press, and the click takes the whole number. `typed.mjs` presses a second time with mouse and finger and reads the box after each key.
 - **The tree went soft, on the phone double, in the first half second of act 3:** the bed fell back to its older, coarser picture. It is now drawn in full until the sand lies.
 - **At 710 px wide** "Find a small copy", longer than its forerunner, was cut off. Between 701 and 760 px the row is set a little closer.
 - Two tests were behind the page. `words.mjs` saw only some of the five pinches, because the show by itself now begins after 90 s untouched; the test now touches the page. `told.mjs` read the slip at the very moment of parting, but the words standing are left to be read first; it now waits for the new sentence.
@@ -315,3 +315,27 @@ For later: on a tall window the 24 values start together again after 12 steps, b
 **The caption at a change of act.** When the slider's row goes, the fading sentence stays where it stood until it is gone (style.js: `bottom` waits half a second when a line is off).
 
 **The falling sand in the browser.** `rain.mjs` on the mended copy: 5 of 5. On `app_att3` 0 of 5.
+
+**The lens, as passed.** A pixel is softened over its own circle (`near` in borrowed.js), which grows from nothing; between circles of 3 and 9 pixels the veil takes over, where both are equally soft. The lead passed it on 27 s and six moments between 30 and 32 s. Two small faults stay: a column of rough grain edges where the softening begins, and pale slivers in gaps between soft grains, to be found at twice the size. A second version took both away but drew a ring round every loose soft grain over the floor, and was dropped.
+
+**The dark dots along the lower green edge** of the tree stand where that ridge steps from one row of cells to the next. If the fading shadow has not taken them away they are for the set after.
+
+## The floor and the tree (31 December, in the scratch copy)
+
+**The bed in full only on the sand.** Close over the lying sand the half bed shows squares, so `app_att3` drew the full bed everywhere there. Now the full bed is drawn where sand lies, where a shadow falls, or where a grain is wider than 3.2 pixels; the bare floor elsewhere is taken from the half bed (`BED_SAND`, `sandy` in picture.js). Between 3.2 and 4.4 pixels one goes over into the other. The lead passed it.
+
+**Slopes and shadows of the lying sand by turns.** Over the table they are worked out on every second picture, except under the hand. In eight pictures in a row the two ways differ by .01 of 255.
+
+**Hidden grains** are left out over the whole tree too, not only close by.
+
+**Calm floor.** A grain two or three pixels wide has no light and dark side of its own; drawn so, the floor became a woven cloth. The relief now comes in between 2 and 5 pixels. Passed at 1080 and 1440.
+
+**No stairs in long shadows.** The search for a shadow ended 16.7 cells away and cut it off there. It now fades out between 8 and 16.7 cells.
+
+**The end of the tree.** The eye wanders and cut off the left end when the tree was finished. When it is finished the eye draws back: whole for about 4 s in the show, where act 2 has no room for more, and by the button until the dial runs back.
+
+**The number box.** On a press into a number that was already selected the browser drops the selection after the click. Shown on a bare page without any of our code; the box now sets the caret itself on the press, and the click selects all.
+
+**New sentences** in act 2 and act 3 say what the sand does, not "they". The act begins with "Its turns reach only a few heights."; "two heights" comes at 157, where it is true.
+
+**For the set after.** On the phone "More" covers the drawing. Marks in the tree, the sine curve, naming the number that was changed, the 24 values on tall windows.

@@ -29,9 +29,10 @@ Words used throughout: **wave** (the raised, coloured sand that moves), **small 
 
 | When | Old words | New words |
 |---|---|---|
-| Cut through a wave | Cut. Watch the ends. | You cut a wave. Watch what the two ends do. |
+| Cut through a wave, said only once loose ends are really there | Cut. Watch the ends. | You cut a wave. Watch what the two ends do. |
 | Cut a swimmer | Cut from nose to tail, and both halves can live. | If you cut a small wave from front to back, both halves can survive. |
 | Cut where nothing moves | Nothing was awake there. Cut across a wave. | There was no wave there. Drag across a raised part to cut it. |
+| Dragged along the edge of a wave or not quite through it, and the wave has closed: no more ends than without the stroke, and none near it | (none) | That did not cut the wave. Drag all the way across it. |
 | Two swimmers from one | Two now. Both halves have grown whole. | Both halves have survived, so there are two small waves instead of one. |
 | Swimmers chosen, once there is at least one small wave (before that, no line) | Small waves that swim. Cut one from nose to tail. | Swimmers are small waves that travel on their own. Try cutting one from front to back. |
 | Press: a ring starts (only if active cells still differ from the same pattern run without the press) | A pinch of sand, and a ring runs out. | You started a new wave, which spreads out as a ring. |

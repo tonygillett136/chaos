@@ -1,4 +1,5 @@
 // Pieces of world 1 kept here until the engine has them. Where each came from, 30 December 2026:
+import { CHIP } from './words.js';
 //   hash h2/hs, JITTER, GRAIN, ACROSS          worlds/pendulum/model/grains.js and picture/wgsl/common.js
 //   tone, exposure falling off, sRGB, dither    picture/wgsl/common.js and finish.js
 //   toLinear and the pigments                   picture/pigments.js
@@ -42,10 +43,10 @@ export class PictureError extends Error { constructor(reason, message) { super(m
 
 export async function openDevice() {
   if (!navigator.gpu) throw isSecureContext
-    ? new PictureError('missing', 'This needs a browser with WebGPU.')
-    : new PictureError('insecure', 'This needs https: browsers only allow WebGPU on a secure page.');
+    ? new PictureError('missing', CHIP.missing)
+    : new PictureError('insecure', CHIP.insecure);
   const adapter = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
-  if (!adapter) throw new PictureError('no-adapter', 'This browser has WebGPU, but could not reach the graphics chip.');
+  if (!adapter) throw new PictureError('no-adapter', CHIP.none);
   const timed = adapter.features.has('timestamp-query');
   const device = await adapter.requestDevice({ requiredFeatures: timed ? ['timestamp-query'] : [] });
   return { device, timed };

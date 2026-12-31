@@ -3,7 +3,7 @@
 import { launch, page, tally, truth, laidInFull } from './lib.mjs'; import fs from 'fs';
 const [X, Y, N] = process.argv.slice(2, 5).map(Number), out = process.argv[5], b = await launch(), { ok, end } = tally(N + 3);
 try { const { p, errs } = await page(b); await p.waitForTimeout(4000); let w = 10, slow = 0; const log = [];
-  for (let i = 1; i <= N; i++) { const t0 = Date.now(); await p.mouse.click(X, Y); const landed = await p.waitForFunction(old => { const P = T.world.parts; if (P.path === window.OLD && !/deep|Nothing|No copy/.test(P.words)) return false; return !P.busy && (P.path === window.OLD || P.s >= P.path.seconds + .3); }, null, { timeout: 45000 }).then(() => true, () => false), took = (Date.now() - t0) / 1e3; slow = Math.max(slow, took);
+  for (let i = 1; i <= N; i++) { const t0 = Date.now(); await p.mouse.click(X, Y); const landed = await p.waitForFunction(old => { const P = T.world.parts; if (P.path === window.OLD && !/as far as|No place/.test(P.words)) return false; return !P.busy && (P.path === window.OLD || P.s >= P.path.seconds + .3); }, null, { timeout: 45000 }).then(() => true, () => false), took = (Date.now() - t0) / 1e3; slow = Math.max(slow, took);
     await laidInFull(p);
     const png = await p.screenshot(); if (out) fs.writeFileSync(`${out}_${i}.png`, png);
     const r = await truth(p, png); await p.evaluate(() => { window.OLD = T.world.parts.path; }); 

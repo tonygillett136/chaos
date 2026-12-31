@@ -5,9 +5,13 @@ import*as D from'./decimal.js';
 import{FAR,finish}from'./field.js';
 /** The orbit of nought under c, in fixed point, reported in 64-bit. Stops at `max`, when it leaves, or at `period` if c is a centre (then the orbit is closed and that is all of it).
  *  {Z:Float64Array of x,y pairs, n:last index, x,y:c in fixed point, P}. */
-export function orbit(x,y,max,P,period=0){const p=BigInt(P),cx=typeof x==='bigint'?x:D.toFixed(x,P),cy=typeof y==='bigint'?y:D.toFixed(y,P),end=period||max,Z=new Float64Array(2*(end+1));let a=0n,b=0n,n=0;
- while(n<end){const t=((a*a-b*b)>>p)+cx;b=((a*b)>>(p-1n))+cy;a=t;n++;const u=Z[2*n]=D.fixedNum(a,P),v=Z[2*n+1]=D.fixedNum(b,P);if(u*u+v*v>1e4)break}
+/** The last value of a generator, all in one go: for tests, and for what is known to be short. */
+export const drain=g=>{let r;do r=g.next();while(!r.done);return r.value};
+/** The same as `orbit`, a little at a time: a long one takes a tenth of a second, and the page must go on meanwhile. */
+export function*orbiting(x,y,max,P,period=0){const p=BigInt(P),cx=typeof x==='bigint'?x:D.toFixed(x,P),cy=typeof y==='bigint'?y:D.toFixed(y,P),end=period||max,Z=new Float64Array(2*(end+1));let a=0n,b=0n,n=0;
+ while(n<end){if(n%512===511)yield;const t=((a*a-b*b)>>p)+cx;b=((a*b)>>(p-1n))+cy;a=t;n++;const u=Z[2*n]=D.fixedNum(a,P),v=Z[2*n+1]=D.fixedNum(b,P);if(u*u+v*v>1e4)break}
  return{Z,n,x:cx,y:cy,P,period}}
+export const orbit=(...a)=>drain(orbiting(...a));
 const none={n:0,smooth:0,d:0,gx:0,gy:0,lo:0,hi:0,rebases:0};
 /** ox,oy: how far the pixel is from the orbit's own c. unit: the size the derivative is measured in (a view width), so that nothing overflows. */
 export function pixel64(ref,ox,oy,max,unit=1,far=FAR){const{Z,n:end}=ref;let x=0,y=0,dx=0,dy=0,m=0,zx=0,zy=0,r=0;
