@@ -49,7 +49,8 @@ fn half(p: vec2f, right: bool) -> vec4f {
     if (L == 0u) { D = 2. * vec2f(z.x * D.x - z.y * D.y, z.x * D.y + z.y * D.x) + vec2f(unit, 0.); let a = 2. * Z[m] + d; d = vec2f(a.x * d.x - a.y * d.y, a.x * d.y + a.y * d.x) + c; L = 1u; }
     n += L; m += L; z = Z[m] + d; let q = dot(z, z);
     if (q > 1e6) { let l = .5 * log(q); let nu = max(f32(n) + 1. - log2(l / .69314718), 1.); out = vec4f(log2(nu), 2. * sqrt(q) * l / length(D), nu, 0.); break; }
-    if (q < dot(d, d) || m == end) { d = z; m = 0u; round++; let e = abs(d); wide = max(wide, max(e.x, e.y)); let g = abs(d - kept); if (round > 2u && max(g.x, g.y) < 1e-4 * wide) { break; } if ((round & (round - 1u)) == 0u) { kept = d; } }   // come round: black
+    let near = q < dot(d, d); if (m == end && !near) { let last = dot(Z[end], Z[end]); if (last < 1e4 && last > 1e-6 * dot(d, d)) { break; } }      // the orbit ends here, away from nought: model/leaps.js, lost
+    if (near || m == end) { d = z; m = 0u; round++; let e = abs(d); wide = max(wide, max(e.x, e.y)); let g = abs(d - kept); if (round > 2u && max(g.x, g.y) < 1e-4 * wide) { break; } if ((round & (round - 1u)) == 0u) { kept = d; } }   // come round: black
   }
   o[row * u32(NI) + col] = record(out);
 }`;

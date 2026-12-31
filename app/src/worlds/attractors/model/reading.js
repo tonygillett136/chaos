@@ -1,5 +1,5 @@
-// What may be said of one place on the dial. Follows the top of the hump, which finds the steady round if there is one, and asks how fast an error dies away in it.
-import { W } from '../words.js'; import { CURVES, period } from './humps.js';
-/** n: steps in the round, 0 for none up to 64. left: what one time round leaves of a small error. Next to a split it leaves nearly all, and then no count of steps tells which side one is on: unsure. */
-export function reading(r, curve = 'logistic') { const { f, d } = CURVES[curve], n = period(curve, r); if (!n) return { n, left: 1, unsure: false, slow: false }; let x = .5, w = 1; for (let i = 0; i < 20000; i++) x = f(x, r); for (let i = 0; i < n; i++) { w *= d(x, r); x = f(x, r); } const left = Math.abs(w); return { n, left, unsure: left > .985, slow: left > .9 }; }
+// What may be said of one place on the dial: the steady round there, if it has at most 64 steps, and how fast an error dies away in it (model/humps.js, `steady`).
+import { W } from '../words.js'; import { steady } from './humps.js';
+/** n: steps in the round, 0 for none up to 64. left: what one time round leaves of a small error. unsure: this is a split itself, to a part in ten million. */
+export function reading(r, curve = 'logistic') { const { n, left } = steady(curve, r); return { n, left, unsure: n > 0 && left > 1 - 1e-7, slow: left > .9 }; }
 export const words = r => { const k = Number.isInteger(r * 1000) || +r.toFixed(3) === r ? r.toFixed(3) : String(+r.toFixed(12)), { n, unsure, slow } = reading(r); const V = W.value; return unsure ? V.unsure(k) : !n ? V.none(k) : n === 1 ? (slow ? V.slowOne : V.one)(k) : slow ? V.slow(k, n) : V.every(k, n); };

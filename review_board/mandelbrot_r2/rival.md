@@ -24,8 +24,8 @@ In the run of seven presses, only the first two showed "Here is another small co
 The caption has just promised "Click anywhere to zoom in near that place." It keeps that promise and gives nothing for it.
 *Satisfied when:* in twenty presses at mixed places, each ends with a copy or with rich shore filling most of the view; where that is impossible, a sentence says so and says where to press.
 
-**3. A block of sand stood inside the black shape after Undo.** [ran, once]
-How seen: `rival_6`, top left, 3 s after Undo. A large cream block fills the left part of the black shape. The landing before it, top right, has none. I repeated the same steps with stills at 1, 3, 6 and 12 s after Undo: the presses led elsewhere and no block came. So it is real and rare, and I do not know its place, or whether it goes away. The builder reports a similar shape reproduced in the model and a mend in a scratch copy; I have not tested that. In this world black is a statement of mathematics, so a false one matters more than an ugly one.
+**3. A block of sand stands inside the black shape.** [ran; repeatable, amended 31 December in the evening]
+How seen: `rival_6`, top left, 3 s after Undo. A large cream block fills the left part of the black shape. The landing before it, top right, has none. I repeated the same steps with stills at 1, 3, 6 and 12 s after Undo: the presses led elsewhere and no block came. Later I opened two places found by the builder, straight from links, with no Undo and a load of 3.2 to 3.7 (`rival_7_block_of_sand.jpg`). The block stood at both, and was the same at 6 and at 14 s: at x -0.61118691581028890980142471, y 0.60973664023545859988005162, width 4.88062e-14; and at x -0.611186915809418650476901, y 0.60973664023525241894098, width 2.58746e-12. At half the first width it was not there at 14 s. So it needs neither Undo nor a busy machine, and it does not go away. That my first picture has the same cause is likely, not shown. The builder names a rounding fault and has a mend for the next set [read]; I have tested neither. In this world black is a statement of mathematics, so a false one matters more than an ugly one.
 *Satisfied when:* the cause is named, and a check that fails on this copy passes on the next.
 
 **4. The untouched page should show the ball once.** Point 5 above. The opening is one idea, "it goes on", told three times in 100 s. The reason why it goes on is behind a button.
@@ -59,4 +59,4 @@ No sentence sounds like an advertisement. "However far you zoom in, its edge sho
 
 Sound; motion and speed; phones and pinch; typing places and the waits listed; a chip loaded on purpose; the opening coming round again; saving and links; the 1991 pictures; false black at the edge; whether each statement about c is right; any rival beyond 20 turns of the wheel. DeepMandelbrot gave no picture after my zoom, probably my browser.
 
-Stills: `rival_1_0_to_58s.jpg`, `rival_2_61_to_116s.jpg`, `rival_3_seven_presses.jpg`, `rival_4_wheel_and_julia.jpg`, `rival_5_presses_without_a_copy.jpg`, `rival_6_after_undo.jpg`, `rival_7_free_zoomers.jpg`.
+Stills: `rival_1_0_to_58s.jpg`, `rival_2_61_to_116s.jpg`, `rival_3_seven_presses.jpg`, `rival_4_wheel_and_julia.jpg`, `rival_5_presses_without_a_copy.jpg`, `rival_6_after_undo.jpg`, `rival_7_free_zoomers.jpg`, `rival_7_block_of_sand.jpg`.

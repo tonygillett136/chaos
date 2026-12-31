@@ -1863,3 +1863,45 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Magnets: phone offers 9 of 9, still passed by the lead; planted faults of the return by the strip 3 of 3 caught; ball on strong hills not seen inside the hill at the usual places.
 
 - Passer-by, Magnets round 4, 18:20: PASS. "What's going on here?" answers what they wanted to know; the coffee story is what they would retell; about two minutes' stay. Wishes: shorter, the line about the blue grain nearer the top, "dark sand" looks orange. Magnets 2 PASS, 3 NOT YET, engineer to come. app_toy3 opened: 37 requests, none outside the copy, no errors.
+
+- Attractors, 18:24, r11: every browser suite through (typed 28, combos 5, hidden 0 pixels different at 16 moments, its cost figure on a shared chip not counted). Install ordered now; the finger test with the planted slip follows.
+- Panels' texts: magnets shortened by about a quarter with the answer in the second sentence, eight other stories with new openings; read by the lead and the editor, now with the builders for their facts.
+
+- Attractors r11 in app/ since 18:24, 42 files byte for byte; its page not opened yet; then app_att4.
+
+- tools/slot.py, 18:31: three runs of the ordinary queue were seen running while ten with --first waited. My test (two cases, 3 and 4 times) does not reproduce it with the old file, so the cause is not proven; a chance win of the ordinary queue's slower look is likely. Now the ordinary queue only takes the third turn while anybody with --first waits; both cases behave as before.
+- Attractors: planted slip of the finger caught at 10 of 20 places; elsewhere it moves the cloud by less than a pixel. Named in the brief, test left.
+
+- Chaos Game, next set, 18:31: the fern rolls itself up into the Cabbage from its tip (sketch, second row of worlds/progress/chaosgame_1833_fern_rolls_up.jpg, passed by the lead; page strip to come). Show enters the red leaf. Thinning of the falling plant not visible; only if it saves .5 ms.
+
+- Chaos Game, 18:37: app_cg4 into a leaf at 2560x1440, alone, one run: dearest measured moment 11.7 ms (not 12 to 14); thinning saves .40 and .46 ms, under the .5 set before: left out. To try: 0.8 of the size while the eye moves (9.05 ms in the same run).
+- Magnets: heights from the chip along a line past the disc's edge: the ground has no step at .2, .7 or 5; at .7 and 5 it stands above the .04 at which the drawing cuts it off (up to .076). Cause of the round tables confirmed, mend not yet.
+
+- Attractors, 18:37: app/ opened alone and between worlds, console empty. Frozen as app_att4, round 4 with all six (review_board/attractors_r4).
+
+- Briefs, 18:38: the single pages show neither the panel nor the strip of worlds (found by the rival); the whole page's address added to four briefs. freeze2.py to write it from now on.
+- Engineer, magnets round 4, half through (load 10.4 to 5.4): show 2 late of 7,197; Zoom in to the edge 2 of 955; fall to 10,000 times 1 of 1,930; phone 0 of 3,598. New: on the phone with the panel open no caption is seen. With the engine builder.
+- "Zoom in where colours meet" fits at 390 with 3 px to spare; "Hide map" on narrow screens.
+
+- Forgeries, 18:40, at most two pictures in flight (2560x1440, alone, one run each): 0 late of 7,594 over the show, "Leave out one drop", "Different rain" and "Move one hill"; with 7 ms of other work 0 late of 3,957 at a width of 1971. The check sees the engineer's pile on an older copy; the 14 s set without the hold not measured yet. Next: timing of the 14 s, then 43 parts.
+- Mandelbrot panel set: labels 29, undo 16, wheel 18, chip counts 24, all clean on the final files; one turn left before the install.
+- Chaos Game: an empty picture after a change of size is real (6 of 900 in a made-up slow chip, 0 with the mend), next set. Others read: not affected but Mandelbrot when the window is resized.
+
+- Explorer, Mandelbrot round 2, 18:42: NOT YET by one thing; all eight old points mended, ten presses never blank down to 8.5e-14, "the wheel at a spiral is superb". Must: wheel in the middle ends in black with no edge in sight. Also: c typed while comparing struck through; "Zoom out" a switch; + and - dead after a button. All for app_man3. Mandelbrot 4 NOT YET, passer-by and engineer to come.
+- Attractors app_att4: false sentence at small r on the logistic page ("does not repeat within 64 steps", but it dies away to 0), read by the explorer from the page's code; to be mended now and app_att4 frozen anew.
+
+- Attractors, 18:46: the explorer is right: in app_att4 all 1,001 values of r from 0 to 1 get a wrong sentence (a steady value at 0 was thrown out; the earlier test began at 2.9). Mended in scratch, dial.mjs compares every sentence with 64 bits at 4,001 places from 0 to 4: none differs, planted fault caught. Browser turn with --first, then a small install and a new app_att4.
+
+- Mandelbrot panel set in app/ since 18:46 (logged 18:46), 84 files byte for byte, opening test 7 of 7; the look at the page queued, 21 planted faults after it. Five of the six worlds now show "What's going on here?" in app/; Forgeries has the text but is not wired to the panel until its next set. The engine step waits only for its own tests.
+
+- Forgeries, 18:50, rain in 14 s: 14.3 and 14.8 ms against 13.6 and 14.2 for app_for2 (two thirds of the rain sampled, pit not measured): over the .3 limit. Steps now spread by cost, timing repeated over the whole rain. The lead widened the limit before the result: up to 1.0 ms over is accepted if the live run has at most 2 late and none left out; named in the brief and on the release list.
+
+- Art director, Chaos Game round 4, 18:54: PASS, panel still to be seen. The game at 70 s "the best addition since the opening"; a leaf alone on its sand is enough because of the way there. Rival has seen the panel, PASS stands. Chaos Game 2 PASS of 2, four to come.
+- Rival: the block of sand real and repeatable in app_man2 at both of the builder's places, straight from a link; their places on the new files still to be looked at.
+
+- Engine step, 18:55: at 390 with the panel open the caption now stands above the panel. The mend of World 1's false sentence goes in with it (lead's yes): the step would otherwise bring the false sentence into view.
+
+- Mandelbrot after the install, 18:56: opened at 1280 and 390, page alone and whole page, panel, "Visit Seahorse Valley", to the magnets and back; no console errors (builder). Lead saw both stills: panel good, black table edge upper right at 1280 (app_man3 mends it). Rival's two places on the new files and 21 planted faults queued.
+
+- Attractors, Hénon, 18:56: first still passed by the lead at both sizes (progress/attractors_1905_henon_old_and_new.jpg: old above, new below). The loose square was the page's old drawing: 5,254 grains in the air with it, none without. Colours not checked yet (the test looked at 0 of 1,396 spots and failed; mended, queued). 32 against 64 bits after 220 steps: 2,921 of 123,095 cells differ in whether sand lies there. Next: the way there, as a strip.
+- Mandelbrot's quiet run granted, --first --alone from 21:30.

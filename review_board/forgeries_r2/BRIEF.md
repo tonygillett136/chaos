@@ -1,6 +1,7 @@
 # Fractal Forgeries, board, round 2
 
 Page (frozen, will not change under you): http://127.0.0.1:8798/app_for2/forgeries.html
+**The same world inside the whole page, with "What's going on here?" and the strip of worlds** (added 18:38; the page above shows neither): http://127.0.0.1:8798/app_for2/index.html#forgeries.
 What you saw last time: http://127.0.0.1:8798/app_for1/forgeries.html
 Source: `app_for2/src/worlds/forgeries/`. Intentions: `design/DESIGN.md`, `design/MUSTS.md`, `worlds/BUILD.md`.
 

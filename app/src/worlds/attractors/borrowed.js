@@ -18,13 +18,13 @@ export const BED_BLUR = /* wgsl */`
 fn blurAt(z: f32) -> f32 { return clamp((abs(z - u.look.y) - u.more.w) / z * u.look.z, 0., 1.) * 9. * u.view.y / 1440.; }
 @fragment fn fs(@builtin(position) v: vec4f) -> Two {
   let q = v.xy * 2. / u.view.xy; let m = textureSampleLevel(a, s, q, 0.); let r = blurAt(m.a); var c = m.rgb; var d = textureSampleLevel(b, s, q, 0.).rgb; var w = 1.;
-  if (r > .02) { let j = h2(vec2u(v.xy)).x * 6.283; for (var i = 0; i < 14; i++) { let k = sqrt((f32(i) + .5) / 14.) * r; let th = f32(i) * 2.39996 + j; let t = q + vec2f(cos(th), sin(th)) * k / u.view.xy; let e = textureSampleLevel(a, s, t, 0.); if (blurAt(e.a) >= k * .6) { c += e.rgb; d += min(textureSampleLevel(b, s, t, 0.).rgb, vec3f(6.)); w += 1.; } } }
+  if (r > .3) { /* SHADE takes this picture only from a spot of .4 on */ let j = h2(vec2u(v.xy)).x * 6.283; for (var i = 0; i < 14; i++) { let k = sqrt((f32(i) + .5) / 14.) * r; let th = f32(i) * 2.39996 + j; let t = q + vec2f(cos(th), sin(th)) * k / u.view.xy; let e = textureSampleLevel(a, s, t, 0.); if (blurAt(e.a) >= k * .6) { c += e.rgb; d += min(textureSampleLevel(b, s, t, 0.).rgb, vec3f(6.)); w += 1.; } } }
   return Two(vec4f(c / w, m.a), vec4f(d / w, 1.));
 }`;
 // Dust out of focus. Every dusty pixel is part sharp and part soft, by how far it is out of focus. The soft parts are gathered in boxes of 4 by 4 pixels (SIFT), then each box is spread evenly over
 // one round spot that thins as it widens (MELT); FINISH lays that veil over the sharp picture. No pixel picks its samples by chance, so there is no speckle.
 const SOFT = /* wgsl */`fn blurAt(z: f32) -> f32 { return clamp((abs(z - u.look.y) - u.look2.x) / z * u.look2.y, 0., 1.) * 14. * u.view.y / 1440.; }
-fn share(t: vec4f) -> f32 { if (t.a <= 0.) { return 0.; } let k = u.view.y / 1440.; return smoothstep(1.4 * k, 4. * k, blurAt(t.a)); }`;
+fn share(t: vec4f) -> f32 { if (t.a <= 0.) { return 0.; } let k = u.view.y / 1440.; return smoothstep(3. * k, 9. * k, blurAt(t.a)); }   // up to a spot of 3 pixels a grain is softened where it lies (FINISH, near); from there to 9 the veil takes over, and there both are equally soft`;
 export const SIFT = SOFT + /* wgsl */`
 @group(0) @binding(1) var a: texture_2d<f32>;
 struct Three { @location(0) veil: vec4f, @location(1) how: vec4f, @location(2) rest: vec4f };
@@ -42,11 +42,15 @@ export const FINISH = SOFT + /* wgsl */`
 @group(0) @binding(1) var a: texture_2d<f32>; @group(0) @binding(2) var veil: texture_2d<f32>; @group(0) @binding(3) var rest: texture_2d<f32>; @group(0) @binding(4) var s: sampler;
 fn tone(x: vec3f) -> vec3f { return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), vec3f(0), vec3f(1)); }
 fn at(q: vec2i) -> vec4f { return textureLoad(a, clamp(q, vec2i(0), vec2i(u.view.xy) - 1), 0); }
+// a pixel softened over its own spot, pixel by pixel: this grows from nothing, as a lens does, where the veil cannot be thinner than its boxes. What is sharper than its distance from here stays out, and the weights are divided by their sum.
+fn near(i: vec2i, m: vec4f, c: vec3f) -> vec3f { let r = min(blurAt(m.a), 9. * u.view.y / 1440.); if (m.a <= 0. || r < .4) { return c; } var s = vec4f(c, 1.);
+  for (var n = 0; n < 20; n++) { let d = sqrt((f32(n) + .5) / 20.) * r; let h = f32(n) * 2.39996; let t = at(i + vec2i(round(vec2f(cos(h), sin(h)) * d))); let k = select(clamp(blurAt(t.a) - d + 1., 0., 1.), 1., t.a <= 0.); s += vec4f(t.rgb, 1.) * k; } return s.rgb / s.a; }
 @fragment fn fs(@builtin(position) v: vec4f) -> @location(0) vec4f {
   let q = v.xy / u.view.xy; let i = vec2i(v.xy); let m = at(i); let e = at(i + vec2i(1, 0)) + at(i - vec2i(1, 0)) + at(i + vec2i(0, 1)) + at(i - vec2i(0, 1));
   var c = select(m.rgb, m.rgb * .5 + e.rgb * .125, m.a + e.a > 0.);                                             // grains have no edges of their own: each pixel leans on its neighbours, where there is dust
-  if (u.look2.y > 0.) { let k4 = vec2f(textureDimensions(veil)) * 4.; let w = v.xy / k4; let f = textureSampleLevel(veil, s, w, 0.); let g = textureSampleLevel(rest, s, w, 0.); let k = share(m); c = mix(c, g.rgb, k);
-    let front = select(1. - smoothstep(.04, .16, g.a - m.a), 1., m.a <= 0. || k > .5); c = mix(c, f.rgb / max(f.a, 1e-4), clamp(f.a * 1.06, 0., 1.) * front); }
+  if (u.look2.y > 0.) { c = near(i, m, c); let k4 = vec2f(textureDimensions(veil)) * 4.; let w = v.xy / k4; let f = textureSampleLevel(veil, s, w, 0.); let g = textureSampleLevel(rest, s, w, 0.); let k = share(m); let T = clamp(f.a * 1.06, 0., 1.); let v = f.rgb / max(f.a, 1e-4);
+    // the sharp part of this pixel and the soft part of its own sheet make one whole; only what is wanting then is filled with what lies behind. What the veil has beyond that lies in front of it.
+    let own = min(T, k); c = c * (1. - k) + v * own + g.rgb * (k - own); let front = select(1. - smoothstep(.04, .16, g.a - m.a), 1., m.a <= 0.); c = mix(c, v, (T - own) / max(1. - own, 1e-4) * front); }
   c = tone(c * u.look.x * (1. - .32 * pow(length((q - vec2f(.46, .45)) * vec2f(1.1, 1.)), 2.2)));
   let g = select(1.055 * pow(c, vec3f(1. / 2.4)) - .055, 12.92 * c, c < vec3f(.0031308)); return vec4f(g + (h2(vec2u(v.xy)).x - .5) / 255., 1);
 }`;

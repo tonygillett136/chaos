@@ -29,3 +29,5 @@ export const TENTH={gap:.1,from:1.35,to:6.43,share:.9};
 export const band=gap=>gap===TENTH.gap?TENTH:predict(gap);
 /** How long 64 bits can be trusted: until their own rounding (about 4e-15 here) could have grown to PARTED, allowing for the unluckiest pairs of several hundred, not the average one. */
 export const horizon=(k=KNOWN)=>k.parts?Math.log(PARTED/4e-15)/k.rate+2.25*k.early:Infinity;
+/** Does a grain from here go round both wings before `until`? It must pass beyond the middle of each (x = -8.49 and 8.49). Used to choose the pairs of the show, and nothing else. */
+export function bothWings(at,until,R){const p=Float64Array.from(at),X=Math.sqrt(R.b*(R.r-1));let l=false,r=false;for(let i=0,n=until/STEP;i<=n;i++){if(p[0]<-X)l=true;if(p[0]>X)r=true;if(l&&r)return true;step(p,R)}return false}

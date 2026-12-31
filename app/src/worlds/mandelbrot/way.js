@@ -5,6 +5,11 @@ const num = D.num, W = 1824 * .0055;
 /** The exact middle of view v of a path, as decimals. */
 export const middle = (path, v) => { const k = Math.ceil(-Math.log10(v.w)) + 12, f = o => D.parse(o.toExponential(17)); return [D.round(D.add(D.parse(path.fall.x), f(v.ox)), k), D.round(D.add(D.parse(path.fall.y), f(v.oy)), k)]; };
 /** Where on the bed a dot of the picture lies (u across, v down, 0 to 1), at the height of the ground; null above the horizon. */
+/** The other way round: where on the screen, 0 to 1 across and down, a place on the bed is seen. */
+export function onScreen(cam, aspect, x, z, height = .2) {
+  const sub = (a, b) => a.map((q, i) => q - b[i]), unit = a => { const l = Math.hypot(...a); return a.map(q => q / l); }, cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  const F = unit(sub(cam.tgt, cam.eye)), r = unit(cross([0, 1, 0], F)), up = cross(F, r), lens = cam.lens * Math.min(1, aspect / 1.25), d = sub([x, height, z], cam.eye), far = dot(d, F); return [(dot(d, r) * lens / far / aspect + 1) / 2, (1 - dot(d, up) * lens / far) / 2];
+}
 export function onBed(cam, aspect, u, v, height = .2) {
   const sub = (a, b) => a.map((q, i) => q - b[i]), unit = a => { const l = Math.hypot(...a); return a.map(q => q / l); }, cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
   const F = unit(sub(cam.tgt, cam.eye)), r = unit(cross([0, 1, 0], F)), up = cross(F, r), lens = cam.lens * Math.min(1, aspect / 1.25), x = (2 * u - 1) * aspect, y = 1 - 2 * v, d = F.map((q, i) => q * lens + r[i] * x + up[i] * y); if (d[1] > -.05) return null; const t = (height - cam.eye[1]) / d[1]; return [cam.eye[0] + d[0] * t, cam.eye[2] + d[2] * t];
@@ -64,14 +69,16 @@ export function wayTo(path, v, spot) { const g = seek(() => ({ path, v, speed: 0
 
 /** What a page calls the width of the view: what is seen across the middle of a wide screen. A sheet is twice as wide. */
 export const SEEN = .5;
+/** The finest sheet of a path is so many times narrower than its last view (path.js, `last`), and asks for a few more steps. An orbit must be long enough for that one, or the grains that leave last would find no orbit to follow. */
+const FINER = 2 ** 1.6;
 /** The way to an exact place typed, linked or kept: a fall from the whole set that ends there, and is entered at its end, so that Up climbs out of it. A generator.
  *  want: {x, y: text, w: text or number, as seen, turn, steps: null for as many as it takes, asked: the count that was wanted, if this device was too slow for it}. Its value: a path. */
 export function* wayDown({ x, y, w, turn = 0, steps = null, asked = null }) {
   const size = +w / SEEN, wide = Math.max(7, size), far = Math.log2(wide / size), P = Math.max(192, Math.ceil(-Math.log2(size)) * 3 + 96), cx = D.parse(x), cy = D.parse(y);
-  let n = steps ?? stepsFor(size), ref = yield* orbiting(cx, cy, n, P); yield;
+  const least = steps ?? stepsFor(size / FINER); let n = steps ?? stepsFor(size), ref = yield* orbiting(cx, cy, least, P); yield;
   // Are they enough? Look at some grains with four times as many: while more than one in a hundred of them leave late, take more.
   if (steps === null) for (let k = 0; k < 4 && n < 2e5; k++) { const m = Math.min(2e5, n * 4), long = yield* orbiting(cx, cy, m, P); yield; const table = yield* leaping(long, size); let late = 0; for (let i = 0; i < 400; i++) { yield; const r = .4 * Math.sqrt((i + .5) / 400) * size, h = i * 2.399963, q = leap64(long, table, r * Math.cos(h), r * Math.sin(h), m, size); if (q.n > n) late++; } if (late <= 4) break; n = m; ref = long; }
-  const fall = { id: 'place', x, y, period: 0, size, turn, start: [-.5, 0], wide, law: 1.35, exact: true, close: 1, beside: [0, 0], near: n, ...(steps === null ? {} : { steps }), ...(asked === null ? {} : { asked }), seconds: Math.min(26, Math.max(3, far / 1.35 + 3)) };
+  const fall = { id: 'place', x, y, period: 0, size, turn, start: [-.5, 0], wide, law: 1.35, exact: true, close: 1, beside: [0, 0], near: Math.max(n, least), ...(steps === null ? {} : { steps }), ...(asked === null ? {} : { asked }), seconds: Math.min(26, Math.max(3, far / 1.35 + 3)) };
   const path = createPath(fall, { ref, rows: [] }); while (!path.fill()) yield; return path;
 }
 /** The wheel: a way that narrows about the place on the bed under the pointer, which stays where it is on the screen. It counts from the orbit there is, so it can begin at once, and goes as far as single precision allows;
@@ -80,6 +87,6 @@ export function steer(path, v, [x, z], s) {
   const u = v.w / W, c = Math.cos(v.turn), n = Math.sin(v.turn), p = [v.ox + (x * c - z * n) * u, v.oy + (x * n + z * c) * u], f = path.fall, within = f.within ?? (f.period > 1 && v.w < 200 * f.size ? [f.period, f.size] : null), at = path.rows[Math.max(0, Math.min(path.rows.length - 1, Math.round(s)))];
   const make = (X, Y, ref, off, to, w, rows) => { const end = Math.max(DEEPEST, Math.min(w / 2, Math.max(Math.hypot(...to) / 2500, w * 2 ** -40))); return createPath({ id: 'wheel', x: X, y: Y, period: 0, size: end, turn: v.turn, first: v.turn, off, wide: w, base: path.base, floor: Math.min(v.steps, 4e5), ...(within ? { within } : {}), law: 1, close: 1, beside: [(to[0] * c + to[1] * n) / end, (to[1] * c - to[0] * n) / end], seconds: Math.max(2, Math.log2(w / end) / 1.3) }, { ref, rows }); };
   return { path: make(f.x, f.y, path.ref, [v.ox, v.oy], p, v.w, [at]), *next(now) {
-    const k = Math.ceil(-Math.log10(DEEPEST)) + 12, big = o => D.parse(o.toExponential(17)), X = D.round(D.add(D.parse(f.x), big(p[0])), k), Y = D.round(D.add(D.parse(f.y), big(p[1])), k), P = 320; yield; const deep = Math.max(DEEPEST, v.w * 2 ** -40), steps = Math.max(v.steps, within ? Math.min(4e5, Math.round(within[0] * stepsFor(deep / within[1]))) : stepsFor(deep)), ref = yield* orbiting(X, Y, Math.min(steps, 6e4), P); yield;
+    const k = Math.ceil(-Math.log10(DEEPEST)) + 12, big = o => D.parse(o.toExponential(17)), X = D.round(D.add(D.parse(f.x), big(p[0])), k), Y = D.round(D.add(D.parse(f.y), big(p[1])), k), P = 320; yield; const deep = Math.max(DEEPEST, v.w * 2 ** -40), steps = Math.max(v.steps, within ? Math.min(4e5, Math.round(within[0] * stepsFor(deep / FINER / within[1]))) : stepsFor(deep / FINER)), ref = yield* orbiting(X, Y, Math.min(steps, 6e4), P); yield;
     const q = now(), [mx, my] = middle(q.path, q.v), off = [num(D.sub(mx, X)), num(D.sub(my, Y))]; return { path: make(D.text(X), D.text(Y), ref, off, [0, 0], q.v.w, [q.row ?? at]), shift: [num(D.sub(D.parse(q.path.fall.x), X)), num(D.sub(D.parse(q.path.fall.y), Y))] }; } };
 }

@@ -1,6 +1,7 @@
 # The Chaos Game, board, round 4
 
 Page (frozen, will not change under you): http://127.0.0.1:8798/app_cg4/chaosgame.html
+**The same world inside the whole page, with "What's going on here?" and the strip of worlds** (added 18:38; the page above shows neither): http://127.0.0.1:8798/app_cg4/index.html#chaosgame.
 What you saw last time: http://127.0.0.1:8798/app_cg3/chaosgame.html
 Source: `app_cg4/src/worlds/chaosgame/`. Intentions: `design/DESIGN.md`, `design/MUSTS.md`, `worlds/BUILD.md`.
 
@@ -16,7 +17,7 @@ Rules: every browser command goes through `python3 tools/slot.py --max SECONDS -
 
 Write `review_board/chaosgame_r4/<your name>.md`: PASS or NOT YET first; then the list of last time; then what must change now, most important first, each with how you saw it (time, size, steps, picture); then wishes, kept apart. Say what you did not check. Reply in ten lines at most.
 
-**Correction (18:01):** the 12 to 14 ms for the way into a leaf were measured on an earlier copy, before the old plant fell; the frozen set is being timed now.
+**Correction (18:01):** the 12 to 14 ms for the way into a leaf were measured on an earlier copy, before the old plant fell; the frozen set is being timed now. Measured since (builder, one run alone): 11.7 ms at the dearest moment, over the 9 ms budget at 1.4 and 2.0 s in both leaves.
 
 **Queue:** `--first` is allowed for you, one run at a time.
 

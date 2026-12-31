@@ -47,9 +47,18 @@ else:
         g=take('shut',fcntl.LOCK_SH)
         if g:g.close()
         return not g
+    def before():                                   # does somebody with --first wait?
+        F=os.path.join(D,'tickets_first')
+        for n in os.listdir(F) if os.path.isdir(F) else ():
+            try:f=open(os.path.join(F,n))
+            except OSError:continue
+            try:fcntl.flock(f,fcntl.LOCK_SH|fcntl.LOCK_NB)
+            except BlockingIOError:return True
+            finally:f.close()
+        return False
     while not held:
         if not first and closed():time.sleep(.25);continue
-        for k in range(2 if first and queue() else 3):   # the third turn belongs to the ordinary queue (31 Dec: --first held 28 runs for an hour)
+        for k in (2,) if not first and before() else range(2 if first and queue() else 3):   # then only the third turn (31 Dec: three of the ordinary queue ran while eleven with --first waited)
             f=take(f'slot{k}',fcntl.LOCK_EX)
             if f:held=[f];break
         else:time.sleep(.02 if first else .25)

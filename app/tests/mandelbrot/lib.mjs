@@ -11,7 +11,8 @@ export const calmDown = p => p.waitForFunction(() => { const q = T.world.parts; 
 
 /** FAULT=name plants one fault (faults.mjs) in what is served; the files stay as they are. If its place is no longer in the code, the run stops: a fault that is not there proves nothing. */
 async function plant(c) { const { FAULTS } = await import('./faults.mjs'), f = FAULTS.find(q => q.name === process.env.FAULT); if (!f) { console.log('NO SUCH FAULT'); process.exit(3); }
-  await c.route(u => u.pathname.endsWith('/worlds/mandelbrot/' + f.file), async route => { const res = await route.fetch(), t = await res.text(); if (t.split(f.from).length !== 2) { console.log('NOT PLANTED', f.name, t.split(f.from).length - 1); process.exit(3); } if (!plant.told) { plant.told = true; console.log('PLANTED', f.name); } await route.fulfill({ response: res, body: t.replace(f.from, () => f.to) }); }); }
+  // `and`: more places that must be changed together, where one guard stands behind another. It counts as planted when every one of them has been served.
+  const parts = [f, ...(f.and ?? [])], served = new Set(); for (const q of parts) await c.route(u => u.pathname.endsWith('/worlds/mandelbrot/' + q.file), async route => { const res = await route.fetch(), t = await res.text(); if (t.split(q.from).length !== 2) { console.log('NOT PLANTED', f.name, q.file, t.split(q.from).length - 1); process.exit(3); } served.add(q); if (served.size === parts.length && !plant.told) { plant.told = true; console.log('PLANTED', f.name); } await route.fulfill({ response: res, body: t.replace(q.from, () => q.to) }); }); }
 
 /** Once the sand is laid in full, the picture held to the 64-bit model, dot by dot: black where the set is, sand where it is not. png: a picture of the page as it is. */
 export const laidInFull = async p => {
