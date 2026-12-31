@@ -52,3 +52,7 @@ World 1's row fits and stays as it is until the set is judged together.
 **Tests must be shown to fail** (lead, 31 Dec): Toy's suites caught 2 of 11 planted faults and Attractors' none of 11. Every world's suites get a switch that plants faults one at a time in what is served, never in the files, and reports how many were caught. At least: sound while hidden, a wrong number, wrong words, a dead control, a dead Undo, a link that loses something. The engineer adds their own that you have not seen.
 
 **`app/` gets only whole, tested sets** (lead, 31 Dec, 05:08): edit in a scratch copy, and move files into `app/` together, once the page has been seen to open with exactly those files. Tonight a half-done shader edit in `app/` closed one world's page and spoiled another agent's run. Before each install, open your page once and read the console. After it, the page is byte for byte what you tested.
+
+## This folder is public now
+
+Since 31 December the folder is its own git repository, pushed to a public place. Only the lead commits and pushes. Write nothing private in any file: no names of other programs or projects on this machine, no personal details.

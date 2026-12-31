@@ -815,3 +815,10 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 
 - Builder, frozen copy: hard 13/13, clumsy 9/9. Four faults got through (share moved shown at a third; distance told wrong; Step lets time run on; roughness slider does nothing); tests rewritten and queued, 15 faults still to run. Page files unchanged. No install until caught.
 - Rough land (.6), 128 cells: 180 storms with one drop fewer, all with exactly the same rivers; other rain 9 to 13%.
+
+## 31 Dec 2026, 06:54: published at Tony's request
+
+- Public repo github.com/tonygillett136/chaos, its own git inside this folder (branch main), first commit 467d8a1; a fresh clone matches app/src and all six world pages here. GPL v3.
+- Left out: reference/, frozen copies, working pictures and films, raw timings (they list running programs), MORNING.md.
+- **This log, the designs and the reviews are now public.** Nothing private in them. Only the lead commits and pushes.
+- Open: whether the licence covers the SYSTEM72.FNT letter shapes in x1991/data91.js; said in the README.
