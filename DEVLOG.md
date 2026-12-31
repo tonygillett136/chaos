@@ -1162,3 +1162,101 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - worlds/progress/chaosgame_triangle_to_fern_0930.png. To be confirmed live: a caption about the plant must be gone before the shape changes.
 - The builders check the explanation texts against their pages. Found that way: Mandelbrot's Restart records nothing, so Undo takes back something older; black in a dust-like Julia set is empty ground, not the set; in the Chaos Game the first jumps do fall in the triangle's holes.
 - Toy: on a phone a number sliding under the pointer took over the help text of the one in use; mended, not yet proven. All worlds now install repairs and new words as one set. "Show me" buttons follow after each world's next freeze.
+
+## 31 Dec 2026, 09:21: Forgeries: the ground bends into a planet in one movement: passed
+
+- worlds/progress/forgeries_curl_strip_0921.png (every .25 s, 45.5 to 53.5 s) and forgeries_curl_four_0921.png, with the new words. Same sand, same two drops, no cut. To improve: quicker first second, gold path off the edge, firmer shadow.
+- No suite has run on the present copy yet. At full roughness the picture equals one drawn without the shortcut at the start of the rain; later about 400 small tiles differ, not yet explained in full.
+- Drafts of the explanations exist for all six worlds; five checked by their builders; the referee has not read them yet.
+
+## 31 Dec 2026, 09:23: Chaos Game: the leaf runs live without a late frame; a pull on the way in was lost
+
+- Leaf at 2560x1440: 5 of 5; three leaves in, 0 late of 1,179; out again, 0 of 998; worst 16.8 ms. Measured before the next mend, so queued again.
+- A pull while the page travelled into a leaf did nothing. Now taken up on arrival, in and out; four checks without a browser and one planted fault pass, the real pointer still queued. Also: the caption "A single grain drew this whole plant." could stand over another shape chosen by hand; it now goes at once.
+
+## 31 Dec 2026, 09:26: Mandelbrot: sharpness, long sums and Undo mended in the copy
+
+- Full size back after three busy spells in 22 s (present page 574 s). Sums that held the page 22 to 243 ms (timed in Node) now run in pieces of 0.7 to 3.5 ms, same answers bit for bit in every case compared; one exception, colour limits of Julia sets above 2,500 iterations. Restart, two Julia sets and the 1991 pictures now record the visitor's place for Undo; not yet run in a browser.
+- Open: what the chip does with 200,000 iterations. To be found in steps, never at once; a single long job can freeze a screen.
+
+## 31 Dec 2026, 09:27: Toy: smooth at full size; longer words cover a caption on the phone
+
+- Live minute 2560x1440: 0 late of 3,691. Touch 20/20, bench 21/21, panel 29/30.
+- On the phone "Stop comparing" makes the buttons wrap and cover part of the caption; no check had tried that state. Mended, not yet tested; rule for all worlds in worlds/BUILD.md.
+
+## 31 Dec 2026, 09:28: the explanation panel seen for the first time
+
+- worlds/progress/explain_panel_desktop_0935.png and explain_panel_phone_0935.png, world 1 with stand-in text. Places and shape approved. To finish: nothing cut off at 1280x720, Pause within reach on the phone, quieter "Show me" buttons, a fade at the foot, the late-frame run. Order of installing: prepare.js, then shared words with world 1's, then the panel; then app_r7 for the board.
+
+## 31 Dec 2026, 09:28: the referee read all six explanations
+
+- Five false statements, seven that claim too much; with the writer. False: Belousov's dish had no reported spirals (Winfree's had, 1970); Sierpinski's curve branches at every point but its three corners; Forgeries' large hills sink on rougher sand (.035 to .019 at .6); the small copy of the tree is 40 times smaller across but 7.6 up and down; Poincaré's essay is of 1907, the book of 1908.
+- Not confirmed: "at least three levels" in Rome's floors, "moved the corners a little" (Carpenter), the original papers of Barnsley and Hutchinson. Nearness to Gleick's book not checked, no copy at hand.
+
+## 31 Dec 2026, 09:32: explanations final after the referee; a cold reader starts
+
+- worlds/<world>/explain.js for all six. Language checker: 0 near-certain phrases. A reader who has seen no design or code now reads them with the pictures.
+- Mandelbrot: on the present page one Julia set is counted in one job up to any count typed or linked; could hold a screen. In the copy: at most 500 first, then strips, with a stop at 120 ms; the highest count to be measured in steps. app_man2 waits for it.
+
+## 31 Dec 2026, 09:32: Forgeries round 1: passer-by NOT YET by two things
+
+- Little moves from 43 to 67 s just before the visitor is invited in (the curl now fills this); after a tap and an 8 s hold the valleys stop on one straight line with black floor beside (desktop_sliced_valleys.jpg), and a square-cornered pool. Would show a friend: the rain; and the planet, had they found it.
+- So far: rival, explorer, referee, passer-by NOT YET; art director and engineer to come.
+
+## 31 Dec 2026, 09:32: Forgeries: the water on the chip holds at full roughness; spires while drying
+
+- The chip follows the exact model at dimension 2.5 to the end of the rain at 768 cells on three rough lands; no river moved, no checkerboard, no negative water; planted errors noticed. So the squares a reviewer saw come from the drawing (inferred, the drawing's own test is still open).
+- New: while the land dries after the rain, one-cell spires of sand grow in the model itself, on the smooth land too. A gentler settling rule removes them on the exact model up to step 5400; the chip run is queued. Dimensions 2.7 to 3.0 still to come.
+
+## 31 Dec 2026, 09:33: Attractors: both points of the engineer mended in the copy
+
+- Longest piece of work 4.8 ms (183 in one go before), same answers at all 302 places; in a browser on a slightly older copy the longest gap was 16.8 ms, app_att2 150. Sharpness back in 21, 21 and 22 s over three spells (app_att2 33, 141, 574).
+- Found on the way: a link from the tree to the flying sand left the sand on the tree's last number; mended, test fails on app_att2. Caption rule and the release of a pinch not yet seen in a browser.
+- Load: planted-fault runs were eight or nine at once (load 19 on ten cores). Now at most three each, at low priority (worlds/BUILD.md).
+
+## 31 Dec 2026, 09:34: first cold reader of the explanations
+
+- review_board/explanations_cold_reader_1.md. Clear but for a few places: magnets, butterfly, Mandelbrot, Chaos Game, spirals, hills and rivers. Not clear: logistic map, Julia sets, rules from 1991. The lead's copy for the reader lacked the titles of the things to try, so fault 1 is partly the lead's. The rest goes to the writer; a second reader follows.
+
+## 31 Dec 2026, 09:34: decisions after the cold reader
+
+- Mandelbrot: the ground between the crumbs of a dust set becomes dark grey, so that black means only "does not run away". Goes into the copy for app_man2, with a picture to the lead before the freeze.
+- Attractors: the slider under the rho diagram shows only a number; it gets a lasting name, in the present set. The two diagrams run opposite ways (single line right in rho, left in the logistic map); the text will say so.
+- Mandelbrot, by turns on the copy with old words: 12 late frames of 1,867 against 64 of 1,815 on the present page, in the second and third falls. To be repeated on the final copy; the aim is none.
+
+## 31 Dec 2026, 09:35: prepare.js installed (graphics device lost twice)
+
+- Alone in app/, fingerprint f1609e43100f. tests/whole/prepare.mjs: device lost at each of 24 moments and again .1 s after it is back; old file 10 of 24 wrong (engine builder), installed file 0 of 24 (run again by the lead). The browser check "losses" passes on the old file too, so it is no proof. Opening all six worlds on the real page is queued.
+- Open: with others on the chip the preparer gave up after 2.8 s with one pipeline built (one run). Pause and retry is next.
+- Attractors, in the copy: both sliders have lasting names, "Heat (rho) 28" and "Growth (r) 3.5".
+
+## 31 Dec 2026, 09:39: where things stand
+
+- Chaos Game, copy under test, 2560x1440: 0 late of 12,001 (show, 200 s), 0 of 1,501 (near), 0 of 2,701 (off); worst gap 16.8 ms.
+- Explanations, second version, read by the builders: Mandelbrot 7 of 9 new sentences right, 2 need words; Attractors 1 wrong (the ratios 4.31, 4.59, 4.65 belong just below rho 100, not from 229 down); Chaos Game 1 to change (a rule does not always shrink the whole shape). Toy and Forgeries to come, then a second cold reader.
+- Engine: words set and panel in scratch, waiting for the browser. All six explain.js files fit the panel's data shape (check needs no browser). Pause and retry for the preparer written, to be judged from old against new, four pages each.
+
+## 31 Dec 2026, 09:42: Chaos Game: opening unchanged on the desktop; the phone's first sand to be mended
+
+- same.mjs on the worded copy: desktop 14 of 14 moments up to 59.6 s the same (0.00%); phone 12 of 14, the two others are the rust sand from one side, as asked. chip 9/9, hand 18/18.
+- Decided: on the phone the first sand (2 and 5 s) also comes from beyond the top edge, before app_cg3.
+- Mandelbrot: film frame at the start of the dive passed by the lead; grey ground of the dust set seen once, right idea, final pictures to come.
+
+## 31 Dec 2026, 09:43: explanations, second version, to a second cold reader
+
+- Mended after the first reader and the builders: the 1991 program is named and explained; one text each for Hodge, Eat, NLUKY and Tube; rho, r and c explained before use; the grey ground in dust; the two diagrams that run opposite ways. A reader who has not seen the first version has it now.
+
+## 31 Dec 2026, 09:44: Forgeries: causes of the straight cut and the black pool
+
+- Straight cut: the edge of the grid. The eye followed the drop outside the land, where rivers and beds were not drawn. In the copy every reachable view stays on sand (27,648 views by calculation) and rivers run on over the cut side. Not yet seen on screen.
+- Black pool: another fault. The hand's rain fell on one spot and dug a pit; now a shower with about half the water. Not yet seen on screen.
+- Decided: the settling rule against spires goes in, acting only once the rain is over, if the chip run holds and no river moves.
+- Checkerboard gone on one very rough land at three picture sizes (drawing without the shortcut).
+
+## 31 Dec 2026, 09:45: second cold reader
+
+- review_board/explanations_cold_reader_2.md. Clear: spirals, Hodge. Clear but for a few places: the other twelve. Not clear: none (first reader: three). Tone reads as human; the old captions in the pictures do not. To cut: the Hodge paragraph from Eat, NLUKY and Tube; trims to butterfly, magnets, Mandelbrot. One last round with the writer, then the texts are frozen until a visitor or the board objects.
+
+## 31 Dec 2026, 09:46: the queue
+
+- 38 runs waited at 09:32, 55 at 09:46: more come than go. tools/slot.py has --first for the world nearest its freeze (tried: it passed three waiting runs, and a run that must be alone still was). Toy Universes has it now.

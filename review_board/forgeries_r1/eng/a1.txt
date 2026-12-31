@@ -17,3 +17,34 @@
 * c twice [{"back":1101},{"made":3,"lost":2},{"mode":"show","look":"sand","step":[814,1396],"drawn":150,"busy":0,"run":false,"rains":0,"out":[],"let":[false,false],"storm":7,"rough":"{\"seed\":4,\"H\":0.8,\"relief\":0,\"tilt\":0.25,\"grit\":0,\"dune\":0.035,\"wind\":0.0003}","depth":0,"paused":false,"lines":false,"words":"","errs":[],"unh":[],"sorry":""}]
 * c five [[[117.2,32,374],[117.2,32,669],[117.2,32,1121],[117.2,32,1760],[117.2,32,2431]],{"mode":"show","look":"sand","step":[2220,2429],"drawn":54,"busy":0,"run":false,"rains":0,"out":[],"let":[false,false],"storm":7,"rough":"{\"seed\":4,\"H\":0.8,\"relief\":0,\"tilt\":0.25,\"grit\":0,\"dune\":0.035,\"wind\":0.0003}","depth":0,"paused":false,"lines":false,"words":"","errs":[],"unh":[],"sorry":""}]
 == film.mjs desk
+[slot] waited 1731 s
+a01 [1.3,"show","sand",2,"Smooth sand. No valley anywhere.",0]
+a05 [5.5,"show","sand",150,"",0]
+a09 [9.7,"show","sand",972,"Rain. Each drop moves a few grains.",0]
+a14 [15,"show","sand",2196,"Every small channel draws more water, and grows.",0]
+a20 [21,"show","sand",3613,"Nobody drew these valleys. Water did.",0]
+a26 [27,"show","sand",4811,"",1]
+a31 [32.3,"show","sand",4946,"Two drops, let go side by side.",0]
+a36 [37.5,"show","sand",5044,"",0]
+a44 [45.8,"show","sand",5148,"",0]
+b_more [45.8,"yours","sand",5172,"Side by side, then about half the land apart.",0]
+c_mountain [45.8,"yours","mountain",5172,"",0]
+c_map [45.8,"yours","map",5172,"",0]
+c_planet [45.8,"yours","planet",0,"Rougher sand, the same rule.",0]
+c_clouds [45.8,"yours","clouds",0,"",0]
+d_sand [45.8,"yours","sand",760,"The land as it lies.",0]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: no button less
+    at window.press (<anonymous>:2:252)
+    at eval (eval at evaluate (:311:30), <anonymous>:1:5)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /Volumes/SSD1/code/research/chaos/review_board/forgeries_r1/eng/film.mjs:5:73 {
+  log: []
+}
+
+Node.js v22.17.1
+== film.mjs phone

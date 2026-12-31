@@ -64,3 +64,10 @@ d1 [114.8,"yours","","","",0]
 d2 [118.9,"yours","","","",0]
 errs [[],[]]
 == hidden.mjs
+[slot] waited 1729 s
+* never asked for ["",false]
+* on {"seen":0.027071,"hidden":0.000411,"hidden 10 s":0.000411,"contextHidden":"suspended","jump":0.27,"again":0.013613}
+* on, then off, then hidden and shown ["suspended","suspended",false]
+* asked for, and hidden at once {"hidden":0,"on":true}
+* stopped, hidden {"going":0.02472,"stopped":0.009434,"stopped, hidden":0.00021}
+== memory.mjs held

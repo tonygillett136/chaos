@@ -33,6 +33,7 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | "Try a tiny change" pressed, second drop | Its twin, right beside it. | A second drop starts right beside the first. |
 | "Drop two on a ridge" pressed | The nearest ridge. Side by side again. | Two drops start side by side on a ridge. |
 | No ridge was found | No ridge parts them here. Try after more rain. | There is no ridge yet that would send two drops different ways. Let it rain more, then try again. |
+| No other ridge was found, because the good ones have been used | (none) | There is no other ridge here that would send two drops different ways. Let it rain more, then try again. |
 | Slider or button gives rougher sand | Rougher sand, the same rule. | This sand is rougher. The same rain falls on it. |
 | "Different sand" | New sand. The same rain falls on it. | The sand has changed. The same rain falls on it. |
 | Pressed while it still rains | Let the rain finish first. | Please wait until the rain stops. |
@@ -98,6 +99,14 @@ A line is made of two sentences. The first says what was done, the second what c
 | Group | Roughness | Roughness |
 | Ends of the slider | smooth, rough | unchanged |
 | Button | Other sand | Different sand |
+| Number field for the sand | (none) | Sand number |
+| The same, spoken | (none) | Number of the sand. Type another whole number to get different sand. |
+| Its tooltip, or a note if there is room | (none) | The same number and dimension always give the same dry sand. |
+| Number field for the dimension | (none) | Set dimension |
+| The same, spoken | (none) | Fractal dimension to make the sand with, from 2 to 2.50 |
+| Not a whole number typed for the sand | (none) | Please type a whole number. |
+| Sand number out of range | (none) | Please type a number from 0 to 4,294,967,295. |
+| Dimension out of range | (none) | Please type a number from 2 to 2.50. |
 | Marks on the scale | asked, dry, near, far | wanted, dry, close, far (if four words do not fit: leave them out, because the note says it) |
 | Note, start | (none) | Fractal dimension measures how rough a surface is. A smooth surface has 2, and a very rough one is closer to 3. |
 | Note, dry, measured under 2 | Dry sand. Smooth: no dimension of its own. | The dry sand is smooth. |

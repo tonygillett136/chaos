@@ -18,8 +18,8 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | Rho 14, settled | Nearly every grain is at rest. | Nearly all the grains have come to rest. |
 | Rho 350 | The dust has found one loop. | The sand now runs along a single loop. |
 | Rho set to 28 | The butterfly again. | This is the butterfly shape again. |
-| Rho set to 14 | A lower dial. | The number rho is now 14. |
-| Rho set to 350 | A much higher dial. | The number rho is now 350. |
+| Rho set to 14 | A lower dial. | The heat, rho, is now 14. |
+| Rho set to 350 | A much higher dial. | The heat, rho, is now 350. |
 
 ## After the visitor does something
 
@@ -54,7 +54,7 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | When | Old words | New words |
 |---|---|---|
 | Button | One number | Change one number |
-| Opens; 28 to 60 | Sand marks the top of every swing. | The number rho rises from left to right. The sand marks how high the path climbs on each turn. |
+| Opens; 28 to 60 | Sand marks the top of every swing. | The heat, rho, rises from left to right. The sand marks how high the path climbs on each turn. |
 | 105 | For a moment, the storm repeats itself. | For a moment, the path repeats itself. |
 | 147.5 | Order. Only a few heights are left. | The path repeats, and only a few heights are left. |
 | 156 | Now only two. | Only two heights are left. |
@@ -65,7 +65,8 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | 329 | The storm has calmed into one loop. | The path has settled into a single loop. |
 | The sweep is over | Turn the dial, or type a number. | Your turn. Move the slider or type a number. |
 | The diagram did not load | The tree could not be fetched. | This diagram could not be loaded. |
-| Slider, spoken name | The dial, rho / The dial r / The dial, r | The number rho / The number r / The number r |
+| Slider, visible name before the number | (none) | Heat (rho) (under the logistic map: Growth (r)) |
+| Slider, spoken name | The dial, rho / The dial r / The dial, r | Heat (rho) / Growth (r) / Growth (r) |
 
 ### The answer under rho (`kinds.js`)
 
@@ -96,7 +97,7 @@ ${times} is "one height" or "${n} different heights".
 
 | When | Old words | New words |
 |---|---|---|
-| Opened from the flying sand | One dial, turned slowly. | This is the logistic map, a very simple rule that can also become chaotic. The number r rises from left to right. |
+| Opened from the flying sand | One dial, turned slowly. | This is the logistic map, a very simple rule that can also become chaotic. The growth rate, r, rises from left to right. |
 | Opened from the tree of rho | The simplest rule that splits like this. | This is the logistic map, a much simpler rule that splits in a similar way. |
 | First split (stands 1.4 s) | One answer becomes two. | One value splits into two. |
 | Second | Then four. | Two split into four. |
@@ -157,7 +158,7 @@ ${times} is "one height" or "${n} different heights".
 | Group | Where to look | Choose a picture |
 | Pictures | The butterfly, Two still points, One loop | Butterfly, Coming to rest, Single loop |
 | Pictures | Its tree, The simplest rule, One value | Changing rho, Logistic map, One value |
-| Field names | rho, the push / sigma / beta | rho / sigma / beta |
+| Field names | rho, the push / sigma / beta | heat (rho) / sigma / beta |
 | Not a number | That is not a number. | Please type a number. |
 | Out of range | It goes from ${a} to ${b}. | Please type a number from ${a} to ${b}. |
 | Note | Near 327 about two starts in a hundred never join the loop. | When rho is near 327, about two grains in a hundred never join the loop. |

@@ -60,3 +60,15 @@ Since 31 December the folder is its own git repository, pushed to a public place
 ## Open the page without a browser before you queue (31 December)
 
 A turn on the chip costs about 25 minutes of waiting. The Chaos Game lost one because its page stopped while loading, which its node suites could not see. Before you queue anything on a changed copy, build the whole page on a stand-in, run some seconds of frames and press every button; the Chaos Game's `opens.mjs` does it in under two minutes and can be copied. It does not see pictures or shader mistakes.
+
+## Captions above buttons (31 December)
+
+The new button words are longer, so on a phone the buttons can take two rows and cover the caption (found in Toy with "Stop comparing"). The caption and the phone panel sit above the buttons' measured height, not above a fixed one. The check of fit covers every combination of buttons that can occur, at 390, 740, 900 and 1280 wide, and waits until things have settled.
+
+## Work on the processor (31 December)
+
+Planted faults and long sums that need no browser: at most three processes at a time for each builder, started with `nice -n 10`. Eight or nine at once (seen at 09:32, load 19 on ten cores) slow the person who is using the Mac and make every timing on the chip worthless.
+
+## Going first (31 December)
+
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: Toy Universes, until app_toy2 is frozen.

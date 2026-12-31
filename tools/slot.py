@@ -1,19 +1,20 @@
 """Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
+--first goes ahead of the queue: only for the world the lead has named (31 Dec), and not with --alone.
 --alone waits until nobody else has a turn (for timings). Killed after --max seconds (default 300) so that nobody holds a turn for ever.
 Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
 import fcntl,os,signal,subprocess,sys,time
 D=os.path.join(os.environ.get('SLOTS','/tmp/chaos_slots'));os.makedirs(D,exist_ok=True)
 a=sys.argv[1:]
 if '--' not in a:sys.exit(__doc__)
-i=a.index('--');o,cmd=a[:i],a[i+1:];alone='--alone' in o;most=float(o[o.index('--max')+1]) if '--max' in o else 300
+i=a.index('--');o,cmd=a[:i],a[i+1:];alone='--alone' in o;first='--first' in o and not alone;most=float(o[o.index('--max')+1]) if '--max' in o else 300
 def take(name,how,wait=False):
     f=open(os.path.join(D,name),'w')
     try:fcntl.flock(f,how|(0 if wait else fcntl.LOCK_NB));return f
     except BlockingIOError:f.close();return None
 t0=time.time();held=[]
-long=None
-while True:
+long=gate=None
+while not first:
     gate=take('gate',fcntl.LOCK_EX,True)            # one at the door at a time, so whoever waits to be alone gets a turn
     if not alone:break
     free=take('long',fcntl.LOCK_EX)                 # a long run is on: wait outside, not in the doorway (31 Dec: one shut out 20 others)
@@ -25,9 +26,10 @@ else:
         for k in range(3):
             f=take(f'slot{k}',fcntl.LOCK_EX)
             if f:held=[f];break
-        else:time.sleep(.25)
+        else:time.sleep(.02 if first else .25)
 if most>400 and not alone:long=take('long',fcntl.LOCK_SH,True)
-gate.close();w=time.time()-t0
+if gate:gate.close()
+w=time.time()-t0
 if w>2:print(f'[slot] waited {w:.0f} s',file=sys.stderr)
 p=subprocess.Popen(cmd,start_new_session=True)
 def stop(*_):

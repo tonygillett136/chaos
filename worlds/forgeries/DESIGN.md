@@ -232,3 +232,23 @@ The referee saw the steel drop stop halfway. Confirmed: my earlier ".43 to .47 a
 - **At 128 cells, exact rules, land 4, storms 7, 8 and 9, ten moments each:** a pair with two shores at 30 of 30 moments; on bare ground at 25 of 30, and the old choice did not even look for it. (`tools/pairs.mjs`)
 - **Lands 5 and 6 (storms 8 and 9):** dunes close real basins there. Two shores at 1 of 10 moments each. Nothing may promise them on other sand.
 - At the page's own 768 cells: test written (`arrive.mjs`), result to follow.
+
+At the page's own 768 cells (21 moments each, `arrive.mjs`): a pair with two shores at 10 of 21 moments for storm 7, 11 of 21 for storm 8, 21 of 21 for storm 9; ends .41 to .48 apart. So the pair is now chosen at one fixed step, 80 after the last drop of rain, and not at a time: a slow machine sees the same ending.
+
+## Decisions after the first board (31 December, 09:44)
+
+Built in a scratch copy, not yet installed. What has been checked is said beside each point.
+
+- **The first minute:** smooth sand until 2.5 s, rain over at 25 s, two drops, then from 46 s the same sand bends into a ball in one movement, both ways still lit, on a dark floor with a soft shadow. No cut and no fade. Strip looked at every .25 s and passed by the lead; it starts a little faster and stands closer to the floor since then (not looked at again).
+- **One level sea** on true heights in Planet, Mountain, Map and ruler: 35% of the land lies under it. The two ways end at the shore.
+- **Rougher sand keeps its large hills** (dune height .035 at every setting); only waves shorter than a sixth of the map are added. Before, the dunes sank as the slider rose, so "the same land, rougher" was not true. Large shapes compared with the smooth land, correlation: .73 before and 1.00 now at .6.
+- **Two figures for the dimension after rain,** near (1/128 to 1/64 of the map) and far (1/16 to 1/8), taken again as the land dries. Under 2 is called smooth.
+- **What rain does to roughness** (256 cells, ten lands, three storms, two ways of measuring): on the smooth dunes the dimension rises at both scales, 30 of 30 by both measures. On the roughest sand it falls at the near scale, 30 of 30 by both; at the far scale the two measures disagree (22 of 30 up, 30 of 30 down). So the page says nothing general about rough sand.
+- **The checkerboard** on very rough sand was the picture's first pass, which trusted too low a figure for the steepness. Beside a picture without that pass: up to 134 of 14,400 tiles wrong before, none now, at three picture sizes and three moments (one land).
+- **The straight cut across the slope** (passer-by) is the edge of the land seen from outside: the eye had followed a drop out of it, and the rivers stopped being drawn there. Now no view of the visitor's may leave the sand (the picture's middle four fifths end on it), and rivers and coloured beds go on over the cut side.
+- **The black pool with straight sides** is a pit dug by the hand's own rain, all of which fell on one spot. It falls now as a shower round the finger, with a little over half the water.
+- **The ridge button** never shows a ridge within .15 of one already shown.
+- **Asked for while the graphics device is away:** a tap, a button, a link or an Undo waits and is carried out when it is back.
+- **No sound object exists** before Sound is pressed. The installed page fails that check, the new one passes.
+- **Words and buttons:** what stands above the buttons is placed by their measured height.
+- **What holds, by the referee's own model:** one drop fewer moves nothing in 191 of 200 trials and .09% at most; other rain moves 36%; the ridge is a true watershed; the ruler counts rightly.

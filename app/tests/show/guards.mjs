@@ -86,5 +86,6 @@ const run = async (f, i) => {
   const text = await new Promise(r => { let o = ''; const c = spawn(process.execPath, [`${app}/tests/show/${TEST}.mjs`, 'real']); c.stdout.on('data', d => o += d); c.stderr.on('data', d => o += d); const kill = setTimeout(() => c.kill(), 200000); c.on('close', () => { clearTimeout(kill); r(o); }); });
   fs.rmSync(dir, { recursive: true, force: true }); return text.split('\n').some(l => l.startsWith('FAIL') && l.includes(f[3])) ? null : text.slice(0, 600);
 };
-let good = 0, next = 0; await Promise.all(Array.from({ length: +process.env.JOBS || (SOUND ? 2 : 8) }, async () => { while (next < F.length) { const i = next++, r = await run(F[i], i).catch(e => e.message); if (r === null) good++; else console.log('NOT CAUGHT ', F[i][3], '|', r); } }));
+if (os.getPriority() < 10) os.setPriority(10);          // at most three at once and behind everything else, whoever starts it (worlds/BUILD.md, Work on the processor)
+let good = 0, next = 0; await Promise.all(Array.from({ length: Math.min(3, +process.env.JOBS || (SOUND ? 2 : 3)) }, async () => { while (next < F.length) { const i = next++, r = await run(F[i], i).catch(e => e.message); if (r === null) good++; else console.log('NOT CAUGHT ', F[i][3], '|', r); } }));
 console.log(`${good} of ${F.length} planted faults were caught by the check meant for them`); process.exit(good == F.length ? 0 : 1);

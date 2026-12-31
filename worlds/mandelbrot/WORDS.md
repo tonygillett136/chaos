@@ -32,7 +32,7 @@ Words used throughout: **zoom**, **edge**, **small copy** (always "almost", neve
 
 | When | Old words | New words |
 |---|---|---|
-| Both the same | Two rules, the same so far. | One of these two Julia sets gets a slightly different number c. (Stands for the first 4.5 s. If the values are .05 or more apart: One of these two Julia sets gets a different number c.) |
+| Both the same | Two rules, the same so far. | The number c is changed slightly for one of these two Julia sets. (Stands for the first 4.5 s. If the values are .05 or more apart: The number c is changed for one of these two Julia sets.) |
 | One changes | Now one of them changes, by a hair. | Delete: the line before it stays. |
 | in and out, the balls still there | One holds. One is dust. | One Julia set stays in one piece, and the other has broken up into dust. |
 | in and out, one ball has gone | One ball stays. One could not. | One ball stays near its set, and the other has flown away. |
@@ -77,12 +77,15 @@ Words used throughout: **zoom**, **edge**, **small copy** (always "almost", neve
 | Button | All ${n} / Fewer | Show all ${n} / Show fewer |
 | Tooltip | ${name}, on the 1991 screen | ${name} (opens on the 1991 screen) |
 | Group | This place / This Julia set | This place / This Julia set |
-| Fields | across, up | across (x), up (y) |
+| Fields | across, up | real part, imaginary part |
 | Field | width of the view | width of the view |
 | Field | steps | iterations |
 | Note, whole view | The whole set. | The picture is not magnified. |
 | Note, closer | ${n} times closer. | Magnified ${n} times. |
 | Note | ${n} steps at most. | The page tries at most ${n} iterations for each point. |
+| Note, one Julia set, a link asks for more than the limit | (none) | This picture uses ${n} iterations, the most this page allows. |
+| Note, one Julia set, the full count was given up | (none) | This picture uses ${n} iterations, because more would take too long on this device. |
+| Typed number of iterations out of range | (none) | Please type a number from ${a} to ${b}. (The limit is being measured. For now: from 10 to 5,000.) |
 | Group | One rule, c | One value of c |
 | Fields | c, across / c, up | c, real part / c, imaginary part |
 | Button | Place c by hand | Choose c on the picture |
