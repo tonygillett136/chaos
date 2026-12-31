@@ -90,3 +90,4 @@ A check of layout first asserts that the thing it measures is there: exactly the
 **The shared engine closes** (31 Dec, 12:40): `app/src/engine` gets one more install from World 1 and then stays as it is until app_man2, app_for2 and app_toy3 are frozen. After a change that cannot reach your world, repeat only opening, words and one live minute, and say so in the brief.
 - Since 12:35 on 31 Dec, `--first` is first come, first served among itself as well. Take a waiting run out of the queue when a newer one replaces it.
 - End only processes you started yourself, by their number. Never `pkill` or `killall` by name: other builders' tests have the same names (31 Dec, 13:08).
+- Every test ends by itself: give it a limit (120 s for tests without a browser). On 31 Dec one turned for 65 minutes at full load and made every timing worse.

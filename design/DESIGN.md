@@ -102,6 +102,8 @@ Nothing emits light. One lamp, from the upper left. One grain size. No bloom. St
 | Black glass | 0.22 0.012 70 | | Lightness spread, 5th to 95th percentile | at least 0.35 |
 
 Camera, world 1, as eye; target x, z; lens: low (0, 1.25, -1.47); 0, 0.15; 1.75. High (0, 3.35, -2.45); 0, 0.06; 2.25. Crossing (0.12, 1.0, -1.34); 0.12, 0.04; 1.9. At least 6 s each; cuts under reduced motion.
+The camera steps back, by 15% at most, so that the sign round a magnet is not cut by the window. Known: with the magnets at full strength, a sign can be cut at the edge: with two weights, and after a pair when the strength is then raised. Measured and bounded in `app/tests/whole/marks.mjs`.
+**First camera point after the board** (later, not in `app_r7`): when the strength is let go of, the camera could glide to the resting view of the new strength.
 **One ending per grain**, worked out at that grain's own centre, never blended where a grain is at least two pixels wide. Smaller than that the bed shows an average, and look closer says so.
 **A press lands on the grain under the finger**, found on the raised ground, not on a flat plane beneath it. Peaks are domes, not thorns. Magnets are objects with shapes; one that repels differs in shape.
 Height in world 1 is how far the swing wandered: lower is farther; the three hills are domed by hand. Ground rises only where colour lies, so bare sand gives nothing away. **End small, not wide.** Thumbnails of the six must be tellable apart at a glance.

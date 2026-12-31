@@ -272,3 +272,27 @@ The three acts are approved. Changed since the first strip (P: processor only, n
 - **The butterfly's tree at 1280 (400 px outside).** While the sweep runs, the eye goes along with the brass line and comes near it. The start of the tree is meant to leave the picture then, and comes back when the eye draws away at the end. The test asked for the whole bed at every moment; while the dial goes by itself it now asks for the butterfly over the brass line and for the place where the sand lands. That the finished tree is all in the picture is not asked here; the strips of the show are where it was seen.
 - **The small copy at 1280 (2162 px outside).** The page first shows the whole tree, until the gap with three values is poured, and then dives into it. At the test's first look the eye was on its way into the small window, and everything outside that window must leave the picture. The size of the number is the size of the enlargement. The test now leaves out this one look and judges the view the eye arrives at.
 - **The small copy at 390 (291 px outside).** The same dive, the same look; the enlargement on a narrow window is smaller, so the number is.
+
+**Browser runs of 31 December, afternoon, on the scratch copy.** `finger.mjs` 20 of 20 (`app_att3`: 12). At the letting go the eye's first step is .003 (`app_att3`: .188). Act 3: all sand lies 3 s after the fall begins, the grains come after 4.5 s, on both sizes. Still wrong there, and mended since:
+
+- **The number box, pressed a second time without leaving it,** kept the old digits behind the new ones ("229.653.04"). The browser undoes a selection only after the click. The earlier mend passed no browser run; this one takes hold at the press itself.
+- **The tree went soft, on the phone double, in the first half second of act 3:** the bed fell back to its older, coarser picture. It is now drawn in full until the sand lies.
+- **At 710 px wide** "Find a small copy", longer than its forerunner, was cut off. Between 701 and 760 px the row is set a little closer.
+- Two tests were behind the page. `words.mjs` saw only some of the five pinches, because the show by itself now begins after 90 s untouched; the test now touches the page. `told.mjs` read the slip at the very moment of parting, but the words standing are left to be read first; it now waits for the new sentence.
+
+**The show's pairs are chosen, so do not quote them as typical.** In act 3 the start is drawn at random from the butterfly, and drawn again until the first grain passes beyond the middle of both wings within the first 3 s (1.86 model units). Otherwise a visitor may see a small ring and no butterfly. This holds for the show by itself only: a start that a visitor asks for is never exchanged. When the two part is not looked at, but the choice does shift it a little. `starts.mjs`, a thousand starts each, no browser (random, so the last digit changes from run to run):
+
+| | on both wings within 3 s | part, middle | one in ten before | one in ten after | on the dotted stretch |
+|---|---|---|---|---|---|
+| the show's | 100% | 3.32 | 1.96 | 5.27 | 91.0% |
+| any start | 64.4% | 3.55 | 1.99 | 5.77 | 90.7% |
+
+Times are in model units; one second on screen is .62 of them. Every figure about how long pairs stay together must come from unchosen starts (`pairs.mjs`).
+
+**`rain.mjs` in the browser.** `app_att3` 0 of 5: falling sand stands up to 19.5 high, ten times the butterfly. The scratch copy no longer leaps, but passed only 1 of 5. Two failures were the page's: after "Show flying sand" over the tree the butterfly grew while it was still letting go, and its sand stood 2.29 high, over the test's 2.2. The limit stays; the same straight fall as in act 3 now goes before the way back, so that the new cloud flies about 5.2 s after the press instead of 4. The other two were the test's: the "2 grains still in the air" were the two grains themselves.
+
+**The second visit to the panel** (36 checks each): 35 at 1280 and 390, 33 at 900 and 780. In a small part of the tree the row of buttons ran out of the window at 900 and 780, because the stretch shown (such as "3.83 to 3.86") stands in it too. Between 701 and 1040 px that stretch is left out; the small print of the whole tree still shows where one is. The other two (19 px at 390, 41 px at 780) were the sweep on a tall window: the test asked for the corners of the bed, where no sand lies, while the eye goes along with the butterfly. It now asks for the butterfly over the line there too, as on a wide window.
+
+**A test that turned for ever.** One run of `alone.mjs` stood at full load for 65 minutes. Stopped in place by the debugger, it was at the line that prints where two results differ: if the same press gave the same result in one act and another in the other, it compared the equal pair beyond its end without a limit. The difference itself was the known one, a pair that had parted early ("Start them closer"). No code of the page was running. Mended, and every test built on `standin.mjs` is now ended from beside after 120 s with a FAIL (`LONGEST`; proved with a loop that never lets go).
+
+The page's own open loops were read through for the same fault. The show's draw-again stops at 200 tries. The one loop that could have run away, the points of a grain's line if the grain itself did, was tried at 750 settings to the ends of what the page accepts: the longest step is 319 units, none runs away.

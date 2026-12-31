@@ -239,4 +239,6 @@ Another bed, or another moment, may decide differently; the page goes by what th
 4. The width of the cut.
 5. Joined edges.
 6. A push only under the hand.
+7. Two style rules let the buttons at the foot wrap on a phone (`.mp-foot` for narrow windows, and `.mp.slim .mp-foot`). The second decides; take the first one's wrapping out, if the checks at all widths still pass.
+8. Two remarks of the engineer's, for the editor: "Swimmers" and "small waves" are two names for one thing, and "the shifted one" could be "the one with the moved cut".
 

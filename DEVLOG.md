@@ -1606,3 +1606,33 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Passer-by on app_att3: opening holds on both sizes; buttons to come.
 
 - 13:18, all builders alive. Mandelbrot's full run: all pass but long, 11 of 13 (a map takes 10.9 and 14.2 s at load 11, no late frame); two parts repeated in quiet. Forgeries' final run: failures in room, sea (1 of 3), views, chip (books of sand -.54), hard; touch ran nothing. The builder was waiting for the end of the run; woken by the lead. World 1: pair 13 of 13, 676 texts within three lines.
+
+- Attractors, 13:25: letting go of a cloud 20 of 20 in the browser (app_att3 12), first step .003 instead of .188. The number box still kept the old digits on a second press: seen only in the browser; mended again, queued.
+- Attractors: the fall between acts 2 and 3 passed by the lead from stills (attractors_1325_fall_desk.jpg). On the phone the random pair stayed in a small ring: the show now draws starts until both wings are visited within 3 s.
+
+- Forgeries, 13:27: of six failures in the final run the page was wrong in one (number fields 36 px high, now 44). No sand is lost: drying water carries it, and the 64-bit model gives the same .54 (books then close to 9e-15). Shore: old numbers in the check; a second ruler agrees exactly. Two empty checks found by the builder (spires read water, phone tested nothing). Every changed check has to be shown failing before the install. 13 of 57 planted faults run, all named.
+
+## 31 Dec 2026, 13:29: The Chaos Game, round 3 closed
+
+- PASS: art director, passer-by. NOT YET: rival and explorer (the same point: the dark fern lies there before it is drawn), referee (a number, an untrue closing sentence), engineer ("Surprise me" searches in one go, up to 29.5 ms on the page; tests blind to six faults). All built in the scratch copy but the search in pieces.
+- Pictures left out inside a leaf: seen once, not in two repeats, cause unknown, not held against the page. World 1 drew 5,998 of 5,998. The way into a leaf, 9.9 against 9 ms, stays open for the release.
+
+- World 1, 13:31: step back check 9 of 11, all four planted faults caught. Usual strength whole from the six worst starts (3 to 12 px clear). At full strength a sign is cut: at rest when a pair was let go before the strength was raised (34 px at 390, 70 at 900), and with two weights from the opening's place at 390 (38 px). Lead: accepted as known, kept in the check with a bound, told in the brief; the camera stays closed until after the board.
+- Attractors: the leap of falling sand is gone (app_att3 up to 19.5 high, butterfly 1.9); "Show flying sand" now begins with the straight fall.
+
+- Mandelbrot, 13:38: both map parts of long pass alone on the chip (load 16 to 18): 6.5 s at 5,000 and 7.6 s at 200,000 at the black neck; sharing the chip 10.9 and 14.2 s. clumsy 6, memory 6, wheel 18, hand 16, all passed. Left: a few suites, two timings, install.
+- Attractors: panel visits 68 of 72; one real fault (row of buttons out of the window at 780 and 900), mended. World 1's picture suites: hills 13 of 14 (one block 2.64 levels, limit 2, cause sought), parity outdated.
+
+- Toy, 13:41: four of the engineer's five faults caught by name; the fifth breaks nothing on the new set (a second style rule does the same), planted again where it decides. seen 20 of 20, bench 21 of 21, older faults 9 of 9 so far. Seven turns and the live minute to go.
+- 13:39: a test of ours (attractors/alone.mjs) found running for 65 minutes at full load; its builder looks for the cause.
+
+- Attractors, 13:41: the endless run was a loop in the test's own printing, not in the page; tests now end after 120 s. Cost run on the scratch copy FAILED: tree 13.2 ms in its worst second at 2560x1440, way back 11.5 (limit 9; app_att3 10.2; load 16). Suspect: the bed drawn in full on every frame. Measured by turns next; no install before.
+
+- Attractors, 13:44: the art director's seam found by the lead in their pictures (big/0064 at 27.4 s, 0072 at 31.3 s; crop worlds/progress/attractors_1348_seam_at_27_and_31s.jpg): an upright edge near x 915 and 875 of 2560; left of it the sand is out of focus, right of it sharp, with pale patches where the ground shows through. Looks like the lens blur's near and far parts not meeting (inferred), not like lost grains.
+- Chaos Game: "Surprise me" now searches in 48,776 pieces over 1,000 searches, longest 1.1 ms on repeat, same shapes; More open with 49 shapes into three leaves: no picture left out at 2560. Leaving out hidden grains changes 9 to 88 pixels: stays off.
+
+- Attractors round 3, art director, 13:45: NOT YET, for the seam alone ("mend it and I pass the world"). Four wishes sent to the builder. To come: passer-by, engineer.
+
+- Forgeries, 13:45: the new set is dearer than app_for1 (medians by turns, load 14 to 17): 25 s 12.2 against 11.5 ms, 41 s 12.0 against 9.4; the water costs the same, the scene more. Suspect: the clouds' code still in the shader. No install until it is no dearer (within .3 ms) and "back to the sand" and "rougher sand", which failed again in the repeat, are explained.
+
+- 13:49: all builders alive; 9 front runs, 20 ordinary ones. Mandelbrot: last suites (bench, facts, referee) next in the front queue.
