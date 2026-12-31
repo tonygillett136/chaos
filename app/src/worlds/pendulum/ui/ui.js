@@ -118,7 +118,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     const t = store.state.starts.find(t => t.id === s.id), extra = (look && tagged(t) ? L.twinTook(took) : '') + (heldEnds.has(s.id) ? L.heldAlso(heldEnds.get(s.id)) : ''); if (!t) return;
     if (duo && (s.id === duo.a || s.id === duo.t)) {
       const [a, w] = [duo.a, duo.t].map(id => store.state.starts.find(z => z.id === id)); if (!a || !w || bent(a) || bent(w)) duo = null;
-      else { if (ends.has(a.id) && ends.has(w.id)) { const d = duo; duo = null; tell(`${L.second(d.grains)} ${L.instead(ends.get(w.id), ends.get(a.id))}${open && !magnetOnly && times.has(a.id) && times.has(w.id) ? L.bothTook(times.get(a.id), times.get(w.id)) : ''}`, 'compare', 12000); } return sync(); }
+      else { if (ends.has(a.id) && ends.has(w.id)) { const d = duo; duo = null; tell(`${L.twinsEnd(d.grains, ends.get(a.id), ends.get(w.id))}${open && !magnetOnly && times.has(a.id) && times.has(w.id) ? L.bothTook(times.get(a.id), times.get(w.id)) : ''}`, 'compare', 12000); } return sync(); }
     }
     if (sent.has(t.id)) { const q = sent.get(t.id), w = `${q.moved} ${L.instead(got, bent(t) ? null : q.from)}${extra}`; tell(w, 'compare', 10000); }
     else if (tagged(t)) { const b = store.state.starts.slice(0, store.state.starts.indexOf(t)).findLast(x => !tagged(x)), [, size, turn] = t.tag.split(':'), was = b?.r === t.r && !bent(t) && !bent(b) ? ends.get(b.id) : null;   // an ending under other rules is not a fair comparison

@@ -300,3 +300,12 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Number fields are 44 px high,** so that a finger finds them.
 - **After Pause the picture is not at rest at once.** For about 3 s some thin patches of water still come or go, with the land standing still. It is a real fault, small, and app_for1 has it too. Read in the code: the water that joins or leaves a river is counted per picture and not per second, and pictures go on during Pause. To be mended in the next set: nothing of the water's drawing moves while time stands still.
 - **Two checks were wrong and the page was right:** "rougher sand" read the slider before the panel had been refreshed; "back to the sand" compared before the water lay still. Both now wait, and each has a planted fault that it must name.
+
+## The hidden rain of the second act, and the install (31 December, 14:47)
+
+- **What it is.** The show's second act repeats the rain twice, once without one drop and once with other drops. Most of both rains is worked out beforehand, out of sight, from 27.1 to 65.5 s of the show (counted at 60 pictures a second), 4 steps per picture. The act begins at 67 s, so the margin is 1.6 s.
+- **What it costs.** At 41 s a picture takes 10.47 ms on the chip against 8.60 in app_for1; without the hidden rain 8.72 (medians of three turns each, alone, 2560 wide). At 25 s 10.61 against 10.54.
+- **The rule "not dearer than app_for1" was waived by the lead at 41 s,** because the show's dearest moment does not rise (10.47 against 10.61 in the rain, worst picture 11.85 against 11.80) and nobody should wait at 67 s.
+- **On a slower chip the show waits.** Tried with 1 step per picture: from 67.1 to 93.9 s the land stands with its rivers running while the line says "The same rain falls again, but with one drop missing.", before any rain falls. A second wait of the same kind follows before the last rain. To be mended for the release: the line must not come before the rain.
+- **Three steps per picture are not ready by 67 s.** The second storm still had to be finished at about 81 s.
+- **Installed** on 31 December at 14:19, with explain.js unchanged; its button comes later.

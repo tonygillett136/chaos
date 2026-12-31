@@ -40,7 +40,15 @@ export const L = {
   guess: (said, got) => `${said === got ? 'You were right. ' : ''}${L.ended(got)}${said === got ? '' : ` ${guessed(said)}`}`,
   again: (was, got) => was == null || moving(got) ? L.ended(got) : was === got ? (no(got) ? 'Again, the weight did not stop at any magnet.' : `The weight stopped at ${the(got)} again.`) : no(got) ? L.ended(got) : `This time the weight stopped at ${the(got)}.`,
   // Two weights let go together. The distance in whole grains, and "less than one" only when it is.
-  twin: g => `Two weights start together, ${far(g)} apart.`, second: g => `The second one started ${far(g)} away.`, twinLook: 'Looking for a starting point nearby that ends differently.',
+  twin: g => `Two weights start together, ${far(g)} apart.`,
+  /** Both of two weights have stopped, or are no longer watched: which one is where. The distance is left out where the whole would take a fourth line of 40 letters. */
+  twinsEnd: (g, first, second) => {
+    const did = id => no(id) ? 'did not stop at a magnet' : `stopped at ${the(id)}`, WATCH = 'still moving when we stopped watching.', d = `started ${far(g)} away`;
+    if (moving(first) || moving(second)) return moving(first) && moving(second) ? `Both weights were ${WATCH}` : moving(second) ? `The first weight ${did(first)}. The second was ${WATCH}` : `The second weight ${did(second)}. The first was ${WATCH}`;
+    if (no(first) && no(second)) return `The second weight ${d}. Neither weight stopped at a magnet.`;
+    const end = first === second ? 'stopped at the same one.' : no(first) || no(second) ? `${did(second)}.` : `stopped at the ${name(second)} one.`, full = `The first weight ${did(first)}. The second ${d} and ${end}`; return full.length > 120 ? `The first weight ${did(first)}. The second ${end}` : full;
+  },
+  twinLook: 'Looking for a starting point nearby that ends differently.',
   twinNone: 'Every starting point we tried nearby ends in the same way. Try moving a magnet.', bothTook: (a, b) => ` The two weights took ${sec(a)} and ${secs(b)}.`,
   noDive: why => why === 'moving' ? 'Too many weights are still moving when we stop watching. Try more friction.' : why === 'one' ? 'Every place we tried ends in the same way, so we found no edge.' : 'We found no edge that still shows detail when magnified. Try less friction.', diving: 'Looking for a good place to zoom in.', plainer: 'From here on there is less detail.', slipperier: 'With less friction, you may be able to zoom in further.', slip: 'Use less friction', dive: 'Zoom in to the edge',
   clipOld: 'The settings have changed since this weight was let go. Let one go again to film it.',

@@ -71,42 +71,43 @@ const SLOPE = .605; const TIP = .02;                       // before the relief 
   return vec4f(hill, top, bowl, dome);
 }`;
 
-// The shape pressed round each magnet; a repeller's is cut deeper and throws out ticks.
+// The sign pressed round each magnet: a shallow, soft, even line, far shallower than a weight's groove and clear of the coloured mound. A repeller's is deeper and throws out ticks.
 export const MARK = COMMON + /* wgsl */`
 @group(0) @binding(1) var<uniform> which: vec4u;
 @group(0) @binding(2) var<storage, read> points: array<vec2f>;
 struct V { @builtin(position) pos: vec4f, @location(0) p: vec2f, @location(1) @interpolate(flat) i: u32 };
 @vertex fn vs(@builtin(vertex_index) v: u32, @builtin(instance_index) i: u32) -> V {
-  let m = u.sheet[which.x].mag[i]; let s = sqrt(abs(m.z)); let c = vec2f(f32(v & 1u), f32(v >> 1u)) * 2. - 1.; let p = c * (.56 * s + .03); let w = m.xy + p;
+  let m = u.sheet[which.x].mag[i]; let s = sqrt(abs(m.z)); let c = vec2f(f32(v & 1u), f32(v >> 1u)) * 2. - 1.; let p = c * (.62 * s + .06); let w = m.xy + p;
   return V(vec4f(w.x / H, -w.y / H, 0, 1), p, i);
 }
 fn line(p: vec2f, a: vec2f, b: vec2f) -> f32 { let e = b - a; return length(p - a - e * clamp(dot(p - a, e) / max(dot(e, e), 1e-9), 0., 1.)); }
 @fragment fn fs(v: V) -> @location(0) f32 {
   let m = u.sheet[which.x].mag[v.i]; let s = sqrt(abs(m.z)); let slot = u32(m.w); let p = v.p / s; var d = 9.; let push = m.z < 0.;
-  let q = select(p, p * .80, push);                          // a little larger, to clear the rim of the bowl
+  let big = select(1.3, 1.25, push); let q = p / big;       // the outlines of pigments.js, drawn larger; a repeller's leaves room for its ticks
   if (slot == 0u || slot == 6u) { d = abs(length(q) - .27); if (slot == 6u) { d = min(d, abs(length(q) - .185)); } }
   else { for (var i = 0u; i < 32u; i++) { d = min(d, line(q, points[slot * 32u + i], points[slot * 32u + (i + 1u) % 32u])); } }
-  if (push) { d /= .80; let a = atan2(p.y, p.x); let k = 6.28318 / 12.; let b = (fract(a / k) - .5) * k; let r = length(p); let along = vec2f(r * cos(b), r * sin(b)); d = min(d, line(along, vec2f(.445, 0), vec2f(.525, 0))); }
-  return -.020 * (1. - smoothstep(.006, .022, d * s)) * select(1., 1.5, push);
+  d *= big;
+  if (push) { let a = atan2(p.y, p.x); let k = 6.28318 / 12.; let b = (fract(a / k) - .5) * k; let r = length(p); let along = vec2f(r * cos(b), r * sin(b)); d = min(d, line(along, vec2f(.50, 0), vec2f(.57, 0))); }
+  return -.013 * (1. - smoothstep(.006, .050, d * s)) * select(1., 1.5, push);
 }`;
 
-// How far each place has filled with colour. Red: the hills first, then a ragged handful for every place a bob was let go from. Green: the handfuls alone.
+// How far each place has filled with colour. Red: the hills first, then a ragged handful for every place a bob was let go from. Green: the handfuls alone. Blue: the ground of the signs, where grains arrive by chance and not in the rows of 1991.
 export const FILL_BASE = COMMON + FULLSCREEN + /* wgsl */`
 @group(0) @binding(1) var<uniform> which: vec4u; @group(0) @binding(2) var<storage, read> now: array<u32>;
-@fragment fn fs(@builtin(position) q: vec4f) -> @location(0) vec4f { let p = q.xy / 256. * 2. * H - H; let L = u.sheet[which.x]; var f = 0.;
-  for (var i = 0; i < i32(L.a.x); i++) { let m = L.mag[i]; if (m.z > 0.) { let s = sqrt(m.z); let d = distance(p, m.xy); var k = 1.05 * (1. - smoothstep(.08 * s, .34 * s, d));
+@fragment fn fs(@builtin(position) q: vec4f) -> @location(0) vec4f { let p = q.xy / 256. * 2. * H - H; let L = u.sheet[which.x]; var f = 0.; var sign = 0.;
+  for (var i = 0; i < i32(L.a.x); i++) { let m = L.mag[i]; { let s = sqrt(abs(m.z)); sign = max(sign, 1. - smoothstep(.62 * s, .95 * s, distance(p, m.xy))); } if (m.z > 0.) { let s = sqrt(m.z); let d = distance(p, m.xy); var k = 1.05 * (1. - smoothstep(.08 * s, .26 * s, d));
     if (k > 0. && L.a.y > 0.) {                               // a hill wears colour only where its own endings lie
       var own = 0.; for (var j = 0; j < 9; j++) { let c = vec2i(floor((p * u.rest.z + u.rest.xy) / GRAIN)) + NI / 2 + (vec2i(j % 3, j / 3) - 1) * 4; if (u.rest.w < 1. && any(clamp(c, vec2i(0), vec2i(NI - 1)) != c)) { own += 1. / 9.; continue; } let k = clamp(c, vec2i(0), vec2i(NI - 1)); own += select(0., 1. / 9., f32(now[k.y * NI + k.x] & 15u) == m.w + 1.); }
       k *= mix(1., smoothstep(.5, 1., own), L.a.y);
     }
-    f = max(f, k); } } return vec4f(f, 0, 0, 0); }`;
+    f = max(f, k); } } return vec4f(f, 0, sign, 0); }`;
 export const FILL_PATCH = /* wgsl */`
 const H = ${N * .0055 / 2};
 struct V { @builtin(position) pos: vec4f, @location(0) v: vec2f, @location(1) @interpolate(flat) q: vec4f };
 @vertex fn vs(@builtin(vertex_index) i: u32, @location(0) q: vec4f) -> V { let v = (vec2f(f32(i & 1u), f32(i >> 1u)) * 2. - 1.) * q.z * 1.75; let w = q.xy + v; return V(vec4f(w.x / H, -w.y / H, 0, 1), v, q); }
 @fragment fn fs(x: V) -> @location(0) vec4f {
   let q = x.q; let a = atan2(x.v.y, x.v.x); let w = 1. + .22 * (sin(a * 3. + q.x * 9.) * .6 + sin(a * 7. + q.y * 13.) * .5 + sin(a * 13. + q.x * 5.) * .35);
-  let d = length(x.v) / (q.z * w); return vec4f(max(1.05 * (.80 * (1. - smoothstep(.25, .85, d)) + .25 * exp(-d * d * 1.1) - .04) * q.w, 0.));
+  let d = length(x.v) / (q.z * w); let f = max(1.05 * (.80 * (1. - smoothstep(.25, .85, d)) + .25 * exp(-d * d * 1.1) - .04) * q.w, 0.); return vec4f(f, f, 0, 0);
 }`;
 // Grains a bob was let go from keep the colour of that bob's ending, whatever else lies there.
 export const KEPT = /* wgsl */`

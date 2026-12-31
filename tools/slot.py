@@ -61,7 +61,7 @@ w=time.time()-t0
 if w>2:print(f'[slot] waited {w:.0f} s',file=sys.stderr)
 load=lambda t:print(f'[slot] load {t}: '+' '.join(f'{x:.1f}' for x in os.getloadavg()),file=sys.stderr)
 if alone:load('at the start')
-p=subprocess.Popen(cmd,start_new_session=True)
+p=subprocess.Popen(cmd,start_new_session=True,env={**os.environ,'CHAOS_SLOT':'1'})   # a browser helper can ask whether it has a turn
 def stop(*_):
     for s in (signal.SIGTERM,signal.SIGKILL):
         try:os.killpg(p.pid,s)

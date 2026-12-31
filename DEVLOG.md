@@ -1669,3 +1669,27 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - World 1: touch faults 52 of 52.
 
 - Attractors, 14:34: mesh in the sand confirmed by the builder at 1:1 (each grain of 2.7 px got a full light and dark side); relief now grows from 2 to 5 px; pictures queued. Captions final: "As the heating rises, the sand records how high the turns of the path reach." and "The two grains have now separated. The dotted line shows where this was likely to happen." World 1 cost: 5.2 ms with old and new signs (high view, 2560x1440).
+
+- Forgeries, 14:35: opened in both pages (worlds/progress/forgeries_1433_installed.jpg), looked at by the lead: good. Pushed.
+- Attractors round 3, engineer so far (app_att3, 2560x1440): live 1 late of 9,779, none left out; script at most 4.6 ms; tree's worst second 8.59 ms, way back 8.54 (the builder's tool said 10.1 and 10.8 for the same version: not explained). Dive not measured: near.mjs crashes, corrected copy queued.
+
+- 14:39: stray browsers outside the queue twice today (Attractors, about 14:28 to 14:37), and once for a second by the lead while testing the cure. app/tests/ui/lib.mjs: launch() now refuses to open a browser outside a turn of tools/slot.py; tried without a browser: outside false, inside old and new queue true.
+- Attractors number box: after the second click the number is selected, a tenth of a second later it is not, and none of our code ran between; the browser itself suspected, a bare box is to prove it.
+
+- Attractors round 3, engineer, 14:39: the freeze on choosing a value is mended in app_att3 (10 of 10, longest gap 16.8 ms, was 150); phone opening 0 late of 2,700. To come: finger, lost device, memory, sharpness, pictures, dive.
+
+- Attractors, 14:42: lens seam PASSED by the lead at 27 s and at six moments from 30 to 32 s (worlds/progress/attractors_1445_lens_*): each pixel softened over a circle that grows from nothing, the second picture takes over only where both are equally soft. Left: floor pictures, cost by turns, number box, then the browser suites and the install.
+
+- Attractors, 14:44: cost of the tree alone, load 4 (middle / dearest, ms): app_att3 7.9 / 8.6, new 10.4 / 11.4, new without the bed mend 8.6 / 9.4. So the builder's and the engineer's tools agree; the earlier 10.1 came from a busier hour. Bed mend about 1.8; the other .7 probably the nearer eye (not proved). Cuts agreed: full bed only where needed, hidden grains left out over the tree, shadows every second frame only if still needed.
+
+- World 1 installed about 14:46 (softer signs, new pair captions, camera step back up to 15%); shared engine unchanged and now closed. The page still to be opened, then app_r7.
+- Chaos Game, 14:47: turn 2 found a true fault (900 px with panel, 1991 screen and a game: caption squeezed to six lines and covered); mended, eighth turn added. Phone width check fails on app_cg3 as it should (47 to 53% against 70%).
+
+- Attractors, 14:51: floor at 1920x1080: the calm version passed by the lead (worlds/progress/attractors_1452_floor_old_new_calm.jpg); open: small stairs on the edge of the long shadows, and the left end of the finished tree outside the picture at that moment.
+- Mandelbrot: head 5 of 5, starve 14 of 14; eleven suites and the timings queued; goes in without its panel text, which follows after the freeze. Toy: rules 26 and 35 clean, older faults 17 of 30 all caught, panel test to rerun.
+
+- Attractors, 14:52: floor at 2560x1440 passed. Cause of the stairs (from the code, not yet seen): the search for shade ended 16.7 cells away; the shadow now fades out before. The eye draws back as soon as the tree is finished. Small dark dots on the green edge: not a condition.
+
+- Attractors, 14:55: by turns with the engineer's tool, load 9 to 14, BEFORE the cuts: tree's worst second app_att3 11.6 / 11.3, new 13.3 ms; way back 11.7 / 11.9 and 12.0. In a busy hour only "no dearer than app_att3 in the same run" can be tested. Cuts built, to be measured.
+
+- 14:59: app_for2 (Forgeries, round 2) and app_r7 (magnets, round 4) frozen; briefs in review_board/forgeries_r2 and world1_r4. Planted faults of Forgeries: 30 named, 2 stopped, 26 to run.

@@ -43,10 +43,10 @@ fn march(o: vec3f, d: vec3f, L: i32) -> f32 {
   }
   return -o.y / d.y;
 }
-// Has this grain been covered? Sparse grains first, at spacings 16, 8, 4, 2, 1, as pictures arrived in 1991. Never quite full: bare sand always shows.
+// Has this grain been covered? Sparse grains first, at spacings 16, 8, 4, 2, 1, as pictures arrived in 1991; round the magnets by chance alone, for there the rows would read as a drawn edge. Never quite full: bare sand always shows.
 fn landed(id: vec2f, p: vec2f, r: f32, vis: f32, L: i32) -> f32 {
   let i = vec2i(id) + vec2i(100000); let m = i.x | i.y; var lv = 4.; if (m % 16 == 0) { lv = 0.; } else if (m % 8 == 0) { lv = 1.; } else if (m % 4 == 0) { lv = 2.; } else if (m % 2 == 0) { lv = 3.; }
-  let k = select((1. + 3. * r) * pow(4., lv - 1.) / 256., r / 256., lv < .5); let f = laid(p, L); return mix(f, select(0., 1., k < f), vis);
+  let had = fillAt(p, L); let k = mix(select((1. + 3. * r) * pow(4., lv - 1.) / 256., r / 256., lv < .5), r, had.b); let f = laid(p, had.r); return mix(f, select(0., 1., k < f), vis);
 }
 fn cell(id: vec2f) -> vec2i { return clamp(vec2i(id) + NI / 2, vec2i(0), vec2i(NI - 1)); }
 

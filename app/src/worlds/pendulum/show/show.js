@@ -7,13 +7,15 @@ import { createHand } from '../../../engine/show/hand.js';
 import { createSim as realSim } from '../model/sim.js';
 import { SLICK } from '../model/questions.js';
 import { rulesKey, SPEED, defaultRules, run } from '../model/physics.js';
-import { fit, beside, signsOf, ball, seenAt, tied, onBed, inBounds, bounded, safeBox, axes, pathOf, hillsOf, BALL, PICTURE_WIDENS } from './frame.js';
+import { fit, beside, signsOf, whole, ball, seenAt, tied, onBed, inBounds, bounded, safeBox, axes, pathOf, hillsOf, BALL, PICTURE_WIDENS } from './frame.js';
 import { GRAIN } from '../../../engine/bed/grains.js';
 import { BED, TENFOLD, between, below, decades, plain, stored, viewOfFork, lean } from './travel.js';
 export { lean };
 
 export const FULL = 0.75;                // the whole map, never more: bare sand always shows
 const HOLD = 0.7, HAND = 1, LAG = 3;     // a bob is held before it is let go; the hand arrives first; the map waits after the visitor's bob stops
+const CLEAR = 8, LEAST = .85;              // pixels between a sign and the edge of the window; and how much of its size a hill must keep when the camera steps back for that
+const across = (v, h) => { const b = ball(v, ...h); return b[1] - b[0]; };
 const WHOLE = 4;                           // seconds the opening ends on the whole map, once it is laid, before anything else happens
 const SET = 1.3, BACK = 0.8;               // two set down together, the second sliding in beside the first; how long after a landing the view starts back to where it was
 
@@ -32,9 +34,9 @@ export const OPEN = {
 
 // A view with what it must hold: every hill, and everywhere the named bobs go.
 const goes = (list, rules) => list.flatMap(p => pathOf(p, rules));
-const spec = (view, rules, list, name = '') => ({ view, name, must: [...hillsOf(rules), ...goes(list, rules)] });
-const HOME = defaultRules(), WIDE = goes([OPEN.first, OPEN.here, ...OPEN.split], HOME), high = (rules, more = []) => ({ view: HIGH, name: more.length ? 'wide' : 'high', must: [...hillsOf(rules), ...WIDE, ...more] });
-const S_LOW = spec(LOW, HOME, OPEN.pair), S_MID = { ...high(HOME), view: MID }, S_HIGH = high(HOME), S_CLOSE = { view: CLOSE, name: 'close', must: [...hillsOf(HOME), ...pathOf(OPEN.pair[0], HOME, 3.4)] }, S_SPLIT = spec(FORK, HOME, [...OPEN.split, at(-1.9, -0.1), at(1.9, -0.1)]), S_MEET = spec(MEET, HOME, [...OPEN.meet, at(-0.6, -0.4), at(0.6, -0.4)]); // with room for a visitor's bob let go beside a near hill
+const spec = (view, rules, list, name = '') => ({ view, name, rules, must: [...hillsOf(rules), ...goes(list, rules)] });
+const HOME = defaultRules(), WIDE = goes([OPEN.first, OPEN.here, ...OPEN.split], HOME), high = (rules, more = []) => ({ view: HIGH, rules, name: more.length ? 'wide' : 'high', must: [...hillsOf(rules), ...WIDE, ...more] });
+const S_LOW = spec(LOW, HOME, OPEN.pair), S_MID = { ...high(HOME), view: MID }, S_HIGH = high(HOME), S_CLOSE = { view: CLOSE, name: 'close', rules: HOME, must: [...hillsOf(HOME), ...pathOf(OPEN.pair[0], HOME, 3.4)] }, S_SPLIT = spec(FORK, HOME, [...OPEN.split, at(-1.9, -0.1), at(1.9, -0.1)]), S_MEET = { ...spec(MEET, HOME, [...OPEN.meet, at(-0.6, -0.4), at(0.6, -0.4)]), rules: null };     // a close shot of the middle: here a sign may be cut. // with room for a visitor's bob let go beside a near hill
 S_LOW.must.push([OPEN.pair[0].x - 0.5, 0, OPEN.pair[0].y, 0.1]);   // and the first handful of colour
 const PATH = [[0, S_CLOSE], [1.6, S_CLOSE], [4.9, S_LOW], [17, S_LOW], [26, S_MID], [36, S_HIGH], [41, S_HIGH], [50, S_MEET], [65, S_MEET], [73, S_SPLIT], [84, S_SPLIT], [92, S_HIGH]];
 
@@ -70,9 +72,9 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   const done = (r, s) => { let t = null; return () => { if (r()?.done && t === null) t = clock + s; return t !== null && clock >= t; }; };
 
   // ---------- camera: eased moves of six seconds or more; cuts when motion is to be reduced
-  const window_ = () => film?.shape ?? shape?.() ?? (globalThis.innerWidth / globalThis.innerHeight || 16 / 9); let wide = window_(), aim = S_LOW, fits = new WeakMap();
-  const fitted = s => { let v = fits.get(s); if (!v) fits.set(s, v = inBounds(v = fit(s.view, s.must, wide, film ? 0.05 : 0)) ? v : fit(HIGH, hillsOf(HOME), wide)); return v; };
-  const reshape = () => { const w = window_(); if (w === wide || !(w > 0)) return; const turned = Math.abs(w / wide - 1) > 0.15; wide = w; fits = new WeakMap(); if (move && !turned) move.to = fitted(aim); else { move = glide = null; base = fitted(aim); } };
+  const window_ = () => film?.shape ?? shape?.() ?? (globalThis.innerWidth / globalThis.innerHeight || 16 / 9); const height_ = () => film ? 1080 : globalThis.innerHeight || 720; let wide = window_(), tall = height_(), aim = S_LOW, fits = new WeakMap();
+  const fitted = s => { let v = fits.get(s); if (!v) { const foot = film ? 0.05 : 0; v = inBounds(v = fit(s.view, s.must, wide, foot)) ? v : fit(HIGH, hillsOf(HOME), wide); const w = whole(v, s.must, s.rules ? signsOf(s.rules) : [], wide, CLEAR * 2 / tall, foot); if (w !== v && inBounds(w) && hillsOf(s.rules).every(h => across(w, h) >= LEAST * across(v, h))) v = w; fits.set(s, v); } return v; };      // every sign pressed round a magnet is whole too, unless a hill would have to be much smaller for it: then the sign is cut
+  const reshape = () => { const w = window_(), h = height_(); if (w === wide && h === tall || !(w > 0)) return; const turned = Math.abs(w / wide - 1) > 0.15; wide = w; tall = h; fits = new WeakMap(); if (move && !turned) move.to = fitted(aim); else { move = glide = null; base = fitted(aim); } };
   let base = fitted(S_LOW), move = null, glide = null, cam = null, speed = [0, 0, 0, 0, 0, 0];
   // A move may be tied to a place on the sand: that place then goes in a straight line across the screen, whatever else the camera does, so it cannot leave the picture on the way.
   const alongside = (from, v, to, dur, m) => { const m0 = { from, v, to, dur, m }; if (m) { m0.a = seenAt(from, m); m0.b = seenAt(to, m); const n = seenAt(from.map((q, i) => q + v[i] * 1e-3), m); m0.s = m0.a.map((q, i) => { const d = (n[i] - q) * 1e3, far = q + 0.15 * d * dur; return Math.abs(far) > (i ? 0.95 : 0.95 * wide) ? 0 : d; }); } return m0; };
@@ -207,7 +209,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     if (e?.label === 'start again' && e.kind === 'commit' && here && mode === null && !film) afresh();
     if (away && JSON.stringify(store.state.view) !== away.saw) away = null; if (dive?.own) dive = null;   // the visitor went somewhere else
     const M = JSON.stringify(store.state.rules.magnets); if (M !== hillsWere) { // other magnets: every one of them stays in the picture, and the camera comes back when they take less room
-      hillsWere = M; if (here && mode === null && !film && !twins) { const v = fitted(aim), all = hillsOf(store.state.rules), whole = all.every(q => within(v, q)), next = up(); if (!whole || (aim.name === 'high' || aim.name === 'wide') && long(fitted(next)) > 1.12 * long(v)) goto(next, 3, 2); }
+      hillsWere = M; if (here && mode === null && !film && !twins) { const v = fitted(aim), all = hillsOf(store.state.rules), whole = all.every(q => within(v, q)), cuts = u => signsOf(store.state.rules).some(q => { const b = ball(u, ...q), e = CLEAR * 2 / tall - 1e-4; return b[0] < e - wide || b[1] > wide - e || b[2] < e - 1 || b[3] > 1 - e; }), next = up(); if (!whole || (aim.name === 'high' || aim.name === 'wide') && long(fitted(next)) > 1.12 * long(v)) goto(next, 3, 2); else if (aim.rules && cuts(v)) { const wider = { ...aim, rules: store.state.rules }; if (!cuts(fitted(wider))) goto(wider, 6); } }
     }
     if (here && store.state.view.w != null && mode === null && !away && !film && !guests.size && aim.name !== 'high' && aim.name !== 'wide') goto(up(), 3, 2);
     if (store.state.map.show !== showing) { showing = store.state.map.show; mine.quick = true; if (showing !== 'all') holdMap = false; else if (here && mode === null && !film && !guests.size && !waiting.length && aim.name !== 'high' && aim.name !== 'wide') goto(up(), 3, 2); }
@@ -265,7 +267,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   }
   // A finished picture, swept clean; a bob; its neighbour, one grain away; then the map, and a few more while it fills.
   function* tale(s, pair, turn) {
-    const [first, second] = DEMO[s.name], S = demo.sheet, side = turn % 2 ? -s.at : s.at, all = [...hillsOf(s.rules), ...demo.look], view = (v, deg) => ({ view: lean(v, deg), name: 'demo', must: all });
+    const [first, second] = DEMO[s.name], S = demo.sheet, side = turn % 2 ? -s.at : s.at, all = [...hillsOf(s.rules), ...demo.look], view = (v, deg) => ({ view: lean(v, deg), name: 'demo', rules: s.rules, must: all });
     if (demo.i === 0) goto(view(HIGH, 0), 6);
     let a = null; yield after(0.8); let gone = null; say(first, () => { if (a?.() && gone === null) gone = clock + 1.5; return gone !== null && clock >= gone; }); yield after(2.4);
     S.want = 0; S.fast = true; goto(spec(lean(LOW, side), s.rules, [pair.steel, pair.brass], 'demo'), 7); yield () => S.fill <= 0; yield after(0.4); S.patches = []; S.fast = false;
@@ -282,7 +284,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   }
   // Reduced motion: stills, changed by a cut. The two paths are already in the sand and both bobs are at rest.
   function* still(s, pair) {
-    const [first, second] = DEMO[s.name]; goto({ view: HIGH, name: 'demo', must: [...hillsOf(s.rules), ...demo.look] }, 6); demo.sheet.slump = 0; demo.sheet.sink = 0; let over = false;
+    const [first, second] = DEMO[s.name]; goto({ view: HIGH, name: 'demo', rules: s.rules, must: [...hillsOf(s.rules), ...demo.look] }, 6); demo.sheet.slump = 0; demo.sheet.sink = 0; let over = false;
     for (const p of [pair.steel, pair.brass]) demo.sim.finish(place(p, p === pair.steel ? 'steel' : 'brass', 0)());
     demo.sheet.patches.forEach(p => { p.age = 9; });
     say(first, () => over); yield after(9); over = true; goto(spec(lean(LOW, s.at), s.rules, [pair.steel, pair.brass], 'demo'), 6); demo.sheet.fill = demo.sheet.want = 0; let gone = false; say(second, () => gone); yield after(11); gone = true;
@@ -306,7 +308,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     here = true; quiet = 0; stage(a, b, { guest: true });
     if (store.state.held) for (const p of [a, b]) waiting.push({ start: { ...p, id: `held${p.id}` }, left: SET, age: 0, unseen: true, guest: true, rules: store.state.held.rules });
     if (store.state.view.w != null) out(); mine.sink = SET; mine.comb = 0;   // old furrows are smoothed first, so that the fork is the only one
-    const A = pathOf(a, rules, 20), B = pathOf(b, rules, 20), marks = marksOf([a, b]), m = store.state.view.w == null ? marks[0] : null, f = viewOfFork(FORK, A, B, rules, window_()), s = { view: f.view, name: 'fork', must: [...f.must, ...marks] }, part = SET + Math.max(0, f.fork) * 0.08 / paceOf(), rest = SET + Math.max(restsIn({ start: a }), restsIn({ start: b }));
+    const A = pathOf(a, rules, 20), B = pathOf(b, rules, 20), marks = marksOf([a, b]), m = store.state.view.w == null ? marks[0] : null, f = viewOfFork(FORK, A, B, rules, window_()), s = { view: f.view, name: 'fork', rules, must: [...f.must, ...marks] }, part = SET + Math.max(0, f.fork) * 0.08 / paceOf(), rest = SET + Math.max(restsIn({ start: a }), restsIn({ start: b }));
     goto(s, carry(fitted(s), [A, B], SET, paces(Math.min(Math.max(2.2, part + 0.6), rest - 0.3)), marks, m), 0.5, m);
   }
 
@@ -315,7 +317,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     const all = store.state.starts, k = rulesKey(store.state.rules), t = all.at(-1); if (!t) return null; const twin = /^(pair|edge|nudge)/.test(t.tag ?? ''), a = twin ? all.slice(0, -1).findLast(q => !/^(pair|edge|nudge)/.test(q.tag ?? '')) : t;
     return a && twin && a.r === t.r && t.r === k ? [a, t] : [twin ? t : a];
   };
-  const momentView = list => { const R = store.state.rules, P = list.map(p => pathOf(p, R, 20)); if (P.length < 2) return { view: FORK, name: 'film', must: [...hillsOf(R), ...P[0]] }; const f = viewOfFork(FORK, P[0], P[1], R, window_()); return { view: f.view, name: 'film', must: f.must }; };
+  const momentView = list => { const R = store.state.rules, P = list.map(p => pathOf(p, R, 20)); if (P.length < 2) return { view: FORK, name: 'film', rules: R, must: [...hillsOf(R), ...P[0]] }; const f = viewOfFork(FORK, P[0], P[1], R, window_()); return { view: f.view, name: 'film', rules: R, must: f.must }; };
   const studio = {
     // The camera is composed anew for this shape, and every bob and hill is whole in it. close() puts everything back as it was.
     open(shape) { if (gone || film || mode) return false; film = { shape, aim, base }; away = dive = null; letGo(); picture.setView?.(store.state.view); reshape(); fits = new WeakMap(); const l = lastMoment(); move = glide = null; if (l && store.state.view.w == null) base = fitted(aim = momentView(l)); camera(0); return true; },

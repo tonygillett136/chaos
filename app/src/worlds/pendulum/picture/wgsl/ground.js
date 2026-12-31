@@ -23,7 +23,7 @@ fn farOut(p: vec2f) -> f32 {
 fn everywhere(p: vec2f) -> f32 { return u.misc.x * (1. - smoothstep(3.1 + .9 * u.eyes.w, 4.7 + .25 * u.eyes.w, farOut(p))); } // close in there is no bare rim to see: the light goes first, and the colour stays
 // Nothing that lies on the bed may reach its edge: handfuls and hills thin out before it, and grooves run shallow. Beyond is bare table.
 fn rim(p: vec2f) -> f32 { return 1. - smoothstep(2.8, 4.75, farOut(p)); }
-fn laid(p: vec2f, L: i32) -> f32 { return min(max(everywhere(p), fillAt(p, L).r * rim(p)), .8); }
+fn laid(p: vec2f, f: f32) -> f32 { return min(max(everywhere(p), f * rim(p)), .8); }
 // the ground rises only where colour has landed, so bare sand keeps the secret
 // The lie of the sand itself. While the view moves, the sheets' heights pass into one another smoothly.
 fn covers(q: vec2f) -> f32 { return 1. - smoothstep(4.6, 5., length(q)); }

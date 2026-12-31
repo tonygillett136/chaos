@@ -37,6 +37,8 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | Slider or button gives rougher sand | Rougher sand, the same rule. | This sand is rougher. The same rain falls on it. |
 | "Different sand" | New sand. The same rain falls on it. | The sand has changed. The same rain falls on it. |
 | Pressed while it still rains | Let the rain finish first. | Please wait until the rain stops. |
+| "Leave out one drop" pressed, until the rain starts | (none) | Calculating the same rain with one drop missing, which can take several seconds. |
+| "Different rain" pressed, until the rain starts | (none) | Calculating different rain, which can take several seconds. |
 | One drop left out, rain running again | The same rain again, without drop ${k}. | The same rain falls again, but with one drop missing. |
 | Same number of drops elsewhere, rain running | As many drops, each somewhere else. | Just as many drops fall, but in different places. |
 | After the comparison with one drop left out | Two drops on a ridge do. Press Nearest ridge. | Two drops on a ridge can end up far apart. To see it, press Drop two on a ridge. |

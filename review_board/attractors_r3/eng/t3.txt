@@ -1,0 +1,29 @@
+[slot] waited 557 s
+[slot] load at the start: 4.1 4.3 4.9
+     testing app_att3
+ok   typed 313.36 longest gap 16.8 ms of 51: At 313.36: the path repeats, with two heights that are almost the same.
+ok   typed 317.47 longest gap 16.8 ms of 54: At 317.47: the path is a loop, and every turn reaches the same height.
+ok   typed 229.79 longest gap 16.8 ms of 19: At 229.79: the path repeats, with 2 different heights.
+ok   the dial let go at 316 longest gap 16.8 ms of 49: At 316: the path is a loop, and every turn reaches the same height.
+ok   Undo longest gap 16.7 ms of 20: At 229.79: the path repeats, with 2 different heights.
+ok   a link to the tree at 99.96 longest gap 16.8 ms of 25: At 99.96: the path repeats with 6 heights, in pairs that are almost the same.
+ok   from the tree by a link to 28: the sand obeys 28 sand 28, setting 28
+ok   a link to the dust at 99.96 longest gap 16.7 ms of 25: At 99.96: the path repeats with 6 heights, in pairs that are almost the same.
+ok   another sigma costs no more script in a frame middle 0.10 ms, then 0.10; most 0.3, then 0.3
+ok   no errors 
+10 of 10
+load 3.7
+typed {"size":"1280x720","o":{"tree 313.36":{"handler ms":0.4,"late":"0 of 149","longest":17,"script mid/most":[0.2,4.5]},"tree 229.79":{"handler ms":0.3,"late":"0 of 150","longest":17,"script mid/most":[0.2,5.3]},"tree 200":{"handler ms":0.5,"late":"0 of 149","longest":17,"script mid/most":[0.2,4.6]},"tree 160":{"handler ms":0.3,"late":"0 of 150","longest":17,"script mid/most":[0.2,4.7]},"tree 317.47":{"handler ms":0.3,"late":"0 of 150","longest":17,"script mid/most":[0.2,5.3]},"dial let go at 316":{"handler ms":0.4,"late":"0 of 150","longest":17,"script mid/most":[0.2,4.4]},"undo":{"handler ms":0.6,"late":"0 of 150","longest":17,"script mid/most":[0.2,4.5]},"fields":["heat (rho) 313.36","sigma 10","beta 2.6667","How many starting values 24"],"dust rho 313.36":{"handler ms":0.1,"late":"0 of 180","longest":17,"script mid/most":[0.1,0.3]},"dust, beta 2.6":{"handler ms":0.4,"late":"0 of 240","longest":17,"script mid/most":[0.1,6.4]},"dust, sigma 30":{"handler ms":0.3,"late":"0 of 239","longest":17,"script mid/most":[0.1,5.7]},"left alone after":{"handler ms":0,"late":"0 of 180","longest":17,"script mid/most":[0.1,0.3]}},"errs":[]}
+page errors []
+load 4.5
+phone opening {"pressed":0,"size":"1170x2532","scale":1,"frames":2700,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[0.8,"pinch 11",-1,"at 41.1"],[0.6,"pinch 11",-1,"at 40.5"],[0.6,"pinch 11",-1,"at 41.1"],[0.5,"pinch 10",0,"at 0"]],"errs":[]}
+   opening 2699 pictures in 2699 frames (0.0% left out), 0 late, longest picture 17 ms, chip 9 / 14.5 ms
+phone crown {"pressed":3.8,"size":"1170x2532","scale":1,"frames":3121,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.8],"slowestScript":[[2,"pinch 11",1.18,"at 2.2"],[0.9,"pinch 11",0.07,"at 0"],[0.9,"pinch 11",1.2,"at 2.3"],[0.9,"pinch 11",1.69,"at 3.3"]],"errs":[]}
+   crown 3121 pictures in 3121 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.7 / 18.8 ms
+phone back {"pressed":2.2,"size":"1170x2532","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.5],"slowestScript":[[0.6,"pinch 12",-1,"at 3.4"],[0.6,"pinch 12",-1,"at 3.5"],[0.6,"pinch 12",-1,"at 0.3"],[0.5,"pinch 12",-1,"at 0"]],"errs":[]}
+   back 840 pictures in 840 frames (0.0% left out), 0 late, longest picture 17 ms, chip 8.8 / 16 ms
+phone same {"pressed":1.5,"size":"1170x2532","scale":1,"frames":1200,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[0.9,"pinch 13",-1,"at 15.8"],[0.7,"pinch 13",-1,"at 7.7"],[0.5,"pinch 13",-1,"at 15.8"],[0.4,"pinch 13",-1,"at 1.3"]],"errs":[]}
+   same 1200 pictures in 1200 frames (0.0% left out), 0 late, longest picture 17 ms, chip 6.2 / 10.6 ms
+page errors []
+[slot] load at the end: 2.9 3.7 4.5
+done
