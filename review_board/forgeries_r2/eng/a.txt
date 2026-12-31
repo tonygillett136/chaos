@@ -1,0 +1,32 @@
+[slot] waited 401 s
+* never asked for [["no sound made",""],"no sound made","",false]
+* on, in the rain {"seen":0.039297,"hidden":0.039249,"later":0.039249,"context":"suspended","jump":0,"again":0.039448}
+* on, off, hidden and shown [[0.000055,"suspended"],0.000055,"suspended",false]
+* asked for, and hidden at once {"hidden":0,"on":true,"shown":0.039255}
+* stopped {"going":0.039473,"stopped":0.000002,"hidden":0}
+a01 [1.2,"show","sand",0,"This is smooth, dry sand. No water has run over it yet.",0]
+a04 [5.1,"show","sand",65,"It starts to rain, and each drop moves a few grains of sand.",0]
+a08 [8.2,"show","sand",566,"It starts to rain, and each drop moves a few grains of sand.",0]
+a12 [12.2,"show","sand",1490,"",0]
+a16 [16.2,"show","sand",2420,"The channels that collect more water grow into rivers.",0]
+a21 [21.2,"show","sand",3586,"The rain carved these river valleys.",0]
+a28 [28.2,"show","sand",4744,"",0]
+a33 [33.2,"show","sand",4866,"Two drops start side by side on top of a ridge.",0]
+a38 [38.2,"show","sand",4954,"",0]
+a43 [43.2,"show","sand",5017,"The two drops started side by side and are now in different rivers, with a hill between them.",0]
+a49 [49.2,"show","sand",5089,"The same sand is bent into a ball, and a sea is added.",0]
+a56 [56.3,"show","sand",5174,"The two drops reached the sea in different places.",0]
+a62 [62.3,"show","sand",5246,"Your turn. Hold to make it rain, or click to let go of one drop.",0]
+a68 [68.2,"show","sand",3656,"The same rain falls again, but with one drop missing.",0]
+a72 [72.2,"show","sand",4608,"The same rain falls again, but with one drop missing.",0]
+a78 [78.2,"show","sand",5338,"One drop of 192,000 was left out. The rivers ran in the same places.",0]
+a82 [82.2,"show","sand",3869,"Just as many drops fall, but in different places.",0]
+a88 [88.2,"show","sand",5312,"",0]
+a94 [94.2,"show","sand",5431,"To see where two neighbouring drops go, press Drop two on a ridge.",0]
+b_more [94.2,"yours","sand",5454,"",0]
+c_mountain [94.2,"yours","mountain",5454,"",0]
+c_map [94.2,"yours","map",5454,"",0]
+c_planet [94.2,"yours","planet",5454,"",0]
+d_rough [94.2,"yours","sand",2138,"",0]
+errs [[],[]]
+done

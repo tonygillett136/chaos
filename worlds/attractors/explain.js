@@ -2,6 +2,7 @@
 export default {
   "butterfly": {
     "title": "The butterfly in warm water",
+    "first": "two",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -69,6 +70,7 @@ export default {
   },
   "tree": {
     "title": "The logistic map",
+    "first": "copy",
     "parts": [
       {
         "head": "What you’re looking at",

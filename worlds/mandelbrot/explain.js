@@ -2,6 +2,7 @@
 export default {
   "set": {
     "title": "The Mandelbrot set",
+    "first": "seahorse",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -61,6 +62,7 @@ export default {
   },
   "julia": {
     "title": "Julia sets",
+    "first": "two",
     "parts": [
       {
         "head": "What you’re looking at",

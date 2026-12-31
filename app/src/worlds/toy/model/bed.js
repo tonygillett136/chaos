@@ -25,9 +25,15 @@ export function heaps(seed,n,W,H,ridges=0){const r=dice(seed),o=[],near=(h,x,y)=
 export const RIDGES={ridge:1,ridges:3};
 /** Every cell of a heap: f(x, y, awake, how far out, 0 to 1). */
 export function eachCell(h,W,H,f){const R=Math.ceil(h.r+h.long)+1;for(let j=-R;j<=R;j++)for(let i=-R;i<=R;i++){const x=Math.floor(h.x)+i,y=Math.floor(h.y)+j,[side,d2]=h.near(x+.5,y+.5);if(d2>h.r*h.r)continue;f((x%W+W)%W,(y%H+H)%H,side>=0,d2/(h.r*h.r))}}
+/** One long wave from top to bottom, a little bowed, running to the right: 7 cells of it raised, and behind them sand that has yet to recover, so that it runs one way only. */
+export function eachOfWave(W,H,x0,f){for(let y=0;y<H;y++){const t=y/H,m=x0+Math.round(12*4*t*(1-t))-6;for(let d=-26;d<7;d++)f(((m+d)%W+W)%W,y,d>=0)}}
+const putWave=(b,x)=>eachOfWave(b.W,b.H,x,(X,y,on)=>{const i=at(b.f,X,y);b.f.u[i]=on?1:0;b.f.v[i]=on?0:.6});
+/** The whole bed pressed at once: every cell is raised by the same amount, whatever it is doing. Those that have recovered go over their threshold and fire together; the rule does the rest. */
+export function push(f,s){for(let y=1;y<=f.H;y++)for(let i=y*f.P+1,e=i+f.W;i<e;i++)f.u[i]=Math.min(1,f.u[i]+s)}
 function start(b,e){if(b.from){b.rule=b.to;b.from=b.to=null}const F=isField(b.rule);if(F)b.f=createField(b.W,b.H,{wrap:b.wrap});else{make(b);b.g.ring=ring30(e.seed&65535,0)}
  if(e.how==='static'){const r=dice(e.seed);if(F)scatter(b.f,r,e.block);else{const n=statesOf(b.rule),B=e.block,nx=Math.ceil(b.W/B),A=Array.from({length:nx*Math.ceil(b.H/B)},()=>r()*n|0);for(let y=0;y<b.H;y++)for(let x=0;x<b.W;x++)b.g.c[cell(b.g,x,y)]=A[(y/B|0)*nx+(x/B|0)]}}
  else if(e.how==='handful'||RIDGES[e.how]){if(F)for(const h of heaps(e.seed,e.block,b.W,b.H,RIDGES[e.how]))eachCell(h,b.W,b.H,(x,y,on)=>{const i=at(b.f,x,y);b.f.u[i]=on?1:0;b.f.v[i]=on?0:.6});else randomise91(b.g)}
+ else if(e.how==='long'){if(F)putWave(b,e.block);else randomise91(b.g)}
  else if(e.how==='1991'){if(F)scatter(b.f,dice(e.seed),20);else randomise91(b.g)}
  else if(e.how==='swimmers'&&F){const r=dice(e.seed),n=e.block;for(let k=0;k<n;k++)putSwimmer(b.f,(k+.2+.6*r())*b.W/n,b.H*(.2+.6*r()),r()*8|0)}
  else if(e.how==='square'||e.how==='diamond'||e.how==='ring'){const g=F?createCells(b.W,b.H):b.g;shape91(g,e.how);if(F)for(let i=0;i<g.c.length;i++)b.f.u[i]=g.c[i]}
@@ -36,7 +42,7 @@ function start(b,e){if(b.from){b.rule=b.to;b.from=b.to=null}const F=isField(b.ru
 function stroke(b,pts,w,on){const f=b.f??{W:b.W,H:b.H,P:b.g.P,u:b.g.c,v:new Uint8Array(b.g.c.length)},ink={u:on?1:0,v:0},all=pts.length>1?pts:[pts[0],pts[0]],xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),far=b.wrap?1:0;
  for(let j=-far;j<=far;j++)for(let i=-far;i<=far;i++){const X=i*b.W,Y=j*b.H;if(Math.max(...xs)+X<-w||Math.min(...xs)+X>b.W+w||Math.max(...ys)+Y<-w||Math.min(...ys)+Y>b.H+w)continue;for(let k=1;k<all.length;k++)cut(f,all[k-1][0]+X,all[k-1][1]+Y,all[k][0]+X,all[k][1]+Y,w,ink)}}
 /** Do one event of the log to the bed, now. */
-export function act(b,e){if(e.do==='rule')setRule(b,e.rule,e.over);else if(e.do==='start')start(b,e);else if(e.do==='cut'||e.do==='draw')stroke(b,e.pts,e.w,e.do==='draw');
+export function act(b,e){if(e.do==='rule')setRule(b,e.rule,e.over);else if(e.do==='start')start(b,e);else if(e.do==='cut'||e.do==='draw')stroke(b,e.pts,e.w,e.do==='draw');else if(e.do==='push'){if(b.f)push(b.f,e.s)}else if(e.do==='wave'){if(b.f)putWave(b,e.x)}
  else if(e.do==='flip'){const x=Math.min(b.W-1,Math.floor(e.x)),y=Math.min(b.H-1,Math.floor(e.y));if(b.f){const i=at(b.f,x,y);b.f.u[i]=b.f.u[i]>.5?0:1}else{const i=cell(b.g,x,y),n=statesOf(b.rule);b.g.c[i]=(b.g.c[i]+1)%n}}
  else if(e.do==='swimmer'){if(b.f)putSwimmer(b.f,e.x,e.y,e.turn);else b.g.c[cell(b.g,Math.min(b.W-1,Math.floor(e.x)),Math.min(b.H-1,Math.floor(e.y)))]=1}else throw new TypeError('unknown event');return b}
 /** n generations. */

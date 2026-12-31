@@ -106,3 +106,12 @@ These reach a visitor only as "That did not work.", as far as the code of `films
 
 ## Questions
 1. Browsers named in "Please try an up-to-date version of Chrome, Edge or Safari": to be checked on the day of release. If it cannot be checked, leave that sentence out.
+
+## For the set after the board
+
+Not on the page yet. The same words in all six worlds.
+
+| Where | New words |
+|---|---|
+| Explanation page, button beside the "Show me" just pressed | Undo (spoken: Undo Show me) |
+| Beside it, the first time only, if the visitor had changed something | Undo brings back what you had before. |

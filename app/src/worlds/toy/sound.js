@@ -11,6 +11,8 @@ export function createSound(){let ctx=null,on=false,out,posts=[],drag,hush,sleep
   disable(){if(!on)return;on=false;out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,0,.1);sleep=setTimeout(()=>ctx?.suspend(),800)},
   /** Not to be heard for now, for one reason or another; the choice of Sound stays as it was, and it comes back gently. */
   veil(why,v){v?veils.add(why):veils.delete(why);if(!on||!ctx)return;clearTimeout(sleep);if(veils.size){out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,0,.06);sleep=setTimeout(()=>ctx?.suspend(),500)}else ctx.resume().then(()=>{if(on&&ctx&&!veils.size){out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,.85,.7)}})},
+  /** The whole bed pressed: one soft thud, by strength 0 to 1. */
+  thud(s){if(!on||!ctx||veils.size)return;const t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(92,t);o.frequency.exponentialRampToValueAtTime(46,t+.16);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.75*s,t+.012);g.gain.setTargetAtTime(0,t+.03,.11);o.connect(g);g.connect(out);o.start(t);o.stop(t+1);const d=drag.g.gain;d.setTargetAtTime(.5*s,t,.01);d.setTargetAtTime(0,t+.07,.12)},
   /** now: for each place, whether a front stands there. scrape: 0 to 1. */
   tick(now,scrape,moving){if(!on){was=now;return}now.forEach((v,i)=>{if(v&&!was[i]&&moving){swell(posts[i].g.gain,.34,.12,.55);swell(posts[i].n.gain,.12,.1,.9)}});was=now;to(drag.g.gain,.4*scrape,.05);to(hush.g.gain,moving?.03:0,.4)},
   dispose(){gone=true;on=false;clearTimeout(sleep);for(const r of run)r.stop();ctx?.close().catch(()=>{});ctx=null}}}

@@ -165,6 +165,8 @@ The state of this world is a list of events (`log` in `model/state.js`), so each
 
 `hodge.slow` needs Hodge with its spirals already formed (about 200 steps from its own start) before the change from 5 to 2, all as one step. A link to the rule 'copier' has no story and should open none.
 
+Each story in `explain.js` also has the field `first`. It names the thing to try whose "Show me" stands at the top of the panel (`spirals`: `"first": "cut"`, `hodge`: `"first": "hodge"`, `eat`: `"first": "eat"`, `nluky`: `"first": "maze"`, `tube`: `"first": "tube"`). It must stay in the file when the file is made again.
+
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
 | `spirals.cut` | Cut a wave | the opening's first start (rule `OPENING`, start 'ridges' seed 48 block 5) with its first cut at 5 s | a wave, the cut, two ends curling up |

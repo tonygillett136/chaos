@@ -37,7 +37,7 @@ Write `review_board/mandelbrot_r2/<your name>.md`: PASS or NOT YET first; then t
 - Late frames at 2560x1440: 1 of 6,359 in the whole opening with the chip to itself. By turns with app_man1: second fall 13 / 0, third fall 30 / 0.
 - Grey ground: no measurable cost per frame (3.53 / 3.64 ms).
 - Console of the installed page: empty over 130 s, untouched, at 1280x720. The opening ran through all its parts, reached "Your turn" at 98 s and began again at 112 s.
-- 49 planted faults: running. A run that stops without a check naming the fault does not count as caught.
+- 49 planted faults: 49 named by a check, 0 stopped, 0 missed (17:08).
 
 **Waits after typing a place** (500 iterations / 5,000 / 5,000 at load 11): Seahorse Valley 1.4 / 4.7 / 6.4 s; Spiral 1.5 / 2.6 / 2.1; Elephant Valley 1.0 / 1.3 / 1.4; the black neck at -0.75: not measured / 6.5 / 10.9. The neck at 200,000 iterations 7.6 s, or 14.2 s with a busy chip. The old picture stays meanwhile and a sentence appears after 1.5 s; after a link or Go back the screen is dark instead.
 
@@ -52,3 +52,9 @@ Write `review_board/mandelbrot_r2/<your name>.md`: PASS or NOT YET first; then t
 - "What's going on here?" and "Show me" follow right after this copy.
 
 **Do not type high iteration counts for a Julia set in app_man1 when comparing.** That copy does the picture in one job, which can hold up the whole computer.
+
+**Added 16:57, after the copy went out** (found by the builder and the referee; mended in the next set, no need to spend turns on them):
+- Both Julia sets are cut off at the sides on windows of medium width (1024x768, 900x700, 740x900; by calculation in this copy, seen at 900 and 740 in the next set before its mend).
+- Places on the needle and its tips (-2, i, -1.62) go wholly black close in.
+- Some very slow places stay black because the page gives up a grain after 5,000 leaps.
+- A typed value can be lost if the next is entered before the picture has arrived.

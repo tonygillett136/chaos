@@ -5,6 +5,24 @@ Old words are quoted exactly from the version being prepared on 31 December. But
 Words used throughout: **zoom**, **edge**, **small copy** (always "almost", never "exact"), **iterations**, **Julia set**, **c**, **0**. Not used: nought, rule for c, pinch, hair, steps, chip's numbers.
 {click} is "click" with a mouse and "tap" on a touch screen, and {Click} is the same with a capital.
 
+## For the next set
+
+Not on the page yet. These lines replace the present ones when that set is installed.
+
+| Where | Present words | New words |
+|---|---|---|
+| Two Julia sets, first caption (stands for about 7 s) | The number c is changed slightly for one of these two Julia sets. | These two shapes are Julia sets. Each is made from a number, c, and one of the numbers is changed slightly. |
+| The same, values .05 or more apart | The number c is changed for one of these two Julia sets. | These two shapes are Julia sets. Each is made from a number, c, and one of the numbers is changed. |
+| Labels of the two sets | −0.7370, 0.1090 | c = −0.7370, 0.1090 |
+| Two Julia sets, one ball has gone | One ball stays near its set, and the other has flown away. | unchanged |
+| The show, second zoom, 20.5 s | Zooming in on the copy brings up another small copy. | This small copy has small copies of its own, and here is one. |
+| Picture shown, some points still being counted; stays until the count is done | (none) | The page is still counting, and some of the black may disappear. |
+| Count stopped because it would take too long | (none) | Counting further would take too long here. About ${n}% of the picture is undecided and is shown in black. (Whole numbers. Under 1: Less than 1% of the picture is undecided and is shown in black. All of it: The whole picture is undecided and is shown in black.) |
+| Note on the count, when the count was stopped | The page tries at most ${n} iterations for each point. | Leave out, because it is not true there. |
+| Zoomed into the black with the wheel, all black | There is only black here. Try a place nearer the edge. | There is only black here. Zoom out and try a place nearer the edge. |
+| The same, a little of the picture is not black | (none) | There is almost only black here. Zoom out and try a place nearer the edge. |
+| Any of the lines about "only black", while points are still being counted or are undecided | (same) | Do not show it. |
+
 ## The opening (`world.js`, WORDS)
 
 | When | Old words | New words |
@@ -85,6 +103,7 @@ Words used throughout: **zoom**, **edge**, **small copy** (always "almost", neve
 | Note, closer | ${n} times closer. | Magnified ${n} times. |
 | Note | ${n} steps at most. | The page tries at most ${n} iterations for each point. |
 | Note, one Julia set, the full count was given up | (none) | This picture uses ${n} iterations, because more would take too long on this device. |
+| Last sentence of the note on the count, in all its forms, also over one Julia set | (none) | Where the picture is black, the values have not run away so far. |
 | Typed number of iterations out of range | (none) | Please type a number from 10 to 200,000. |
 | Group | One rule, c | One value of c |
 | Fields | c, across / c, up | c, real part / c, imaginary part |

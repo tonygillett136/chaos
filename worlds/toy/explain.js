@@ -2,6 +2,7 @@
 export default {
   "spirals": {
     "title": "Waves that turn into spirals",
+    "first": "cut",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -67,6 +68,7 @@ export default {
   },
   "hodge": {
     "title": "Hodge, a rule from 1991",
+    "first": "hodge",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -113,6 +115,7 @@ export default {
   },
   "eat": {
     "title": "Eat, a rule from 1991",
+    "first": "eat",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -158,6 +161,7 @@ export default {
   },
   "nluky": {
     "title": "NLUKY, a rule from 1991",
+    "first": "maze",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -203,6 +207,7 @@ export default {
   },
   "tube": {
     "title": "Tube, a rule from 1991",
+    "first": "tube",
     "parts": [
       {
         "head": "What you’re looking at",

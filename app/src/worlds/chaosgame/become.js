@@ -24,20 +24,20 @@ export const lean = (a, b, k, a0 = a, b0 = b) => a.map((m, i) => { if (k <= 0) r
 // ---------- when. Seconds of the show's clock.
 /** The second plant falls and its sand comes to the first. Then round after round, for as long as anyone watches: the game plays itself, what it drew rests, leans into another shape, rests, comes home, and the winds blow for a while.
  *  Three rounds, each with a change of its own; play: which shape the grain draws, to: which it becomes. */
-export const FALLS = 61, FIRST = 74.5, LEAN = 8, NAMES = ['Cabbage', 'Peitgen tree', 'Sierpinski', 'Nautilus'], ROUNDS = [{ play: 0, to: 1 }, { play: 2, to: 3 }, { play: 0, to: 4 }], TURNS = 1, SWAP = 2.6, GOES = 31, BACK = 49.5, HOME = BACK + LEAN, ROUND = 80;
+export const FALLS = 61, FIRST = 70, LEAN = 8, NAMES = ['Cabbage', 'Peitgen tree', 'Sierpinski', 'Nautilus'], ROUNDS = [{ play: 0, to: 1 }, { play: 2, to: 3 }, { play: 0, to: 4 }], TURNS = 1, SWAP = 2.6, GOES = 31, BACK = 49.5, HOME = BACK + LEAN, ROUND = 80;
 /** Which round it is, and how far into it. null before the first. */
 export const clock = t => { if (t < FIRST) return null; const n = Math.floor((t - FIRST) / ROUND); return { n, q: t - FIRST - n * ROUND, ...ROUNDS[n % ROUNDS.length] }; };
 /** The clock of a change: half as fast again a quarter of the way, where the sand is all lumps; half as fast near the end, where the new shape settles. */
 export const brisk = u => u + .08 * (1 - Math.cos(2 * Math.PI * u));
 /** The fern breaks into loose pieces on its way to the Nautilus, so that part goes by more than a second sooner, and the finished shape has the time. */
-const swift = u => through([0, .95, 2.7, 4.6, 8], [0, .147, .633, .84, 1], u * 8);
+const swift = u => through([0, .95, 2.7, 4.6, 8], [0, .147, .633, .84, 1], u * 8), back = u => through([0, 2, 3.9, 5.4, 8], [0, .3, .62, .93, 1], u * 8); // and on its way home from there the last pieces join sooner
 /** Which two shapes, and how far between them: x of the time, k of the lean; side: the pack its words are in. null while the fern is at home. */
-export function step(t) { const c = clock(t); if (!c || c.q >= HOME) return null; const { q, play, to } = c, side = play ? 1 : 0; if (q < GOES) { if (!play || q < TURNS) return null; if (q >= SWAP) return { i: play, to, x: 0, k: 0, side }; const x = (q - TURNS) / (SWAP - TURNS); return { i: 0, to: play, x, k: x * x * (3 - 2 * x), side: 0 }; } /* the stain of the fern turns into that of what comes next, flat on the sand */ const home = q >= BACK, u = Math.min(1, (q - (home ? BACK : GOES)) / LEAN), x = !home && to === 4 ? swift(u) : brisk(u), k = x * x * (3 - 2 * x); return home ? { i: to, to: 0, x, k, side: 1 - side } : { i: play, to, x, k, side }; }
+export function step(t) { const c = clock(t); if (!c || c.q >= HOME) return null; const { q, play, to } = c, side = play ? 1 : 0; if (q < GOES) { if (!play || q < TURNS) return null; if (q >= SWAP) return { i: play, to, x: 0, k: 0, side }; const x = (q - TURNS) / (SWAP - TURNS); return { i: 0, to: play, x, k: x * x * (3 - 2 * x), side: 0 }; } /* the stain of the fern turns into that of what comes next, flat on the sand */ const home = q >= BACK, u = Math.min(1, (q - (home ? BACK : GOES)) / LEAN), x = to === 4 ? (home ? back : swift)(u) : brisk(u), k = x * x * (3 - 2 * x); return home ? { i: to, to: 0, x, k, side: 1 - side } : { i: play, to, x, k, side }; }
 /** What will be wanted next: the shape for the second pack, and the changes to be measured beforehand. */
 export function ahead(t) { const c = clock(t), r = !c ? ROUNDS[0] : c.q < GOES ? c : ROUNDS[(c.n + 1) % ROUNDS.length]; return { shape: r.play || r.to, pairs: [...(r.play ? [[0, r.play]] : []), [r.play, r.to], [r.to, 0]] }; }
 /** How much wind there is, and how much air: none while the grain plays and until its plant has taken over. */
 const ease = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
-export const windy = t => { const c = clock(t); return c ? ease(HOME, HOME + 5, c.q) * (1 - ease(ROUND - 5, ROUND - 1.5, c.q)) : 1 - ease(FIRST - 5, FIRST - 1.5, t); };
+export const windy = t => { const c = clock(t); return c ? ease(HOME, HOME + 5, c.q) * (1 - ease(ROUND - 5, ROUND - 1.5, c.q)) : 1 - ease(FALLS + 2.5, FALLS + 6.5, t); }; // and it dies down before the first game: the fern would only curl once more, as at the beginning
 export const airy = t => { const c = clock(t); return c ? ease(23.5, 27, c.q) * (1 - ease(ROUND - 3, ROUND - .3, c.q)) : 1 - ease(FIRST - 3, FIRST - .3, t); };
 /** The pack of words the next shape needs, dealt a slice at a time while nobody uses that pack. */
 export function dealer(ring, home, size) { const G = gates(home.maps), had = [0, -1]; let job = null; return {

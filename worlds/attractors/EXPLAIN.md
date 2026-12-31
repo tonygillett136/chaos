@@ -92,6 +92,8 @@ To read more, try May's article, "Simple mathematical models with very complicat
 
 Each is one change of the state, so one Undo. Where the page already shows that state, the button starts it again. The builder has confirmed that all of these are possible; none has been built or run yet.
 
+Each story in `explain.js` also has the field `first`. It names the thing to try whose "Show me" stands at the top of the panel (`butterfly`: `"first": "two"`, `tree`: `"first": "copy"`). The logistic map begins with `copy` and not with the first in its list, because "Follow one population" needs the text above it. It must stay in the file when the file is made again.
+
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
 | `butterfly.two` | Compare two grains | Flying sand, sigma 10, rho 28, beta 8/3, normal speed. The opening pair, `OPENING.twins.a`, gap 0.1 in the first direction | The paths part (5 units) after 3.95 units, 6.4 s |

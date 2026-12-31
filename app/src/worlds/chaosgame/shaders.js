@@ -1,4 +1,4 @@
-import { HASH, TONE, FULLSCREEN } from './borrowed.js';
+import { HASH, TONE, FULLSCREEN } from './borrowed.js'; import { AHEAD, OVER } from './into.js';
 export const GRAIN = .0055;                 // as in world 1: how far apart grains lie on the bed
 export const PAIRS = 20, SLOTS = 6, ROWS = PAIRS + 9 * SLOTS * SLOTS, WORDS = 65536, LETTERS = 8, PICKS = 6;
 export const PLAN = 1024, PLANW = GRAIN * PLAN;             // the pile, seen from above: one cell a grain
@@ -32,6 +32,8 @@ struct U {
   near: array<vec4f, 3>, // the plant one leaves is drawn larger about the joint it is left by: that joint, how much larger; where the joint is now, how much larger its grains; share of the grains that is dealt again to its near parts, how many parts, 1 more than the rule whose piece is shown; on a tall screen, how high the sand starts; below 0 in the opening, whose sand must land when it always did
   word2: array<vec4f, 2>, // how far along their stem those parts begin
   part: array<vec4f, 32>, // those parts: x, y, how far along, height; the last two numbers: 1 for a stalk, and up to which of the shares it goes
+  trail: array<vec4f, 4>, // the line in the sand that the one grain leaves: four stretches, from (x, z) to (x, z)
+  plain: vec4f,      // how plain each of them is
   pig: array<vec4f, 13>, // bare bed; then five pigments of the leaf from old to young; stalk; the odd pale grain; five for the second handful
 };
 @group(0) @binding(0) var<uniform> u: U;
@@ -61,6 +63,8 @@ struct View { o: vec3f, f: vec3f, r: vec3f, up: vec3f };
 // It grows across and upwards; towards the eye far less, or its nearest leaf would come apart into single grains before the lens.
 fn swell_() -> vec3f { return vec3f(u.near[0].w, u.near[0].w, 1. + .22 * (u.near[0].w - 1.)); }
 fn nearly(p: vec3f) -> vec3f { return u.near[1].xyz + swell_() * (p - u.near[0].xyz); }
+// The plant one leaves falls where it stands, front parts first: what stands before the new leaf in the last second of the way (AHEAD, in into.js), the rest once one is there. How far a grain of it has fallen. u.deep[7].z below nought: seconds since the first of it could fall; 100 more if one is coming out again, for then its sand comes down from above and settles in its place.
+fn falls_(p: vec3f, r: f32) -> f32 { let v = viewOf(); let z = dot(p - v.o, v.f) / distance(u.cam.xyz, u.tgt.xyz); let d = -u.deep[7].z; if (d > 50.) { return -2.5 * max(d - 100. - ${AHEAD} - (${OVER} - .2) * clamp((z - .4) / .9, 0., 1.) - .5 * r, 0.); } let t = max(d - (${AHEAD} - .95) * clamp((z - .4) / .55, 0., 1.) - (${OVER} + .35) * clamp((z - 1.) / .3, 0., 1.) - .6 * r, 0.); return 5. * t * t; }
 fn unnearly(p: vec3f) -> vec3f { return u.near[0].xyz + (p - u.near[1].xyz) / swell_(); }
 fn viewOf() -> View { let f = normalize(u.tgt.xyz - u.cam.xyz); let r = normalize(cross(vec3f(0, 1, 0), f)); return View(u.cam.xyz, f, r, cross(f, r)); }
 // the lamp's own view, square on: across, up, and depth towards the lamp
@@ -195,14 +199,15 @@ export const STAND = U + HEIGHT + /* wgsl */`
     let t = u.size.w - v.z; if (t < 0.) { stand[i] = vec4f(0.); return; } b = v.xy; y = ground(b) + GRAIN * .40 * size + max(.09 - t, 0.) * 3.; if (kind == 5.) { y += along * 8. * GRAIN; }
   } else if (kind >= 3.) { y = u.sit.z * v.z + GRAIN * .5; }
   else {
-    let young = smoothstep(.35, 1., along); let h = heap(b) * (1. - .45 * young) * select(1., 1. - u.stain.y, rest(i)) * select(1., u.deep[7].z, left); size *= 1. - .22 * young;
+    let young = smoothstep(.35, 1., along); let h = heap(b) * (1. - .45 * young) * select(1., 1. - u.stain.y, rest(i)) * select(1., max(u.deep[7].z, 0.), left); size *= 1. - .22 * young;
     y = high(v.z) + max(h * (1. - r.x * r.x * .9) - GRAIN * .5, GRAIN * .42);
     if (kind < 2.) { let R = loose * GRAIN * select(1.1, (2.5 - 1.8 * along) * (.9 + .2 * sin(along * 70.)), kind < 1.) * (.45 + .95 * r.x); let a = r.y * 6.2832; b += R * vec2f(cos(a) * .85, .35 * cos(a)); y = high(v.z) + max(h * .4, 1.8 * GRAIN) + R * sin(a); }
     // edges fray to single grains, more so where the leaf is young
     let far = loose * GRAIN * (.3 + (.55 + .7 * young) * pow(max(r2.y, 2e-3), -.42) * step(r3.y, .55) ); let t = r3.x * 6.2832; if (kind == 2.) { b += far * vec2f(cos(t), sin(t)); y -= .3 * (far - GRAIN * .3); if (r3.y > .84) { let off = loose * GRAIN * 1.4 * pow(max(r2.y, 6e-3), -.55); let w = u.size.w * (.5 + r.x) + r.y * 40.; b += off * vec2f(cos(t + .5 * sin(w)), sin(t + .5 * sin(w * .83))); y += off * (r.x - .45) * 1.6; } }
   }
+  if (rest(i)) { let g = u.stain.z * u.stain.z; b += g * vec2f(.5 + 1.5 * r.x, (r.y - .5) * .9); y += g * .3 * r2.x; } // when the game begins, the sand that lay there blows away
   var at = vec3f(b.x, y, b.y); if (i < u32(u.size.z)) { at = up_(at); if (second(i).x > 0. && !again && (left || u.deep[3].z != 1.)) { at = twinned(at); } at.y += u.game2.x * ground(at.xz); if (kind == 2. && r3.x > .985) { at.y -= loose * .16 * r2.y * r2.y; at.x += .012 * sin(u.size.w * 1.7 + r.x * 40.); } } // a few hang loose beneath
-  if (left) { at = nearly(at); size *= u.near[1].w; }
+  if (left) { at = nearly(at); size *= u.near[1].w; let fell = falls_(at, r3.y); at.y -= fell; let way_ = abs(fell) / select(.15 + .3 * r.y, .7 + .4 * r.y, fell < 0.); size *= 1. - way_ * way_; /* it scatters on the way, or the high parts would come down past the new leaf */ if (fell != 0. && (way_ >= 1. || at.y < ground(at.xz))) { stand[i] = vec4f(0.); return; } }
   at.y = max(at.y, ground(at.xz) + GRAIN * .4 * size); stand[i] = vec4f(at, size);
   let e = lampSees(at); let R = min(GRAIN * .56 * size / LAMPT, 4.); let d = u32(clamp((u.range.w - e.z) / (u.range.w - u.range.z), 0., 1.) * 4294967040.);
   if (!(e.x > -R && e.y > -R && e.x < f32(LAMPW) + R && e.y < f32(LAMPH) + R)) { return; } // so far out that adding one no longer changes the number, the loop would never end, and the chip would hang
@@ -239,6 +244,8 @@ fn lampOn(p: vec3f, j: vec2f) -> f32 {
   for (var i = 0; i < taps; i++) { let t = f32(i) * 2.39996 + j.y * 6.2832; let q = vec2i(floor(e.xy + vec2f(cos(t), sin(t)) * sqrt((f32(i) + .5) / f32(taps)) * soft)); if (q.x < 0 || q.y < 0 || q.x >= LAMPW || q.y >= LAMPH) { continue; } let w = lit[q.y * LAMPW + q.x]; if (w != 0xffffffffu && u.range.w - f32(w) / 4294967040. * span - e.z > .007 + soft * LAMPT * .5) { c += 1. - exp(-f32(thick[q.y * LAMPW + q.x]) * u.lamp2.y); } }
   return 1. - c / f32(taps) * mix(1., .9, clamp(gap / max(n, 1.) * .9, 0., 1.)); // from high up a shadow is paler
 }
+// The line in the sand: which way its sides lean at p, and how deep it is there.
+fn furrow(p: vec2f) -> vec3f { var o = vec3f(0.); for (var k = 0; k < 4; k++) { let s = u.plain[k]; if (s <= 0.) { continue; } let a = u.trail[k].xy; let ab = u.trail[k].zw - a; let l = dot(ab, ab); if (l < 1e-5) { continue; } let v = (p - a - ab * clamp(dot(p - a, ab) / l, 0., 1.)) / .017; let e = dot(v, v); if (e > 6.) { continue; } let g = s * exp(-e); o = vec3f(o.xy + v * g, max(o.z, g)); } return o; }
 fn swell(p: vec2f) -> f32 { let bank = smoothstep(.2, 1.4, p.y); return bank * (.022 * sin(p.x * 1.3 + p.y * 1.9 + .8 * sin(p.y * .9)) + .0035 * sin(p.y * 13. + 1.6 * sin(p.x * 1.7) + 2. * p.x)) + .0035 * sin(p.x * 2.1 + 1.3 * sin(p.y * 1.7)) + .0016 * sin(p.y * 3.7 + p.x * 1.1 + 2.) + .0007 * sin(p.x * 7.3 - p.y * 5.1 + 2. * sin(p.y * 2.3)); }
 fn lightOn(p: vec3f, n: vec3f, broad: vec3f, alb: vec3f, r: vec2f, cav: f32, vis: f32, thin: f32) -> vec3f {
   let far = p - vec3f(u.stem.z, .7, u.stem.w); let fall = mix(1., 1.35 * exp(-dot(far, far) / u.game2.w), u.lamp.z); let l = lampDir(); let sun = max(dot(n, l), 0.); var on = 0.; let past = max(-dot(broad, l), 0.); if (fall > .012 && (sun > 0. || thin > 0.)) { on = lampOn(p + broad * GRAIN * .4, r); }
@@ -250,7 +257,7 @@ let hv = normalize(l + normalize(u.cam.xyz - p)); let glint = pow(max(dot(n, hv)
   let R = u.size.xy; let v = viewOf(); let d = normalize(v.f * u.cam.w + v.r * (at.x - .5 * R.x) / (.5 * R.y) + v.up * (.5 * R.y - at.y) / (.5 * R.y)); let w = seen[u32(at.y) * u32(R.x) + u32(at.x)]; var c: vec3f; var z: f32;
   if (w != 0xffffffffu) {
     let i = w & 1048575u; let q = stand[i].xyz; let o = q - v.o; let t = dot(o, d); let off = (v.o + d * t - q) / (GRAIN * .57 * stand[i].w); let m = min(dot(off, off), 1.); let ball = off - d * sqrt(1. - m); let r = h2(vec2u(i, 300u)); let r2 = h2(vec2u(i, 91u)); var s = spot[i]; let left = s.w >= 64.; let again = s.w >= 128.; if (left) { s.w -= select(64., 128., again); } let byMap = s.w >= 16.; s.w -= select(0., 16., byMap);
-    let own = i < u32(u.size.z); let two = own && second(i).x > 0. && !again && (left || u.deep[3].z != 1.); let q0 = select(q, unnearly(q), left); let flat_ = select(1., u.deep[7].z, left); let f = select(q, down_(select(q0, untwinned(q0), two) - vec3f(0., u.game2.x * ground(q.xz), 0.)), own); let e = GRAIN * 1.5; let hx = flat_ * (heap(f.xz + vec2f(e, 0.)) - heap(f.xz - vec2f(e, 0.))); let hz = flat_ * (heap(f.xz + vec2f(0., e)) - heap(f.xz - vec2f(0., e))); var broad = normalize(vec3f(-hx / (2. * e), 1., -hz / (2. * e))); if (own) { broad = upn(broad); let up = 2. * STEEP * max(dot(q.xz, AWAY) - BANK, 0.) * u.game2.x * AWAY; broad = normalize(broad - vec3f(up.x, 0., up.y)); if (dot(broad, d) > 0.) { broad = reflect(broad, normalize(upn(vec3f(0., 1., 0.)))); } }
+    let own = i < u32(u.size.z); let two = own && second(i).x > 0. && !again && (left || u.deep[3].z != 1.); let q0 = select(q, unnearly(q), left); let flat_ = select(1., max(u.deep[7].z, 0.), left); let f = select(q, down_(select(q0, untwinned(q0), two) - vec3f(0., u.game2.x * ground(q.xz), 0.)), own); let e = GRAIN * 1.5; let hx = flat_ * (heap(f.xz + vec2f(e, 0.)) - heap(f.xz - vec2f(e, 0.))); let hz = flat_ * (heap(f.xz + vec2f(0., e)) - heap(f.xz - vec2f(0., e))); var broad = normalize(vec3f(-hx / (2. * e), 1., -hz / (2. * e))); if (own) { broad = upn(broad); let up = 2. * STEEP * max(dot(q.xz, AWAY) - BANK, 0.) * u.game2.x * AWAY; broad = normalize(broad - vec3f(up.x, 0., up.y)); if (dot(broad, d) > 0.) { broad = reflect(broad, normalize(upn(vec3f(0., 1., 0.)))); } }
     let px = t / (.5 * R.y * u.cam.w); let vis = clamp(GRAIN / px * .95 - 1.1, 0., 1.);
     let leafy = select(1., .5, own); var n = normalize(broad * leafy + (vec3f(r.x - .5, 0., r.y - .5) * .55 + ball * .75) * vis); let laid = isMark(i); if (laid) { n = normalize(mix(n, normalize(ball + vec3f(0., .15, 0.)), clamp(stand[i].w * .25 - .3, 0., 1.))); }
     // colour: from old leaf to young, each grain its own mixture
@@ -269,8 +276,8 @@ let hv = normalize(l + normalize(u.cam.xyz - p)); let glint = pow(max(dot(n, hv)
       for (var y = -1; y <= 1; y++) { for (var x = -1; x <= 1; x++) { let k = b + vec2f(f32(x), f32(y)); let o = k + .5 + (hs(k) - .5) * .86 - q; let dd = dot(o, o); if (dd < bd) { b2 = bd; bd = dd; id = k; } else if (dd < b2) { b2 = dd; } } }
       let off = q - (id + .5 + (hs(id) - .5) * .86); let r = hs(id + vec2f(7000., 300.)); let r2 = hs(id + vec2f(91., 5000.)); let vis = clamp(GRAIN / px * .95 - 1.1, 0., 1.);
       let e = .01; let broad = normalize(vec3f(-(swell(way + vec2f(e, 0.)) - swell(way)) / e - lean.x, 1., -(swell(way + vec2f(0., e)) - swell(way)) / e - lean.y));
-      let n = normalize(broad + (vec3f(r.x - .5, 0., r.y - .5) * .55 + vec3f(off.x, 0., off.y) * .75) * vis);
-      var alb = u.pig[0].rgb * .92; alb *= 1. + (r2.y - .5) * .34 * vis; alb *= mix(1., smoothstep(0., .34, sqrt(b2) - sqrt(bd)) * .45 + .62, vis);
+      let line = furrow(p.xz); let n = normalize(broad - 1.1 * vec3f(line.x, 0., line.y) + (vec3f(r.x - .5, 0., r.y - .5) * .55 + vec3f(off.x, 0., off.y) * .75) * vis);
+      var alb = u.pig[0].rgb * .92 * (1. - .42 * line.z); alb *= 1. + (r2.y - .5) * .34 * vis; alb *= mix(1., smoothstep(0., .34, sqrt(b2) - sqrt(bd)) * .45 + .62, vis);
       let g = sandAt(p.xz); let cav = 1. - .5 * clamp(g.y * .35, 0., 1.) * u.tgt.w; let centre = vec3f(p.x - off.x * GRAIN * vis, p.y, p.z - off.y * GRAIN * vis);
       c = mix(lightOn(centre, n, broad, alb, r, cav, vis, 0.) + alb * vec3f(1., .8, .6) * u.game2.z, hazy, smoothstep(6., 24., t)); z = min(t, 40.);
     }

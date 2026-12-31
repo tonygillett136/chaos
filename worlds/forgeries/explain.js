@@ -2,6 +2,7 @@
 export default {
   "rivers": {
     "title": "Hills and rivers",
+    "first": "ridge",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -67,6 +68,7 @@ export default {
   },
   "shore": {
     "title": "The length of a shore",
+    "first": "measure",
     "parts": [
       {
         "head": "What you’re looking at",

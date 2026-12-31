@@ -10,5 +10,7 @@ try{await p.goto(AT+'tests/toy/chip.html');await p.waitForFunction(()=>window.ok
  const z=await p.evaluate(()=>swimmer(600,.02));ok('planted: g out by .02 is seen',z.to64.most>.02,show(z.to64));
 const c=await p.evaluate(()=>cutting());ok('a finger drawn at real pace, then 300 steps',c.to64.most<.02&&c.tips[1]===c.tips[0]+2&&c.tips[2]===c.tips[1]&&!c.errs.length,`${show(c.to64)}; centres before, after (64 bits), after (chip) ${c.tips} ${c.errs}`);
  const y=await p.evaluate(()=>cutting(.5));ok('planted: a finger half a cell wider is seen',y.to64.most>.02,show(y.to64));
+for(const q of[.3,.34]){const r=await p.evaluate(q=>pushing(q,330),q);ok(`all the sand pushed by ${q}, then 330 steps: as many spirals on the chip`,r.tips[1]===r.tips[2]&&r.tips[1]>0&&r.on[1]>0&&!r.errs.length,`${show(r.to64)}; centres before, after (64 bits), after (chip) ${r.tips} ${r.errs}`)}
+ const h=await p.evaluate(()=>pushing(.7,300));ok('pushed by .7, nothing moves any more, on the chip either',h.on[0]===0&&h.on[1]===0&&!h.errs.length,`cells above .1: ${h.on} ${h.errs}`);const hp=await p.evaluate(()=>pushing(.7,300,.3));ok('planted: a chip pushed by .3 instead is seen',hp.on[1]>0,`cells above .1: ${hp.on}`);
 }finally{await b.close()}
-console.log(`${n-bad} of ${n}`);process.exit(bad||n!==9?1:0);
+console.log(`${n-bad} of ${n}`);process.exit(bad||n!==13?1:0);

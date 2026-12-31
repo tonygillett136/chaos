@@ -1,7 +1,7 @@
 // This world's definition for app/src/engine/store.js: createStore(world). Plain data, checked, packed for a link. No undo, stamps or links here.
 export{createStore}from'../borrowed.js';
 import{no,obj,num,one,list,text,unique}from'../borrowed.js';
-import{checkRule,ruleKey}from'./rules.js';import{FERN}from'./presets.js';import{WINDS}from'./winds.js';
+import{checkRule,ruleKey,thin}from'./rules.js';import{FERN}from'./presets.js';import{WINDS}from'./winds.js';
 export const name='chaosgame',version=1;
 export const LIMITS={throws:512,place:[-1e4,1e4],width:[1e-10,1e4],size:[0,100],nudge:[1e-12,100],speed:[0,16],grain:4294967295};
 const whole=(v,n,top)=>Number.isSafeInteger(v)&&v>=0&&v<=top?v+0:no(n+' is not a whole number in range');
@@ -16,7 +16,7 @@ const checkInto=(a,rule)=>a===undefined?[]:Array.from(list(a,'into',60),w=>{cons
 export function check(s){obj(s,'state',['v','rule','wind','seed','throws','view','colour','nudge','held','strip','speed','window','into']);one(s.v,'version',[1]);const rule=checkRule(s.rule);let wind=null;if(s.wind!==null){obj(s.wind,'wind',['name','at']);const w=WINDS.find(q=>q.name===s.wind.name)??no('there is no such wind');wind={name:w.name,at:num(s.wind.at,'wind at',[0,w.seconds])}}
  const throws=Array.from(list(s.throws,'throws',LIMITS.throws),checkThrow);unique(throws.map(t=>t.id),'throw ids');
  obj(s.view,'view',['x','y','w']);obj(s.nudge,'nudge',['size','turn']);
- return{v:1,rule,wind,seed:whole(s.seed,'seed',LIMITS.grain),throws,view:{x:num(s.view.x,'view x',LIMITS.place),y:num(s.view.y,'view y',LIMITS.place),w:s.view.w===null?null:num(s.view.w,'view width',LIMITS.width)},colour:one(s.colour,'colour',['map','before','depth','plain']),nudge:{size:num(s.nudge.size,'nudge size',LIMITS.nudge),turn:one(s.nudge.turn,'nudge turn',[0,1,2,3,4,5,6,7])+0},held:s.held===null?null:checkRule(s.held),strip:one(s.strip,'strip',[true,false]),speed:num(s.speed,'speed',LIMITS.speed),window:checkWindow(s.window),into:checkInto(s.into,rule)}}
+ return{v:1,rule,wind,seed:whole(s.seed,'seed',LIMITS.grain),throws,view:{x:num(s.view.x,'view x',LIMITS.place),y:num(s.view.y,'view y',LIMITS.place),w:s.view.w===null?null:num(s.view.w,'view width',LIMITS.width)},colour:one(s.colour,'colour',['map','before','depth','plain']),nudge:{size:num(s.nudge.size,'nudge size',LIMITS.nudge),turn:one(s.nudge.turn,'nudge turn',[0,1,2,3,4,5,6,7])+0},held:s.held===null?null:checkRule(s.held),strip:one(s.strip,'strip',[true,false]),speed:num(s.speed,'speed',LIMITS.speed),window:checkWindow(s.window),into:(a=>a.some(w=>thin(rule.maps,w))?[]:a)(checkInto(s.into,rule))}}
 const row=r=>[r.maps.map(m=>[m.a,m.b,m.c,m.d,m.e,m.f,m.w]),r.stem?[r.stem.map,r.stem.to]:0],unrow=([m,s])=>({maps:m.map(([a,b,c,d,e,f,w,...x])=>x.length?no('row'):({a,b,c,d,e,f,w})),stem:s?{map:s[0],to:s[1]}:null});
 /** Short plain data for a link, and back. Numbers in JSON come back as the same 64 bits. unpack may throw; its answer still goes through check. */
 export const pack=state=>{const s=check(state),keys=[...new Set(s.throws.map(t=>t.key))];return{...s,rule:row(s.rule),held:s.held&&row(s.held),throws:[keys,...s.throws.map(t=>[t.id,t.x,t.y,t.size,t.grain,keys.indexOf(t.key),...(t.twin===undefined?[]:[t.twin])])]}};

@@ -57,12 +57,21 @@ const PRESS=HEAD+/* wgsl */`
   var c = cells[k]; var s = drift[k]; if (dot(q, q) < R0.width * R0.width * .25) { c.x = 0.; c.y = 0.; }
   let left = smoothstep(R0.width * .1, R0.width * .5 + 6.5, d); c.w *= left; s.z *= left; let e = d / (R0.width * .62 + 2.4); s.w = max(s.w, R0.deep * exp(-e * e)); cells[k] = c; drift[k] = s;
 }`;
+// The whole bed pressed at once: the sand jumps by as much as the press gives, some of it higher than the rest, and falls back by itself.
+const SHAKE=HEAD+/* wgsl */`
+@group(0) @binding(1) var<storage, read_write> cells: array<vec4f>;
+@group(0) @binding(2) var<storage, read_write> drift: array<vec4f>;
+fn die(k: u32) -> f32 { var h = k * 747796405u + 2891336453u; h = ((h >> ((h >> 28u) + 4u)) ^ h) * 277803737u; return f32((h >> 22u) ^ h) / 4294967295.; }
+@compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) id: vec3u) {
+  if (i32(id.x) >= R0.w || i32(id.y) >= R0.h) { return; } let k = i32(id.y) * R0.w + i32(id.x); let r = die(id.x * 7919u + id.y * 104729u);
+  var c = cells[k]; var s = drift[k]; let up = R0.deep * mix(.05, .55, r * r); c.w += up; s.z = max(s.z, c.w); let a = die(id.x * 31337u + id.y * 1299709u) * 6.2832; s.x += cos(a) * up * 9.; s.y += sin(a) * up * 9.; cells[k] = c; drift[k] = s;
+}`;
 // The rule's two numbers put right from the model, and here and there a pigment (z, or -1 to leave it). The sand stays as it lies.
 const MEND=HEAD+/* wgsl */`
 @group(0) @binding(1) var<storage, read_write> cells: array<vec4f>;
 @group(0) @binding(2) var<storage, read> given: array<vec4f>;
 @compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) id: vec3u) {
-  if (i32(id.x) >= R0.w || i32(id.y) >= R0.h) { return; } let k = i32(id.y) * R0.w + i32(id.x); let g = given[k]; let c = cells[k]; cells[k] = vec4f(g.xy, select(c.z, g.z, g.z >= 0.), c.w);
+  if (i32(id.x) >= R0.w || i32(id.y) >= R0.h) { return; } let k = i32(id.y) * R0.w + i32(id.x); let g = given[k]; let c = cells[k]; cells[k] = vec4f(g.xy, select(c.z, g.z, g.z >= 0.), select(c.w, max(c.w, g.w), g.w >= 0.));
 }`;
 // The bed as it is being shown, set aside: what stands now, mixed with what was set aside before if that was still going. The picture then goes from it to whatever the bed becomes, sand sinking here and growing there.
 const HOLD=HEAD+/* wgsl */`
@@ -76,10 +85,10 @@ const HOLD=HEAD+/* wgsl */`
 export function works(device){const C=GPUShaderStage.COMPUTE;
  const Ls=layout(device,C,['uniform','read','write','read','read','write','read']),Lm=layout(device,C,['uniform','write','read']),Lp=layout(device,C,['uniform','write','write']),Lb=layout(device,C,['uniform','read','read','write']),Lh=layout(device,C,['uniform','read','read','write','write']);
  const pipe=async(name,L,code)=>device.createComputePipelineAsync({layout:device.createPipelineLayout({bindGroupLayouts:[L]}),compute:{module:await shader(device,name,code),entryPoint:'main'}});
- return{Ls,Lm,Lp,Lb,Lh,build:[()=>pipe('step',Ls,STEP),()=>pipe('box 1',Lb,BOX(true,true)),()=>pipe('box across',Lb,BOX(true,false)),()=>pipe('box down',Lb,BOX(false,false)),()=>pipe('press',Lp,PRESS),()=>pipe('mend',Lm,MEND),()=>pipe('hold',Lh,HOLD)]}}
+ return{Ls,Lm,Lp,Lb,Lh,build:[()=>pipe('step',Ls,STEP),()=>pipe('box 1',Lb,BOX(true,true)),()=>pipe('box across',Lb,BOX(true,false)),()=>pipe('box down',Lb,BOX(false,false)),()=>pipe('press',Lp,PRESS),()=>pipe('mend',Lm,MEND),()=>pipe('hold',Lh,HOLD),()=>pipe('shake',Lp,SHAKE)]}}
 export async function createSim(device,{W,H,wrap=true}){
  const U=GPUBufferUsage,n=W*H,buf=(size,usage=U.STORAGE|U.COPY_DST|U.COPY_SRC)=>device.createBuffer({size,usage}),cells=[buf(n*16),buf(n*16)],sum=[buf(n*4),buf(n*4)],drift=[buf(n*16),buf(n*16)],given=buf(n*16),old=[buf(n*16),buf(n*16)],num=buf(96,U.UNIFORM|U.COPY_DST),each=[];
- const{Ls,Lm,Lp,Lb,Lh,build}=works(device),[step,first,across,down,press,mender,holder]=await Promise.all(build.map(f=>f()));
+ const{Ls,Lm,Lp,Lb,Lh,build}=works(device),[step,first,across,down,press,mender,holder,shaker]=await Promise.all(build.map(f=>f()));
  const gs=[0,1].map(i=>group(device,Ls,[num,cells[i],cells[1-i],sum[0],drift[i],drift[1-i],given])),gm=cells.map(c=>group(device,Lm,[num,c,given])),gp=(i,b)=>group(device,Lp,[b,cells[i],drift[i]]),gb=[0,1].map(i=>[0,1].map(j=>group(device,Lb,[num,cells[i],sum[1-j],sum[j]])));let at0=0,minds=false,held=new ArrayBuffer(96);new Int32Array(held).set([W,H,wrap?1:0,1]);
  return{W,H,wrap,cells,drift,old,get now(){return cells[at0]},get turn(){return at0},
   /** a field of the model, with a pigment and a height for each cell (or none) */
@@ -99,6 +108,8 @@ export async function createSim(device,{W,H,wrap=true}){
   async readKept(b){const r=buf(n*16,U.MAP_READ|U.COPY_DST),e=device.createCommandEncoder();e.copyBufferToBuffer(b,0,r,0,n*16);device.queue.submit([e.finish()]);try{await r.mapAsync(1);return new Float32Array(r.getMappedRange().slice(0))}finally{r.destroy()}},
   /** a finger from [x0,y0] to [x1,y1], in cells. Each press has its own small block of numbers, so that several can go into one encoder. */
   press(enc,x0,y0,x1,y1,width,deep=1){const d=held.slice(0);new Float32Array(d).set([x0,y0,x1,y1,width,deep],16);const b=buf(96,U.UNIFORM|U.COPY_DST);each.push(b);if(each.length>64)each.shift().destroy();device.queue.writeBuffer(b,0,d);const p=enc.beginComputePass();p.setPipeline(press);p.setBindGroup(0,gp(at0,b));p.dispatchWorkgroups(Math.ceil(W/8),Math.ceil(H/8));p.end()},
+  /** the whole bed at once, by strength s */
+  shake(enc,s){const d=held.slice(0);new Float32Array(d)[21]=s;const b=buf(96,U.UNIFORM|U.COPY_DST);each.push(b);if(each.length>64)each.shift().destroy();device.queue.writeBuffer(b,0,d);const p=enc.beginComputePass();p.setPipeline(shaker);p.setBindGroup(0,gp(at0,b));p.dispatchWorkgroups(Math.ceil(W/8),Math.ceil(H/8));p.end()},
   /** four numbers for each cell, row by row */
   async read(which=cells){const r=buf(n*16,U.MAP_READ|U.COPY_DST),e=device.createCommandEncoder();e.copyBufferToBuffer(which[at0],0,r,0,n*16);device.queue.submit([e.finish()]);try{await r.mapAsync(1);return new Float32Array(r.getMappedRange().slice(0))}finally{r.destroy()}},
   free(){for(const b of[given,...old,...cells,...drift,...sum,...each,num])b.destroy()}};

@@ -1,0 +1,37 @@
+[slot] waited 938 s
+[slot] load at the start: 4.3 4.0 4.6
+load 5.1
+desk {"size":"1280x720","level":0,"o":[["mountain","handler 0.2","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["map","handler 0.2","script most 0.3","late 0 of 149","longest 17","rest after 0",117.2],["planet","handler 0.1","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["sand","handler 0.1","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["shore","handler 0.2","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["shorter","handler 0.1","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["longer","handler 0.1","script most 0.4","late 0 of 149","longest 17","rest after 0",117.2],["longer","handler 0","script most 0.3","late 0 of 150","longest 17","rest after 0",117.2],["shore","handler 0","script most 0.3","late 0 of 149","longest 17","rest after 0",117.2],["keep","handler 0.1","script most 0.6","late 0 of 150","longest 17","rest after 0",117.2],["copy","handler 0.6","script most 0.3","late 0 of 149","longest 17","rest after 0",117.2],["slower","handler 0.1","script most 0.3","late 0 of 150","longest 17","rest after 0",117.2],["faster","handler 0.1","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["faster","handler 0","script most 0.4","late 0 of 149","longest 17","rest after 0",117.2],["pause","handler 0.1","script most 0.3","late 0 of 150","longest 17","rest after 0",117.2],["step","handler 0.1","script most 0.4","late 0 of 150","longest 17","rest after 0",117.2],["pause","handler 0","script most 0.3","late 0 of 150","longest 17","rest after 0",117.2],["dunes","handler 0.2","script most 6.1","late 0 of 149","longest 17","rest after 0",117.2],["undo","handler 0.1","script most 6.7","late 0 of 150","longest 17","rest after 0",117.2],["redo","handler 0","script most 6.5","late 0 of 150","longest 17","rest after 0",117.2],["less","handler 1.7","script most 0.5","late 0 of 240","longest 17","rest after 0",150.3],["undo","handler 0","script most 6.5","late 0 of 149","longest 17","rest after 0",150.3],["redo","handler 0.1","script most 5.6","late 0 of 150","longest 17","rest after 0",150.3],["rain","handler 1.4","script most 0.4","late 0 of 239","longest 17","rest after 0",150.3],["rough 1","handler 0","script most 6.6","late 0 of 149","longest 17","rest after 0",150.3],["tag","handler 0.2","script most 0.3","late 0 of 150","longest 17","rest after 0",150.3],["sound","handler 120","script most 0.4","late 1 of 144","longest 117","rest after 0",150.3],["a kept land","handler 0","script most 5.6","late 0 of 150","longest 17","rest after 0",150.3],["two seconds of rain by hand","handler 0.4","script most 0.8","late 0 of 209","longest 17","rest after 0",150.3],["a tap","handler 0.1","script most 0.5","late 0 of 210","longest 17","rest after 0",150.3],["size","handler 0","script most 0.3","late 0 of 17","longest 17","rest after 0",150.3]],"errs":[]}
+page errors []
+load 4.7
+the show {"script 50/99%":[0.2,0.3],"slowest":[[0.4,0.1,"show"],[0.4,2.5,"show"],[0.4,2.9,"show"],[0.3,0,"show"]],"size":"1280x720","t":5}
+   late at []
+   299 pictures in 299 frames (0.0% left out), 0 late, longest picture 17 ms, chip 4.3 / 6.3 ms
+   chip middle by second 4.3 4.3 4.2 4.4 4.5
+what happened [real s, show s, level, , , words] 0,0,0,,, ; 0.4,0.4,0,,,This is smooth, dry sand. No water has run over it yet. ; 2.9,2.9,0,,, ; 3.2,3.2,0,,,It starts to rain, and each drop moves a few grains of sand.
+a hand raining {"script 50/99%":[0.2,0.3],"slowest":[[0.3,25.1,"yours"],[0.3,25.1,"yours"],[0.3,25.1,"yours"],[0.3,25.1,"yours"]],"size":"1280x720","t":25.1}
+   late at []
+   539 pictures in 539 frames (0.0% left out), 0 late, longest picture 17 ms, chip 5.9 / 8.2 ms
+   chip middle by second 6.2 6 6 6 6.1 5.9 6 5.8 5.9
+More open {"script 50/99%":[0.2,0.4],"slowest":[[1.2,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"],[0.3,25.1,"yours"]],"size":"1280x720","t":25.1}
+   late at []
+   179 pictures in 179 frames (0.0% left out), 0 late, longest picture 17 ms, chip 5.3 / 20.3 ms
+   chip middle by second 5.5 5.3 5.2
+planet {"script 50/99%":[0.2,0.4],"slowest":[[0.6,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"]],"size":"1280x720","t":25.1}
+   late at []
+   480 pictures in 480 frames (0.0% left out), 0 late, longest picture 17 ms, chip 4.2 / 6.8 ms
+   chip middle by second 5.3 4.7 4.6 4.1 4.1 4 4.1 3.7
+mountain {"script 50/99%":[0.2,0.4],"slowest":[[0.6,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"]],"size":"1280x720","t":25.1}
+   late at []
+   300 pictures in 300 frames (0.0% left out), 0 late, longest picture 17 ms, chip 5.3 / 7.7 ms
+   chip middle by second 4.6 6 5.3 6.3 6.4
+one drop left out, by hand {"script 50/99%":[0.2,0.4],"slowest":[[0.6,25.1,"yours"],[0.5,25.1,"yours"],[0.5,25.1,"yours"],[0.5,25.1,"yours"]],"size":"1280x720","t":25.1}
+   late at []
+   659 pictures in 659 frames (0.0% left out), 0 late, longest picture 17 ms, chip 10.6 / 16.1 ms
+   chip middle by second 12.9 13.8 13.2 13.7 9.2 10.8 10.7 9.2 8.6 8.7 8.2
+memory MB now, peak, objects; errors [150.3,173.9,41,[]]
+page errors []
+2560x1440 {"chip MB [now, peak, objects]":[[150.6,150.6,32],[169.4,183.6,34]],"heap [used, arrays], before and after 30 lands":[[2.3,5],[2.7,189]],"did":[30,"2560x1440"],"errs":[]}
+phone {"chip MB [now, peak, objects]":[[122,122,32],[122,155,32]],"heap [used, arrays], before and after 30 lands":[[2.3,5],[2.7,189]],"did":[30,"780x1688"],"errs":[]}
+[slot] load at the end: 4.5 4.3 4.6
+done

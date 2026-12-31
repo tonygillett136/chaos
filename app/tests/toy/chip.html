@@ -1,6 +1,6 @@
 <!doctype html><meta charset="utf-8"><title>chip</title><script type="module">
 import{openDevice}from'../../src/worlds/toy/gpu.js';import{createSim}from'../../src/worlds/toy/sim.js';
-import{OPENING,SWIMMERS,createField,cloneField,scatter,step,tips,at,cut}from'../../src/worlds/toy/model/excitable.js';import{step32}from'../../src/worlds/toy/model/excitable32.js';import{dice}from'../../src/worlds/toy/model/dice.js';import{pieces}from'../../src/worlds/toy/model/measure.js';import{splitLine}from'../../src/worlds/toy/model/finder.js';
+import{OPENING,SWIMMERS,createField,cloneField,scatter,step,tips,at,cut}from'../../src/worlds/toy/model/excitable.js';import{push}from'../../src/worlds/toy/model/bed.js';import{step32}from'../../src/worlds/toy/model/excitable32.js';import{dice}from'../../src/worlds/toy/model/dice.js';import{pieces}from'../../src/worlds/toy/model/measure.js';import{splitLine}from'../../src/worlds/toy/model/finder.js';
 const errs=[],dev=await openDevice();dev.onuncapturederror=e=>errs.push(e.error.message);
 const F32=f=>({...f,real:Float32Array,u:Float32Array.from(f.u),v:Float32Array.from(f.v),u2:new Float32Array(f.u.length),v2:new Float32Array(f.v.length),s:null});
 async function chip(f,rule,n){const s=await createSim(dev,f);s.put(f);s.rule(rule);for(let k=0;k<n;k+=50){const e=dev.createCommandEncoder();s.steps(e,Math.min(50,n-k));dev.queue.submit([e.finish()]);if(k%500==0)await dev.queue.onSubmittedWorkDone()}const d=await s.read();s.free();const g=F32(f);for(let y=0;y<f.H;y++)for(let x=0;x<f.W;x++){const k=(y*f.W+x)*4,i=at(f,x,y);g.u[i]=d[k];g.v[i]=d[k+1]}return g}
@@ -11,5 +11,7 @@ window.swimmer=async(n,bad=0)=>{const N=120,f=createField(N,N,{wrap:true});for(l
 window.cutting=async(bad=0)=>{const f=scatter(createField(304,171,{wrap:true}),dice(1),38);step(f,OPENING,880);const s=await createSim(dev,f),a=cloneField(f);s.put(f);s.rule(OPENING);
  const P=[[97,33.4],[113.8,70.2]],n=11,q=i=>P[0].map((v,j)=>v+(P[1][j]-v)*i/n);for(let i=0;i<n;i++){const e=dev.createCommandEncoder();s.press(e,...q(i),...q(i+1),6+bad);s.steps(e,4);dev.queue.submit([e.finish()]);cut(a,...q(i),...q(i+1),6);step(a,OPENING,4)}
  const e=dev.createCommandEncoder();s.steps(e,300);dev.queue.submit([e.finish()]);step(a,OPENING,300);const d=await s.read(),g=F32(f);s.free();for(let y=0;y<171;y++)for(let x=0;x<304;x++){const k=(y*304+x)*4,i=at(f,x,y);g.u[i]=d[k];g.v[i]=d[k+1]}return{to64:off(a,g),tips:[tips(f).length,tips(a).length,tips(g).length],errs}};
+/** All the sand pushed at once, on a storm: the chip goes on from the pushed bed, as on the page. chip: another strength for the chip alone, planted. */
+window.pushing=async(s,n,other=s)=>{const f=scatter(createField(304,171,{wrap:true}),dice(5),38);step(f,OPENING,880);const a=cloneField(f),c=cloneField(f);push(a,s);push(c,other);const g=await chip(c,OPENING,n);step(a,OPENING,n);const on=q=>{let k=0;for(let y=0;y<q.H;y++)for(let x=0;x<q.W;x++)k+=q.u[at(q,x,y)]>.1;return k};return{to64:off(a,g),tips:[tips(f).length,tips(a).length,tips(g).length],on:[on(a),on(g)],errs}};
 window.ok=1;
 </script>

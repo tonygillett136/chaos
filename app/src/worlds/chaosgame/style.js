@@ -21,7 +21,7 @@ export const STYLE = String.raw`/* The controls belong to the same table as the 
 .mp.open .mp-line{bottom:calc(var(--b) + 88px)}
 
 /* the foot: three quiet controls, and the row that unrolls from them */
-.mp-foot{position:absolute;left:var(--m);right:var(--m);bottom:var(--b);display:flex;justify-content:flex-end;align-items:stretch;gap:10px}
+.mp-foot{position:absolute;left:var(--m);right:calc(var(--m) + var(--taken,0px));bottom:var(--b);display:flex;justify-content:flex-end;align-items:stretch;gap:10px}
 .mp-quiet,.mp-map{transition:filter .9s,box-shadow .9s}
 .mp-foot>*{pointer-events:auto}
 .mp-quiet{display:flex;align-items:center;min-height:48px;padding:0 6px;order:3;flex:none}
@@ -138,7 +138,7 @@ export const STYLE = String.raw`/* The controls belong to the same table as the 
 .cg-bar button::before{content:"";position:absolute;inset:9px 0;background:var(--c);box-shadow:inset 0 0 0 1px #0003;transition:inset .09s}
 .cg-bar button.on::before{inset:1px 0;box-shadow:0 2px 4px #0006,inset 0 0 0 2px var(--ink)}.cg-bar button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 /* the 1991 screen, a card on the table */
-.cg-old{position:absolute;left:var(--m);top:var(--b);width:min(590px,31vw,calc((100vh - 270px)*1.17));padding:12px 12px 4px;pointer-events:auto}
+.cg-old{position:absolute;left:var(--m);top:var(--top,var(--b));width:min(590px,31vw,calc((100vh - 270px)*1.17));padding:12px 12px 4px;pointer-events:auto}
 .cg-old canvas{display:block;width:100%;height:auto;background:#000}.cg-old div{display:flex;flex-wrap:wrap;align-items:center}.cg-old .mp-b{margin-left:auto}
 /* More: a panel at the right, above the foot; on a phone a slip from the foot. It scrolls up and down, never sideways */
 .mp-strip{position:absolute;right:0;bottom:calc(100% + 8px);width:340px;height:auto!important;max-height:calc(100vh - 2*var(--b) - 60px);display:block!important;overflow:hidden auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:thin;scrollbar-color:var(--brass) transparent;clip-path:none!important;animation:none!important}
@@ -156,7 +156,7 @@ export const STYLE = String.raw`/* The controls belong to the same table as the 
 @media (max-width:720px){.mp-strip{left:0;width:auto;max-height:calc(45vh - var(--footh,48px) - var(--b) - 10px)}.cg-shelf{grid-template-columns:repeat(4,1fr)}.cg-shelf:not(.all) .cg-card:nth-child(9){display:none}.cg-mend .mp-b,.mp-quiet .mp-b{padding:0 8px!important}}
 @media (min-width:721px){.mp.open .cg-dice{left:calc(50% - 170px)}.mp.open .mp-line{max-width:min(40ch,calc(100vw - 340px - 3*var(--m)))}}
 .mp .mp-line{bottom:calc(var(--b) + var(--lift,0px))!important}
-.mp.old .cg-dice{left:var(--mid)!important;width:min(440px,var(--free))}.mp.old .mp-line{max-width:var(--free)}@media (max-width:720px){.cg-old{width:64vw}.mp.old .cg-dice{top:var(--under)}}
+.mp:is(.old,.told) .cg-dice{left:var(--mid)!important;width:min(440px,var(--free))}.mp.told .mp-line{max-width:min(40ch,calc(100vw - var(--taken,0px) - 2*var(--m)))}.mp.beside .mp-foot{flex-wrap:wrap}.mp.old:not(.told) .mp-line{max-width:var(--free)}@media (max-width:720px){.cg-old{width:64vw}.mp.old .cg-dice{top:var(--under)}}
 .mp-sel select{width:auto;max-width:13em;flex:none;padding-left:12px;padding-right:30px}.mp-page>*{flex:none}
 .mp-b[disabled]{opacity:.45;text-decoration:none;cursor:default}
 .cg-stamps{position:absolute;left:14px;top:50%;transform:translateY(-54%);display:flex;flex-direction:column;gap:7px;pointer-events:auto;transition:filter .9s}.cg-stamps[hidden]{display:none}.cg-stamp{width:72px;height:56px;padding:5px;border:0;cursor:pointer;background:var(--paper2);touch-action:manipulation}.cg-stamp canvas{width:62px;height:46px;display:block;background:#4a3527}.cg-stamp:focus-visible{outline:3px solid var(--ink)!important;outline-offset:-5px!important}.mp.dim .cg-stamps{filter:brightness(.78) sepia(.2)}

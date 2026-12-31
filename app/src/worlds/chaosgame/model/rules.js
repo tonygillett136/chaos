@@ -16,6 +16,8 @@ export const rule=(rows,stem=null)=>checkRule({maps:rows.map(([a,b,c,d,e,f,w])=>
 export const shares=r=>{let s=0;for(const m of r.maps)s+=m.w;return r.maps.map(m=>m.w/s)};
 export const live=r=>r.maps.filter(m=>m.w>0);
 /** The greatest stretch of any rule in play. Under 1, every turn brings every pair of grains closer. */
+/** Does going through these rules, one after the other, flatten the shape, or make it so small that nothing can be seen in it? Then there is no way back out of it, and it cannot be entered. */
+export function thin(maps, word) { let a = 1, b = 0, c = 0, d = 1; for (const l of word) { const m = maps[l]; if (!m) return true; [a, b, c, d] = [a * m.a + b * m.c, a * m.b + b * m.d, c * m.a + d * m.c, c * m.b + d * m.d]; } const D = Math.abs(a * d - b * c), s = a * a + b * b + c * c + d * d; return !(D > 1e-6 && s / D < 100); }
 export const worst=r=>Math.max(...live(r).map(stretch));
 /** A point that is certainly on the attractor: the rest point of the rule in play that shrinks least but does shrink. Null if none shrinks. */
 export function seat(r){let best=null,s=0;for(const m of r.maps){const k=spin(m);if(m.w>0&&k<1&&k>=s){const p=still(m);if(p){best=p;s=k}}}return best}

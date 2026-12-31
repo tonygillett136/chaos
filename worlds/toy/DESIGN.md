@@ -178,7 +178,7 @@ If untouched after that, the number is turned up over 20 s and the bed tears int
 
 ## The storm and the push (31 December, for the board's third round)
 
-Not installed when this was written. Numbers are from the 64-bit model unless it says otherwise.
+In `app/` since 31 December, 17:38. Numbers are from the 64-bit model unless it says otherwise. Every suite of `tests/toy` passed on these files; after `explain.js` was given its field `first`, late in the day, only the suites that use it, `touch` and the live minute ran again; and the first minute at 2560x1440 had no late frame in 3,690. All 69 planted faults have been caught by a check that names them; most of those that need a browser ran before the last two mends (what is said after a cut, and the fade when a rule is chosen).
 
 **The first minute.** One long wave alone, cut in the middle: two spirals. Four more cuts. "Your turn.", some 6 seconds, while the bed goes faster. Then all the sand is pushed at once, at .34: 0.3% still moves, and the 8 pieces left grow into 16 spirals where there were 10 (22 at one of three frame rates tried). A second push at .7 ends them all. When the sand has recovered, one clean wave crosses. Then the mazes of 1991, and the small waves last.
 

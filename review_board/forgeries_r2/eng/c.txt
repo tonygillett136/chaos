@@ -1,0 +1,13 @@
+[slot] waited 601 s
+empty page [MB, objects, listeners] [0,0,13]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,13,0,0],["sound",0,0,13,0,0],["more, and its pictures being made",0,0,13,0,0],["other sand being made",0,0,13,0,0],["the map being painted",0,0,13,0,0],["a hand raining",0,0,13,0,0],["being mended",0,0,13,0,0],["no device",0,0,13,0,0],["land being read",0,0,13,0,0],["a link being followed",0,0,13,0,0]]
+heap before, after [[1.8,5],[2.6,5]]
+errs [[],[[],null]]
+opened and closed at once, two together: objects left 0
+to Attractors and back ten times [first, second, tenth] [[[198.6,32,23],[117.2,32,25],399],[[198.6,32,23],[117.2,32,25],408],[[198.6,32,23],[117.2,32,25],380],{"made":1,"lost":0},[],""]
+heap [[2.3,5],[5.2,11.4]]
+errs []
+after ["2 min",117.2,32,5981,"yours",[]]
+after ["5 min",117.2,32,7871,"yours",[]]
+before [117.2,32,4721,"yours"]
+done

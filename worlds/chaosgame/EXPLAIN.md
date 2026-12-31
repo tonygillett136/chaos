@@ -91,6 +91,8 @@ To read next: Peitgen, Jürgens and Saupe, *Chaos and Fractals*, whose sixth cha
 
 One change of the state each, so that one Undo brings the visitor's shape back. If the page already shows that state, the button starts it again. The game is not part of the state, but Undo ends it: set the shape in one step, then start the game. The builder tried this without a browser for the fern actions. Before anything has been changed, Undo ends the game.
 
+Each story in `explain.js` also has the field `first`. It names the thing to try whose "Show me" stands at the top of the panel (`fern`: `"first": "game"`, `shapes`: `"first": "triangle"`). It must stay in the file when the file is made again.
+
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
 | `fern.game` | Let one grain draw the fern | `rule` to FERN, then Start game; one Undo for both | bare ground, one grain, the dice, a fern after some time |

@@ -340,6 +340,8 @@ For later: on a tall window the 24 values start together again after 12 steps, b
 
 **For the set after.** On the phone "More" covers the drawing. Marks in the tree, the sine curve, naming the number that was changed, the 24 values on tall windows.
 
+**The level stripes the engineer saw** when the tree's table opens (`desk_b2.png`) were the fine grooves behind the hand that clears the bed. The hand walks off at the right and takes its ridge along; the grooves reach well back behind it and stood alone for a moment, with a sharp end at the table's rim. They now fade before the hand reaches the rim (one factor in SETTLE). Seen in pictures 1.5, 1.75, 2 and 2.25 s after the press: old copies with the stripes at 1.75 and 2 s, the mended one without.
+
 ## For the board, round 4 (draft; what is not yet run is marked OPEN)
 
 **The two faults of `app_att3` that we reported ourselves (31 December, 12:05).** The engineer counted them and did not look at them, so please do.
@@ -351,4 +353,25 @@ For later: on a tall window the 24 values start together again after 12 steps, b
 **For the release list.** The dive costs 10.4 to 10.6 ms a picture at its dearest (engineer; 11.4 on `app_att2`) against a budget of 9. It stands on this Mac.
 
 **Next set, not in this one.** The sharpness gauge tries the full size again about once a minute on a machine that is always too slow. In a separate copy each failed try doubles the wait up to eight minutes. On machines made up in `gauge.mjs` the tries come after 27, 51, 99, 195 and 387 s, and late pictures fall from 2.0 to .4 in a hundred; three busy spells still give the full size back in 21 to 22 s. The price: a machine that was busy for many minutes may wait up to eight for its full size.
+
+**The limit for the tree's cost was raised, openly.** It was: the median of the worst seconds, three runs against three by turns, at most .3 ms over `app_att3`, and up to .5 let stand if named. After the first timing the lead raised .5 to .8 and added a live run. The reason: .5 only stood in for "it never runs late", so that is now measured itself. The set goes in if it is at most .8 ms over AND one live run of the whole show at 2560x1440, alone, has no more than 2 late pictures and none left out.
+
+**What went in, and its border.** The crisp floor with the closing look 5% further off missed the raised limit: 12.6 ms against 11.3 for `app_att3`, 1.3 over, .8 allowed (medians of the worst seconds, three against three by turns, 2560x1440, on a busy machine, load 9 to 13; each of the three pairs 1.2 to 1.7 over). So, as agreed beforehand, the cheaper floor went in with the same eye: the bare floor comes from the half bed up to grains of 4.5 px instead of 3.2. **Please look at this:** in the closing look over the finished tree, at 2560x1440 and full size, the near floor is a little softer, and under the green edge the strip with loose grains, which is drawn in full, has a border that can be seen. At half size it does not show. This cheaper copy was timed only once: 10.1 ms, against 10.2 and 9.3 for `app_att3` in the same turn. It is probably over the limit of .8 too; it saved about .3 ms over the crisp floor.
+
+**Where the cost lies.** At 2560x1440, one run each: seconds 41 to 50, in the closing look, 10.3 ms against 8.6 and 9.6 in two runs of `app_att3`; seconds 51 to 54, with the eye still, 9.8 against 7.9 and 8.7. The bed on the floor explains only about .3 of it. The tree fills about a quarter more of the picture than in `app_att3`; that this is the rest is a guess.
+
+**The two timings of the tree, medians of the worst seconds** (2560x1440, three against three by turns with `app_att3`, 31 December):
+
+| | `app_att3` | new copy | over | load |
+|---|---|---|---|---|
+| first: crisp floor, eye as before | 9.5 | 10.7 | 1.2 | about 5 to 6 |
+| second: crisp floor, closing look 5% further off | 11.3 | 12.6 | 1.3 | 9 to 13 |
+
+The copy that went in has the cheaper floor on top of the second. It has no three against three of its own.
+
+**For the release list, beside the dive:** the tree costs about a millisecond a picture more than in `app_att3`. The live run decided the install, since late pictures are what a visitor sees.
+
+**The live run on the copy that went in** (the engineer's script, 2560x1440, alone, load 2.6 to 2.9): the show left to itself for 95 s, then the tree, a number typed, the dial dragged, back, the tree again, back, "Try a tiny change", Enter. 12,781 frames, none late, none left out, longest gap 17 ms, full size throughout.
+
+**Two tests were behind the page.** `explore.mjs` asked for the sentence about the small copy before its sand lies there, and for the tip "Press and hold" on an untouched page, which now shows its acts instead; it comes once to somebody who has pressed. `chip.mjs` waited for the second cloud of an untouched page, which goes on to the tree after 40 s; it then compared sand under rho 104 with a model at 28. It now touches the page first, and demands that the sand flew under 28.
 

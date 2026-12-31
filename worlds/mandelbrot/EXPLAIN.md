@@ -90,6 +90,8 @@ To read next: the chapters on Julia sets in John Milnor's *Dynamics in One Compl
 
 One change of the state each, so that one Undo brings the visitor's work back. If the page already shows that state, the button starts it again. The six buttons are not built. For the page's own buttons Restart, Two Julia sets, Show its Julia set and the 1991 pictures, one Undo is written in the builder's copy but not yet tested in a browser. The builder's plan for the six: each button first records where the visitor is, including an open Julia set, and then makes its whole change as one step. Limits: Undo goes back to the place the opening had reached, but the opening does not go on; Undo does not close More; Redo after Restart shows the whole set standing still.
 
+Each story in `explain.js` also has the field `first`. It names the thing to try whose "Show me" stands at the top of the panel (`set`: `"first": "seahorse"`, `julia`: `"first": "two"`). The Mandelbrot set begins with `seahorse`: the dive is what the visitor has just watched, and "Find pi" needs the text above it. It must stay in the file when the file is made again.
+
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
 | `set.dive` | Zoom in from the beginning | Restart: the opening from its first second | the whole set, the way down, the first copy, the second, the third (170 million trillion times smaller than the whole set) |

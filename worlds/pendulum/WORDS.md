@@ -20,6 +20,13 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Radio | Show: my starts, whole map, nothing | Show: my starting points, whole map, nothing |
 | "Try a tiny change" pressed, second weight at most 10 grains away | The weight starts about ${n} grains away, at the closest place we found that ends differently. | unchanged |
 | The same, more than 10 grains away | (same) | We found no tiny change here that leads to another magnet, so the second weight starts about ${n} grains away. |
+| Explanation page, button beside the "Show me" just pressed | (none) | Undo (spoken: Undo Show me) |
+| Beside it, the first time only, if the visitor had changed something | (none) | Undo brings back what you had before. |
+| Map coloured by time (both places) | Pale places stop sooner. Dark places take longer. | Weights that start on pale sand stop sooner than those that start on dark sand. |
+| Button, first zoom | Zoom in to the edge | Zoom in where colours meet |
+| No good place found | We found no edge that still shows detail when magnified. Try less friction. | We found no edge between colours that still shows detail when magnified. Try less friction. |
+| Button, second offer after "Try a tiny change" | Again, slightly to one side / Again, one grain away / Again, a few grains away / Again, further away | Start slightly to one side / Start one grain away / Start a few grains away / Start further away |
+| Explanation page, title in "Things to try" | Zoom in to the edge. | Zoom in where colours meet. |
 
 The button "Try a tiny change" keeps its name, which it shares with other worlds.
 

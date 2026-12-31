@@ -164,8 +164,9 @@ On the whole page a **river** is a channel that drains at least 1/20 of the land
 | Result, just as many drops elsewhere | Only the sentence from the next table. What was done has already been said when the rain began. |
 | Result, one drop left out | One drop of ${drops} was left out. (Or: A different drop was left out this time.) Then the sentence from the next table. |
 | Result, one hill moved | One hill was moved a little. Then the sentence from the next table. |
-| After the result, if anything is marked | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
-| After the result, if nothing moved (the picture then shows the rivers in gold) | The gold lines are the rivers, which ran in the same places both times. |
+| After the result, if all rivers and streams of the earlier rain are drawn in gold and less than 1% moved | The gold lines are the rivers and streams of the earlier rain, and the few silver ones are new. (If nothing at all is drawn in silver: The gold lines are the rivers and streams of the earlier rain.) |
+| After the result, if only what differs is drawn | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
+| After the result, if nothing moved (the picture then shows the rivers and streams in gold) | The gold lines are the rivers and streams, which ran in the same places both times. |
 
 R is the share of the rivers that moved, S the share of the smaller streams, in percent. Take the first row that is true. ${S} is a whole number. If S is under 1 in the last two rows, say only "Some of the rivers moved." or "Many of the rivers moved."
 
@@ -184,7 +185,8 @@ R is the share of the rivers that moved, S the share of the smaller streams, in 
 | Where | Present words | New words |
 |---|---|---|
 | Note, something moved | Gold lines show where the rivers ran before. Silver lines show where they ran this time. | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
-| Note, nothing moved | The gold lines are the rivers, which ran in the same places both times. | unchanged |
+| Note, less than 1% moved, all of the earlier rain drawn in gold | (none) | The same sentence as the caption: The gold lines are the rivers and streams of the earlier rain, and the few silver ones are new. |
+| Note, nothing moved | The gold lines are the rivers, which ran in the same places both times. | The gold lines are the rivers and streams, which ran in the same places both times. |
 | Marks on the scale | wanted, dry, close, far | asked for, measured dry, small details, large shapes |
 | Marks that meet | (none) | Joined with "and", in that order: asked for and measured dry / small details and large shapes. Three: measured dry, small details and large shapes. If the words do not fit, leave them out, because the note says it. |
 | Number field for the dimension | Set dimension | Fractal dimension |
@@ -198,7 +200,7 @@ R is the share of the rivers that moved, S the share of the smaller streams, in 
 | Note, dry, 2.00 asked for | The dry sand is smooth. | unchanged |
 | Note, dry, 2.01 to 2.05 asked for (the page makes 2.00) | The dry sand is smooth. | You asked for ${q}, but the page makes smooth sand for any number below 2.06. |
 | Note, dry, 2.06 or more asked for, measured under 2 | The dry sand is smooth. | You asked for ${q}. The sand is a little rough, but too little for our way of measuring to show. |
-| Note, planet | The sea and the pole were added. The back of the ball is a mirror image of the front. | (If the added land at the top cannot be noticed in the picture, only: The sea was added. The back of the ball is a mirror image of the front.) The sea and the land at the very top of the ball were added. The back of the ball is a mirror image of the front. |
+| Note, planet | The sea and the pole were added. The back of the ball is a mirror image of the front. | The sea was added. The back of the ball is a mirror image of the front. |
 | Chosen: sand | This is the sand itself. | This is the normal view of the sand. |
 | Chosen: mountain | These are the same hills in the colours of a mountain range, from blue sea to white snow. | These are the same hills, coloured like a mountain range with a blue sea and white snow. |
 | Explanation page, "Different rain" | Just as many drops fall, but in different places. Unlike leaving out a single drop, this moves many of the rivers to other places, and the page tells you how large a share. | Just as many drops fall, but in different places. When only a single drop is left out, the rivers nearly always stay in place. This change moves many of the smaller streams, and the page tells you how large a share. |

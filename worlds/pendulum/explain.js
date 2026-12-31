@@ -2,6 +2,7 @@
 export default {
   "magnets": {
     "title": "A pendulum over three magnets",
+    "first": "pair",
     "parts": [
       {
         "head": "What you’re looking at",

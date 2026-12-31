@@ -90,6 +90,8 @@ To read next: Mandelbrot's article in *Science*, volume 156, page 636. It is onl
 
 One change of the state each, so that one Undo brings the visitor's sand back. If the page already shows that state, the button starts it again. Where a finished landscape is needed and the visitor's sand is still dry, the opening landscape is put back with its rain finished. Today the four rain and sand actions are one step each; views and the ruler make no Undo step. The builder advises one complete state (landscape, view, ruler) set as one step for the other four. That is not built. Waits, not timed on the present copy: repeated rain at most 8 s by design, full rain on new sand about 20 s (inferred), the bend into a ball 6.5 s.
 
+Each story in `explain.js` also has the field `first`. It names the thing to try whose "Show me" stands at the top of the panel (`rivers`: `"first": "ridge"`, `shore`: `"first": "measure"`). It must stay in the file when the file is made again.
+
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
 | `rivers.ridge` | Drop two on a ridge | same as the button Drop two on a ridge, on the finished opening landscape | gold and silver lines into different rivers |

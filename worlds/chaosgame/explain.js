@@ -2,6 +2,7 @@
 export default {
   "fern": {
     "title": "A fern from four rules",
+    "first": "game",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -67,6 +68,7 @@ export default {
   },
   "shapes": {
     "title": "Shapes from other rules",
+    "first": "triangle",
     "parts": [
       {
         "head": "What you’re looking at",
