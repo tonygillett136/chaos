@@ -15,6 +15,7 @@ export const SAY = {
   undone: w => `Undone: ${w || 'the last change'}.`,
   redone: w => `Redone: ${w || 'the last change'}.`,
   nothingBack: 'There is nothing to undo.',
+  before: 'Undo brings back what you had before.',
   nothingFwd: 'There is nothing to redo.',
   stamped: 'Saved to the list until you close the page.',
   saved: n => `Saved ${n}`,

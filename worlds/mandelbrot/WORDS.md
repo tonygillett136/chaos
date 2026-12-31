@@ -24,12 +24,25 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Labels of the two sets | −0.7370, 0.1090 | c = −0.7370, 0.1090 |
 | Two Julia sets, one ball has gone | One ball stays near its set, and the other has flown away. | One ball stays nearby, and the other has flown away. |
 | The show, second zoom, 20.5 s | Zooming in on the copy brings up another small copy. | This small copy has small copies of its own, and here is one. |
-| Undecided places are shown as dark grey sand, and the page is still counting them | (none) | The grey sand is undecided, because the page is still counting. |
-| The page has stopped counting, and some places are still grey; same box | (none) | The grey sand is undecided, because counting further would take too long here. (If some of it is grey for the other reason, that the calculation could follow it no further: The grey sand is undecided, because the page cannot count any further here.) |
-| Note on the count, when the count was stopped | The page tries at most ${n} iterations for each point. | Leave out, because it is not true there. |
+| Picture shown, some points still being counted; stays until the count is done | (none) | The page is still counting, and some of the black may disappear. |
+| Count stopped because it would take too long | (none) | Counting further would take too long here. About ${n}% of the picture is undecided and is shown in black. (Whole numbers. Under 1: only "Less than 1% of the picture is undecided and is shown in black." All of it: "Counting further would take too long here. The whole picture is undecided and is shown in black."; in app_man3 still without the first sentence.) |
+| Note on the count, while part of the picture is undecided | The page tries at most ${n} iterations for each point. | Leave out, because it is not true there. |
+| Note on the count, limit chosen by the page, up to 50,000 | The page tries at most ${n} iterations for each point. | The page tries ${n} iterations for each point, and up to ${8n} where that is not enough. |
+| Note on the count, limit chosen by the page, above 50,000 | The page tries at most ${n} iterations for each point. | unchanged (app_man3 has it without "at most") |
+| Note on the count, number typed by the visitor | The page tries at most ${n} iterations for each point. | unchanged |
 | Zoomed into the black with the wheel, all black | There is only black here. Try a place nearer the edge. | There is only black here. Zoom out and try a place nearer the edge. |
 | The same, a little of the picture is not black | (none) | There is almost only black here. Zoom out and try a place nearer the edge. |
 | Any of the lines about "only black", while points are still being counted or are undecided | (same) | Do not show it. |
+
+## For a later set: undecided places as grey sand
+
+The next set shows undecided places in black. These lines replace the two about black when the grey sand goes in.
+
+| Where | Present words | New words |
+|---|---|---|
+| Undecided places are shown as dark grey sand, and the page is still counting them | (none) | The grey sand is undecided, because the page is still counting. |
+| The page has stopped counting, and some places are still grey; same box | (none) | The grey sand is undecided, because counting further would take too long here. (If some of it is grey for the other reason, that the calculation could follow it no further: The grey sand is undecided, because the page cannot count any further here.) |
+| The same box, if every grey place was counted up to the limit | (none) | The grey sand is still undecided after ${n} iterations. |
 
 ## The opening (`world.js`, WORDS)
 

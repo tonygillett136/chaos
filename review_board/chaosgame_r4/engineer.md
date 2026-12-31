@@ -20,7 +20,8 @@ Frozen page `app_cg4`, headless Chrome, this Mac mini, 31 December 2026, 17:56 a
 | One grain, 32 s | 0 of 1,920 | 0 |
 
 - Full size in all of these.
-- **What the way into a leaf costs: no figure of mine yet.** My measurement came right after I had left pictures out on purpose, so it ran at the smaller size: 7.9 ms at the dearest there, against 6.2 for the untouched fern. It is of no use against the 9 ms. The builder's 11.7 stands; I repeat mine at full size and add it here.
+- **What the way into a leaf costs: I have no valid figure.** I tried twice. When my script sends frames flat out, the new gauge takes that for a slow machine and draws smaller (1638x922 at the end of the second try, `eng/t3.txt`), so my 7.3 ms is not the cost at full size. The builder's 11.7 ms stands, over the aim of 9.
+- **Live it holds:** the same second try at its own pace, 2560x1440 throughout, two leaves in and out again: 0 late of 1,514, none left out (load 8.3).
 
 ## Must change
 

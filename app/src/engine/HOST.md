@@ -41,6 +41,7 @@ export const world = {
 | `say(text)` | show one line of words |
 | `furnish(gpu)` | `null`: the device is lost, let go of everything on it. Then, later, a new `gpu`: build again from what you know. May be async; if it throws, the host tries again, five times |
 | `leave({ grains })` | optional, async. Hand over at most so many grains for a door, or `null` |
+| `own()` | optional. The visitor's own table as a link of this world, or `null` if they have not touched it. Asked when they leave by the strip, a key or a door; `open` gets it as `link` when they come back that way. A link that opens must not be covered by an opening. `store.memory()`, kept in the module and given to the next `createStore`, keeps Undo's steps too: see World 1 |
 | `dispose()` | leave nothing: listeners, timers, workers, sound, elements, and `scope.free()`. Called once, perhaps while you are still opening or building |
 | `parts` | whatever your tests want to reach |
 
@@ -75,10 +76,11 @@ The host shows the button for a world that exports `explain: () => import('./exp
 |---|---|
 | `story()` | the name of the story that fits the picture now. Asked again while the page is open; if it changes, the reader is offered the other one. `null` when there is no story for it: the button is then hidden |
 | `show: { name: () => {} }` | what each "Show me" does. Use the acts a visitor has, as one step that Undo takes back. A thing to try whose name is missing here is not shown |
-| `inset({ right, bottom })` | so many pixels of the window are covered by the page, 0 when it is shut. Step back and aside so that nothing is cut off |
+| `inset({ right, bottom })` | so many pixels of the window are covered by the page, 0 when it is shut. Step back and aside so that nothing is cut off, and lift your sentence above `bottom`: it says how a "Show me" ended, so it must never lie under the page |
+| `undo: { can(), do(), kept() }` | optional: puts Undo beside the "Show me" just pressed. `can()`: a "Show me" is among what undo can take back (`store.trail.includes(label)`). `do()`: what the world's own Undo does. `kept()`: optional, asked just before the first "Show me": true if the visitor has changed anything, and the page then says that Undo brings it back. Only for a world whose Undo brings back all of it |
 | `pause: { on(), set(on) }` | optional: puts Pause in the head of the page on a phone, where the page covers the world's own button |
 
-`explain.js` is plain data, written in `worlds/<world>/explain.js` and copied from there: `export default { name: { title, parts: [{ head, text, tries, read, video, closed }] } }`. `text`: a list of paragraphs, or `{ formula }` for a line of its own. `tries`: `[{ title, text, show }]`, all three needed: the title stands in bold above the text, and an entry without one is refused with an error. `read`: `[{ text, url }]`. `video`: `{ src, poster, words }`, or left out. `closed`: folded up at first. Marks: `*italic*`, `**bold**`, `_{below}`, `^{above}`; never HTML.
+`explain.js` is plain data, written in `worlds/<world>/explain.js` and copied from there: `export default { name: { title, first, parts: [{ head, text, tries, read, video, closed }] } }`. `text`: a list of paragraphs, or `{ formula }` for a line of its own. `first`: optional, the `show` of the one thing to try that also stands at the head of the page, before any reading; left out, there is none. `tries`: `[{ title, text, show }]`, all three needed: the title stands in bold above the text, and an entry without one is refused with an error. `read`: `[{ text, url }]`. `video`: `{ src, poster, words }`, or left out. `closed`: folded up at first. Marks: `*italic*`, `**bold**`, `_{below}`, `^{above}`; never HTML.
 
 `open` is given `alone(shut)`. Call it when your own row of controls opens; it shuts whatever else is open and gives back a function to call when yours is shut.
 

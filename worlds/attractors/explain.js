@@ -7,8 +7,8 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "This shape, Lorenz’s butterfly, comes from a model of water heated from below. A grain of sand here stands for one possible state of all that water, not for a drop of it, and the wing it is on tells you which way the water turns in that state. The model is by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. It describes a shallow layer of fluid, such as water, in which warm water rises on one side and cool water sinks on the other.",
-          "Each new cloud of sand starts small, half gold and half green, so its grains stand for states that are almost the same. All the grains follow the same rule, and for a moment they travel together. Then the cloud is stretched and folded until it fills a shape with two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern."
+          "The flying sand draws a shape called Lorenz’s butterfly, and every grain follows the same rule. Each new cloud of sand starts small, half gold and half green, with all its grains in almost the same place. For a moment the grains travel together. Then the cloud is stretched and folded until it is spread over two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern.",
+          "The rule comes from a model of heated water by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. In a shallow layer of water that is heated from below, warm water rises on one side and cool water sinks on the other, and so the water turns. The place of a grain in the air shows what all of this water is doing. While the grain is on one wing, the water turns one way, and while it is on the other wing, the water turns the other way."
         ]
       },
       {
@@ -23,17 +23,17 @@ export default {
         "tries": [
           {
             "title": "Compare two grains.",
-            "text": "Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Two grains that start a thousand times closer together typically stay together only about three times as long.",
+            "text": "Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Even two grains that start a thousand times closer together have usually separated within about twenty seconds.",
             "show": "two"
           },
           {
             "title": "Turn down the heat.",
-            "text": "The heating in Lorenz’s model is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.",
+            "text": "When the heating in Lorenz’s model is halved, from 28 to 14, the grains spiral in towards one of two points and come to rest.",
             "show": "cool"
           },
           {
             "title": "Raise the heat slowly.",
-            "text": "The heating, rho, rises from 28 to 330, and the sand below records how high the path climbs on each turn. Where the sand is spread out, the heights keep changing. Where it makes one, two or four thin lines, the path repeats itself.",
+            "text": "The heating rises from 28 to 330. The page follows a few grains, and when one of them reaches the top of a turn round a wing, sand falls from there and draws a tree below. Where this sand is spread out, the turns keep changing in height. Where it makes one, two or four thin lines, the path repeats itself.",
             "show": "sweep"
           }
         ]
@@ -42,7 +42,7 @@ export default {
         "head": "The maths",
         "closed": true,
         "text": [
-          "Three numbers describe the water at any moment, one for how fast it turns and two for how the warmth is spread. They also say where the grain hangs in the air. The three are called *x*, *y* and *z*, and they change at these rates:",
+          "Three numbers describe the water at any moment, one for how fast it turns and two for how its temperature differs from place to place. The same three numbers say where the grain hangs in the air. They are called *x*, *y* and *z*, and they change at these rates:",
           {
             "formula": "d*x*/d*t* = σ(*y* − *x*)"
           },

@@ -499,3 +499,23 @@ So the pinch stays under the lead's 3.9, and does not reach the wished-for 2: th
 **`src/worlds/attractors/x1991/shell91.js` is not ours and is in use:** Mandelbrot's 1991 screen loads it. An install of this world must neither touch nor remove it, and `after-install.mjs` opens that screen as well as our own page.
 
 **For the brief of app_att5:** in a comparison of two grains the forecast goes when the grains part, also when they part early. In the test's 12 pairs (three of them chosen to part early) it stood for 3.2 and 4.6 s in two, where reading it takes about 5.3 s. Agreed with the lead: better early than untrue.
+
+**What a test of the held pictures must ask.** Looking up the wrong held picture changes only about one place in a hundred of Hénon's bed (worked out in 64 bits: 99.07% still agree at 40 steps), so a share of all places cannot notice it. `henon.mjs` now asks the places where the right and the next picture differ (about 580).
+
+**Before Yorke opens:** the projective plane's sentence takes five lines on the phone at 19 px and has to be shortened.
+
+## Passer-by, round 4: the way back to the dial (for app_att5)
+
+**Cause, read in the code:** after the slider the state keeps the visitor's number, and `show('crown')` let the dial rise only at 28. At any other number it stood still over a bed that had just been cleared, and said "As the heating rises" all the same.
+
+**Decisions.** The buttons that lead to the dial ("Change one number", the picture of the tree) set the number to 28, and it rises by itself; one Undo gives the old state back. Undo, Redo, a link and a saved picture bring the visitor's own number back: there the tree is laid up to that number, as the dial would have left it, and the words say what is true at it. `ways.mjs` goes through 15 ways. Not among them: the 1991 screen, which this world has no button for yet.
+
+**Stripes:** `rim.mjs` keeps its limit of 1.5 and also runs without any shadow of the lying sand. If what remains is the falling cloud's own shadow, the test shall measure ground outside that shadow; the limit is not to be widened. Name it in the brief.
+
+## Cost, from the engineer of round 4 (PASS)
+
+The dearest second of the tree costs 9.39 ms on app_att3 and 9.67 on app_att4 (the engineer's figures); the last second of the closing look costs .8 to 1.7 ms more. Both are over the aim of 9 ms. app_att5 makes that look 3 s longer: measure it by turns against app_att4; it may not be dearer by more than .3 ms. **For the release:** 9 ms there.
+
+**For the brief of app_att5, open:** the stripes' test that leaves out the falling cloud's own shadow has not given a figure yet. Shown so far: at 2560 the page as served reads the same as a page with no shadow of the lying sand (0.00 apart at all ten looks), and no stripe can be seen in the pictures at 1280 and 2560.
+
+**Hénon** is in app/ since 31 Dec, 22:51. The 1991 screen of this world comes after app_att5, as a set of its own.

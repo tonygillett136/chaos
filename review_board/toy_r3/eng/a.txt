@@ -5,3 +5,7 @@ finger lifted while it is away [{"mode":"yours","moves":true,"agree":5.9e-7,"log
 two beds [{"twin":false},{"mode":"yours","moves":true,"agree":3.8e-7,"log":8,"undo":true,"errs":[],"unh":[]}]
 almost the same, just after {"button":false,"twin":false,"words":"There was no wave there. Drag across a raised part to cut it."}
 while a link runs again [{"busy":true,"still":false},{"mode":"yours","moves":true,"agree":6.3e-7,"log":14,"undo":false,"errs":[],"unh":[]}]
+twice, the second while it is being mended [true,{"made":3,"lost":2},{"mode":"show","moves":true,"agree":7.1e-7,"log":3,"undo":false,"errs":[],"unh":[]}]
+the show again, my bed waiting behind Undo {"undo offered before":true,"after":true,"mode":"show","moves":true,"agree":"bytes","log":8,"undo":true,"errs":[],"unh":[]}
+ten in a row, a second apart [{"mode":"show","moves":true,"agree":6.4e-7,"log":3,"undo":false,"errs":[],"unh":[]},[18,18,18,18,23,18,18,18,18,18]]
+done

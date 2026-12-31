@@ -41,7 +41,10 @@ const CSS = `
 .x91 details{border-top:1px solid var(--rule)}.x91 summary{min-height:44px;padding:10px 16px;cursor:pointer}
 .x91-body{padding:0 16px 12px}.x91 dl{margin:0}.x91 dt{margin-top:10px;font-weight:700}.x91 dd{margin:0}
 .x91 a{color:inherit}.x91 table{border-collapse:collapse;width:100%}.x91 td{padding:3px 0;vertical-align:top;border-top:1px solid var(--rule)}.x91 td:first-child{padding-right:12px;white-space:nowrap;font-weight:700}
-@media(max-width:700px){.x91-in{padding:8px;gap:10px}.x91-main{width:100%;align-items:center}.x91-side{max-width:none}}`;
+.x91-view{flex:none}
+/* On a phone the picture stays at the top while everything below it scrolls. */
+@media(max-width:700px){.x91-in{flex-flow:column nowrap;justify-content:flex-start;align-items:center;padding:0 8px 8px;gap:10px}.x91-main{display:contents}.x91-side{flex:none;width:100%;max-width:none}
+  .x91-row,.x91-note{width:100%}.x91-view{position:sticky;top:0;z-index:1;align-self:stretch;margin:0 -8px;padding:8px 0;background:#4a443d}.x91-view canvas{margin:0 auto}}`;
 
 const h = (tag, props = {}, ...kids) => {
   const e = document.createElement(tag);
@@ -102,7 +105,7 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   const side = h('div', { className: 'x91-side x91-paper' }, h('div', { className: 'x91-head' }, h('h2', {}, 'Magnets and Pendulum, 1991'),
     h('p', { className: 'soft' }, 'By Josh Gordon, Rudy Rucker and John Walker, for Autodesk. From James Gleick\u2019s CHAOS: The Software. ',
       h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source code'), ', GPL version 3.')), switches, faults, keys, about);
-  const mainCol = h('div', { className: 'x91-main' }, canvas, row, note);
+  const view = h('div', { className: 'x91-view' }, canvas), mainCol = h('div', { className: 'x91-main' }, view, row, note); let small = false;
   el.append(h('style', {}, CSS), h('div', { className: 'x91-in' }, mainCol, side)); root.append(el);
   const show = d => { d.open = true; d.scrollIntoView({ block: 'nearest' }); d.querySelector('input,select,summary').focus(); };
 
@@ -231,16 +234,19 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
     const w = W - crop, side = !narrow && innerWidth >= 1040 ? 352 : 0, aw = (el.clientWidth - (narrow ? 16 : 32) - side) * d, ah = (innerHeight - (narrow ? 0 : 200)) * d;
     const f = Math.min(aw / w, Math.max(1, ah / H)), k = f < 1 ? f : Math.floor(f + 1e-6);
     if (canvas.width !== w) { canvas.width = w; canvas.height = H; }
-    canvas.style.width = w * k / d + 'px'; canvas.style.height = H * k / d + 'px'; row.style.maxWidth = note.style.maxWidth = Math.max(w * k / d, Math.min(640, innerWidth - 16)) + 'px';
+    // On a phone, as soon as the page is scrolled, the picture takes at most 45% of the height. The margin makes up for it, so nothing below jumps.
+    small = narrow && el.scrollTop > 8; const tall = H * k / d, high = small ? Math.min(tall, innerHeight * 0.45 - 16) : tall;
+    canvas.style.width = w * k / d * high / tall + 'px'; canvas.style.height = high + 'px'; canvas.style.imageRendering = high < tall ? 'auto' : ''; view.style.marginBottom = tall - high + 'px'; el.style.scrollPaddingTop = narrow ? high + 24 + 'px' : '';
+    row.style.maxWidth = note.style.maxWidth = Math.max(w * k / d, Math.min(640, innerWidth - 16)) + 'px';
   }
-  addEventListener('resize', fit);
+  addEventListener('resize', fit); el.addEventListener('scroll', () => { if (small !== (innerWidth <= 700 && el.scrollTop > 8)) fit(); }, { passive: true });
 
   function shut() { if (el.hidden) return; api.close(); onClose?.(); }
   const api = {
     open(what = 1) {
       if (dead || !el.hidden) return;
       opener = document.activeElement; clock = (seed ?? Math.floor(Date.now() / 1000)) & 0xffff;    // randomize() read the clock, in seconds
-      el.hidden = false; el.setAttribute('data-mode91-open', ''); g = null; load(FILES[what] || (what >= 1 && what <= 7) ? what : 1);
+      el.hidden = false; el.scrollTop = 0; el.setAttribute('data-mode91-open', ''); g = null; load(FILES[what] || (what >= 1 && what <= 7) ? what : 1);
       fit(); lastNote = null; last = performance.now(); raf = requestAnimationFrame(frame); canvas.focus({ preventScroll: true });
     },
     close() {

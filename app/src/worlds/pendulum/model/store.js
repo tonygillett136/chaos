@@ -33,6 +33,6 @@ export const definition={name:WORLD,version:VERSION,initial:initialState,check:c
  worth:s=>s.starts.length>0};
 export const encodeLink=state=>E.encodeLink(definition,state),decodeLink=link=>E.decodeLink(definition,link);
 /** The store (engine/store.js says what it does), with this world's key of a set of rules. */
-export const createStore=first=>Object.assign(E.createStore(definition,first),{rulesKey});
+export const createStore=(first,was)=>Object.assign(E.createStore(definition,first,was),{rulesKey});
 /** A start ready for the state: the next free number, at rest unless told otherwise, marked with the rules it was let go under. */
 export function newStart(state,at,tag){let id=1;for(const s of state.starts)if(Number.isInteger(s.id)&&s.id>=id)id=s.id+1;return{id,x:at.x,y:at.y,vx:at.vx??0,vy:at.vy??0,r:rulesKey(state.rules),...(tag===undefined?{}:{tag})}}

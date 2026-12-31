@@ -71,6 +71,22 @@ fn born(i: u32) { let a = h2(vec2u(i, 101u)); let c = 2. * a.x - 1.; let t = 6.2
   if (u.seat.z > 0. && dt > 0.) { let b = h2(vec2u(i, u32(u.seat.z))); if (b.x < dt * .8) { let c = h2(vec2u(i, u32(u.seat.z) + 7u)); q += (vec3f(b.y, c) - .5) * u.seat.w; } }   // while the dial turns: a breath now and then, or dust that has once run together into a loop could never spread again
   let o = fly(q, me.xyz, i32(u.more.x), h); p[i] = vec4f(o.q, p[i].w); w[i] = vec4f(o.v, me.w);
 }`;
+// Hénon's bed: for each cell, where its sand lay at the start (model/stir.js, sandAt, in 32 bits). Nothing falls: the bed itself is stirred. much: how much of the new picture is taken at once.
+// To trace a cell back costs as many steps as have been done. So each picture that is shown for a while is traced once and held (TRACE: four places to a cell, two bits each: 0 bare, 1 green, 2 gold), and a frame between two of them only looks up where its grains come from.
+const STIRS = /* wgsl */`struct Q { c: f32, s: f32, ct: f32, st: f32, bend: f32, n: u32, stride: u32, slide: f32, much: f32, now: i32, to: i32, row: u32 }; @group(0) @binding(0) var<uniform> q: Q; @group(0) @binding(1) var<storage, read_write> o: array<vec2f>; @group(0) @binding(2) var<storage, read_write> kept: array<u32>;
+fn lot(c: vec2u) -> f32 { var h = (c.x * 73856093u) ^ (c.y * 19349663u); h = (h ^ (h >> 13u)) * 1274126177u; return f32((h ^ (h >> 16u)) & 65535u) / 65536.; }
+fn far(p: vec2f) -> bool { return abs(p.x) > 9. || abs(p.y) > 9.; }
+fn back(a: vec2f, n: u32) -> vec2f { var p = a; for (var i = 0u; i < n; i++) { if (far(p)) { break; } let x = p.x * q.c + p.y * q.s; p = vec2f(x, p.y * q.c - p.x * q.s + x * x); } return p; }
+fn kind(p: vec2f) -> u32 { return select(0u, select(1u, 2u, p.x < 0.), abs(p.x) < 1.05 && abs(p.y) < 1.05); }
+fn place(g: vec2u, k: u32) -> vec2f { return (vec2f(g) + (vec2f(f32(k % 2u), f32(k / 2u)) + .5) / 2. - ${DRIFT / 2}.) / ${DRIFT / 3}.; }`;
+export const TRACE = STIRS + /* wgsl */`
+@compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) a: vec3u) { let g = vec2u(a.x, a.y + q.row); var w = 0u; for (var k = 0u; k < 4u; k++) { w |= kind(back(place(g, k), q.n)) << (2u * k); } kept[u32(q.to) * ${DRIFT * DRIFT}u + g.x + ${DRIFT}u * g.y] = w; }`;
+export const STIR = STIRS + /* wgsl */`
+fn sand(k: u32, m: f32) -> vec2f { return m * vec2f(select(0., 1., k == 1u), select(0., 1., k == 2u)); }
+fn held(p: vec2f, which: i32) -> u32 { let c = floor((p * ${DRIFT / 3}. + ${DRIFT / 2}.) * 2.); if (any(c < vec2f(0.)) || any(c >= vec2f(${2 * DRIFT}.))) { return 0u; } let m = vec2u(c); return (kept[u32(which) * ${DRIFT * DRIFT}u + m.x / 2u + ${DRIFT}u * (m.y / 2u)] >> (2u * (m.x % 2u + 2u * (m.y % 2u)))) & 3u; }
+fn lies(a: vec2f, n: u32, m: f32, which: i32) -> vec2f { if (m <= 0.) { return vec2f(0.); } if (which >= 0) { return sand(held(a, which), m); } let h = a.x * q.ct + a.y * q.st; return sand(kind(back(vec2f(h, a.y * q.ct - a.x * q.st + q.bend * h * h), n)), m); }
+@compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) g: vec3u) { var sum = vec2f(0.); let keep = 1. - smoothstep(1.28, 1.48, max(abs(place(g.xy, 0u).x), abs(place(g.xy, 0u).y))); if (lot(g.xy) < keep * keep) { for (var k = 0u; k < 4u; k++) { let p = place(g.xy, k); if (q.slide <= 0.) { sum += lies(p, q.n, 1., q.now); continue; }
+  let b = back(p, q.stride); let w = smoothstep(.15, .3, length(b - p)); sum += lies(p + q.slide * (b - p), q.n, 1. - w, q.now) + lies(p, q.n, w * (1. - q.slide), q.now) + lies(p, q.n + q.stride, w * q.slide, q.to); } } let i = g.x + ${DRIFT}u * g.y; o[i] = mix(o[i], sum / 4. * vec2f(24., 40.), q.much); }`;
 // What has fallen since the last picture joins the drift, and a little of the old drift sinks into the sand.
 // The hand goes from left to right with a curved front; `palm` is how far along its way a place lies.
 const PALM = /* wgsl */`fn palm(p: vec2f) -> f32 { return p.x + .16 * (p.y - .1) * (p.y - .1) + .05 * sin(p.y * 2.3 + .6); }`;

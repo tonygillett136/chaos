@@ -1,10 +1,11 @@
 // World 5, The Chaos Game, as the engine sees it: worlds/ENGINE_PLAN.md section 2.
+import { old1991 } from './x1991/mode91.js';
 import { createStore, world as definition } from './model/state.js'; import { createPicture, prepare } from './picture.js'; import { createStage } from './stage.js'; import { createSound } from './sound.js'; import { createUI } from './ui.js'; import * as S from './show.js'; import { createGauge, SHARES } from './gauge.js'; import { SHOW, ROUNDS, HERE, YOURS, SHAPE, HEARD, REPLY } from './words.js'; import { clock as roundClock } from './become.js';
 const REACH = { mouse: 46, pen: 46, touch: 60 }, SLOP = { mouse: 4, pen: 6, touch: 9 };
 /** Two figures are enough: 4.8, 23, 110, 1,000. */
 const round = v => v < 10 ? String(+v.toFixed(1)) : (v < 1e9 ? Math.round(+v.toPrecision(2)).toLocaleString('en-GB') : 'more than a billion');
 export const world = {
-  name: 'chaosgame', title: 'The Chaos Game', needs: { features: [], limits: {} }, prepare,
+  name: 'chaosgame', title: 'The Chaos Game', old1991, needs: { features: [], limits: {} }, prepare,
   explain: () => import('./explain.js'), // only read when the page of explanation is opened
   async open(host) {
     const { canvas, root, calm = false, alone } = host, scope = new AbortController(), { signal } = scope, store = createStore(definition), gauge = createGauge(), sound = createSound(); let picture = null, gone = false, level = 0, seen = 0, owed = 0, away = 0, turn = 0;

@@ -93,7 +93,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   function letGo(p, { vx = 0, vy = 0, tag, also } = {}) {
     settle(); touch();
     const id = store.state.starts.reduce((a, s) => Math.max(a, Number(s.id) || 0), 0) + 1, start = { id, x: p.x, y: p.y, vx, vy, r: rulesKey(store.state.rules), ...(tag ? { tag } : {}) };
-    mine.add(id); ends.delete(id); times.delete(id); crossed.delete(id); sent.delete(id); heldEnds.delete(id); drops++; twin = tag ? id : null; if (!tag) { aim = { x: p.x, y: p.y }; ring64 = null; if (result && !result.aim) result = null; }
+    mine.add(id); unlearn(id); drops++; twin = tag ? id : null; if (!tag) { aim = { x: p.x, y: p.y }; ring64 = null; if (result && !result.aim) result = null; }
     save(tag ? (tag.startsWith('edge') ? 'the edge' : 'almost the same') : vx || vy ? 'the throw' : 'let go', s => { s.starts.push(start); also?.(s); });
     sim.drop(start); hush = performance.now(); if (paused) tell(L.pausedDrop, 'time'); else if (!tag && W.text && !guess) say('');
     // While something is held, the same start also swings under the held rules.
@@ -134,7 +134,14 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   // What the notes have to say first, before the notes that are always there.
   const standing = () => [...cards(noteNow() ?? ''), ...(low() ? [state().rules.g > 0 ? `${L.lowMap} ${L.anyGrey}` : L.anyGrey] : [])].filter(Boolean), notes = () => [...standing(), ...NOTES.map(t => typeof t === 'function' ? t(state().rules) : t)];
   function stale() { const a = store.state.starts, k = rulesKey(store.state.rules); if (a.length && a.every(s => s.mixed || s.r !== k)) tell(L.stale, 'notes', 12000); }   // a link whose marks cannot swing again
-  function changed(e) { if (!ours) next = null; doubt(); if (e?.label === 'link' && e.kind === 'commit') stale(); if (e?.label === 'link' && e.kind === 'commit') { open = store.state.strip; magnet = null; page = 'numbers'; } push(); if (!links) return sync(); clearTimeout(changed.t); changed.t = setTimeout(() => { try { if (!dead) history.replaceState(history.state, '', '#' + linkNow()); } catch { /* a link that cannot be made is not worth an interruption */ } }, 250); sync(); }
+  // What is remembered about a weight, how it ended and how long it took, is filed under its number, and a number is used again after an undo or 'start again'.
+  // So whenever the table changes, whatever was remembered about, or is still swinging for, another weight of the same number goes.
+  const whose = new Map(), unlearn = id => { for (const m of [ends, times, crossed, sent, heldEnds]) m.delete(id); }, alike = (a, b) => a.x === b.x && a.y === b.y && (a.vx ?? 0) === (b.vx ?? 0) && (a.vy ?? 0) === (b.vy ?? 0) && (a.r ?? b.r) === (b.r ?? a.r);
+  function recall() {
+    for (const s of store.state.starts) { const was = whose.get(s.id); if (was === s) continue; whose.set(s.id, s); if (!was || alike(was, s)) continue; unlearn(s.id); for (const r of sim.runs.filter(r => (r.held ? +String(r.id).slice(4) : r.id) === s.id && !alike(r.start, s))) sim.remove(r.id); }
+    if (duo && ![duo.a, duo.t].every(id => store.state.starts.some(s => s.id === id))) duo = null;
+  }
+  function changed(e) { recall(); if (!ours) next = null; doubt(); if (e?.label === 'link' && e.kind === 'commit') stale(); if (e?.label === 'link' && e.kind === 'commit') { open = store.state.strip; magnet = null; page = 'numbers'; } push(); if (!links) return sync(); clearTimeout(changed.t); changed.t = setTimeout(() => { try { if (!dead) history.replaceState(history.state, '', '#' + linkNow()); } catch { /* a link that cannot be made is not worth an interruption */ } }, 250); sync(); }
 
   let next = null, ours = false;          // what 'Show me' still has to do once the map is complete; anything else the visitor does ends it
   const linkNow = (only = s => s) => encodeLink(only({ ...store.state, starts: store.state.starts.map(s => bent(s) && !s.mixed ? { ...s, mixed: true } : s), strip: open && !magnetOnly }));   // opening a drawer is not an undo step, but a link remembers it
@@ -214,7 +221,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     settle(); touch(); const key = rulesKey(store.state.rules), own = b.r === key && !bent(b), next = store.state.starts.reduce((a, s) => Math.max(a, Number(s.id) || 0), 0) + 1, a = own ? b : { id: next, x: b.x, y: b.y, vx: b.vx, vy: b.vy, r: key }, after = store.state.starts.slice(store.state.starts.indexOf(b) + 1);
     const was = own && after.find(s => s.tag?.startsWith('pair:') && s.x === r.to.x && s.y === r.to.y && s.r === key && !bent(s)), t = was || { id: own ? next : next + 1, x: r.to.x, y: r.to.y, vx: b.vx, vy: b.vy, r: key, tag: `pair:${+r.size.toPrecision(3)}:${eighth(r.dir)}` };
     if (!was) save('almost the same', s => { if (!own) s.starts.push(a); s.starts.push(t); });
-    for (const s of [a, t]) { for (const m of [ends, times, crossed, sent, heldEnds]) m.delete(s.id); mine.add(s.id); sim.remove(s.id); sim.remove(`held${s.id}`); } drops++; guess = null; mark(null); result = null;
+    for (const s of [a, t]) { unlearn(s.id); mine.add(s.id); sim.remove(s.id); sim.remove(`held${s.id}`); } drops++; guess = null; mark(null); result = null;
     twin = t.id; duo = { a: a.id, t: t.id, grains: grains(r.size) }; for (const s of [a, t]) { sim.drop({ ...s }); if (store.state.held) sim.drop({ ...s, id: `held${s.id}` }, { rules: store.state.held.rules }); }
     hush = performance.now(); showOf()?.pair?.(a, t); tell(paused ? L.pausedDrop : L.twin(duo.grains), 'compare', 0); sync();
   }
@@ -428,7 +435,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   // ---------- what the page of explanation can show. Each starts from the arrival's rules, whole view, and is one step to undo; the visitor's own state is under it.
   const PAIR = [[-1.4130757709479542, 0.9832085226501718], [-1.4064880354065712, 0.9795433047617409]], PATCH = [[-1.2, -1], [-1.1945, -1]], EDGE = { x: -1.2580019391461361, y: 2.04388298398664, to: .01, g: .13 };          // the first is OPEN.split of show/show.js, the last SLICK of model/questions.js; worlds/pendulum/EXPLAIN.md says how each ends
   function pairOf(s, two) { const id = s.starts.reduce((a, t) => Math.max(a, Number(t.id) || 0), 0) + 1, r = rulesKey(s.rules), [a, t] = two, d = [t[0] - a[0], t[1] - a[1]]; s.starts.push({ id, x: a[0], y: a[1], vx: 0, vy: 0, r }, { id: id + 1, x: t[0], y: t[1], vx: 0, vy: 0, r, tag: `pair:${+Math.hypot(...d).toPrecision(3)}:${eighth(d)}` }); }
-  function dropLast() { const [a, t] = store.state.starts.slice(-2); for (const s of [a, t]) { mine.add(s.id); sim.drop({ ...s }); } drops++; guess = null; mark(null); result = null; twin = t.id; duo = { a: a.id, t: t.id, grains: grains(Math.hypot(t.x - a.x, t.y - a.y)) }; hush = performance.now(); showOf()?.pair?.(a, t); tell(L.twin(duo.grains), 'compare', 0); sync(); }
+  function dropLast() { const [a, t] = store.state.starts.slice(-2); for (const s of [a, t]) { unlearn(s.id); mine.add(s.id); sim.drop({ ...s }); } drops++; guess = null; mark(null); result = null; twin = t.id; duo = { a: a.id, t: t.id, grains: grains(Math.hypot(t.x - a.x, t.y - a.y)) }; hush = performance.now(); showOf()?.pair?.(a, t); tell(L.twin(duo.grains), 'compare', 0); sync(); }
   /** two: a pair to let go, at once or, with after, when the map is complete. */
   function lay({ g = .2, show = 'all', by = 'winner', two = null, after = null }) {
     touch(); settle(); stopJob(); next = null; if (paused) setPaused(false); const rules = { ...initialState().rules, g }, fresh = show === 'all' && (state().map.show !== 'all' || !same(rules, state().rules)); if (!same(rules, state().rules)) autoStamp();
@@ -441,6 +448,6 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     friction: () => lay({ g: .7, two: PAIR, after: () => { store.amend(s => pairOf(s, PAIR)); dropLast(); } }),
     edge: () => lay({ g: EDGE.g, after: () => showOf()?.fall?.({ x: EDGE.x, y: EDGE.y, to: EDGE.to, join: true }) }),
   };
-  return { acts, inset(c) { under = c; }, setPaused, say, announce, dispose() { dead = true; stopJob(); films.dispose(); ac.abort(); G.dispose(); cancelAnimationFrame(raf); for (const t of [markTimer, changed.t]) clearTimeout(t); D.dispose(); W.dispose(); offs.forEach(f => typeof f === 'function' && f()); box.remove(); css.media = 'not all'; },
+  return { acts, undo, own: () => linkNow(), inset(c) { under = c; box.classList.toggle('sheet', c.bottom > 0); box.style.setProperty('--under', `${c.bottom}px`); }, setPaused, say, announce, dispose() { dead = true; stopJob(); films.dispose(); ac.abort(); G.dispose(); cancelAnimationFrame(raf); for (const t of [markTimer, changed.t]) clearTimeout(t); D.dispose(); W.dispose(); offs.forEach(f => typeof f === 'function' && f()); box.remove(); css.media = 'not all'; },
     time: dt => { if (paused) return 0; if (mapWait > 0 && (mapWait -= dt) <= 0) sync(); return dt * (store.state.speed ?? 1); }, get paused() { return paused; }, get bob() { if (!held) return null; const s = [held.x, held.y, 0, 0]; return { id: 'hand', start: held, p: s, s, frac: 0, done: false, end: null, t: 0, path: [], a: 1 }; }, get wipe() { return wipe; }, setShow: s => { show = s; }, setMode91: m => { mode91 = m; sync(); }, setClip: c => { clip = c; sync(); } };
 }

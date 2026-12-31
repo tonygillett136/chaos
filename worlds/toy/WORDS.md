@@ -12,7 +12,8 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Where | Present words | New words |
 |---|---|---|
 | Card and button of the rule | Swimmers | Small waves |
-| The rule chosen, once there is at least one small wave | Swimmers are small waves that travel on their own. Try cutting one from front to back. | These small waves travel on their own. Try cutting one from front to back. |
+| "Small waves" chosen by name, once there is at least one small wave (a cut mostly heals there) | Swimmers are small waves that travel on their own. Try cutting one from front to back. | These small waves travel on their own. |
+| After "Watch the small waves travel." on the explanation page | Swimmers are small waves that travel on their own. Try cutting one from front to back. | These small waves travel on their own. Try cutting one from front to back. |
 | Starting pattern, only under that rule | Swimmers | Four small waves |
 | Help for "range" | Further: bigger swimmers. | Higher values make the small waves larger. (The rest of that help is in the table below.) |
 | Two different counts | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the shifted one. | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the one beside it. |
@@ -100,7 +101,7 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 | Raising "crowding" a lot | Turned up slowly. | The pattern will change slowly. |
 | Group | (none) | Push all the sand |
 | Its number | (none) | Strength (spoken: Strength of the push, from 0.1 to 0.8) |
-| Help for the number, under Spirals with its own numbers | (none) | At 0.1, almost nothing changes. Near 0.34, a few waves may survive, and they sometimes make more spirals than before. From 0.4, all waves stop. |
+| Help for the number, under Spirals with its own numbers | (none) | At 0.1, almost nothing changes. Near 0.34, a few waves may survive and sometimes make more spirals. From 0.4, all waves stop. |
 | Help for the number, under any other rule or numbers | (none) | How hard all the sand is pushed at once. |
 | Its button | (none) | Push |
 | Group | How the bed starts | Starting pattern |

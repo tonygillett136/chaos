@@ -10,7 +10,7 @@ import { PAGE, BUTTON } from './text.js';
  *  A link starts with its world's name and a dot. With nothing after the dot it opens that world plainly. */
 export async function createHost({ worlds, first, needs = {}, doors = false }) {
   const $ = id => document.getElementById(id), canvas = $('bed'), root = $('controls'), note = $('starting'), errors = shortList();
-  let world = null, name = '', old = null, dev = null, away = false, raf = 0, stopped = false, moving = null, letGo = null, late = 0, slow = 0, ahead = null; const been = new Set();      // away: the 1991 screen is open, so the sand waits; moving: on the way to another world; letGo: destroys the grains the last world handed over; slow: frames that came late; ahead: builds the other worlds' shaders; been: worlds that have opened
+  let world = null, name = '', old = null, dev = null, away = false, raf = 0, stopped = false, moving = null, letGo = null, late = 0, slow = 0, ahead = null; const been = new Set(), kept = {};      // away: the 1991 screen is open, so the sand waits; moving: on the way to another world; letGo: destroys the grains the last world handed over; slow: frames that came late; ahead: builds the other worlds' shaders; been: worlds that have opened; kept: by name, the visitor's own table in a world they have left, as a link
   const named = link => { const n = /^([a-z][a-z0-9-]*)\./.exec(link)?.[1]; return n && Object.hasOwn(worlds, n) ? n : null; }, plain = link => /^[a-z][a-z0-9-]*\.$/.test(link) ? '' : link;
   const ears = new AbortController(), on = (t, e, f) => t.addEventListener(e, f, { signal: ears.signal });
   /** Only one page of paper is open at a time: whoever opens one says how to shut it, and the one that was open is shut. */
@@ -62,6 +62,8 @@ export async function createHost({ worlds, first, needs = {}, doors = false }) {
     if (stopped) return opened?.dispose(); if (!opened) throw Error(next + ' opened nothing'); world = opened; been.add(next); explain.use(made.explain && opened.explain ? { words: made.explain, ...opened.explain } : null);       // closed while it was being made
     if (dev.gpu !== gpu) await world.furnish(dev.gpu); quiet();          // lost while the world was being made
   }
+  /** What the visitor leaves in a world, so that they find it again. A world without own() is asked for nothing: its address will do, if it keeps that up to date. */
+  function keep(w, n) { let l = null; try { const now = location.hash.slice(1); l = w.own ? w.own() : named(now) === n ? now : null; } catch (e) { errors.push(String(e.message)); } if (!l || named(l) !== n || !plain(l)) return null; return kept[n] = l; }
   /** Through a door to another world. One at a time: asked again on the way, it only answers when the first is done. */
   function go(next, link = '', { mark = true } = {}) {
     if (moving || stopped || next === name && world || !Object.hasOwn(worlds, next)) return moving ?? Promise.resolve();
@@ -69,6 +71,7 @@ export async function createHost({ worlds, first, needs = {}, doors = false }) {
       const from = name, leaving = world, gpu = dev?.gpu ?? null; let left = null; try { left = doors ? await leaving?.leave?.({ grains: 4e5 }) ?? null : null; } catch (e) { errors.push(String(e.message)); } if (stopped) { left?.grains?.buffer.destroy(); return; }
       if (left?.bitmap) { held?.remove(); held = document.createElement('canvas'); held.width = left.bitmap.width; held.height = left.bitmap.height; held.getContext('2d').drawImage(left.bitmap, 0, 0); held.id = 'held'; held.setAttribute('aria-hidden', 'true'); held.style.cssText = 'position:fixed;inset:0;width:100%;height:100%'; canvas.after(held); }
       if (!held && leaving && !matchMedia('(prefers-reduced-motion: reduce)').matches) { canvas.style.transition = 'opacity .22s'; canvas.classList.remove('up'); await new Promise(r => setTimeout(r, 230)); if (stopped) return; }          // no door: down, and up again
+      const own = leaving && from !== next ? keep(leaving, from) : null; if (mark && own) history.replaceState(history.state, '', '#' + own); if (mark && !link) link = kept[next] ?? '';
       shut(); $('sorry').hidden = true; canvas.classList.remove('up'); wait(); const grains = left?.grains ?? null, done = () => { grains?.buffer.destroy(); if (letGo === done) letGo = null; }; letGo = done;
       if (mark) history.pushState(null, '', '#' + (link || next + '.'));      // so that Back leads back
       try { await open(next, link, { from, bitmap: left?.bitmap ?? null, grains: gpu ? grains : null, gpu, done }); } catch (e) { failed(e); }

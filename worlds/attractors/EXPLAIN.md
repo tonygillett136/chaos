@@ -6,9 +6,9 @@ Two stories. The page shows the first with the flying sand and with the diagram 
 
 ## What you're looking at
 
-This shape, Lorenz's butterfly, comes from a model of water heated from below. A grain of sand here stands for one possible state of all that water, not for a drop of it, and the wing it is on tells you which way the water turns in that state. The model is by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. It describes a shallow layer of fluid, such as water, in which warm water rises on one side and cool water sinks on the other.
+The flying sand draws a shape called Lorenz's butterfly, and every grain follows the same rule. Each new cloud of sand starts small, half gold and half green, with all its grains in almost the same place. For a moment the grains travel together. Then the cloud is stretched and folded until it is spread over two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern.
 
-Each new cloud of sand starts small, half gold and half green, so its grains stand for states that are almost the same. All the grains follow the same rule, and for a moment they travel together. Then the cloud is stretched and folded until it fills a shape with two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern.
+The rule comes from a model of heated water by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. In a shallow layer of water that is heated from below, warm water rises on one side and cool water sinks on the other, and so the water turns. The place of a grain in the air shows what all of this water is doing. While the grain is on one wing, the water turns one way, and while it is on the other wing, the water turns the other way.
 
 ## The story behind it
 
@@ -18,18 +18,18 @@ Lorenz published the three equations in 1963, and few people outside his own fie
 
 ## Things to try
 
-**Compare two grains.** Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Two grains that start a thousand times closer together typically stay together only about three times as long.
+**Compare two grains.** Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Even two grains that start a thousand times closer together have usually separated within about twenty seconds.
 [Show me]
 
-**Turn down the heat.** The heating in Lorenz's model is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.
+**Turn down the heat.** When the heating in Lorenz's model is halved, from 28 to 14, the grains spiral in towards one of two points and come to rest.
 [Show me]
 
-**Raise the heat slowly.** The heating, rho, rises from 28 to 330, and the sand below records how high the path climbs on each turn. Where the sand is spread out, the heights keep changing. Where it makes one, two or four thin lines, the path repeats itself.
+**Raise the heat slowly.** The heating rises from 28 to 330. The page follows a few grains, and when one of them reaches the top of a turn round a wing, sand falls from there and draws a tree below. Where this sand is spread out, the turns keep changing in height. Where it makes one, two or four thin lines, the path repeats itself.
 [Show me]
 
 ## The maths
 
-Three numbers describe the water at any moment, one for how fast it turns and two for how the warmth is spread. They also say where the grain hangs in the air. The three are called *x*, *y* and *z*, and they change at these rates:
+Three numbers describe the water at any moment, one for how fast it turns and two for how its temperature differs from place to place. The same three numbers say where the grain hangs in the air. They are called *x*, *y* and *z*, and they change at these rates:
 
 d*x*/d*t* = σ(*y* − *x*)
 d*y*/d*t* = *x*(ρ − *z*) − *y*
@@ -119,8 +119,11 @@ Checked = I ran it, or read it in the source named. Reported = a search result o
 | Tucker's proof, 2002 | Foundations of Computational Mathematics 2, 53 to 117 (2002), abstract. Announced in 1999 | Checked |
 | Talk of 1972, its title, the likeness a coincidence that helped the name | Physics Today, text and caption of figure 2 | Checked |
 | Lorenz an American meteorologist who studied why weather is hard to predict | MIT News obituary, 16 April 2008, https://news.mit.edu/2008/obit-lorenz-0416 (born in West Hartford, Connecticut; "tried to explain why it is so hard to make good weather forecasts") | Read |
-| "Usually" about six seconds, "typically" three times as long | builder's runs with the page's own code. The button always starts one fixed pair: it parts after about 6.4 s, and the pair a thousand times closer stays together 3.04 times as long. 3,000 pairs from anywhere on the shape: middle value about 5.7 s (80 in 100 between 3.1 and 9.1 s); closer pair, middle value 3.00 times as long (half between 2.5 and 3.8) | Checked by the builder |
+| "Usually" about six seconds, the closer pair "usually" within about twenty | builder's runs with the page's own code. The button always starts one fixed pair: it parts after about 6.4 s, and the pair a thousand times closer stays together 3.04 times as long. 3,000 pairs from anywhere on the shape: middle value about 5.7 s (80 in 100 between 3.1 and 9.1 s); closer pair, middle value 3.00 times as long (half between 2.5 and 3.8) | Checked by the builder |
 | Six seconds, three times as long | Own run: 3.95 and 12.0 units; pace 0.62 units a second from the builder | Checked |
+| Closer pair separated within about twenty seconds | Own run, 2,000 pairs from anywhere on the shape, 0.62 units a second: middle value 17.8 s, 79 in 100 within 20 s, 97 in 100 within 25 s. The button's own pair: 12.0 units, 19.4 s | Checked |
+| The heating is halved | rho 14 / 28; rho is proportional to the heating | Arithmetic |
+| Sand falls from the tops of the turns of a few grains | comments and code in `map.js`; the builder, by way of the editor: most of the flying sand drops nothing | Checked by reading |
 | Rho 14 comes to rest | Referee, round 2: 99% within 0.007 of a still point | Checked by the referee |
 | The sweep and its heights | Referee, round 2 | Checked by the referee |
 | About sixteen and seven digits | 64-bit for the pair, 32-bit for the cloud, `DESIGN.md` | Checked by reading |

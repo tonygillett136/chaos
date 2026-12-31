@@ -2128,3 +2128,80 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Toy, point 3 passed by the lead, 21:59 (worlds/toy/stills/set4_point3_1280.jpg): a press that dies out and one that lives on, both sentences true to the picture; they come 7 to 9 s after the press, late, for the set after. Closing suites running.
 
 - **Passer-by, Toy round 3, 21:59: PASS** with one repair: a cut at about 2.5 s heals but the page still speaks of two ends; set after this one. Toy 3: PASS referee, rival, explorer, passer-by; NOT YET art director; engineer to come.
+
+- 22:03: commit 3a7f30d pushed after the scan. Hénon: after-install trial 3 of 4 (looked too early), planted fault 'wrong held picture' missed again (it changes only about 1% of the bed); the test now looks at the roughly 580 places where right and wrong differ. --first until installed.
+
+- app_man3 closing runs, 22:04: black 33 of 34; neck showed a step the 20:33 picture did not have (undecided grains counted 8 times further ate the 10 s; taken back where the limit is high: left and neck, both rerun). Landing 3 late frames, worst 117 ms, not alone; three repeats. Engine step: planted fault in wonder caught, deciding run queued.
+
+- **Passer-by, Attractors round 4, 22:07: PASS**, with one repair: slider moved, Show flying sand, Change one number again opens at the old number and stays, floor nearly bare. Into app_att5. Attractors 4: PASS rival, referee, explorer, passer-by; NOT YET art director; engineer to come. The passer-by's queue is empty.
+
+- **The art director's stripes in Attractors: mended and shown on the untouched page at 2560, 22:07** (progress/attractors_2209_stripes_without_and_with_mend.jpg): up to 20.0 of 255 without the mend, at most 4.4 with it in looks 4 to 10, seen and passed by the lead. One line of the check still reads 6.3 in look 2, with and without the mend alike (probably the cloud's own shadow; control run without shadows queued).
+
+- **Attractors, 22:12: new opening passed in motion** by the lead from frames and numbers (greatest change between two pictures 8.9 to 5.2 of 255 wide, 7.1 to 4.3 on the phone). Hénon page 6/6, beside 36/36, crown 9/9; last ticket queued. Dial fault: it rose by itself only when the number was exactly 28; mended in a copy, 15 ways back queued with and without the mend. Stripes check at 1280 reads up to 10 with the mend, cause open.
+- Black part 2 of app_man3 26/26. Engine builder has asked for app/ to stay still until 22:43 at the latest; its deciding figures not yet seen by the lead.
+- Butterfly panel text and five captions rewritten in plainer words (worlds/attractors/explain.js, WORDS.md), for app_att5.
+
+- **1991 screens, 22:13:** Chaos Game's with its builder (browser 25/25, own test 37/37), installs after the engine step. Attractors' ready, waits for Hénon: 83/83, 56 of 62 pictures equal in every dot, the other six all the logistic map with its hump moved (named on the page); nearly empty pictures 19 down to 3, which the original leaves empty too. Toy waits for set 4, Forgeries for app_for3, magnets' two small changes for the engine step. Lead tells this builder when Hénon and app_for3 are in.
+
+- **Chaos Game, 22:15: whole page opened** at 1280 and 390, 6/6, console empty; no suite had ever tested this world inside the whole page, one is being written. **Lost grain, cause corrected:** not the clock (small part); a plant pulled hard becomes a spiral whose first twenty hops swing far outside the finished shape, and the eye went to the finished shape too early and too near. Lost up to 1.97 s in 9 of 144 such games on the installed page, also at plain speed; 0 of 144 mended. sight.mjs fails on the old (13/16), passes on the new (16/16). Odd paused frame: probably a reading artefact, not proven.
+- Attractors' stripes at 1280: none visible with the mend in three moments, seen by the lead.
+
+- **Toy set 4, 22:15:** claims 5 of 6: LIFE chosen right after RUG can leave an almost empty bed (few blinkers); set 3 does it too (2 of 4 moments, set 4 3 of 4; from other rules 0 and 1 of 35). Lead: install with it named in the brief, mend next set by a fresh start; check stays strict. Joint 28/28, other suites running.
+- Grey, second neck run: page did not start, probably || and && mixed without brackets in the new shader; requeued. app_man3 not affected.
+
+- **Hénon, 22:16: all tests clean, waits for the engine step.** Held pictures shown right: on the 647 places where right and wrong differ, 100.0% as in 64 bits, 0.0% with the wrong look-up planted; four of four faults noticed. Not yet tested with the new engine; the install guard compares.
+
+- Engine step, 22:16: last row in two turns; still period for app/ extended by the lead to 23:00 if the row is clean. Order after it: Hénon, then the others.
+
+- **One ball, 22:21: passed by the lead** (progress/mandelbrot_2221_one_ball.jpg): Find pi, on sand, over a Julia set, 1280 and 390. 15 of 18; the three misses were the check's own (it took the point at glass level, the sand is .29 high), check made stricter and run again. Mirrored ball planted: all 15 fail. Asked: a sentence 'Please type a number from -4 to 4' beside valid numbers.
+- Engine step, last row, first turn 6/6 (Magnets, Attractors, Chaos Game). Deciding wonder run 8 of 10, no dead press.
+- Forgeries' panel, next text: shorter ruler longer in 288 of 288 steps over 24 lands; one drop left out moves at most .1% of small streams and no large river; all rain changed moves 36 to 42% of small streams, 11 to 35% of large rivers.
+
+- **A false sentence found from a still, 22:23:** Mandelbrot answered 'Please type a number from -4 to 4' when the visitor chose the place already shown (same 1991 picture twice, or -0.60 for -0.6). On the installed page and in app_man2; mended in app_man3, two new checks fail on the old page, 11/11 on the new. Set after: the hopping ball comes down to the ground at each landing (today it never gets nearer than .30).
+
+- Forgeries, 22:24: the panel promised a share of the rivers, the page prints one for the smaller streams only; lead: that one passage goes into app_for3, the other new openings the set after.
+
+- Chaos Game, 22:26: lost grain needs one change only (the search for where the eye must stand); wider frame and slowed eye taken out again. Plant's size in ordinary games .79 of the free height against .80 wide, .74 against .71 on the phone. sight.mjs 24 checks, installed page passes 21; the reduced copy being rerun. Builder ran a pkill with an invented name once, against the rule; nothing seen to be hit.
+
+- **Forgeries, 22:27:** lost device 4/4, clumsy 1 to 6, whole, hand checks 16/16 clean. The 8 by 8 check does not separate the planted step (8 and 17) from the clean set (10 and 9); one more run, then it is dropped and the rim check stands alone (planted 17.6, clean at most 3.5). Closing test twice at 2253 instead of 2560 wide with others on the chip; the run alone decides.
+
+- **ENGINE STEP INSTALLED 22:29:14** (19 files; last row clean by the install rule, report to come). Hénon tests against the new engine now running.
+
+- **Chaos Game's 1991 screen installed 22:33:06** on the new engine; dot test on app/ 37/37; browser look on app/ queued. Next set: lost chip 22/22.
+- Attractors' dial: 15 ways back at 1280, 1 of 15 without the mend, 15 of 15 with it; phone queued. Hénon's install guard stopped (engine changed), reruns with --first.
+- app_man3 on the new engine; drag 17/17, sand to the edge at 1280/900/390.
+
+- **Engineer, Attractors round 4, 22:34: PASS, nothing must change.** Attractors 4 complete: PASS all but the art director. Tree's dearest second 9.67 ms (app_att3 9.39), over the 9 ms aim for release. Toy 3: measured (0 late of 5,099, 70 Undos at most 2 ms), verdict after two points alone: 'A few short waves' once held the page 235 ms; a link to five minutes of small waves still catching up after 40 s.
+
+- **Forgeries' patch, 22:37:** the reference picture itself had held the patch, so the planted step cancelled out. Repaired: clean 2.1 to 3.1, planted 28.5 to 52.9 in all eight moments, limit 6; earlier figures (17.6, 3.5) void; 8 by 8 out of the suite, printed only. The passer-by's woven square (tap 500,250, hold 600,380) to be repeated on app_for2 and the new copy, stills to the lead before the install. Panel 7/7, waits part one 5/5 on the new engine.
+
+- **Engine step finished, 22:38:** look at all six worlds on the installed page 12 of 12 at 1280 and 390 (builder's run), Chaos Game's 1991 files included. World 1's own set, copy only: the second tap of a double press on an offer could land on the sentence that appears there and open More; mended by .6 s of deafness, test and planted fault queued.
+
+- **Lead's own look at the installed page, 22:39:** six worlds, 1280 and 390, console empty 12 of 12; panel opens in five (Forgeries has none yet), Undo beside Show me in Magnets works to the eye (progress/whole_2239_engine_step_*.jpg). Chaos Game at 390 with the panel open: sentence covers the lower third of the plant, the next set's phone view must cure it.
+
+- **Chaos Game, 22:43: the lost-grain mend was not one.** The strips asked for by the lead showed the grain at 1280 as a speck in the dark. New way: the eye goes along with the grain and its next two landings, lamp opened (model: outside at most 2.4% of moments against 28%; light .56 of usual against 0). Conditions: calm camera, no leap, film to the lead; if not settled by 23:45 the rest of the set goes in without it. Whole-page suite 7/7, planted address noticed.
+- Attractors' Hénon waits for two --first tickets on the new engine. app_man3: 3 of 4 faults caught, the fourth's test pressed the wrong Pause, again. 1991 shell: 'picture shrinks on short phones' was never exercised at 390x844; repeated at 390x600, also for Mandelbrot and Chaos Game.
+
+- **Toy set 4, 22:44:** two more faults found by the closing suites, being mended: 'Try cutting one from front to back' asked in vain when Small waves is chosen by name (two waves in about 1 of 20 cuts, computed; after Watch 20 of 20), the invitation now stands only after Watch; help for the push at .34 one line too long, shortened. Set 3 has the first too.
+
+- 1991 Magnets, 22:47: picture stays at the top on a 390x600 phone, 320 to 254 px, nothing jumps, a finger finds the right magnet, both planted faults caught; stills passed by the lead. Asked: a short yellow dash beside a magnet, ours or the original's? Rim check of World 1's own set 9/9.
+
+- **Engineer, Toy round 3, 22:52: PASS, nothing must change.** Toy 3 complete: PASS all but the art director. 0 late of 5,099 / 1,556 / 3,598; 70 Undos at most 2 ms; the 235 ms stop did not come back in four tries alone. Next set: the sentence must stay while a long link catches up (43.8 s, gone after 5). The engineer has now passed five worlds; Forgeries waits for app_for3.
+- 1991 Magnets: the yellow dash is the original's club (capture g_drop.png; 7 pictures equal in every dot); goes in without Hénon.
+
+- **HÉNON INSTALLED 22:51:07** (43 files) after its browser tests on the new engine (whole page 6/6, alone 7/7, combos 5/5, explore 27/27, words 9/9, beside 36/36). Live run and planted faults were on the engine before 22:29, not repeated. Look at the installed page queued. 1991 Attractors may follow.
+
+- **1991 Magnets' two files installed 22:55:04** (28 checks, 0 failed, both planted faults caught); run on the installed page queued together with Attractors' 1991 screen on a copy with Hénon. World 1's own set and the small set wait over 20 minutes in the ordinary queue.
+
+- **Forgeries, woven square, 22:55:** the passer-by's presses repeated: during the hold the square woven corner stands in app_for2 and not in the new copy (progress/forgeries_2258_hold_old_left_new_right.jpg), passed by the lead; after the hold neither set showed the ring in this run. Regular teeth on a crest in the new picture: asked. Left: six planted faults, closing test alone, sound, live run.
+- Toy set 4 on final files: truth 73/73, rules 14/14, touch 23/23.
+
+- **Hénon clean on the installed page, 22:56** (own console and Mandelbrot's GALAXY). app_att5 is one copy now (stripes, wire, opening, dial 15/15 at both sizes, words, panel); browser chains --first, live run to include Hénon. 1991 Chaos Game finished on app/ (37 and 29 checks, whole site 7/7). Order in Attractors: app_att5, then its 1991 screen.
+
+- app_man3, 22:57: panel 42/42 on the new engine; faster stretch measured live (1, 1.5, 1), sand always at least .51 halvings ahead. Left: undo/wheel, neck and landing three times, ball, page, fourth fault, labels, facts, live run.
+
+- **Decision, 22:58: Chaos Game's next set is y22, without the lost grain;** the new eye (one still frame for the first 26 landings, then home) follows alone, film first. Phone band 9/9 on the new set, installed page fails 3 of 9 as it should; still at 390 to the lead before the install. app_att5 in one --first chain, live run with Hénon.
+
+- **World 1's hills with three magnets passed by the lead, 22:59** (progress/magnets_2305_hills_before_after_*.jpg): pits round the knobs at friction .7 and 5 gone, one plain cone each. Its rows now go --first; builder reckons 15 to 20 tickets, 2 to 5 hours, not before midnight. Mandelbrot: no jerk in the path (.47, .63, .66 halvings a second), first still was an old picture; Undo 15/16, a stop of 97 ms once, repeated.
+
+- 23:00: all builders alive, queue down to nine, load 7.2; pushed after the privacy scan.

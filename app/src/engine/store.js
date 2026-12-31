@@ -66,9 +66,9 @@ const alike = (a, b) => { if (a.constructor !== b.constructor || a.byteLength !=
 
 /** commit(label, fn, kept): fn changes the draft it is given, or returns a whole new state. A state that does not check out throws and changes nothing.
  *  Returns true if anything changed. Stamps are kept when you undo; states are what undo moves between. */
-export function createStore(world, first) {
+export function createStore(world, first, was) {          // was: the memory() of an earlier store of this world, whose steps and stamps go on here
   const { check, initial, trim = s => ({ state: s, gone: 0 }), share = s => s, worth = () => true, undo: UNDO = 100, stamps: STAMPS = 24, budget = 0 } = whole(world);
-  let state = freeze(check(first ?? initial())), past = [], future = [], stamps = [], n = 1, age = 0; const hear = {}, held = new Map(); // held: stamp id -> its grid. A grid is {data, age}; one grid may serve a step and a stamp
+  let state = freeze(check(first ?? initial())), past = [...was?.past ?? []], future = [...was?.future ?? []], stamps = was?.stamps ?? [], n = was?.n ?? 1, age = was?.age ?? 0; const hear = {}, held = new Map(was?.held); // held: stamp id -> its grid. A grid is {data, age}; one grid may serve a step and a stamp
   const emit = (e, d) => { for (const f of [...(hear[e] ?? [])]) f(d); };
   const go = (next, label, kind, gone = 0, back = null) => { state = next; emit('change', { state, label, kind, gone, kept: back && back.slice() }); };
 
@@ -87,6 +87,10 @@ export function createStore(world, first) {
   const move = (from, to, kind, kept) => { if (!from.length) return false; const leaving = take(kept), e = from.pop(), back = e.grid?.data; to.push({ state, label: e.label, grid: leaving }); tidy(); go(e.state, e.label, kind, 0, back); return true; };
   return {
     get state() { return state; }, get stamps() { return stamps; }, get canUndo() { return past.at(-1)?.label ?? null; }, get canRedo() { return future.at(-1)?.label ?? null; },
+    /** The labels of all that undo can take back, the oldest first. */
+    /** Everything but the state and the listeners, for a later store. */
+    memory: () => ({ past: [...past], future: [...future], stamps, n, age, held: [...held] }),
+    get trail() { return past.map(e => e.label); },
     /** Bytes of saved grids held now; never above the budget. */
     get bytes() { return bytes(); },
     commit: (label, fn, kept) => step(label, fn, take(kept)),

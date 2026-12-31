@@ -4,6 +4,29 @@ Old words are quoted exactly from the round 3 version. Buttons that all worlds s
 
 Words used throughout: **sand** and **grain**, **path** (what one grain follows), **turn** (once round a wing), **height** (how high a turn rises), **chaotic**, **logistic map**, **tree** (the forking diagram, explained once as a bifurcation diagram). Not used: storm, tops, dial, dust, pinch, hop, strand.
 
+## For the next set (app_att5)
+
+On the picture, "rho" is not used. It stands only in the labels and in The maths.
+
+| Where | Present words | New words |
+|---|---|---|
+| The heating is set to 14 / 350 | Rho, the heating in Lorenz's model, is now 14. / ... 350. | The heating in Lorenz's model is now 14. / ... 350. |
+| The butterfly draws its tree (both places) | As the heating rises, the sand records how high the turns of the path reach. | As the heating rises, sand falls from the top of the turns and draws a tree. |
+| Few heights | Its turns reach only a few heights. | Now the sand falls along only a few lines. |
+| Two heights (both places) | Now its turns reach only two heights. | Now the sand falls along only two lines. |
+| Four heights | The path repeats again, at four heights. | The path repeats again and draws four lines of sand. |
+| Button under More | Logistic map | A simpler tree |
+| The same at the foot | Show another tree | Show a simpler tree |
+| Button that ends "Try a tiny change" | Stop comparing | Remove both grains |
+| Press on the sand while two grains are there | You cannot add sand while two grains are being compared. Drag to turn the view, or press Stop comparing. | To add sand here, press Remove both grains first. |
+| Note under More, near 327 | When rho is near 327, about two grains in a hundred never join the loop. | When the heating is near 327, about two grains in a hundred never join the loop. |
+| Link outside the tree | This diagram only covers rho from 28 to 330. | This diagram only covers heating from 28 to 330. |
+| Names of saved entries | rho ${v}, ${n} grains / Tree at rho ${v} / Logistic map from r ${v} | Heating ${v}, ${n} grains / Tree at heating ${v} / Simpler tree from r ${v} |
+| Answer after "At ${v}:", a loop | the path repeats, with ${times}. | the path repeats, and its turns reach ${times}. |
+| The same, almost a loop | the path almost repeats, with ${times}. | the path almost repeats, and its turns reach ${times}. |
+| The same, two heights that are almost one | the path repeats, with two heights that are almost the same. | the path repeats, and its turns reach two heights that are almost the same. |
+| Labels of the slider and the field | Heating (rho) | unchanged |
+
 ## After round 4 (replaces the present lines)
 
 | When | Present words | New words |
@@ -17,9 +40,12 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | Where | Present words | New words |
 |---|---|---|
 | Button that leads from a lying picture (tree, logistic map, Hénon, Yorke) to the sand in the air | Show flying sand | Back to Lorenz |
-| Yorke's torus, shown repeated beyond its edges | This is Yorke's map on a torus. A point that leaves at one edge comes back at the opposite edge. | On Yorke's torus, the left side joins the right and the top joins the bottom, so the picture repeats in every direction. |
+| Yorke's torus, shown repeated beyond its edges | This is Yorke's map on a torus. A point that leaves at one edge comes back at the opposite edge. | Left joins right and top joins bottom, so the picture repeats in every direction. |
+| Yorke's Klein bottle | This is Yorke's map on a Klein bottle. One pair of opposite edges is joined with a twist. | On Yorke's Klein bottle, one pair of edges is joined with a twist. |
+| Yorke's projective plane | This is Yorke's map on a projective plane. Both pairs of edges are joined with a twist. We chose the strength 2.5, because the 1991 program gave none. | On Yorke's projective plane, both pairs of edges are joined with a twist. |
+| The same, note under More | (none) | We chose the strength 2.5, because the 1991 program gave none. |
 
-## The Hénon picture (not built yet)
+## The Hénon picture (on the page since 31 December)
 
 | When | New words |
 |---|---|
@@ -29,7 +55,6 @@ Words used throughout: **sand** and **grain**, **path** (what one grain follows)
 | Later, once the spiral can be seen, if the middle winds up by more than one whole turn and nearly all the sand along all four sides goes (rotation 0.8 to 2.2 in the model) | The middle winds up into a spiral, and the edges are torn away. |
 | The same, if the middle winds up but only parts of the edges go (3.1 and 3.4 in the model) | The middle winds up into a spiral, and much of the sand further out is torn away. |
 | The same, if the middle does not wind up (0.4, 2.5, 2.7 and 3.8 in the model) | No second caption. |
-| If there is room for one caption only (with the second sentence that is true, if any) | At each step, the same rule bends and turns the sand. The middle winds up into a spiral, and the edges are torn away. |
 
 The builder tried 16 settings in the model. For the settings between them, the page works out which case is true.
 Not said: that the sand gets mixed, or anything about single grains near the edge.

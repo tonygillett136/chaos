@@ -1,0 +1,40 @@
+[slot] waited 318 s
+     testing app_att3
+FAIL two grains after "Coming to rest" parted after 5.04, should be 3.95; flew under rho 14
+FAIL two grains after "Single loop" parted after 0.06, should be 5.20; flew under rho 350
+FAIL the dial goes by itself after the slider was used rho 60.0, six seconds later 60.0; the box 28, 28
+ok   no errors 
+1 of 4
+     testing app_att4
+ok   two grains after "Coming to rest" parted after 4.37, should be 4.36; flew under rho none but 28
+ok   two grains after "Single loop" parted after 3.90, should be 3.90; flew under rho none but 28
+ok   the dial goes by itself after the slider was used rho 75.6, six seconds later 144.5; the box 75.79, 144.46
+ok   no errors 
+4 of 4
+app_att3 pictures at ms [0,622,1217,1883,2592,3301,3946,4706,5324,6075]
+app_att4 pictures at ms [0,591,1241,2065,2912,3475,4184,4893,5856,6743]
+a_dust ["This small cloud of sand is half gold and half green.",28,0,1]
+b1 ["As the heating rises, the sand records how high the turns of the path reach.",28,0.48,1]
+b2 ["As the heating rises, the sand records how high the turns of the path reach.",30.7,1,1]
+b3 ["As the heating rises, the sand records how high the turns of the path reach.",61.2,1,1]
+b4 ["For a moment, the path repeats itself.",134.1,1,1]
+b5 ["",217.8,1,1]
+b6 ["The path has settled into a single loop.",330,1,1]
+b7 ["Your turn. Move the slider or type a number.",330,1,1]
+b8 ["",330,1,1]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: no button Back to 3D
+    at window.press (<anonymous>:2:253)
+    at eval (eval at evaluate (:311:30), <anonymous>:1:4)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at press (/Volumes/SSD1/code/research/chaos/review_board/attractors_r4/eng/film.mjs:3:320)
+    at /Volumes/SSD1/code/research/chaos/review_board/attractors_r4/eng/film.mjs:5:7 {
+  log: []
+}
+
+Node.js v22.17.1
+done

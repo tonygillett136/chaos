@@ -1,0 +1,7 @@
+[slot] waited 386 s
+[slot] load at the start: 7.7 9.6 9.6
+load 7.7
+choice, ms [handler, longest gap in the 40 frames after] [["Spirals","handful",16.6,17],["Spirals","ring",19.6,17],["Spirals","handful",10.5,17],["Spirals","static",16,17],["Spirals","handful",10.9,17],["Spirals","ring",15.6,17],["Spirals","handful",13.9,17]]
+link to 24,000 steps of small waves {"caught up after s":43.8,"busy":false,"bed at":24015,"seen":[[0.3,"Opening the link. The pattern runs again from the beginning."],[5.1,""]],"errs":[]}
+errs []
+[slot] load at the end: 6.9 9.0 9.4

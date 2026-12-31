@@ -343,8 +343,8 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     get falling() { return !!dive?.own; }, pair, studio, get landing() { return !!away; },
     // Falls towards a place, unaided, until the bed is `to` wide. Any touch stops it where it is. Either way the view is then written once.
     fall({ x, y, to = 1e-4, join = false }) { if (mode) show.touched(); here = true; letGo(); plunge({ x, y, to, join }, true); },
-    // The page is ready. With starts already there (a link was opened) there is no opening.
-    start() { sound?.attach?.(sim, store.state.rules); if (store.state.starts.length || here) { here = true; raise = true; base = fitted(aim = up()); } else { mode = 'opening'; T = 0; } show.tick(0); },
+    // The page is ready. With starts already there, or own: a link was opened, even one to bare sand, there is no opening.
+    start({ own = false } = {}) { sound?.attach?.(sim, store.state.rules); if (own || store.state.starts.length || here) { here = true; raise = true; base = fitted(aim = up()); } else { mode = 'opening'; T = 0; } show.tick(0); },
     // Any press, key or control. Call it before acting on it. Returns 'opening', 'yours', 'back' or null; after 'back' the press only ended the demo and must not let a bob go.
     touched() {
       asked = false;

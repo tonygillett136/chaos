@@ -23,5 +23,5 @@ const ui = createUI({ root, store, sim, picture, show: () => show, sound, experi
 if (Q.has('show')) { show = (await import('../../src/worlds/pendulum/show/show.js')).createShow({ store, sim, picture, ui, sound, createSim, root: document.body }); show.start(); }
 const pace = +(Q.get('pace') ?? 1.55); let last = performance.now();
 const loop = t => { const dt = Math.min(.05, Math.max(0, (t - last) / 1000)); last = t; const d = ui.time(dt); if (Q.has('show') && !ui.paused) show.tick(dt); sim.advance(d * pace); const f = Q.has('show') ? show.frame() : { runs: sim.runs.slice(-8), patches: [], fill: 0, slump: 1, ring: null }; picture.frame({ ...f, runs: [...f.runs, ...(ui.bob ? [ui.bob] : [])], dt: d }); requestAnimationFrame(loop); }; requestAnimationFrame(loop);
-window.T = { ui, store, sim, picture, show: () => show, fake, log, errs, experiments };
+window.T = { first: structuredClone(store.state), ui, store, sim, picture, show: () => show, fake, log, errs, experiments };
 </script></html>
