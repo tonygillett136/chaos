@@ -115,3 +115,11 @@ Not on the page yet. The same words in all six worlds.
 |---|---|
 | Explanation page, button beside the "Show me" just pressed | Undo (spoken: Undo Show me) |
 | Beside it, the first time only, if the visitor had changed something | Undo brings back what you had before. |
+
+## The 1991 screens: lists in which nothing is chosen
+
+| Label and world | Present words | New words |
+|---|---|---|
+| Picture (Mandelbrot) | None | Choose a picture |
+| File (Mandelbrot, Forgeries, Attractors, Chaos Game, Toy Universes) | None | Choose a 1991 file |
+| Full screen (Forgeries) | None | All four pictures (with the label "Show" in place of "Full screen") |

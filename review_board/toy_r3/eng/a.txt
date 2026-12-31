@@ -1,0 +1,7 @@
+[slot] waited 206 s
+in the show [true,{"mode":"show","moves":true,"agree":6.2e-7,"log":3,"undo":false,"errs":[],"unh":[]}]
+finger down {"after up":{"mode":"yours","moves":true,"agree":5.9e-7,"log":9,"undo":true,"errs":[],"unh":[]},"after undo":{"mode":"yours","moves":true,"agree":4.6e-7,"log":2,"undo":false,"errs":[],"unh":[]},"after another stroke":{"mode":"yours","moves":true,"agree":5e-7,"log":8,"undo":true,"errs":[],"unh":[]}}
+finger lifted while it is away [{"mode":"yours","moves":true,"agree":5.9e-7,"log":8,"undo":true,"errs":[],"unh":[]},{"mode":"yours","moves":true,"agree":5.8e-7,"log":2,"undo":false,"errs":[],"unh":[]}]
+two beds [{"twin":false},{"mode":"yours","moves":true,"agree":3.8e-7,"log":8,"undo":true,"errs":[],"unh":[]}]
+almost the same, just after {"button":false,"twin":false,"words":"There was no wave there. Drag across a raised part to cut it."}
+while a link runs again [{"busy":true,"still":false},{"mode":"yours","moves":true,"agree":6.3e-7,"log":14,"undo":false,"errs":[],"unh":[]}]

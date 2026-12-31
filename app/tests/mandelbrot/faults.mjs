@@ -68,6 +68,6 @@ export const FAULTS = [
   { name: 'nothing but black at the neck', file: 'world.js', from: "w: '0.3', turn: 0, steps: null }, SHOW", to: "w: '0.01', turn: 0, steps: null }, SHOW", at: ['panel', '1280'] },
   { name: 'the lower number lies on the upper set', file: 'world.js', from: '- high / 2 : Math.max', to: '- high * 1.4 : Math.max', at: ['panel', '390'] },
   { name: 'a number typed soon after another is lost', file: 'world.js', from: '}, 10); work.to = q; }', to: '}, 10); }', at: ['undo'] },
-  { name: 'the way out of the 1991 screen is cut off', file: 'old.js', from: 'MARGIN = SCREEN.left - 10', to: 'MARGIN = 400', at: ['labels'] },
+  { name: 'the 1991 screen does not open', file: 'x1991/mode91.js', from: 'createShell91({ root, onClose, spec })', to: 'Object.assign(createShell91({ root, onClose, spec }), { open() {} })', at: ['labels'] },
   { name: 'a grain starts again at the end of the orbit', file: 'wgsl.js', from: 'last < 1e4 &&', to: 'last < 0. &&', and: [{ file: 'way.js', from: 'const FINER = 2 ** 1.6', to: 'const FINER = 1' }], at: ['pillar'] },
 ];

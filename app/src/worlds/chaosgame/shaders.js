@@ -14,7 +14,7 @@ struct U {
   light: vec4f,      // how tall a pile stands, broad share, exposure, light thrown back
   focus: vec4f,      // distance, strength, widest blur in pixels; -
   seat: vec4f,       // where every word begins (x, y); -
-  thrown: vec4f,     // 1 to colour each grain by its last map; -; when the last arrives; share that is thrown again and again
+  thrown: vec4f,     // 1 to colour each grain by its last map; which leaf keeps the colour of its rule (1 the first rule), and how much of it (the part after the point); when the last arrives; share that is thrown again and again
   hand: vec4f,       // where a handful comes down, in the plant's units, and how wide it is; how many spent grains lie about
   range: vec4f,      // nearest and farthest a grain can be from the eye; from the lamp
   lamp2: vec4f,      // how wide the lamp is; how much one grain stops; light through a thin leaf; how far the plant has got up off the sand (radians)
@@ -151,7 +151,7 @@ let e1 = h2(vec2u(i, 991u)); let e2 = h2(vec2u(i, 555u)); let n = f32(i);
   }
   if ((again && age > P - 1.7) || (gone > 0. && gone <= 1.7)) { let t = select(age - P + 1.7, gone, gone > 0. && gone <= 1.7); let w = downn(vec3f(.9 * t + .25 * sin(5. * t + e2.x * 6.), -min(5. * t * t, 1.1 + 4.6 * t), 0.)); v += vec4f(w.x, w.z, w.y, 0.); let h = v.z * cos(u.lamp2.w) + v.y * sin(u.lamp2.w); if (h <= 0.) { spot[i] = vec4f(0., 0., 0., -1.); return; } spot[i] = vec4f(v.xyz, clamp(v.w, 0., 1.) + 6.); return; } // shaken off
   if (outside(v.xy)) { spot[i] = vec4f(0., 0., 0., -1.); return; }
-  var tag = 0.; let origin_ = v; let by = word0.x & 255u;
+  var tag = 0.; let origin_ = v; var by = word0.x & 255u;
   if (u.deep[3].z == 1.) { // Going into a leaf. The plant one leaves never thins: a grain stays with it for as long as its place there is on the glass, and only then is dealt again, to a near part of it or to the leaf.
     let e = h2(vec2u(i, 6161u)); let both = two.x > 0.; var inIt = !both; for (var k = 0; k < i32(u.deep[7].y); k++) { let l = letter_(word0, word1, k); if (f32(l) != u.word[k / 4][k % 4]) { inIt = false; break; } }
     var where_ = 0; var a = vec4f(v.x * u.deep[7].w, v.yzw);
@@ -165,6 +165,7 @@ let e1 = h2(vec2u(i, 991u)); let e2 = h2(vec2u(i, 555u)); let n = f32(i);
       if (v.z * cos(u.lamp2.w) + v.y * sin(u.lamp2.w) < -.02 || dot(v.xy, v.xy) > 900.) { spot[i] = vec4f(0., 0., 0., -1.); return; } } // under the sand
   }
   let ask = u.turn2.w; if (ask > 0. && !turns_ && u32(ask) == (word0.x & 255u) + 1u) { let s = fract(ask); v.z += .9 * s; if (h2(vec2u(i, 8181u)).x < 1.1 * s) { byRule = true; kind = 2.; } } // it comes forward, in the colour of its rule
+  let red = u.thrown.y; if (red > 0. && !turns_ && two.x == 0. && h2(vec2u(i, 8585u)).x < 1.03 * fract(red) && select(u32(red) == (word0.x & 255u) + 1u, tag == 0., u.deep[3].z > .5)) { byRule = true; kind = 2.; by = u32(red) - 1u; } // on the way into it every grain of the leaf is red, whatever its own choices
   if (byRule) { v.w = f32(by) / 32.; }
   spot[i] = vec4f(v.xyz, clamp(v.w, 0., 1.) + 2. * kind + select(0., 16., byRule) + tag); if (tag == 0. && (!still || h2(vec2u(i, 8383u)).x >= u.stain.y)) { count_(v.xy); } // 16 more: coloured by its rule
 }`;

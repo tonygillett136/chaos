@@ -24,17 +24,21 @@ export const lean = (a, b, k, a0 = a, b0 = b) => a.map((m, i) => { if (k <= 0) r
 // ---------- when. Seconds of the show's clock.
 /** The second plant falls and its sand comes to the first. Then round after round, for as long as anyone watches: the game plays itself, what it drew rests, leans into another shape, rests, comes home, and the winds blow for a while.
  *  Three rounds, each with a change of its own; play: which shape the grain draws, to: which it becomes. */
-export const FALLS = 61, FIRST = 70, LEAN = 8, NAMES = ['Cabbage', 'Peitgen tree', 'Sierpinski', 'Nautilus'], ROUNDS = [{ play: 0, to: 1 }, { play: 2, to: 3 }, { play: 0, to: 4 }], TURNS = 1, SWAP = 2.6, GOES = 31, BACK = 49.5, HOME = BACK + LEAN, ROUND = 80;
+export const FALLS = 61, FIRST = 70, LEAN = 8, NAMES = ['Cabbage', 'Peitgen tree', 'Sierpinski', 'Nautilus'], ROUNDS = [{ play: 0, to: 1 }, { play: 2, to: 3 }, { play: 0, to: 4 }], TURNS = 1, SWAP = 2.6, GOES = 31, SOONER = 29, BACK = 49.5, HOME = BACK + LEAN, ROUND = 80;
+/** When the grain has drawn the fern, the show goes into one of its leaves: a leaf is the plant, so it need not come out again, and what follows begins from there. It is the lower left leaf, which is no mirror image, and it keeps the colour the grain gave it until it stands alone. */
+export const STROLL = 20.2, LEAF = [2];
 /** Which round it is, and how far into it. null before the first. */
 export const clock = t => { if (t < FIRST) return null; const n = Math.floor((t - FIRST) / ROUND); return { n, q: t - FIRST - n * ROUND, ...ROUNDS[n % ROUNDS.length] }; };
 /** The clock of a change: half as fast again a quarter of the way, where the sand is all lumps; half as fast near the end, where the new shape settles. */
 export const brisk = u => u + .08 * (1 - Math.cos(2 * Math.PI * u));
-/** The fern breaks into loose pieces on its way to the Nautilus, so that part goes by more than a second sooner, and the finished shape has the time. */
-const swift = u => through([0, .95, 2.7, 4.6, 8], [0, .147, .633, .84, 1], u * 8), back = u => through([0, 2, 3.9, 5.4, 8], [0, .3, .62, .93, 1], u * 8); // and on its way home from there the last pieces join sooner
+/** On its way home from the Nautilus the last pieces join sooner. */
+const back = u => through([0, 2, 3.9, 5.4, 8], [0, .3, .62, .93, 1], u * 8);
+/** When a round's change begins. The fern, which has shown its leaf by then, goes two seconds sooner than the tree. */
+export const goes = c => c.play ? GOES : SOONER;
 /** Which two shapes, and how far between them: x of the time, k of the lean; side: the pack its words are in. null while the fern is at home. */
-export function step(t) { const c = clock(t); if (!c || c.q >= HOME) return null; const { q, play, to } = c, side = play ? 1 : 0; if (q < GOES) { if (!play || q < TURNS) return null; if (q >= SWAP) return { i: play, to, x: 0, k: 0, side }; const x = (q - TURNS) / (SWAP - TURNS); return { i: 0, to: play, x, k: x * x * (3 - 2 * x), side: 0 }; } /* the stain of the fern turns into that of what comes next, flat on the sand */ const home = q >= BACK, u = Math.min(1, (q - (home ? BACK : GOES)) / LEAN), x = to === 4 ? (home ? back : swift)(u) : brisk(u), k = x * x * (3 - 2 * x); return home ? { i: to, to: 0, x, k, side: 1 - side } : { i: play, to, x, k, side }; }
+export function step(t) { const c = clock(t); if (!c || c.q >= HOME) return null; const { q, play, to } = c, side = play ? 1 : 0; if (q < goes(c)) { if (!play || q < TURNS) return null; if (q >= SWAP) return { i: play, to, x: 0, k: 0, side }; const x = (q - TURNS) / (SWAP - TURNS); return { i: 0, to: play, x, k: x * x * (3 - 2 * x), side: 0 }; } /* the stain of the fern turns into that of what comes next, flat on the sand */ const home = q >= BACK, u = Math.min(1, (q - (home ? BACK : goes(c))) / LEAN), x = to === 4 && home ? back(u) : brisk(u), k = x * x * (3 - 2 * x); return home ? { i: to, to: 0, x, k, side: 1 - side } : { i: play, to, x, k, side }; }
 /** What will be wanted next: the shape for the second pack, and the changes to be measured beforehand. */
-export function ahead(t) { const c = clock(t), r = !c ? ROUNDS[0] : c.q < GOES ? c : ROUNDS[(c.n + 1) % ROUNDS.length]; return { shape: r.play || r.to, pairs: [...(r.play ? [[0, r.play]] : []), [r.play, r.to], [r.to, 0]] }; }
+export function ahead(t) { const c = clock(t), r = !c ? ROUNDS[0] : c.q < goes(c) ? c : ROUNDS[(c.n + 1) % ROUNDS.length]; return { shape: r.play || r.to, pairs: [...(r.play ? [[0, r.play]] : []), [r.play, r.to], [r.to, 0]] }; }
 /** How much wind there is, and how much air: none while the grain plays and until its plant has taken over. */
 const ease = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
 export const windy = t => { const c = clock(t); return c ? ease(HOME, HOME + 5, c.q) * (1 - ease(ROUND - 5, ROUND - 1.5, c.q)) : 1 - ease(FALLS + 2.5, FALLS + 6.5, t); }; // and it dies down before the first game: the fern would only curl once more, as at the beginning
@@ -50,9 +54,13 @@ export function dealer(ring, home, size) { const G = gates(home.maps), had = [0,
 /** On the way home it is the other way about: the smallest turn into ferns where they stand, and those gather, by threes, into one. */
 const GATHER = [.62, .46, .32, .20, .10, 0, 0, 0, 0];
 export const level = (x, t, home = false) => { t = Math.min(t, 8); const q = Math.max(0, Math.min(1, home ? (x - GATHER[t]) / .38 : (x - .06 * t) / .52)); return q * q * (3 - 2 * q); };
+/** The fern on its way to a spiral rolls itself up instead. Its largest rule, which carries the plant from one pair of leaves to the next, leans first and at every depth alike, so that the plant curls from its tip and stays whole; the leaves change when it has curled. */
+export const rolled = (x, main) => { const q = Math.max(0, Math.min(1, main ? x / .62 : (x - .3) / .7)); return q * q * (3 - 2 * q); };
+/** How shape i of the round goes to shape j. */
+export const way = (i, j) => j === 0 ? 'home' : i === 0 && (j === 1 || j === 4) ? 'roll' : 'out';
 /** The rows for the chip while A becomes Z. A, Z: {maps, rows (as each stands by itself), rest, share}. For each depth and each pair of old rule and new: the map between them. low: how far the whole is let down, so that it stays on the sand. The last number of a row is how far that depth has gone. */
-export function pairs(A, Z, x, low = 0, out = new Float32Array(ROWS * 16), home = false) {
-  for (let t = 0; t < 9; t++) { const k = level(x, t, home); for (let a = 0; a < A.maps.length; a++) if (A.share[a] > 0) for (let b = 0; b < Z.maps.length; b++) if (Z.share[b] > 0) { const o = (PAIRS + (t * SLOTS + a) * SLOTS + b) * 16, [m] = k <= 0 ? [A.maps[a]] : k >= 1 ? [Z.maps[b]] : lean([A.maps[a]], [Z.maps[b]], k, [A.rest[a]], [Z.rest[b]]);
+export function pairs(A, Z, x, low = 0, out = new Float32Array(ROWS * 16), how = 'out') {
+  const main = A.share.indexOf(Math.max(...A.share)); for (let t = 0; t < 9; t++) for (let a = 0; a < A.maps.length; a++) if (A.share[a] > 0) { const k = how === 'roll' ? rolled(x, a === main) : level(x, t, how === 'home'); for (let b = 0; b < Z.maps.length; b++) if (Z.share[b] > 0) { const o = (PAIRS + (t * SLOTS + a) * SLOTS + b) * 16, [m] = k <= 0 ? [A.maps[a]] : k >= 1 ? [Z.maps[b]] : lean([A.maps[a]], [Z.maps[b]], k, [A.rest[a]], [Z.rest[b]]);
     out[o] = m.a; out[o + 1] = m.b; out[o + 2] = m.c; out[o + 3] = m.d; out[o + 4] = m.e; out[o + 5] = m.f - (t ? 0 : low); for (let q = 6; q < 15; q++) out[o + q] = A.rows[16 * a + q] + (Z.rows[16 * b + q] - A.rows[16 * a + q]) * k; out[o + 15] = k; } } return out; }
 /** Where a grain stands, by the rows: wa, wb its two words, 48 letters each. The 64-bit road, to hold the chip to. */
 export const placed = (Q, wa, wb, [x, y]) => { for (let t = wa.length - 1; t >= 0; t--) { const o = (PAIRS + (Math.min(t, 8) * SLOTS + wa[t]) * SLOTS + wb[t]) * 16, X = Q[o] * x + Q[o + 1] * y + Q[o + 4]; y = Q[o + 2] * x + Q[o + 3] * y + Q[o + 5]; x = X; } return [x, y]; };
@@ -60,4 +68,4 @@ export const placed = (Q, wa, wb, [x, y]) => { for (let t = wa.length - 1; t >= 
 export function lows(ring, home, i, j) {
   const G = gates(home.maps), N = 600, W = [], Y = [], out = new Float32Array(ROWS * 16), [A, Z] = [ring[i], ring[j]].map(s => ({ maps: s.maps, rest: s.maps, share: s.share, rows: new Float32Array(s.maps.length * 16) })), as = (s, l, g, t) => s ? reword(l, g, t, ring[0].share, ring[s].share) : l;
   return () => { if (W.length < N) { for (let n = 0; n < 40; n++) { const g = W.length, a = [], b = []; for (let t = 0; t < 40; t++) { const l = letter(g, t, G, 5); a.push(as(i, l, g, t)); b.push(as(j, l, g, t)); } W.push([a, b]); } return null; }
-    if (Y.length < 33) { const Q = pairs(A, Z, Y.length / 32, 0, out, j === 0), y = W.map(([a, b]) => placed(Q, a, b, [0, 0])[1]).sort((p, r) => p - r); Y.push(y[N / 100]); if (Y.length < 33) return null; } return Y.map((y, q) => y - (Y[0] + (Y[32] - Y[0]) * q / 32)); }; }
+    if (Y.length < 33) { const Q = pairs(A, Z, Y.length / 32, 0, out, way(i, j)), y = W.map(([a, b]) => placed(Q, a, b, [0, 0])[1]).sort((p, r) => p - r); Y.push(y[N / 100]); if (Y.length < 33) return null; } return Y.map((y, q) => y - (Y[0] + (Y[32] - Y[0]) * q / 32)); }; }

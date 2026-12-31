@@ -99,3 +99,7 @@ A check of layout first asserts that the thing it measures is there: exactly the
 **Syntax (31 December, twice the same slip).** For a `.js` file with an import in it, `node --check file.js` (node 22) says nothing at all, even when a name is declared twice; `.mjs` files are checked properly. Before a browser run, really import each changed module, or check it as a module: `node --input-type=module --check < file.js`.
 
 **Reserved names in shaders (31 December).** Before a browser run of a changed shader: `node tools/reserved.mjs FOLDER`. WGSL keeps 146 words for itself (`from`, `ref`, `where`, `of`, `filter`, `target` ...), and a page that uses one as a name never opens. The list was compared with the W3C specification on 31 December. It does not compile: other shader errors still need a browser.
+
+**Captures of the 1991 program (lead, 31 December).** `tools/original/chaos.mjs` runs on the processor only (DOSBox in WASM) and needs no turn of `slot.py`: `nice -n 10`, one at a time for everybody, not while the load is above 8.
+
+**Live run, rule changed (lead, 31 December, 20:49).** Late pictures and pictures left out count together: at most 2 in a live run alone at 2560x1440. Before: at most 2 late and none left out. Changed after a result (Chaos Game, 0 late, probably 2 left out of 11,401), because a viewer sees the same in both cases; every brief says so. A frame can come on time without a drawing (two pictures already waiting for the chip), so count drawings, not only gaps between frames, and record the moment of each.

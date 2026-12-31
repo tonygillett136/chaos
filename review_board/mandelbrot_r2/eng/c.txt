@@ -1,0 +1,24 @@
+[slot] waited 619 s
+a002 [0,2.1,"This black shape is the Mandelbrot set."]
+a012 [0,12.3,"However far you zoom in, its edge shows more detail."]
+a030 [0,30.5,""]
+a050 [1,13.7,""]
+a075 [2,13.8,""]
+a096 [4,0,"Your turn. Tap anywhere to zoom in near that place."]
+b_press0 [-1,9.1,"Here is another small copy of the whole shape."]
+b_press1 [-1,8.4,"Here is another small copy of the whole shape."]
+c_more [-1,10,"Here is another small copy of the whole shape."]
+d_pair4 [-1,10.5,"The number c is changed slightly for one of these two Julia sets."]
+d_pair7 [-1,10.5,"One Julia set stays in one piece, and the other has broken up into dust."]
+d_pair8 [-1,10.5,"One ball stays near its set, and the other has flown away."]
+errs [[],[]]
+empty page [MB, objects, listeners] [0,0,14]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,14,0,0],["sound",0,0,14,0,0],["working on a press",0,0,14,0,0],["two sets",0,0,14,0,0],["one Julia set",0,0,14,0,0],["link",0,0,14,0,0],["more",0,0,14,0,0],["being mended",0,0,14,0,0],["no device",0,0,14,0,0],["sheets half laid",0,0,14,0,0]]
+heap before, after [[2.1,0.3],[3.2,0.3]]
+errs [[],null]
+* never asked for ["",null]
+* on {"seen":0.057792,"hidden":0,"hidden 10 s":0,"contextHidden":"running","jump":0.27,"again":0.014377}
+* on, then off, then hidden and shown ["running","running",null]
+* asked for, and hidden at once {"hidden":0,"on":"Sound"}
+* stopped, hidden {"going":0.058753,"stopped":0,"stopped, hidden":0}
+done

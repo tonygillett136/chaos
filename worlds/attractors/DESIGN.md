@@ -411,7 +411,7 @@ The installed copy has a cheaper floor on top of the second: the bare floor come
 
 Cause at the opening: the eye begins straight over the pinch (79° down), facing 72° to the side so that the shadow is in the picture. It leaves by a straight mix of two places. The first place is only .37 from the sand, so nearly the whole turn, 50° in tilt and 60° sideways, falls into half a second (1.7 to 2.3 s), while the eye has hardly moved away. It is a fast sweep, not a break. Plan: blend the direction and the distance, not the two places; begin facing nearly forwards; begin sooner. The opening may not fit .3° even so. If not, that is to be reported with the number, and the limit is not to be moved quietly.
 
-**3.62° and .7° are the same motion, measured in two ways.** The referee took thirty frames a second, the line of sight only, and the greatest *change* of its step. The same measure on the run without a browser gives .705° at 1.97 s, and the referee's page gave .705° at 1.9 s (`att4ref/e.log`). `swing.mjs` takes sixty a second, counts the tilt of the picture too, and gives the turn itself. `swing.mjs page` reads the view the page draws with, frame by frame, and compares it with the run without a browser [queued].
+**3.62° and .7° are the same motion, measured in two ways.** The referee took thirty frames a second, the line of sight only, and the greatest *change* of its step. The same measure on the run without a browser gives .705° at 1.97 s, and the referee's page gave .705° at 1.9 s (`att4ref/e.log`). `swing.mjs` takes sixty a second, counts the tilt of the picture too, and gives the turn itself. `swing.mjs page` reads the view the page draws with, frame by frame, and compares it with the run without a browser: see below.
 
 Turn is half of what is seen. Greatest movement across the picture in one frame during the first 3.6 s, sampled every fifth of a second, in hundredths of its height: pinch 3.9 (2.8 s), ground 2.6 (2.0 s) on 1280x720; 1.7 and .9 on 390x844. The two are now in `swing.mjs`, beside the turn. Before a new opening goes in: strips of old and new, 0 to 6 s, both sizes, to the lead. The limit stays .3°.
 
@@ -462,3 +462,40 @@ A trap met on the way: with the first view facing straight forwards the turn fel
 - Phone: the eye comes nearer, as for Hénon.
 - The button "Show flying sand" leads back to the sand in the air that follows Lorenz's equations. That is another flying sand than the grains that fall on Yorke's and Hénon's beds, so the name is wrong there. A new one is asked of the editor (proposal: "Back to Lorenz").
 - How the edges are joined, from the code (`model/old1991.js`): torus, both pairs straight. Klein, left and right straight, top and bottom mirrored: the frame can be shifted sideways freely. Projective, both pairs mirrored.
+
+## Round 4, the art director: NOT YET. The set that goes to the board as app_att5
+
+In one copy (`snaps/o`), after Hénon is installed:
+
+1. **Level stripes at the right edge, 72.0 to 73.5 s.** From the code: the bed's sand and slopes fade at the rim of the bed, but the shadow that the lying sand throws on itself did not. Beyond the rim the last cells were read again and again, and lines at a constant depth are level in the picture. It is not the shadow picture of the falling grains: that one already ends at its rim. Now the shadow fades with the sand (from .955 to .998 of the half width). `rim.mjs`, 1280: a wall of sand planted along the rim draws exactly such level lines without the mend (52.6 of 255) and none with it. The untouched times of that first run were too early, the cloud had hardly let go, so with and without the mend looked the same. It is not yet shown that the art director's own stripes go. The test now starts when the cloud lets go, and leaves out flying grains [queued, 1280 and 2560].
+2. **The silver line** through "Turn down the heat" after a comparison: both compared grains leave, not only the second (`sayings.mjs`: 0 lines, 0 grains).
+3. **The opening** (above).
+4. The rival's rule: a sentence goes when what it says is no longer so (`sayings.mjs`), and the lighter first paragraph on the butterfly.
+5. The closing look rests three seconds longer. The forecast stands 2.4 s instead of 1.2 before the two grains start, so more of the old sand has fallen by then.
+
+A forecast that comes true early may go before it has been read to the end; three seconds it always has (`alone.mjs`).
+
+**An exception for the brief, granted by the lead (31 December).** The limit of .3° a frame stands for the opening and the dust. The way to the tree (.37° wide, .53° phone) and, on the phone, the way to the pair (.47°) stay as they are: even motions the board has passed. `swing.mjs` holds each at its own figure plus 5%.
+
+**The page itself agrees** (31 December, installed page, 60 s, 3,600 frames at each size): 3.624° at 1.95 s wide and 2.143° at 2.85 s on the phone, the same figures at the same frames as without a browser; by the referee's measure .705° at 1.97 s. Over the tree the places of the eye differ a little (up to .04 and .17), but the greatest turns there are the same (.368° and .530°).
+
+**The first strips of the new opening: calm, but too far away** (`open/r11_wide.png`, `open/o_wide.png`). From 1.5 to 3.2 s the cloud was a thin needle, half as large as before or less, and the hook at 2.7 s, the first fold one sees, was seen from its edge. The numbers had not said so: they measured movement only. Now the size of the cloud is measured too (spread of its 64 grains, hundredths of the height). Second values: the eye draws back from 1.3 s over 3 s, follows the pinch fully, and turns from .3 to 5.0 s.
+
+| wide | installed | first try | second try |
+|---|---|---|---|
+| size at 1.5 / 1.9 / 2.3 / 2.7 / 3.2 s | 13.0 / 12.7 / 7.2 / 9.6 / 6.9 | 6.9 / 4.4 / 3.6 / 3.2 / 4.9 | 10.0 / 7.5 / 6.8 / 7.9 / 6.4 |
+| pinch across the picture | 3.59 | 1.89 | 3.23 |
+| ground | 2.60 | .50 | .83 |
+| turn, degrees a frame | 3.62 | .22 | .27 |
+
+So the pinch stays under the lead's 3.9, and does not reach the wished-for 2: that would cost the size.
+
+**The hook from its broad side (lead).** `broad.mjs` (scratch) measures the angle between the line of sight and the plane in which the cloud lies, 90° being its broad side. At 2.7 s, wide: installed 44°, second try 21°, third 29°; its shorter spread in the picture 2.7, 2.1 and 2.3 hundredths of the height. On the phone installed 5°, third try 30°. The third values, now in the copy: 77° down and 35° aside at first, .41 away; the turn begins at once and is over at 4.3 s; the shadow has to be in the picture for the first 1.7 s only, up to .97 of the frame. Size of the cloud at .1 / .8 / 1.5 / 1.9 / 2.3 / 2.7 / 3.2 s: 16.3 / 12.1 / 8.5 / 7.1 / 6.3 / 8.8 / 6.7 (installed 16.7 / 12.7 / 13.0 / 12.7 / 7.2 / 9.6 / 6.9). Pinch 3.46, turn .276°. More of the broad side at .3° a frame would need a start from further away or from lower down.
+
+**The opening is passed by the lead (31 December), both sizes, third try as it stands in the copy.** The shadow under the buttons at 1.5 and 1.9 s on the wide screen is left. A film of 0 to 8 s follows, for the movement itself.
+
+**For the brief:** `crown-check.mjs` accepts six sentences on the dial where the older words stand (the two heights are said twice), five where the newer ones do. All must be true either way.
+
+**`src/worlds/attractors/x1991/shell91.js` is not ours and is in use:** Mandelbrot's 1991 screen loads it. An install of this world must neither touch nor remove it, and `after-install.mjs` opens that screen as well as our own page.
+
+**For the brief of app_att5:** in a comparison of two grains the forecast goes when the grains part, also when they part early. In the test's 12 pairs (three of them chosen to part early) it stood for 3.2 and 4.6 s in two, where reading it takes about 5.3 s. Agreed with the lead: better early than untrue.

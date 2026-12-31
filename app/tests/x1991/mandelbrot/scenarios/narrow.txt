@@ -1,0 +1,13 @@
+# The Mandelbrot program: a file with a very narrow view, loaded first, loaded again, and another after it. The first one is rounded.
+cycles 200000
+run metashel /i && mandelx
+wait 1
+load MCHARYBD
+wait 25
+shot narrow_00
+load MCHARYBD
+wait 25
+shot narrow_01
+load MROSE
+wait 25
+shot narrow_02

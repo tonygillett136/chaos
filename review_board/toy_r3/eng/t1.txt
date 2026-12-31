@@ -1,0 +1,25 @@
+[slot] waited 578 s
+[slot] load at the start: 6.0 7.7 8.0
+link {"ripples left running 5 minutes: caught up after s, longest gap ms":[5,19,false],"swimmers left running 5 minutes: caught up after s, longest gap ms":[40,23,true],"a finger set down meanwhile, page stops for ms":1,"Copy link meanwhile, swimmers, ms":3}
+undo {"story, steps":12004,"70 undos: slowest press ms":2,"were running again":11,"longest gap between frames":24,"last one caught up after ms":22}
+load 5.9
+big show 5099 pictures in 5099 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.2 / 27.8 ms
+   late in second 84:58
+   chip middle by second 9.5 10.1 10.2 9.1 9.6 10.6 9.4 9.4 9.4 10.2 9.7 9.5 9.6 9.9 10.7 10.4 10.4 9.7 10.1 12.3 11.1 12.1 10.5 10.7 11 10.9 11.8 10.7 10.3 10.5 11 10.8 10.8 11 11.2 10.9 10.8 10.1 10.1 10.2 9.7 10.1 9.7 10.1 9.6 10.4 9.8 10.5 10 10.3 10.5 11.6 10.4 10.2 11.8 11.8 11.8 11.6 9.4 9.9 10.1 10.3 11.6 11.5 11.6 13.9 12.3 14.2 12.9 11.7 11.8 14.6 14.5 13.5 14.3 14.6 14.6 14.6 14.7 14.5 14.3 11.6 15.7 14.2 15.3
+    {"script 50/99%":[0.4,1],"slowest":[[19.6,0],[8.7,0],[7.3,0],[7,0]],"level":0,"canvas":2560}
+big cut, two beds 538 pictures in 538 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.1 / 19.9 ms
+   late in second 8:57
+   chip middle by second 14.2 12.5 12 11.8 11.9 11.8 11.7 11.8 11.7
+    {"script 50/99%":[0.4,1.5],"slowest":[[3.9,20.7],[2.9,20.7],[1.8,20.7],[1.6,20.7]],"level":0,"canvas":2560}
+big Swimmers, four times the speed 719 pictures in 719 frames (0.0% left out), 0 late, longest picture 17 ms, chip 16.8 / 27.7 ms
+   late in second 11:58
+   chip middle by second 16.5 16.6 16.7 16.9 16.9 16.7 16.8 17 17 16.8 16.9 16.7
+    {"script 50/99%":[4.9,8.7],"slowest":[[15.4,20.7],[15.2,20.7],[9.4,20.7],[9.1,20.7]],"level":0,"canvas":2560}
+big Stop all waves 299 pictures in 299 frames (0.0% left out), 0 late, longest picture 17 ms, chip 16.7 / 19.7 ms
+   late in second 4:58
+   chip middle by second 16.5 17 16.6 16.4 16.8
+    {"script 50/99%":[4.8,6.6],"slowest":[[7.6,20.7],[7.3,20.7],[6.9,20.7],[6.6,20.7]],"level":0,"canvas":2560}
+page errors []
+memory [131.9,135.3,86]
+[slot] load at the end: 6.7 7.1 7.6
+done

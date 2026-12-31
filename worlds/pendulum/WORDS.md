@@ -28,6 +28,10 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Button, second offer after "Try a tiny change" | Again, slightly to one side / Again, one grain away / Again, a few grains away / Again, further away | Start slightly to one side / Start one grain away / Start a few grains away / Start further away |
 | Deepest zoom | The map cannot be magnified any further. You can still type a more exact starting point. | The map cannot be magnified any further. |
 | Pair let go | Two weights start together, less than one grain apart. / one grain apart. / about ${n} grains apart. | Two weights start less than one grain apart. / Two weights start one grain apart. / Two weights start about ${n} grains apart. |
+| For screen readers only: two weights let go separately stop within a moment of each other, at different magnets | The weight stopped at the ${a} magnet. The weight stopped at the ${b} magnet. | One weight stopped at the ${a} magnet, and the other at the ${b} one. |
+| The same, both at one magnet | (two single sentences) | Both weights stopped at the ${a} magnet. |
+| The same, one at a magnet and one at none | (two single sentences) | One weight stopped at the ${a} magnet, and the other did not stop at any magnet. |
+| The same, neither at a magnet | (two single sentences) | Neither of the two weights stopped at a magnet. |
 | Explanation page, title in "Things to try" | Zoom in to the edge. | Zoom in where colours meet. |
 
 Measured by the builder at 390 px, where the row holds 366 px: "Zoom in where colours meet" and "Hide map" take 336 px together. At 360 px the row holds just 336 px, so neither may grow. "Try a tiny change" and "Start slightly to one side" take 355 px.

@@ -16,14 +16,16 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | The show, 32 s | This is almost the same shape again, ${n} times smaller. | unchanged |
 | The show, second zoom, 1.4 s | The edge of this small copy has endless detail too. | Delete. |
 | The show, third zoom, 24.5 s | This small copy is ${n} times smaller than the whole set. | This copy is ${n} times smaller than the shape at the beginning. |
-| Button at the foot | Two Julia sets | Compare two shapes |
-| Two Julia sets, first caption (stands for about 7 s) | The number c is changed slightly for one of these two Julia sets. | These two Julia sets start out the same. Then one number in the rule for one of them is changed slightly. |
-| The same, values .05 or more apart | The number c is changed for one of these two Julia sets. | These two Julia sets start out the same. Then one number in the rule for one of them is changed. |
+| Button at the foot | Two Julia sets | Compare two shapes (on narrow screens, if the row is too wide: Compare two; spoken in full) |
+| Two Julia sets, first caption (stands for about 7 s) | The number c is changed slightly for one of these two Julia sets. | Every number c makes a shape called a Julia set. For one of these two, c is changed slightly. |
+| The same, values .05 or more apart | The number c is changed for one of these two Julia sets. | Every number c makes a shape called a Julia set. For one of these two, c is changed. |
+| Under More, note at the fields for c | (none) | Each point of the picture stands for a number, c. Its two parts say how far across and how far up the point lies on the map of the whole set. |
+| Under More, note at the button Show its Julia set | (none) | The Julia set of this point is the shape that the same rule makes when c stays fixed and the starting point changes. |
 | Labels of the two sets | −0.7370, 0.1090 | c = −0.7370, 0.1090 |
 | Two Julia sets, one ball has gone | One ball stays near its set, and the other has flown away. | One ball stays nearby, and the other has flown away. |
 | The show, second zoom, 20.5 s | Zooming in on the copy brings up another small copy. | This small copy has small copies of its own, and here is one. |
-| Picture shown, some points still being counted; stays until the count is done | (none) | The page is still counting, and some of the black may disappear. |
-| Count stopped because it would take too long | (none) | Counting further would take too long here. About ${n}% of the picture is undecided and is shown in black. (Whole numbers. Under 1: Less than 1% of the picture is undecided and is shown in black. All of it: The whole picture is undecided and is shown in black.) |
+| Undecided places are shown as dark grey sand, and the page is still counting them | (none) | The grey sand is undecided, because the page is still counting. |
+| The page has stopped counting, and some places are still grey; same box | (none) | The grey sand is undecided, because counting further would take too long here. (If some of it is grey for the other reason, that the calculation could follow it no further: The grey sand is undecided, because the page cannot count any further here.) |
 | Note on the count, when the count was stopped | The page tries at most ${n} iterations for each point. | Leave out, because it is not true there. |
 | Zoomed into the black with the wheel, all black | There is only black here. Try a place nearer the edge. | There is only black here. Zoom out and try a place nearer the edge. |
 | The same, a little of the picture is not black | (none) | There is almost only black here. Zoom out and try a place nearer the edge. |

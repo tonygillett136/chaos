@@ -36,12 +36,12 @@ Nine of my own, all in at once in a private copy, against `meets`, `smoke`, `exp
 - **Not caught by these six, 6:** sound goes on when the page is hidden; sand is worked out behind 1991; no way out of an endless start; closing leaves the device alive; a map that cannot be drawn is not spoken of; sound does not come back after hiding. I did not run `tentimes`, which may catch the device.
 - **Not decided, 1:** keys pressed while reading reach the picture. `explain` broke off at an earlier fault.
 - The first three and the device were on my list last time.
-- **One failure I cannot place.** `wonder` failed "the words say which ending it was not" (0 of ten presses told). None of my faults should do that. I have not yet run it on the good page.
+- **One check fails on the good page too.** `wonder`: "the words say which ending it was not", 0 of ten presses, on the clean `app_r7` (`eng/clean.txt`). It looks for ", not " in the caption; the pair's sentence now reads "The second started one grain away and stopped at the blue one". So probably the check is out of date, not the page (inferred).
 
 ## Holds
 
 - **Lost device:** five quick losses, 66 s of good frames, two more: all came back. It gave up at the sixth quick loss, with words, and 1991 opened from there.
-- **Lost in a fall:** it came back, and the end picture looks right. Three seconds after the end the sand was not yet marked exact (last time it was). I did not look later than that.
+- **Lost in a fall:** it came back, and the end picture looks right. In three more falls, two of them with a loss, the sand was exact within 3 s of the end, with or without the loss.
 - **Closing** at rest, while rebuilding, falling, filming, taking a still, searching: no frames, devices, workers or controls left.
 - **To Attractors and back six times:** 178 MB each time, .25 s to return.
 - **Links** cut short, altered, or without a name: refused in words. A map or a deep fall refused by the chip: said in words; Undo brings the map back.

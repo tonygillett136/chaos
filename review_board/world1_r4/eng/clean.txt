@@ -1,0 +1,14 @@
+[slot] waited 344 s
+undisturbed exact, s after the end [[1,false],[3,true],[6,true],[10,true],[20,true]] 0.001
+lost at 5 s exact, s after the end [[1,false],[3,true],[6,true],[10,true],[20,true]] 0.001
+lost at 5 s exact, s after the end [[1,false],[3,true],[6,true],[10,true],[20,true]] 0.001
+FAIL  and the words say which ending it was not 0
+15 of 16 passed (16 expected)
+FAIL visit 1: 71 doings {"why":"","odd":0,"shots":151,"steps":293,"depth":20,"ahead":0,"errs":["Cannot read properties of null (reading 'wipe')"],"dark":0} sand more wheel slower link undo faster more tap more wheel hold wheel hold tap pause wheel wheel Escape hidden more more more ArrowLeft hold ta
+ok   visit 2: 70 doings  
+ok   visit 3, phone: 71 doings  
+ok   visit 4: 70 doings  
+ok   visit 5: 71 doings  
+ok   visit 6, phone: 70 doings  
+5 of 6 passed (6 expected)
+[slot] stopped after 395 s

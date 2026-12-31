@@ -265,3 +265,19 @@ Asked for by round 3 (referee, rival and explorer PASS). Everything below was me
 - **The card pictures** dated from before the sand had one colour per rule. `thumbs.mjs` now takes each from the rule's own start; run it again whenever the look changes.
 
 For the set after: one cell by hand (paused and close, under the 1991 rules); "Stop all waves" is missing for some seconds after Undo (reported by the explorer, not yet looked at); new openings for Hodge, Eat, NLUKY and Tube; pushing only where the finger is, and pressing twice (wishes).
+
+Also for the set after, from the 1991 screen's builder (reported, compared there with 20 pictures of the real program): with Wrap off the edge must not be copied in `step91` (the page never uses Wrap off); Eat's cell in state 255 looks up a value behind the table, 32 in one visit. Decision: the first is taken; the second becomes a setting of the grid that only the 1991 screen uses, so that saved Eat links go on showing the same pattern.
+
+Art director, round 3, into set 4: a press colours only the sand it raises; "Your wave died out" only when nothing of that colour stands any more, otherwise "A wave was passing here ..."; at least two small waves in the picture wherever the page speaks of them, whole and clear of panel and sentence; the first 450 steps of the small waves are run beforehand, one a frame (56 dark frames before, 5 now, on the processor). For the set after: 47 to 64 s is thin; the eye is too close at 101 s.
+
+### For the set after set 4: list of 31 December, 22:05 (passer-by round 3: PASS; notes from the lead)
+
+1. **First: the sentence after a cut must come from what the cut did.** Reported by the passer-by, not yet reproduced: a cut into the first wave at about 2.5 s heals and leaves a small red piece, yet the page says "You cut a wave. Watch what the two ends do." Three cases to tell apart: two ends stay; closed again with a piece left that grows; closed with nothing left. Test cuts at 1, 2, 3 and 5 s, at both sizes, against the 64-bit model, with planted faults.
+2. Sentences after a press come sooner. Measured in the page: "Your wave died out" 8.5 and 9.3 s after the press, "Your press changed the waves" 6.9 and 7.3 s.
+3. The panel's opening nearer to "The rule says nothing about spirals, but they appear whenever a wave is broken". Whether "whenever" is true is for the referee's figures to decide; item 1 already gives a reported case against it. With the writer and the editor.
+4. Plainer words for "crowding", "from front to back", "This rule from the 1991 program", "All the sand has rested", "Swimmers", "NLUKY". The 1991 names may stay where they are named as 1991 names.
+5. The show: 47 to 64 s thin; the slabs too close at about 101 s; almost black at 95 s, to be looked at.
+6. On the phone the lower spiral half of "Cut a wave" lies under the buttons: the eye a little higher, if it costs nothing.
+7. Still open from before: one cell by hand; "Stop all waves" missing some seconds after Undo; new openings of Hodge, Eat, NLUKY and Tube; the 1991 corrections.
+
+To keep: the push that leaves crumbs which grow into new spirals (the passer-by's best thing).
