@@ -1,0 +1,7 @@
+// node ref.mjs N BITS land...   the model on the processor, kept at the marks
+import fs from 'node:fs'; import { LANDS, rules, marks, SRC, OUT } from './cases.mjs'; import { flicker, chequer, health, slopes } from './measures.mjs';
+const [N, bits, ...lands] = process.argv.slice(2), n = +N, M = n * n, { createWater } = await import(`${SRC}model/water${bits === '32' ? '32' : ''}.js`), { ground } = await import(SRC + 'model/land.js');
+for (const l of lands) { const dir = `${OUT}/${l}_${n}_${bits}`; fs.mkdirSync(dir, { recursive: true }); const g = ground(n, LANDS[l]); fs.writeFileSync(`${OUT}/${l}_${n}_ground`, g); const w = createWater(g, n, rules, { seed: 7 }), t0 = Date.now();
+  for (const m of marks(n)) { w.go(m - 8 - w.step); const H = flicker(M), D = flicker(M, 1e-7); H.feed(w.h); D.feed(w.d); for (let k = 0; k < 8; k++) { w.go(1); H.feed(w.h); D.feed(w.d); }
+    ['d', 'h', 's', 'X', 'Y'].forEach(k => fs.writeFileSync(`${dir}/${m}_${k}`, w[k])); const G = w.ground(), L = w.ledger(), S = Float64Array.from(G, (v, i) => v + w.h[i]), row = { land: l, n, bits, m, ...health(w, n), waterError: L.waterError, sandError: L.sandError, sandCut: L.sandCut, flickWater: H.end(), flickSand: D.end(), chequerSand: chequer(G, n), chequerSurface: chequer(S, n), slopes: slopes(G, n), s: Math.round((Date.now() - t0) / 1000) };
+    fs.writeFileSync(`${dir}/${m}.json`, JSON.stringify(row)); console.log(JSON.stringify(row)); } }

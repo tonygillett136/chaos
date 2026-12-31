@@ -151,6 +151,7 @@ If untouched after that, the number is turned up over 20 s and the bed tears int
 
   A swimmer covers 74 / 54 / 35 cells at crowding 2.5 / 3 / 3.5, and 25 / 41 / 74 / 112 / 202 at range 12 / 15 / 18 / 22 / 26. Range does nothing at crowding 0 (read in the code).
 - While one number is in use, another that slides under a resting pointer does not take over the help. On the phone it did, and `panel.mjs` failed until this was mended.
+- On a phone the caption and the panel stand above the buttons' real height, since "Stop comparing" and Undo make a second row. `panel.mjs` tries every number of buttons, and at first did so without showing them: the planted fault `foot_covers` found that out.
 - Hodge with its increment turned from 5 to 2 (one seed): the curls break up into irregular patches within some 40 to 200 steps, and a cell comes back to 0 about every 19 steps instead of 9.
 
 ### Round 1: what each reviewer said must change

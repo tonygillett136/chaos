@@ -1,0 +1,13 @@
+// Shared by Node and the page, so both sides are judged by the same arithmetic.
+/** Checkerboard: the part of a that changes sign from cell to cell both ways. all: rms over the map; patch: the largest, over blocks of 8 by 8 cells, as the step between neighbours (slope, height over width). */
+export function chequer(a, n) { let s = 0, c = 0, patch = 0, px = 0, py = 0;
+  const f = (x, y) => { const i = y * n + x; return (4 * a[i] - 2 * (a[i - 1] + a[i + 1] + a[i - n] + a[i + n]) + a[i - n - 1] + a[i - n + 1] + a[i + n - 1] + a[i + n + 1]) / 16; };
+  for (let Y = 2; Y + 8 < n - 1; Y += 8) for (let X = 2; X + 8 < n - 1; X += 8) { let m = 0; for (let y = Y; y < Y + 8; y++) for (let x = X; x < X + 8; x++) { const v = f(x, y); s += v * v; c++; m += (x + y) & 1 ? -v : v; } m = Math.abs(m / 64) * 2 * n; if (m > patch) { patch = m; px = X; py = Y; } }
+  return { all: Math.sqrt(s / c), patch, at: [px, py] }; }
+/** Slopes, height over width, from the forward differences both ways. */
+export function slopes(a, n) { let over1 = 0, over2 = 0, most = 0, c = 0; for (let y = 1; y < n - 2; y++) for (let x = 1; x < n - 2; x++) { const i = y * n + x, u = a[i + 1] - a[i], v = a[i + n] - a[i], g = Math.sqrt(u * u + v * v) * n; c++; if (g > 1) over1++; if (g > 2) over2++; if (g > most) most = g; } return { over1: over1 / c, over2: over2 / c, most }; }
+/** Fed the same field at nine moments one step apart: cells that go up and down in turn all the way, by more than least a step. */
+export function flicker(M, least = 1e-6) { let k = 0; const was = new Float64Array(M), e0 = new Float64Array(M), ok = new Uint8Array(M).fill(1), alt = new Float64Array(M);
+  return { feed(a, off) { for (let i = 0; i < M; i++) { const v = a[i] + (off ? off[i] : 0); if (k) { const e = v - was[i]; if (!(Math.abs(e) > least) || (k > 1 && e * e0[i] >= 0)) ok[i] = 0; alt[i] += k & 1 ? e : -e; e0[i] = e; } was[i] = v; } k++; },
+    end() { let c = 0, most = 0; for (let i = 0; i < M; i++) if (ok[i]) { c++; const v = Math.abs(alt[i]) / (k - 1); if (v > most) most = v; } return { cells: c, share: c / M, most }; } }; }
+export function health(o, n) { let lh = Infinity, ls = Infinity, mh = 0, bad = 0, top = -Infinity; const M = n * n; for (let i = 0; i < M; i++) { const x = i % n, y = (i - x) / n; if (!x || !y || x === n - 1 || y === n - 1) continue; /* the outermost cells only collect what runs off */ if (o.h[i] < lh) lh = o.h[i]; if (o.s[i] < ls) ls = o.s[i]; if (o.h[i] > mh) mh = o.h[i]; if (!Number.isFinite(o.h[i] + o.d[i] + o.s[i] + o.X[i] + o.Y[i])) bad++; } return { leastWater: lh, leastLoad: ls, mostWater: mh, notNumbers: bad }; }

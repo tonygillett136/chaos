@@ -1,13 +1,13 @@
 """Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
---first goes ahead of the queue: only for the world the lead has named (31 Dec), and not with --alone.
+--first goes ahead of the queue: only for the world the lead has named (31 Dec); with --alone it takes the turns one by one as they fall free.
 --alone waits until nobody else has a turn (for timings). Killed after --max seconds (default 300) so that nobody holds a turn for ever.
 Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
 import fcntl,os,signal,subprocess,sys,time
 D=os.path.join(os.environ.get('SLOTS','/tmp/chaos_slots'));os.makedirs(D,exist_ok=True)
 a=sys.argv[1:]
 if '--' not in a:sys.exit(__doc__)
-i=a.index('--');o,cmd=a[:i],a[i+1:];alone='--alone' in o;first='--first' in o and not alone;most=float(o[o.index('--max')+1]) if '--max' in o else 300
+i=a.index('--');o,cmd=a[:i],a[i+1:];alone='--alone' in o;first='--first' in o;most=float(o[o.index('--max')+1]) if '--max' in o else 300
 def take(name,how,wait=False):
     f=open(os.path.join(D,name),'w')
     try:fcntl.flock(f,how|(0 if wait else fcntl.LOCK_NB));return f

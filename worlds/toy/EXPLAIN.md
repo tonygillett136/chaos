@@ -1,6 +1,6 @@
 # Toy Universes: what's going on here?
 
-Five stories. The page shows the first with Spirals and Swimmers, and one each for Hodge, Eat, NLUKY and Tube, chosen by the kind of rule that is on, so that the Game of Life shows NLUKY's. The four have the same history and the same last paragraph of maths. Everything below the line "Not for the page" is for us.
+Five stories. The page shows the first with Spirals and Swimmers, and one each for Hodge, Eat, NLUKY and Tube, chosen by the kind of rule that is on, so that the Game of Life shows NLUKY's. The four have the same last paragraph of maths. Everything below the line "Not for the page" is for us.
 
 # Story 1: spirals
 
@@ -8,13 +8,13 @@ Five stories. The page shows the first with Spirals and Swimmers, and one each f
 
 Think of the sand as divided into small patches. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.
 
-The rule says nothing about spirals, but they appear whenever a wave is broken. At a broken end, the sand to the side has not been raised. The wave spreads into it, and then round into the sand behind once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a wave therefore usually leaves you with two spirals, one for each end.
+The rule says nothing about spirals, but they appear whenever a wave is broken. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a wave therefore usually leaves you with two spirals, one for each end.
 
 ## The story behind it
 
 In the early 1950s a Russian chemist, Boris Belousov, mixed a solution that should have changed from yellow to colourless and stayed that way. The yellow came back after about a minute, faded, and came back again. One journal refused his report, and another wanted it cut down to a letter. Belousov gave up, and published only a short note in the proceedings of a conference. Years later a student, Anatol Zhabotinsky, took up the recipe and showed that Belousov had been right.
 
-In a thin layer in a dish, a version of this mixture lies quiet and red until something starts a blue wave. The American biologist Arthur Winfree had convinced himself that such a wave could only keep turning if there was a hole in the layer for it to turn around. When he tried it on 10 October 1970, there were spirals turning steadily in a dish without any hole. He called it "a bewildering surprise".
+In a thin layer in a dish, a version of this mixture lies quiet and red until something starts a blue wave. The American biologist Arthur Winfree had convinced himself that such a wave could only keep turning if the layer had a hole in it for the wave to turn around. When he tried it on 10 October 1970, there were spirals turning steadily in a dish without any hole, which he called "a bewildering surprise".
 
 Waves like these have since been seen in colonies of slime mould and in heart muscle, where a turning spiral can upset the beat of the heart. The sand here follows a simple model of the same kind of wave.
 
@@ -26,10 +26,10 @@ Waves like these have since been seen in colonies of slime mould and in heart mu
 **Make the same cut slightly to one side.** The page runs two copies of the same wave at once, and in the second the cut is slightly to one side. Gold marks where the two differ, and after a while the page tells you how large the difference is.
 [Show me]
 
-**Watch the small waves swim.** Here the number called crowding has been raised, so that waves hold each other back over a distance and only small ones survive. Each keeps about the same size and travels on its own.
+**Watch the small waves swim.** Here the number called crowding is higher. Raised sand then holds back the sand around it, and only small waves survive. Each keeps about the same size and travels on its own.
 [Show me]
 
-**Cut a small wave from front to back.** Here the waves are small and swim about, and one of them is cut in two. If both halves survive, each grows to full size again.
+**Cut a small wave from front to back.** One of the small waves is cut in two. If both halves survive, each grows to full size again.
 [Show me]
 
 ## The maths
@@ -49,17 +49,17 @@ To read next: Arthur Winfree's *When Time Breaks Down*, about waves in chemistry
 
 ## What you're looking at
 
-Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. At every step a cell takes the average of its eight neighbours and adds a little, until it reaches the top. Then it drops to the bottom and starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves.
+Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. At every step a cell takes the average of its eight neighbours and adds a little, until it reaches the highest number allowed. Then it drops to the bottom and starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves.
 
 ## The story behind it
 
-Hodge, Eat, NLUKY and Tube come from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote that part of the program. NLUKY is his own rule, David Griffeath and Bob Fisch made Eat, and Norman Margolus and Tommaso Toffoli made Tube.
+Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. The number in a cell says how ill it is. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry.
 
-Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry. A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The disease, like the eating and the worms in the other rules, is only a way to remember the rule.
+A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote this part of the program.
 
 ## Things to try
 
-**Watch Hodge begin.** The grid starts from random numbers, and rounded waves form within a short time.
+**Watch Hodge begin.** The grid starts from random numbers, and you can watch the first blots turn into waves.
 [Show me]
 
 **Make the cells climb more slowly.** The number called Increment is what a cell adds at every step. When it is lowered from 5 to 2, a cell takes more than twice as long to climb from the bottom to the top, and the neat spirals break up into irregular patches.
@@ -81,14 +81,14 @@ Here the sand is a grid of square cells, and each cell belongs to one of nine ki
 
 ## The story behind it
 
-(the same as in Story 2)
+The mathematicians David Griffeath and Bob Fisch studied rules of this kind in the 1980s. What such a rule would do on a flat grid was a mystery until the two ran it on a machine built for such experiments and saw spirals form. It came as a surprise that this seemed to happen with any number of kinds from three upwards. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based, in a part written by Rudy Rucker.
 
 ## Things to try
 
 **Watch the spirals form.** The cells start as a random mixture. Patches of one kind appear, and then bands of all nine kinds that curl up into spirals.
 [Show me]
 
-**Let every neighbour eat.** Normally only one neighbour, picked at random, can eat a cell at each step. With the number called Deterministic at 1, any of the eight can. The pattern then settles within a few seconds and stays very fine.
+**Let every neighbour eat.** Normally only one neighbour, picked at random, can eat a cell at each step. When the setting called Deterministic is switched on (1), any of the eight can. The pattern then settles within a few seconds and stays very fine.
 [Show me]
 
 ## The maths
@@ -103,18 +103,18 @@ To read next: Dewdney's column "The Hodgepodge Machine Makes Waves", *Scientific
 
 ## What you're looking at
 
-Here the sand is a grid of square cells, and each cell is on, off or resting. At the settings the page begins with, a cell that is off switches on when two or three of its eight neighbours are on. It stays on only while exactly two of them are on, and afterwards it rests for seven steps. The waves that result have square corners and look like a maze. The five letters of the name stand for the five numbers you can change.
+Here the sand is a grid of square cells, and each cell is on, off or resting. To begin with, a cell that is off switches on when two or three of its eight neighbours are on. It stays on only while exactly two of them are on, and afterwards it rests for seven steps. The waves that result have square corners and look like a maze. The five letters of the name stand for five numbers you can change, which are explained under The maths.
 
 ## The story behind it
 
-(the same as in Story 2)
+The writer and mathematician Rudy Rucker devised NLUKY as a single description for two rules that were already known. One was John Conway's Game of Life, which became famous in 1970. The other was Brian Silverman's Brain, in which a cell has to rest after it has been on. It turned out that many other settings make spirals. The rule was part of CHAOS: The Software, the 1991 program by Autodesk on which this site is based.
 
 ## Things to try
 
 **Cut a maze.** NLUKY makes waves with square corners. The page cuts through them, and the pattern grows back over the gap.
 [Show me]
 
-**Try the Game of Life.** John Conway's Game of Life is one of the settings of NLUKY. A cell switches on when exactly three of its neighbours are on, and stays on with two or three. The sand is busy at first and then thins out.
+**Try the Game of Life.** John Conway's Game of Life, a famous rule from 1970, is one of the settings of NLUKY. A cell switches on when exactly three of its neighbours are on, and stays on with two or three. The sand is busy at first and then thins out.
 [Show me]
 
 ## The maths
@@ -129,11 +129,11 @@ To read next: Dewdney's column "The Hodgepodge Machine Makes Waves", *Scientific
 
 ## What you're looking at
 
-Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. A worm stays out until three or more of its eight neighbours are out as well. That alarms it, and a few steps later it hides for a while before it comes out again. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together.
+Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. A worm stays out until three or more of its eight neighbours are out as well. That alarms it. The worm takes a few steps to react, then hides for a while and comes out again. The sand is raised where worms are out. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together.
 
 ## The story behind it
 
-(the same as in Story 2)
+Norman Margolus and Tommaso Toffoli published this rule in 1987 in their book *Cellular Automata Machines*. The two were interested in the chemical mixture whose waves turn into spirals, and compared it to a reef of tubeworms, which stretch out to feed and draw back when they are disturbed. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based, in a part written by Rudy Rucker.
 
 ## Things to try
 
@@ -206,6 +206,11 @@ Checked: I ran it, or read it in the source named. Reported: a search result or 
 | Eat with Deterministic 1: fine, every cell eaten at every step from about step 40, repeats after 9 | own run, one start; builder's run, two starts, from step 26 or 27 | Checked |
 | Tube: patches at 60 steps, large ones with curls at 240; at Alarm 2 it stays fine | own run, three starts at Alarm 3, two at Alarm 2, pictures looked at | Checked |
 | NLUKY 7, 2, 3, 2, 2; Tube 4, 3, 3 | `model/rules1991.js` | Checked |
+| Eat: Fisch and Griffeath, a mystery on a flat grid until run on a Cellular Automaton Machine, spirals, a surprise that it seemed to work for any number of colours from three | Fisch, Gravner and Griffeath, *Statistics and Computing* 1 (1991), 23 to 39, section 1, read; it cites Griffeath's article of 1988 | Checked |
+| NLUKY made to describe both Life and Silverman's Brain; many settings make spirals | manual p. 205 | Checked there |
+| Game of Life made public in Martin Gardner's column, October 1970 | search results, several agreeing | **Reported** |
+| Tube: Margolus and Toffoli 1987, the comparison of the reaction with a reef of tubeworms | the Cellab manual by Rucker and Walker, page on the rules, read; the book itself not opened | Checked there |
+| Raised sand where worms are out | `heights` in `table.js`: 0.66 when just out, falling to 0.13 when just hidden and 0 after | Checked by reading |
 | Who made which rule | manual p. 202 | Checked there |
 | Gerhardt and Schuster, Bielefeld, told as a disease, spirals; a cell at the top is "ill" | the Cellab manual by Rucker and Walker, page read | Checked there |
 | Dewdney's column, August 1988, title | Burkardt's page, read | Checked there |

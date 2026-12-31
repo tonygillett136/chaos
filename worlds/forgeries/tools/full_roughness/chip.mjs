@@ -1,0 +1,28 @@
+// node chip.mjs [--dry]   every storm on the chip in one turn; the numbers are kept and compared afterwards. --dry: everything but the browser.
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url'; import { LANDS, rules, marks, SRC, OUT } from './cases.mjs';
+const ONLY = process.argv.slice(2).filter(a => a !== '--dry'); // names of lands: only these
+const J = [], /* EARLY=1: only the first 150 steps, looked at closely */ add = (land, n, tag = 'chip', more = {}) => J.push({ land, n, tag, storm: 7, breakIt: '', rules, marks: marks(n), ...more });
+for (const l of ['smooth4', 'smooth5', 'd25_4', 'd25_5', 'd30_4']) add(l, 256);
+for (const [t, b] of [['cap1', ['p.cap * (', '1.01 * p.cap * (']], ['neighbour', ['(F[i - 1].x + F[i + 1].x)', '(F[i - 1].x + F[i - 1].x)']]]) for (const l of ['smooth4', 'd25_4']) add(l, 256, t, { breakIt: b });
+add('d25_4', 256, 'slip3', { rules: { ...rules, slip: .3 } });
+for (const l of ['smooth4', 'd25_4', 'd25_5', 'smooth5', 'old25_5', 'd30_4', 'k30_4', 'k30_5', 'k28_4', 'd26_4', 'd27_4', 'd28_4', 'd29_4', 'd30_5']) add(l, 768);
+add('d25_4', 768, 'cap1', { breakIt: ['p.cap * (', '1.01 * p.cap * ('] });
+if (process.env.EARLY) { J.length = 0; for (const l of ['smooth4', 'd25_4', 'd25_5', 'old25_5', 'd30_4', 'k30_4']) add(l, 768); }
+if (ONLY.length) J.splice(0, J.length, ...J.filter(j => ONLY.includes(j.land + '_' + j.n)));
+const src = fs.readFileSync(new URL(SRC + 'chip.js'), 'utf8'); fs.mkdirSync(OUT, { recursive: true }); for (const j of J) { if (j.breakIt && !src.includes(j.breakIt[0])) throw Error('nothing to break: ' + j.breakIt[0]); if (!fs.existsSync(`${OUT}/${j.land}_${j.n}_ground`)) { const { ground } = await import(SRC + 'model/land.js'); fs.writeFileSync(`${OUT}/${j.land}_${j.n}_ground`, ground(j.n, LANDS[j.land])); } }
+const type = { '.js': 'text/javascript', '.mjs': 'text/javascript', '.html': 'text/html' };
+const server = http.createServer((q, r) => { const u = decodeURIComponent(new URL(q.url, 'http://x').pathname).slice(1), f = u.startsWith('src/') ? fileURLToPath(SRC) + u.slice(4) : u.startsWith('out/') ? OUT + u.slice(3) : fileURLToPath(new URL('measures.mjs', import.meta.url)); if (u.includes('..')) { r.writeHead(403).end(); return; }
+  if (q.method === 'POST') { fs.mkdirSync(path.dirname(f), { recursive: true }); q.pipe(fs.createWriteStream(f)).on('finish', () => r.end('ok')); return; }
+  if (!u) { r.writeHead(200, { 'content-type': 'text/html' }); r.end('<!DOCTYPE html><title>water</title>'); return; } if (!fs.existsSync(f)) { r.writeHead(404).end(); return; } r.writeHead(200, { 'content-type': type[path.extname(f)] ?? 'application/octet-stream' }); fs.createReadStream(f).pipe(r); });
+await new Promise(ok => server.listen(0, '127.0.0.1', ok)); const base = `http://127.0.0.1:${server.address().port}/`;
+if (process.argv.includes('--dry')) { for (const f of ['src/chip.js', 'src/gpu_copy.js', 'measures.mjs', 'src/model/water32.js']) { const a = await fetch(base + f); console.log(f, a.status, (await a.arrayBuffer()).byteLength); } await fetch(base + 'out/dry_test', { method: 'POST', body: new Float32Array(4) }); console.log(J.length, 'runs', fs.statSync(OUT + '/dry_test').size); process.exit(0); }
+const { launch } = await import('../../../../app/tests/ui/lib.mjs'), b = await launch(), p = await b.newPage(); p.on('pageerror', e => console.log('PAGE', e.message)); p.on('console', m => console.log(m.text())); await p.goto(base);
+for (const j of J) { if (fs.existsSync(`${OUT}/${j.land}_${j.n}_${j.tag}/${j.marks.at(-1)}.json`)) continue; const t0 = Date.now(); try { const row = await p.evaluate(async ({ land, n, tag, storm, breakIt, rules, marks }) => {
+  const [{ createChip }, { toolkit, openDevice }, { flicker, chequer, health, slopes }] = await Promise.all(['/src/chip.js', '/src/gpu_copy.js', '/measures.mjs'].map(f => import(f))), errs = [], { device } = await openDevice(); device.addEventListener('uncapturederror', e => errs.push(e.error.message)); device.lost.then(i => i.reason !== 'destroyed' && console.log('LOST ' + i.message));
+  const g = new Float64Array(await (await fetch(`/out/${land}_${n}_ground`)).arrayBuffer()), kit = toolkit(device, errs), c = await createChip(kit, g, n, rules, { seed: storm, breakIt }), M = n * n, rows = [];
+  const go = k => { const e = device.createCommandEncoder(); c.go(e, k); device.queue.submit([e.finish()]); };
+  for (const m of marks) { while (c.step < m - 8) { go(Math.min(48, m - 8 - c.step)); await device.queue.onSubmittedWorkDone(); } let o = await c.read(); const H = flicker(M), D = flicker(M, 1e-7); H.feed(o.h); D.feed(o.d); for (let k = 0; k < 8; k++) { go(1); o = await c.read(); H.feed(o.h); D.feed(o.d); }
+    for (const k of ['d', 'h', 's', 'X', 'Y']) await fetch(`/out/${land}_${n}_${tag}/${m}_${k}`, { method: 'POST', body: o[k] }); const G = Float64Array.from(g, (v, i) => v + o.d[i]), S = G.map((v, i) => v + o.h[i]), sum = a => a.reduce((s, v) => s + v, 0);
+    rows.push({ land, n, bits: tag, m, ...health(o, n), standing: sum(o.h) + sum(o.dried), sandSum: sum(o.d) + sum(o.s), flickWater: H.end(), flickSand: D.end(), chequerSand: chequer(G, n), chequerSurface: chequer(S, n), slopes: slopes(G, n) }); }
+  device.destroy(); return { rows, errs }; }, j); for (const r of row.rows) { fs.writeFileSync(`${OUT}/${j.land}_${j.n}_${j.tag}/${r.m}.json`, JSON.stringify(r)); } console.log(j.land, j.n, j.tag, 'errors', row.errs.length, row.errs[0] ?? '', ((Date.now() - t0) / 1000).toFixed(1) + ' s'); } catch (e) { console.log('FAILED', j.land, j.n, j.tag, e.message.slice(0, 500)); } }
+await b.close(); server.close(); console.log('done');

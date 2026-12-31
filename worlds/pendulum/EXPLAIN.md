@@ -4,17 +4,17 @@ Page text first. Everything below the line "Not for the page" is for us.
 
 ## What you're looking at
 
-A weight (a pendulum bob) hangs on a string above three magnets, which lie under small mounds of gold, red and blue sand. When you let the weight go, gravity brings it back towards the middle and the magnets pull it aside, so the weight swings about until friction has slowed it down and one of the magnets catches it.
+A weight (a pendulum bob) hangs on a string above three magnets, which lie under small mounds of gold, red and blue sand. When you let the weight go, gravity brings it back towards the middle and the magnets pull it aside, so the weight swings about, cutting a groove in the sand, until friction has slowed it down and one of the magnets catches it.
 
-The grain of sand where the weight started then takes the colour of that magnet. If you press Show whole map, the page works out the same thing for every grain, so that a weight started above a blue grain will stop at the blue magnet. Close to a magnet the map is one broad patch of colour, but further out the colours fold into thinner and thinner stripes, where a start one grain to the side can end at a different magnet.
+The grain of sand where the weight started then takes the colour of that magnet. Once you have let a weight go, a button at the foot of the picture shows the whole map. The page then does the same for starting points all over the sand. A weight started above a blue grain will then stop at the blue magnet. Close to a magnet the map is one broad patch of colour, but further out the colours fold into thinner and thinner stripes, where a start one grain to the side can end at a different magnet.
 
 ## The story behind it
 
-One day in 1961 the meteorologist Edward Lorenz wanted a second look at some weather he had simulated on a computer. He typed in some numbers from an earlier printout and went for a coffee, and when he came back the new weather was nothing like the old. Lorenz suspected a faulty valve, until he saw that the two versions began almost alike and then slowly drifted apart. The printed numbers had been rounded to three decimal places, and that tiny error had kept on growing.
+One day in 1961 the meteorologist Edward Lorenz wanted a second look at some weather he had simulated on a computer. He typed in some numbers from an earlier printout and went for a coffee, and when he came back the new weather was nothing like the old. Lorenz suspected a fault in the computer, until he saw that the two versions began almost alike and then slowly drifted apart. The printed numbers had been rounded to three decimal places, and that tiny error had kept on growing.
 
-Henri Poincaré had described the same effect in a book of 1908, and he too gave the weather as an example. Small differences that grow in this way are the best-known sign of what we now call chaos. Two weights that start one grain apart are like Lorenz's exact and rounded numbers. The rules leave nothing to chance, but among the thin stripes a tiny error in placing the weight is enough to change where it stops, so the ending is very hard to predict.
+Small differences that grow in this way are the best-known sign of what we now call chaos. Two weights that start one grain apart are like Lorenz's exact and rounded numbers. The rules leave nothing to chance, but among the thin stripes a tiny error in placing the weight is enough to change where it stops, so the ending is very hard to predict.
 
-Physics teachers show this effect with a real pendulum over three magnets. Suppose those magnets stood around the rim of a dinner plate. One grain in our picture would then stand for less than a millimetre, and few of us could place a weight that exactly by hand.
+Physics teachers show this effect with a real pendulum over three magnets.
 
 ## Things to try
 
@@ -27,10 +27,10 @@ Physics teachers show this effect with a real pendulum over three magnets. Suppo
 **Add friction.** With more friction the weight stops sooner, and most of the thin stripes give way to broad patches. Two weights that would otherwise end at different magnets now stay together and stop at the same one.
 [Show me]
 
-**Zoom in to the edge.** With less friction the weight swings for longer and the pattern gets finer. As you zoom in, stripes that looked solid turn out to have more stripes inside them.
+**Zoom in to the edge.** The friction is lowered, which makes the pattern finer, and the view moves in on an edge between two colours. Stripes that looked solid turn out to have more stripes inside them.
 [Show me]
 
-**Colour the map by time.** Pale sand marks the starts where the weight is caught quickly, and dark sand the starts where it swings for longest. Starts beside an edge, where two colours meet, tend to take longer than the rest.
+**Colour the map by time.** Pale sand marks the starts where the weight is caught quickly, and dark sand the starts where it swings for longest.
 [Show me]
 
 ## The maths
@@ -77,17 +77,17 @@ Checked = I ran it, or read it in the source named. Reported = a search result o
 | One broad patch close to each magnet, folded stripes further out | Own count, 6,000 starts within 4 ring radii: closer than 0.4 to a magnet, 99% end at it and no neighbouring grain differed; beyond 1, 25% and 8.4% | Checked |
 | Darker and lower sand means a longer journey | `picture/wgsl/sheet.js`, `lengthOf` | Checked by reading |
 | Beyond the broad patches, a start one grain to the side can end at another magnet | Own count: 5.8% of neighbouring grains differ, among 4,000 starts within 3 ring radii. "Can" is as far as this goes | Checked |
-| Grain under a millimetre if the magnets stand around the rim of a dinner plate | Grain 0.0055 ring radii. A plate 25 cm wide gives 0.7 mm | Checked (the size of the plate is ours). "Finer than most of us could aim by hand" is our judgement |
+| (No longer in the text) Grain under a millimetre if the magnets stand around the rim of a dinner plate | Grain 0.0055 ring radii. A plate 25 cm wide gives 0.7 mm | Checked (the size of the plate is ours). "Finer than most of us could aim by hand" is our judgement |
 | Lorenz: numbers from an earlier printout, coffee, back after about an hour, nothing like the old ones, suspected a weak vacuum tube ("valve" in British English), differences that grew slowly, rounding to three decimals | Lorenz's own words, quoted in Motter and Campbell, "Chaos at fifty", Physics Today 2013, read as arXiv 1306.5777 | Checked |
 | The year 1961 | APS News, January 2003, and MIT Technology Review, 22 February 2011 | Reported by both; the page of the APS refused me |
-| Poincaré, 1908, small differences, weather as an example | "Chance", in *Science and Method*, read at stat.cmu.edu/~cshalizi/462/readings/Poincare.pdf | Text checked. The book is of 1908; the essay came out in the *Revue du mois* in 1907 (reported by the referee) |
+| (No longer in the text) Poincaré, 1908, small differences, weather as an example | "Chance", in *Science and Method*, read at stat.cmu.edu/~cshalizi/462/readings/Poincare.pdf | Text checked. The book is of 1908; the essay came out in the *Revue du mois* in 1907 (reported by the referee) |
 | Physics teachers use a real one, three magnets in a triangle | University of Colorado Boulder, physics demonstration 3A95.52 | Checked through a summary of the page |
 | Nothing is left to chance | Fixed steps in 64-bit; link tests in the referee's reports | Checked for our model |
 | Endings and times in Things to try | Table above | Checked |
 | More friction: broader patches, sooner stopped | Own count: 0.6% of neighbours differ at 0.7, against 5.8% at 0.2; half the starts are caught within 1.8 s, against 4.5 s | Checked |
 | Less friction: finer pattern, longer swings | Referee, round 3 (134 colour changes along a line at 0.2, 625 at 0.13) | Checked by the referee |
 | More stripes inside the stripes | Own count, 600 points on a line through the place at friction 0.13. Colour changes at widths 1, 0.1, 0.01, 0.001: 138, 64, 31, 16 | Checked. The number also falls as you go in, which is why the maths says that the stripes thin out |
-| Starts beside an edge take longer | Own count: median 5.5 s beside an edge, 4.4 s elsewhere | Checked |
+| (No longer in the text) Starts beside an edge take longer | Own count: median 5.5 s beside an edge, 4.4 s elsewhere | Checked |
 | Equation, numbers, Runge-Kutta, capture by energy | `model/physics.js` | Checked |
 | Edges look fractal, but not for ever | Motter, Gruiz, Károlyi and Tél, Phys. Rev. Lett. 111, 194101 (2013), read as arXiv 1310.4209; referee, round 2 (at friction 0.7, 35 of 40 edges are one plain line in a view 0.0001 wide, 6 of 40 at 0.2) | Checked in the paper, which uses three magnets in a triangle; the counts by the referee |
 | 1991: three kinds of force, another rule inside a magnet, friction by the square of the speed, a full map takes hours | `reference/manual/manual.txt`, pages 50 and 74 to 77 | Checked. The program also offered other friction and force types |

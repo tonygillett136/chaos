@@ -6,16 +6,16 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "A weight (a pendulum bob) hangs on a string above three magnets, which lie under small mounds of gold, red and blue sand. When you let the weight go, gravity brings it back towards the middle and the magnets pull it aside, so the weight swings about until friction has slowed it down and one of the magnets catches it.",
-          "The grain of sand where the weight started then takes the colour of that magnet. If you press Show whole map, the page works out the same thing for every grain, so that a weight started above a blue grain will stop at the blue magnet. Close to a magnet the map is one broad patch of colour, but further out the colours fold into thinner and thinner stripes, where a start one grain to the side can end at a different magnet."
+          "A weight (a pendulum bob) hangs on a string above three magnets, which lie under small mounds of gold, red and blue sand. When you let the weight go, gravity brings it back towards the middle and the magnets pull it aside, so the weight swings about, cutting a groove in the sand, until friction has slowed it down and one of the magnets catches it.",
+          "The grain of sand where the weight started then takes the colour of that magnet. Once you have let a weight go, a button at the foot of the picture shows the whole map. The page then does the same for starting points all over the sand. A weight started above a blue grain will then stop at the blue magnet. Close to a magnet the map is one broad patch of colour, but further out the colours fold into thinner and thinner stripes, where a start one grain to the side can end at a different magnet."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "One day in 1961 the meteorologist Edward Lorenz wanted a second look at some weather he had simulated on a computer. He typed in some numbers from an earlier printout and went for a coffee, and when he came back the new weather was nothing like the old. Lorenz suspected a faulty valve, until he saw that the two versions began almost alike and then slowly drifted apart. The printed numbers had been rounded to three decimal places, and that tiny error had kept on growing.",
-          "Henri Poincaré had described the same effect in a book of 1908, and he too gave the weather as an example. Small differences that grow in this way are the best-known sign of what we now call chaos. Two weights that start one grain apart are like Lorenz’s exact and rounded numbers. The rules leave nothing to chance, but among the thin stripes a tiny error in placing the weight is enough to change where it stops, so the ending is very hard to predict.",
-          "Physics teachers show this effect with a real pendulum over three magnets. Suppose those magnets stood around the rim of a dinner plate. One grain in our picture would then stand for less than a millimetre, and few of us could place a weight that exactly by hand."
+          "One day in 1961 the meteorologist Edward Lorenz wanted a second look at some weather he had simulated on a computer. He typed in some numbers from an earlier printout and went for a coffee, and when he came back the new weather was nothing like the old. Lorenz suspected a fault in the computer, until he saw that the two versions began almost alike and then slowly drifted apart. The printed numbers had been rounded to three decimal places, and that tiny error had kept on growing.",
+          "Small differences that grow in this way are the best-known sign of what we now call chaos. Two weights that start one grain apart are like Lorenz’s exact and rounded numbers. The rules leave nothing to chance, but among the thin stripes a tiny error in placing the weight is enough to change where it stops, so the ending is very hard to predict.",
+          "Physics teachers show this effect with a real pendulum over three magnets."
         ]
       },
       {
@@ -38,12 +38,12 @@ export default {
           },
           {
             "title": "Zoom in to the edge.",
-            "text": "With less friction the weight swings for longer and the pattern gets finer. As you zoom in, stripes that looked solid turn out to have more stripes inside them.",
+            "text": "The friction is lowered, which makes the pattern finer, and the view moves in on an edge between two colours. Stripes that looked solid turn out to have more stripes inside them.",
             "show": "edge"
           },
           {
             "title": "Colour the map by time.",
-            "text": "Pale sand marks the starts where the weight is caught quickly, and dark sand the starts where it swings for longest. Starts beside an edge, where two colours meet, tend to take longer than the rest.",
+            "text": "Pale sand marks the starts where the weight is caught quickly, and dark sand the starts where it swings for longest.",
             "show": "time"
           }
         ]

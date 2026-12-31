@@ -7,14 +7,14 @@ export default {
         "head": "What you’re looking at",
         "text": [
           "Think of the sand as divided into small patches. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.",
-          "The rule says nothing about spirals, but they appear whenever a wave is broken. At a broken end, the sand to the side has not been raised. The wave spreads into it, and then round into the sand behind once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a wave therefore usually leaves you with two spirals, one for each end."
+          "The rule says nothing about spirals, but they appear whenever a wave is broken. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a wave therefore usually leaves you with two spirals, one for each end."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
           "In the early 1950s a Russian chemist, Boris Belousov, mixed a solution that should have changed from yellow to colourless and stayed that way. The yellow came back after about a minute, faded, and came back again. One journal refused his report, and another wanted it cut down to a letter. Belousov gave up, and published only a short note in the proceedings of a conference. Years later a student, Anatol Zhabotinsky, took up the recipe and showed that Belousov had been right.",
-          "In a thin layer in a dish, a version of this mixture lies quiet and red until something starts a blue wave. The American biologist Arthur Winfree had convinced himself that such a wave could only keep turning if there was a hole in the layer for it to turn around. When he tried it on 10 October 1970, there were spirals turning steadily in a dish without any hole. He called it “a bewildering surprise”.",
+          "In a thin layer in a dish, a version of this mixture lies quiet and red until something starts a blue wave. The American biologist Arthur Winfree had convinced himself that such a wave could only keep turning if the layer had a hole in it for the wave to turn around. When he tried it on 10 October 1970, there were spirals turning steadily in a dish without any hole, which he called “a bewildering surprise”.",
           "Waves like these have since been seen in colonies of slime mould and in heart muscle, where a turning spiral can upset the beat of the heart. The sand here follows a simple model of the same kind of wave."
         ]
       },
@@ -33,12 +33,12 @@ export default {
           },
           {
             "title": "Watch the small waves swim.",
-            "text": "Here the number called crowding has been raised, so that waves hold each other back over a distance and only small ones survive. Each keeps about the same size and travels on its own.",
+            "text": "Here the number called crowding is higher. Raised sand then holds back the sand around it, and only small waves survive. Each keeps about the same size and travels on its own.",
             "show": "swim"
           },
           {
             "title": "Cut a small wave from front to back.",
-            "text": "Here the waves are small and swim about, and one of them is cut in two. If both halves survive, each grows to full size again.",
+            "text": "One of the small waves is cut in two. If both halves survive, each grows to full size again.",
             "show": "halve"
           }
         ]
@@ -71,14 +71,14 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. At every step a cell takes the average of its eight neighbours and adds a little, until it reaches the top. Then it drops to the bottom and starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves."
+          "Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. At every step a cell takes the average of its eight neighbours and adds a little, until it reaches the highest number allowed. Then it drops to the bottom and starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "Hodge, Eat, NLUKY and Tube come from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote that part of the program. NLUKY is his own rule, David Griffeath and Bob Fisch made Eat, and Norman Margolus and Tommaso Toffoli made Tube.",
-          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry. A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The disease, like the eating and the worms in the other rules, is only a way to remember the rule."
+          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. The number in a cell says how ill it is. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry.",
+          "A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote this part of the program."
         ]
       },
       {
@@ -86,7 +86,7 @@ export default {
         "tries": [
           {
             "title": "Watch Hodge begin.",
-            "text": "The grid starts from random numbers, and rounded waves form within a short time.",
+            "text": "The grid starts from random numbers, and you can watch the first blots turn into waves.",
             "show": "hodge"
           },
           {
@@ -123,8 +123,7 @@ export default {
       {
         "head": "The story behind it",
         "text": [
-          "Hodge, Eat, NLUKY and Tube come from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote that part of the program. NLUKY is his own rule, David Griffeath and Bob Fisch made Eat, and Norman Margolus and Tommaso Toffoli made Tube.",
-          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry. A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The disease, like the eating and the worms in the other rules, is only a way to remember the rule."
+          "The mathematicians David Griffeath and Bob Fisch studied rules of this kind in the 1980s. What such a rule would do on a flat grid was a mystery until the two ran it on a machine built for such experiments and saw spirals form. It came as a surprise that this seemed to happen with any number of kinds from three upwards. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based, in a part written by Rudy Rucker."
         ]
       },
       {
@@ -137,7 +136,7 @@ export default {
           },
           {
             "title": "Let every neighbour eat.",
-            "text": "Normally only one neighbour, picked at random, can eat a cell at each step. With the number called Deterministic at 1, any of the eight can. The pattern then settles within a few seconds and stays very fine.",
+            "text": "Normally only one neighbour, picked at random, can eat a cell at each step. When the setting called Deterministic is switched on (1), any of the eight can. The pattern then settles within a few seconds and stays very fine.",
             "show": "every"
           }
         ]
@@ -163,14 +162,13 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell is on, off or resting. At the settings the page begins with, a cell that is off switches on when two or three of its eight neighbours are on. It stays on only while exactly two of them are on, and afterwards it rests for seven steps. The waves that result have square corners and look like a maze. The five letters of the name stand for the five numbers you can change."
+          "Here the sand is a grid of square cells, and each cell is on, off or resting. To begin with, a cell that is off switches on when two or three of its eight neighbours are on. It stays on only while exactly two of them are on, and afterwards it rests for seven steps. The waves that result have square corners and look like a maze. The five letters of the name stand for five numbers you can change, which are explained under The maths."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "Hodge, Eat, NLUKY and Tube come from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote that part of the program. NLUKY is his own rule, David Griffeath and Bob Fisch made Eat, and Norman Margolus and Tommaso Toffoli made Tube.",
-          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry. A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The disease, like the eating and the worms in the other rules, is only a way to remember the rule."
+          "The writer and mathematician Rudy Rucker devised NLUKY as a single description for two rules that were already known. One was John Conway’s Game of Life, which became famous in 1970. The other was Brian Silverman’s Brain, in which a cell has to rest after it has been on. It turned out that many other settings make spirals. The rule was part of CHAOS: The Software, the 1991 program by Autodesk on which this site is based."
         ]
       },
       {
@@ -183,7 +181,7 @@ export default {
           },
           {
             "title": "Try the Game of Life.",
-            "text": "John Conway’s Game of Life is one of the settings of NLUKY. A cell switches on when exactly three of its neighbours are on, and stays on with two or three. The sand is busy at first and then thins out.",
+            "text": "John Conway’s Game of Life, a famous rule from 1970, is one of the settings of NLUKY. A cell switches on when exactly three of its neighbours are on, and stays on with two or three. The sand is busy at first and then thins out.",
             "show": "life"
           }
         ]
@@ -209,14 +207,13 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. A worm stays out until three or more of its eight neighbours are out as well. That alarms it, and a few steps later it hides for a while before it comes out again. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together."
+          "Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. A worm stays out until three or more of its eight neighbours are out as well. That alarms it. The worm takes a few steps to react, then hides for a while and comes out again. The sand is raised where worms are out. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "Hodge, Eat, NLUKY and Tube come from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote that part of the program. NLUKY is his own rule, David Griffeath and Bob Fisch made Eat, and Norman Margolus and Tommaso Toffoli made Tube.",
-          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry. A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The disease, like the eating and the worms in the other rules, is only a way to remember the rule."
+          "Norman Margolus and Tommaso Toffoli published this rule in 1987 in their book *Cellular Automata Machines*. The two were interested in the chemical mixture whose waves turn into spirals, and compared it to a reef of tubeworms, which stretch out to feed and draw back when they are disturbed. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based, in a part written by Rudy Rucker."
         ]
       },
       {

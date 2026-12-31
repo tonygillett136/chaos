@@ -252,3 +252,18 @@ Built in a scratch copy, not yet installed. What has been checked is said beside
 - **No sound object exists** before Sound is pressed. The installed page fails that check, the new one passes.
 - **Words and buttons:** what stands above the buttons is placed by their measured height.
 - **What holds, by the referee's own model:** one drop fewer moves nothing in 191 of 200 trials and .09% at most; other rain moves 36%; the ridge is a true watershed; the ruler counts rightly.
+
+## Decisions in the working copy, not installed (31 December, 10:05)
+
+- **Sand left in a drying film.** After the last step of the rain it comes down by at most a tenth of a cell's width in a step. Before, it fell all at once and built needles one cell wide. Measured by a helper on the chip at 768 cells, three lands: up to 240 needles at step 4850 without the rule, none with it at any of seven moments. The rain keeps its own pipeline with the old text, so that its last bits should stay; the check of that is written and has not run yet. The drained rivers do differ later: 3 to 6% of them by step 5300.
+- **Clouds.** The land is shown once, a little under half of it across the picture, and it sways instead of wrapping. White sand lies in heaps, thick where the land is high, with a lit side and a shadow on the blue. Not yet seen in a browser.
+- **Phone.** The land stands higher on a narrow page and the eye is a little nearer. Not yet seen in a browser.
+- **The ruler's line** is drawn over the sea too.
+- **Number fields** for the sand's number and the wished dimension.
+- **"Move one hill"** is left for the next set: it is not small.
+
+## The limit of roughness in this set (31 December, 10:12)
+
+- The dimension stops at **2.50 for now**. The water is proven to 3.00 (WATER_AT_FULL_ROUGHNESS.md). Still to do for 3.00: a lower relief, the slider's place and the steepness taken from the land, a rain that waits a few seconds, and pictures, which nobody has seen above 2.5.
+- The drawing's height ceiling is the land's own highest point plus .03, and .30 at least. At 2.50 four sands reach .304 to .315, so the old fixed .30 cut their tops.
+- The page states what it measures on the visitor's own sand beside what was asked: at 2.50 the four sands measure 2.46 to 2.48.

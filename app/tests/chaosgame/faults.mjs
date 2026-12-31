@@ -34,6 +34,7 @@ export const FAULTS = {
   pull_lost: ['stage.js', 'waits = a && !api.playing ? { a, b, up } : null;', 'waits = null;', 'a pull on the way into a leaf does nothing', 'over', ''],
   pull_unheard: ['world.js', 'if (g.moved) stage.wait(g.p0, p);', '', 'the page does not pass on a pull made on the way', 'deep', ''],
   says_on: ['world.js', "land = Infinity; ui.say('');", '', 'a line about the plant stands over the next shape', 'own', ''],
+  mend_unseen: ['ui.js', 'mend.append(out, keep, undo);', "mend.append(out, keep, undo); mend.style.display = 'none';", 'Keep, Undo and Back to plant are never seen', 'labels', ''],
   line_under: ['ui.js', 'beside ? 0 : f.height + 10', 'beside ? 0 : 58', 'a line lies on the buttons when they take two rows', 'labels', ''],
   add_dead: ['ui.js', 'const r = addRule(own()); build(', 'const r = addRule(own()); (() => {})(', 'Add a rule does nothing', 'own', ''],
   own_lost: ['ui.js', "if (which91() === 'plant') store.stamp(); }", '}', 'your own shape is gone when another is chosen', 'own', ''],

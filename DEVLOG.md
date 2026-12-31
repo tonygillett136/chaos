@@ -1260,3 +1260,68 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 ## 31 Dec 2026, 09:46: the queue
 
 - 38 runs waited at 09:32, 55 at 09:46: more come than go. tools/slot.py has --first for the world nearest its freeze (tried: it passed three waiting runs, and a run that must be alone still was). Toy Universes has it now.
+
+## 31 Dec 2026, 09:47: Chaos Game: two strips passed by the lead
+
+- Phone, second fall (sand from beyond the top edge) and the change into Nautilus: passed. Small wish: the falling sand's front and tail should fray. To come: phone 0 to 9 s with the rust sand, then only tests hold app_cg3.
+
+## 31 Dec 2026, 09:49: Attractors: first browser results of the worded copy
+
+- Passed: told 22/22, explore 27/27, words 9/9, crown 9/9. Real fault found and mended: while a hand smooths a full bed one note was struck in every frame (app_att2 too). One dividing line between buttons on the phone still wrong or missing.
+- The builder loosened the rule "60% of the cloud in sight" near the edges after seeing numbers, and said so. Lead: allowed for .4 s within 60 px or 15% of the width only; elsewhere the rule stands.
+- Forgeries: "Move one hill" goes to the next set (needs two sands in one page).
+
+## 31 Dec 2026, 09:49: Forgeries' suites wait until its pictures are passed
+
+- 59 runs in the queue. Forgeries keeps only the runs that answer an open question; its full suites, planted faults and timings run once, on the copy passed by eye and with the last two reviewers' points in it.
+- Toy, set 2: panel 30/30 with all combinations of buttons, phone caption 8 px above the panel. Claims, guard, touch, bench running.
+
+## 31 Dec 2026, 09:52: Attractors: release on the phone passed by the lead; Toy's phone pictures passed
+
+- finger check 15/15 in a browser with the tight rule; 7/15 with the old fault planted. Strip attractors_release_phone_60px_0951 passed; the first .3 units still to be seen.
+- Toy set 2: panel 30/30, touch 20/20, bench 21/21; caption clear of buttons and panel on the phone (seen by the lead). Claims, guard, clumsy, planted faults and the live minute to come.
+
+## 31 Dec 2026, 09:59: Toy: two of nine planted faults missed, so nothing installed
+
+- foot_covers: the fit check never got the extra buttons to show, so "every combination" (30/30, noted here at 09:49) was not true. help_stolen: the check could no longer provoke the fault. Both checks sharpened and running again; the page's files are unchanged. The other builders were asked whether their fit checks assert what is on the screen.
+- Otherwise on set 2: claims 6/6, guard 13/13, clumsy 8/8. World 1's words: 113 of 113 faults of the show caught; the Map page gets a second row at 1280.
+
+## 31 Dec 2026, 10:01: fit checks that did not say what they saw
+
+- Attractors, Chaos Game and Mandelbrot: none of the three asserted that the intended buttons were on the screen. All three do now, each with a planted fault that hides buttons; none has run yet. The Chaos Game's 18/20 on labels is therefore unproven as to captions beside extra buttons.
+- World 1's words: touch 208/219. 5 old sentences in the test, 4 rows too long on Map and Compare, 2 a click that timed out (inferred: a longer caption over "Try a tiny change"). Mended in scratch, queued.
+- Mandelbrot's chip measurement may go first in the queue: the freeze hangs on it.
+
+## 31 Dec 2026, 10:03: Forgeries round 1: art director NOT YET by three
+
+- "The first half minute is superb and stands beside world 1." To change: clouds (shown twice, loose near to), the steel drop that stops halfway while its channel runs on, and Planet that swaps the visitor's carved land for a rougher one. Wish: empty dark top quarter on the phone.
+- Rival, explorer, referee, passer-by, art director: NOT YET. Engineer to come.
+
+## 31 Dec 2026, 10:04: Toy: nine of nine planted faults noticed
+
+- Panel 30/30 with the sharper checks, two rows of buttons on the phone really tested; no further mend in the page. The set lies on a fresh copy of today's app/ and is being opened; the live minute goes first and alone (slot.py --first --alone, tried). Then install and app_toy2.
+
+## 31 Dec 2026, 10:05: Mandelbrot: high counts measured on the chip
+
+- Single jobs, M4: one Julia set, 8 rows a job, 200,000 iterations: 12 to 19 ms in the middle, 22 at most. The map, 64 rows a job: 37 to 43 ms in the middle, 61 at most, the same from 5,000 to 200,000. Highest count stays 200,000 in the copy; not yet tried in the page itself (long.mjs).
+- Lead: the map's jobs are too long for a smooth picture; smaller jobs (about 8 ms) and the same guard as the Julia sets before the freeze. The present page and app_man1 still do a Julia set in one job.
+
+## 31 Dec 2026, 10:05: the panel seen in the page; a square trench round the magnets' mounds
+
+- Panel at 1280 and 390: titles bold, fade at the foot, Pause beside Close; 15/15 checks at 1280. "More stripes inside them" is true in the picture. To change: the entry just shown must stay whole in view; the button under its text rather than beside it.
+- New, seen by the lead: a straight-sided trench round the blue mound (and part of one round the red) where the gold mound has a round one (worlds/progress/pendulum_square_trench_1006.jpg). Whether app_r6 has it is not known yet.
+- Toy: trial copy opened both pages cleanly, live minute started.
+
+## 31 Dec 2026, 10:05: Forgeries: spires gone on the chip; the art director's three points in the copy
+
+- Chip, 768 cells, three lands: up to 240 spires without the mend, none with it. The rain keeps its old code so that the opening stays the same to the bit (check queued). 3 to 6% of drying rivers differ from the unmended model; what decides is whether a river moves after the last drop, compared with the old rule, and none of the ten largest may.
+- Clouds shown once and larger, drops run on over full pools, Planet and the rest keep the visitor's sand: written, no pictures yet, the clouds' shader not yet compiled in a browser.
+
+## 31 Dec 2026, 10:12: Forgeries: water sound to dimension 3.00; Toy set 2 installed
+
+- Helper's report worlds/forgeries/WATER_AT_FULL_ROUGHNESS.md: chip against 64-bit model at 768 cells at 2.50 (lands 4 and 5), no river moved; storms at 2.6 to 3.0 stable on the 64-bit model. The reviewer's squares were not reproduced in the model. The slider to 3 goes into the set after app_for2.
+- Toy set 2 installed in app/: live minute 2560x1440 0 late of 3,691. Consoles being read, then app_toy2.
+
+## 31 Dec 2026, 10:12: app_toy2 frozen, round 2 with all six of the board
+
+- app/src and app_toy2/src the same; page answers. First world on the live page with the new words. --first passes to the Chaos Game.

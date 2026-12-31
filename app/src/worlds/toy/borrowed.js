@@ -1,5 +1,5 @@
 // Pieces copied from elsewhere, with where each came from. Copied, not imported, so that no world can break another.
-//   store.js (beside this file)  worlds/shared/store.js, whole and unchanged
+//   store.js (beside this file)  now only passes on app/src/engine/store.js
 //   GRAIN, JITTER                app/src/picture/bed.js
 //   HASH, TONE, FULLSCREEN       app/src/picture/wgsl/common.js
 //   VIEW                         viewOf in app/src/picture/wgsl/scene.js

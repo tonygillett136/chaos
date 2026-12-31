@@ -6,16 +6,16 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "The page is called Fractal Forgeries because its hills are imitations, made from numbers. The sand begins as smooth, dry dunes, and after a moment it starts to rain. Each drop runs downhill and takes a little sand with it, and where water happens to gather it runs deeper and moves more sand. A channel that is slightly deeper than its neighbours draws in their water as well, and so it grows faster than they do. After a while a few of these channels have become rivers with side valleys.",
+          "The sand begins as smooth, dry dunes made by the computer, and after a moment it starts to rain. Each drop runs downhill and takes a little sand with it, and where water happens to gather it runs deeper and moves more sand. A channel that is slightly deeper than its neighbours draws in their water as well, and so it grows faster than they do. After a while a few of these channels have become rivers with side valleys.",
           "Two drops that start side by side on a ridge can end up in different rivers, far apart. The rivers themselves are much harder to disturb. If you run the same rain again with one drop missing, they nearly always end up in the same places, because each river is the work of many thousands of drops."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "In 1978 Loren Carpenter was making computer pictures of new aircraft for Boeing in Seattle. The company’s publicity photographs always seemed to have a mountain in the background, so he wanted mountains too. A computer of that time had trouble with a hundred triangles, and a believable mountain needs millions. Then he found a book by Benoit Mandelbrot in a shop, read it twice from cover to cover, and within three days he had mountains on his screen. He began with a few large triangles, broke each into four with their new corners moved a little by chance, and did the same again to the small ones.",
-          "Two years later he showed a short film at a conference, a flight through mountains made by a computer. The audience stood up and shouted for it to be shown again, and Lucasfilm offered him a job, where he helped to make a whole planet for the second Star Trek film.",
-          "Richard Voss, who worked with Mandelbrot at IBM, called landscapes like these forgeries. The landscapes look right, but no rain or rock ever shaped them. The dunes on this page are made from numbers too, but their valleys are cut by the rain you see."
+          "In 1978 Loren Carpenter was making computer pictures of new aircraft for Boeing in Seattle. The company’s publicity photographs always seemed to have a mountain in the background, so he wanted mountains too. A computer of that time had trouble with a hundred triangles, and a believable mountain needs millions. Then he found a book by Benoit Mandelbrot in a shop, read it twice, and within three days had mountains on his screen. He began with a few large triangles, divided each into four smaller ones, moving the new corners a little at random, and did the same again to the small ones.",
+          "Two years later he showed a short film at a conference, a flight through mountains made by a computer. The audience stood up and shouted for it to be shown again, and Lucasfilm gave him a job. There he helped to make a whole planet for the second Star Trek film.",
+          "Richard Voss, who worked with Mandelbrot at IBM, called computer landscapes of this kind fractal forgeries. The dunes on this page are also calculated, and simulated rain then cuts the valleys."
         ]
       },
       {
@@ -33,7 +33,7 @@ export default {
           },
           {
             "title": "Change all the rain.",
-            "text": "Just as many drops fall, but in different places. On these smooth dunes, many of the rivers then run somewhere else, and the page tells you how large a share it is.",
+            "text": "Just as many drops fall, but in different places. Unlike leaving out a single drop, this moves many of the rivers to other places, and the page tells you how large a share.",
             "show": "rain"
           },
           {
@@ -71,15 +71,15 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Imagine that water covers about a third of the sand. The shore is where the water would meet the land, and if there are several shores, the page takes the longest. To measure it, the page walks a ruler along the shore from end to end and counts the steps. The line on the sand shows those steps. A long ruler cuts straight across the small bays. A shorter one has to go into them, so the same shore comes out longer. Each time you choose a shorter ruler, there are more bends for it to follow, and the length goes up again."
+          "The page works out where the shore would be if water covered about a third of the sand, and if there are several shores, it takes the longest. Planet, Mountain and Map show that water, but the picture of the sand does not. To measure it, the page walks a ruler along the shore from end to end and counts the steps. The line on the sand shows those steps. A long ruler cuts straight across the small bays. A shorter one has to go into them, so the same shore comes out longer. Each time you choose a shorter ruler, there are more bends for it to follow, and the length goes up again."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "Lewis Fry Richardson was an English scientist and a Quaker. In the First World War he had served with an ambulance unit, and later he tried to study the causes of war with numbers. He wondered whether countries with a long common border fight more often, and so he looked up how long the borders were. The books disagreed. For the border between Spain and Portugal, one is said to have given 987 kilometres and another 1,214.",
+          "Lewis Fry Richardson was an English scientist and a Quaker. In the First World War he had served with an ambulance unit, and later he tried to study the causes of war with numbers. He wondered whether countries with a long common border fight more often, and so he looked up how long the borders were. The figures disagreed. For the border they share, Spain and Portugal gave two different lengths, 987 kilometres and 1,214.",
           "Richardson took maps and measured for himself with a pair of dividers. The smaller the step he set them to, the longer every winding border and coast became, and he never reached a final figure.",
-          "His results were printed in 1961, eight years after his death, and might have been overlooked. Benoit Mandelbrot came across them and wrote a short article for the journal *Science* in 1967 with the title “How Long Is the Coast of Britain?” Mandelbrot suggested that we stop asking for the length, and ask instead how quickly the length grows as the ruler gets shorter. That number tells you how winding a coast is, and it became one of the starting points of fractal geometry."
+          "His results were printed in 1961, eight years after his death, and might have been overlooked. Benoit Mandelbrot came across them and wrote a short article for the journal *Science* in 1967 with the title “How Long Is the Coast of Britain?” Mandelbrot suggested measuring how quickly the length grows as the ruler gets shorter. The answer is a number that says how winding a coast is, and this idea was one of the starting points of fractal geometry."
         ]
       },
       {

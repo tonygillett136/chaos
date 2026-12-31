@@ -6,13 +6,13 @@ Two stories. The page shows the first with the fern and with the visitor's own p
 
 ## What you're looking at
 
-This fern is made with only four rules. Each rule says how to shrink, turn and move the whole plant so that it covers one part of itself. One rule makes the stem, two make the lowest leaves on the left and right, and the fourth copies the whole plant, slightly smaller, a little higher up. Repeated again and again, the fourth rule makes all the other leaves. That is why every leaf looks like the fern it grows on, and why the whole plant changes when you pull a single leaf.
+This fern is made with only four rules. Each rule says how to shrink, turn and move the whole plant so that it covers one part of itself. One rule makes the stem, two make the lowest leaves on the left and right, and the fourth copies the whole plant, slightly smaller, a little higher up. Repeated again and again, the fourth rule makes all the other leaves. That is why every leaf looks like the fern it grows on. You can pull a leaf, and the whole plant changes with it.
 
-The chaos game is a way to draw the fern with one grain of sand. Dice choose one of the four rules, the grain jumps to where that rule sends it, and the dice are thrown again. For a while the sand looks like a mess. After some five hundred jumps you can guess that a fern is coming, and after twenty thousand it is plain to see. It makes no difference where the grain starts, because every rule shrinks distances, and after about thirty jumps nothing is left of the starting place.
+The chaos game is a way to draw the fern with one grain of sand. Dice choose one of the four rules, some more often than others. The grain jumps to where that rule sends it and leaves a mark there, and the dice are thrown again. For a while the marks look like a mess. After some five hundred jumps you can guess that a fern is coming, and after twenty thousand it is plain to see. It makes no difference where the grain starts. Every rule brings things closer together, so two grains given the same throws of the dice will, after about thirty jumps, be in practically the same place.
 
 ## The story behind it
 
-Michael Barnsley, a British mathematician, worked on this at the Georgia Institute of Technology in the 1980s. He wanted to go the other way: to begin with a picture from nature and find the rules that draw it. His answer was to cover the picture with smaller copies of itself, as if making a collage. If the copies cover it well, then the rules that made those copies will draw something very close to the picture.
+Michael Barnsley, a British mathematician, worked on this at the Georgia Institute of Technology in the 1980s. He wanted to begin with a picture from nature and find the rules that draw it. His answer was to cover the picture with smaller copies of itself, as if making a collage. If the copies cover it well, then the rules that made those copies will draw something very close to the picture.
 
 For a fern called black spleenwort, four copies were enough. Each takes six numbers to describe, so a whole plant fitted into twenty-four numbers, and Barnsley saw a way to store photographs in very little space. With Alan Sloan he founded a company in 1987, and its method was later used for pictures in Microsoft's Encarta, an encyclopedia sold on compact disc.
 
@@ -27,7 +27,7 @@ For a fern called black spleenwort, four copies were enough. Each takes six numb
 **Zoom into a leaf.** The leaf fills the view, and it has leaves of its own that you can zoom into next.
 [Show me]
 
-**Take away one of the leaf rules.** Without the rule for the right-hand leaves, the fern keeps its stem but has leaves on the left side only.
+**Take away one of the leaf rules.** Without the rule for the lowest right-hand leaf there is nothing on that side to copy, so the fern has leaves on the left only.
 [Show me]
 
 ## The maths
@@ -51,13 +51,13 @@ To read next: Michael Barnsley's *Fractals Everywhere*.
 
 The sand now follows a different set of rules, and so it forms a different shape. The game is otherwise the same. Each rule still copies the whole shape on to one of its parts, and a grain that jumps by those rules will end up drawing it.
 
-The simplest one to understand is Sierpiński's triangle, which has three rules. Each of them moves the grain half of the way towards one corner. A jump that starts inside the triangle can therefore never end in the large hole in the middle. After one more jump the middles of the three smaller triangles are out of reach as well, and every further jump rules out a set of still smaller holes.
+The simplest one to understand is Sierpiński's triangle, which has three rules. Each of them moves the grain half of the way towards one corner. Going half-way to a corner always takes a grain inside the triangle to the small triangle at that corner, so it can never come down in the large hole in the middle. After the next jump it cannot be in the middle of any of the three small triangles either, and so on for smaller and smaller holes.
 
 ## The story behind it
 
-The Polish mathematician Wacław Sierpiński described this triangle in 1915. He was interested in it as a very strange curve, a line that forks everywhere except at its three corners. Stonemasons in Rome had been laying patterns like it since the Middle Ages. In 2011 Laura Tedeschini Lalli and Elisa Conversano described medieval church floors there with triangles set inside triangles, and in every example they found, the pattern went down at least three levels.
+The Polish mathematician Wacław Sierpiński described this triangle in 1915. He was interested in it as a very strange kind of curve. Stonemasons in Rome had been laying patterns like it since the Middle Ages. In 2011 Laura Tedeschini Lalli and Elisa Conversano described medieval church floors there, and in every example they found there were triangles inside triangles inside triangles.
 
-The triangle also turns up in arithmetic. Write out Pascal's triangle, in which every number is the sum of the two above it, and colour only the odd numbers. The more rows you write, the more the coloured numbers look like the sand in front of you.
+The triangle also turns up in arithmetic. In Pascal's triangle every number is the sum of the two above it. If only the odd numbers are coloured, and there are enough rows, the coloured numbers form the same pattern.
 
 ## Things to try
 

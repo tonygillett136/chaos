@@ -83,9 +83,8 @@ Words used throughout: **zoom**, **edge**, **small copy** (always "almost", neve
 | Note, whole view | The whole set. | The picture is not magnified. |
 | Note, closer | ${n} times closer. | Magnified ${n} times. |
 | Note | ${n} steps at most. | The page tries at most ${n} iterations for each point. |
-| Note, one Julia set, a link asks for more than the limit | (none) | This picture uses ${n} iterations, the most this page allows. |
 | Note, one Julia set, the full count was given up | (none) | This picture uses ${n} iterations, because more would take too long on this device. |
-| Typed number of iterations out of range | (none) | Please type a number from ${a} to ${b}. (The limit is being measured. For now: from 10 to 5,000.) |
+| Typed number of iterations out of range | (none) | Please type a number from 10 to 200,000. |
 | Group | One rule, c | One value of c |
 | Fields | c, across / c, up | c, real part / c, imaginary part |
 | Button | Place c by hand | Choose c on the picture |
