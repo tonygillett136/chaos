@@ -193,7 +193,7 @@ Not installed when this was written. Numbers are from the 64-bit model unless it
 | 1 | Not a fair trial: a cell at exactly 1 sticks there. Never offered |
 
 - The referee ran a model of their own in C and reports the same limits: 48 trials a strength, never still up to .34, always still from .38 to .97.
-- The 32-bit model gave the same number of spirals as the 64-bit one in all 21 comparisons, from .3 to .7, on the beds of the earlier show; and in this one after both pushes (`truth.mjs`, storm). The chip itself has not been read back after a push.
+- The 32-bit model gave the same number of spirals as the 64-bit one in all 21 comparisons, from .3 to .7, on the beds of the earlier show; and in this one after both pushes (`truth.mjs`, storm). The chip was read back 330 steps after a push: 12 spirals at .3 and 28 at .34, as many as the 64-bit model, and at .7 no cell above .1 (`chip.mjs`).
 - A wave sent too early after the push breaks into new spirals. The referee: 60 steps after all is still, 5 of 144 broke; after 90, none of 144. The suite asks for 90.
 - "All the waves have stopped. Press anywhere ..." waits until v is .05 or less everywhere, 6 to 7 seconds in the suite. After that a press gave a whole ring in 3 of 3 places, on three beds. Said as soon as all is still, only 0 or 1 of 3 (planted fault `calm_early`).
 
@@ -217,11 +217,19 @@ Another bed, or another moment, may decide differently; the page goes by what th
 
 **Colour.** The storm is red until the push at .34. What survives grows back in three pigments: pieces within 40 cells of each other are one family and one colour, and the family nearest the eye is red. With one colour for each piece, one ring came out in three colours. The clean wave is cream, the small waves blue. The active cells of each small heap change pigment in place once, at 35.4 s; the rest of the colour comes with the sand they lift.
 
-**The heart.** One caption, at the strong push only, in the science writer's words. Its sources are in the writer's report and are not yet listed in this project's papers: to be added before the set goes in.
+**The heart.** One caption, at the strong push only, in the science writer's words. The science writer read passages of each source, not the whole papers; I have read none of them.
+
+| Part of the caption | Source |
+|---|---|
+| Turning waves of electricity | Luther and others, "Low-energy control of electrical turbulence in the heart", *Nature* 475 (2011) 235, PMC3153959. In human hearts: the review "Rotors and the Dynamics of Cardiac Fibrillation", PMC3650644 |
+| Dangerous | Max Planck Society, "Maelstroms in the heart", 2018, mpg.de/11953915: ventricular fibrillation is life-threatening |
+| A strong shock can stop them | Dosdall and others, "Mechanisms of Defibrillation", *Annual Review of Biomedical Engineering* 12 (2010), PMC3984906 |
+
+"Some" and "can" must stay: shocks also fail, and how they work is not fully understood. The page never says that the sand is a model of the heart, or that a push works as a shock does. At the light push the captions speak only of the sand, because no source says that a weak shock brings the same waves back.
 
 **Why these four cuts.** After the first storm the survivors stood in two straight rows, at even distances. The rows are the lines about which the first cut is symmetrical. Of 200 sets of four later cuts, each with 26 moments and 4 strengths of the push, 139 pushes were kept: 5 to 10 pieces, at least two off the rows, one alone near the eye that turns into spirals, and more spirals in the end than before. Eight were tried again 3 and 6 steps earlier and later and drawn; the one chosen gave 10 to 16 each time.
 
-**The mazes** open 350 steps old, on the stretch with the fewest loose scraps in 40 starts. **The small wave** opens 240 steps old: younger it shows two stumps, older it is a slab.
+**The mazes** open 350 steps old, on the stretch with the fewest loose scraps in 40 starts. **The small waves** open 480 steps old and the part lasts 20 s. Younger, a small wave stands on two legs like a table. Older, it is a slab: the rule makes it so, and the lead has accepted that.
 
 ### After the board, no code yet
 

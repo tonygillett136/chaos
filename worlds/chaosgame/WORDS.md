@@ -118,3 +118,17 @@ Words used throughout: **sand**, **grain**, **jump**, **rule**, **plant** (or **
 4. "The shape cannot do without this rule." also covers the cases where other rules are left but are switched off, or where the sand would never settle.
 5. A leaf can be a mirror image, and the number counts from the first plant. So the line about the leaf has no number, and the number says "than the whole plant".
 6. Only the last six saved pictures are shown, so the shared line "Saved to the list until you close the page." is not used here.
+
+## After round 3 (31 December), in the set that waits to be installed
+
+| Where | Before | Now |
+|---|---|---|
+| Starts and ends the chaos game | Start game / End game | Watch one grain / Stop |
+| The game starts | Dice choose the rule for each jump. | Dice decide where it jumps next. |
+| Another shape forms | The same sand now follows different rules. | The same sand now forms a different shape. |
+| Game with another shape | A single grain again, this time with different rules. | A single grain again, this time for a different shape. |
+| After the page has played the game | Press Start game to let a single grain draw this fern. | Press More to choose another shape. |
+| Some jumps later | Each jump is random, but together they will draw the plant. | Each jump is random. Keep watching. |
+| Into the next leaf | 35 times smaller than the whole plant | This leaf is 35 times smaller than the whole plant. |
+| Into the next part | 35 times smaller than the whole shape | This part is 35 times smaller than the whole shape. |
+| A press where there is no part | (nothing) | There is no part here to zoom into. |

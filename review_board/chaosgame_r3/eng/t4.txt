@@ -3,3 +3,10 @@
 load 9.4
 the counter, untouched fern 239 pictures in 239 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13.8 / 15.8 ms
 planted: every fourth picture left out 180 pictures in 239 frames (24.7% left out), 0 late, longest picture 33 ms, chip 13.5 / 18.8 ms; seconds that lack more than 2%: 0: 45/60, 33 ms, chip 14 | 1: 46/61, 33 ms, chip 13.9 | 2: 44/59, 33 ms, chip 12.5 | 3: 45/59, 33 ms, chip 12.2
+live, each second [frames, pictures drawn, late gaps, longest between two pictures ms] {"fern":[[61,61,0,17],[61,61,0,17],[61,61,0,17],[60,60,0,17]],"in1":true,"one leaf in":[[62,62,0,17],[60,60,0,17],[60,60,0,17],[60,60,0,17],[61,61,0,17],[61,61,0,17],[61,61,0,17],[61,61,0,17]],"in2":true,"two leaves in":[[61,61,0,17],[61,61,0,17],[60,60,0,17],[60,60,0,17],[60,60,0,17],[61,61,0,17],[61,61,0,17],[61,61,0,17]],"depth":2,"coming out":[[60,60,0,17],[60,60,0,17],[61,61,0,17],[60,60,0,17],[61,61,0,17]],"size":"2560x1440","level":0}
+the counter over the same 1515 pictures in 1515 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13.7 / 23.4 ms
+flat out, each half second [ms a frame, pictures drawn of 30] {"fern":[[6.9,30],[7,30],[7.1,30],[6.9,30],[6.9,30],[6.9,30]],"one leaf in":[[7,30],[7.3,30],[8.1,30],[9.1,30],[9.7,30],[9.9,30],[9.9,30],[9.2,30],[7.9,30],[6.8,30],[6.8,30],[6.7,30],[6.7,30],[6.8,30]],"two leaves in":[[6.8,30],[7.1,30],[8,30],[8.9,30],[9.4,30],[9.7,30],[9.6,30],[9.1,30],[7.9,30],[6.9,30],[6.8,30],[6.7,30],[6.7,30],[6.9,30]],"fern again":[[6.7,30],[6.7,30],[6.6,30],[6.8,30],[6.9,30],[6.8,30]],"errs":[]}
+page errors []
+load 7.3
+[slot] load at the end: 7.3 9.2 8.4
+done

@@ -6,14 +6,14 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Imagine a shallow layer of water, warmed from below, in which warm water rises on one side and cool water sinks on the other. Three numbers describe the water at any moment: one for how fast it turns, and two for how the warmth is spread. A grain of sand here is not a bit of the water. It stands for one possible state of all the water, and the three numbers say where the grain hangs in the air. The wing a grain is on tells you which way the water turns in that state.",
+          "This shape comes from a model by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. The model describes a shallow layer of fluid, such as water, heated from below, in which warm water rises on one side and cool water sinks on the other. Three numbers describe the water at any moment: one for how fast it turns, and two for how the warmth is spread. A grain of sand here is not a bit of the water. It stands for one possible state of all the water, and the three numbers say where the grain hangs in the air. The wing a grain is on tells you which way the water turns in that state.",
           "Each new cloud of sand starts small, half gold and half green, so its grains stand for states that are almost the same. All the grains follow the same rule, and for a moment they travel together. Then the cloud is stretched and folded until it fills a shape with two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "In 1961 the meteorologist Edward Lorenz visited a colleague, Barry Saltzman, who was calculating how warmed water turns over. Saltzman’s calculation kept track of seven numbers, and one of his results never came to rest. Lorenz noticed that four of the seven soon became very small, so the next morning he gave his own computer just the other three and found the same restless motion, which Saltzman thought was a quirk.",
+          "In 1961 Lorenz visited a colleague, Barry Saltzman, who was calculating how warmed water turns over. Saltzman’s calculation kept track of seven numbers, and one of his results never came to rest. Lorenz noticed that four of the seven soon became very small, so the next morning he gave his own computer just the other three and found the same restless motion, which Saltzman thought was a quirk.",
           "Lorenz published the three equations in 1963, and few people outside his own field noticed them for years. A shape like this one is now called a strange attractor, and Warwick Tucker proved in 2002 that the shape is really there in the equations, and is not an error made by the computer. The butterfly effect was named after a talk that Lorenz gave in 1972, whose title asked whether a butterfly in Brazil could set off a tornado in Texas. The likeness between this picture and a butterfly is a coincidence, though it helped the name to stick."
         ]
       },
@@ -22,12 +22,12 @@ export default {
         "tries": [
           {
             "title": "Compare two grains.",
-            "text": "Two grains start in almost the same place and draw their paths, which separate after about six seconds. Two grains that start a thousand times closer together stay together only about three times as long.",
+            "text": "Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Two grains that start a thousand times closer together typically stay together only about three times as long.",
             "show": "two"
           },
           {
             "title": "Turn down the heat.",
-            "text": "The heating from below is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.",
+            "text": "The heating in Lorenz’s model is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.",
             "show": "cool"
           },
           {

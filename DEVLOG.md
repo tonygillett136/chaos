@@ -1564,3 +1564,45 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - The lead's doubt about alone.mjs (looking after 2 s instead of 6) led to a real fault: sentences of a pair that parted early were cut short. Mended, 6 s back.
 
 - 12:47: state: Chaos Game's leaf cost on the chip; Attractors' timings alone next at the door; 31 ordinary runs and 4 front runs wait. All builders alive.
+
+- 12:52: World 1: smoke and worlds had their turn at 12:52 and ran nothing (the script stopped at its own comparison). So no suite has yet run in a browser on the installed engine in the real tree since the panel; only the lead's look at all six worlds before it and at the panel after it. Again with --first. The Chaos Game: two leaves in and out at 2560x1440 alone on the chip, 1,515 of 1,515 pictures drawn; the counter finds a planted 1 in 4 (24.7%); pulling inside a leaf not yet measured.
+
+- Attractors, 12:53: the lead's four points built in the scratch copy, unseen. Also found there: the eye jumped in one frame between acts 2 and 3 (1.97 desktop, .84 phone; limits .0393, .0325); now glides (.002). app_att3 timed again: dearest 10.2 ms, opening 523 ms, longest gap 16.8 ms, none late. Rival's five extra pages: verdict stays NOT YET; Lorenz's background (a fluid heated from below) is told elsewhere and not by us: belongs in the panel and is now in the captions.
+
+- 12:53: ended a test browser of ours left over since 07:18 (Playwright profile, started from this folder, its starter gone, .03 s of processor time in all, no graphics process: it disturbed nothing). Toy opened a browser outside the queue for under 10 s at about 12:53: timings from then are repeated.
+
+- World 1, 12:54: the step back in a browser: whole at rest, but with two weights at the strongest magnets a mark was cut (36 px at 390, 80 at 900x700). Calculated for 60 starts at six sizes: at usual strength 13% leaves 9 to 12 of 60 cut or within 8 px on phones and 740x900, 15% none. Lead: 15%, final; the strongest magnets with two weights may still cut one (12 to 28 of 60 on narrow windows): goes into the brief. The earlier word "everything else stays as it was" was wrong for two weights: the camera steps back there by up to 14%.
+
+- The Chaos Game, round 3, passer-by, 12:54: PASS (with the art director's, two of six). Looks away at about 65 s, where the opening plays again; "Start game" promises play and only shows. Engineer still to come.
+
+- Engineer, 12:54: the skipped pictures in a leaf are NOT confirmed: control 0 left out of 1,515, dearest 9.9 ms going in (limit 9), 6.8 once there. First run had More open with 49 shapes, or a shared chip: its exact order runs again. Counter proven (24.7% of a planted 1 in 4 while "late" says 0): review_board/chaosgame_r3/eng/drawn.mjs, for all builders.
+
+- 12:55: Attractors' panel text opens with who Lorenz was and the fluid heated from below; 484 words. Open: "usually" for the closer pair (three times as long) needs a run of many pairs.
+
+- World 1, 12:57: figures for the brief of app_r7, from the page's own camera (they replace the 60-start ones), two weights, 400 starts a size, 15%: usual strength none cut at 390x844, 430x932, 740x900, 900x700, 1280x720; 3 at 360x640 (up to 26 px). Strongest, accepted: 151, 135, 25, 50, 23 in that order, 60 at 360x640, up to 107 px. Without the step back, usual strength: 223, 195, 166 at 390, 740, 900. Install allowed once all listed runs have passed.
+- Attractors' panel text final: 3,000 random pairs, a thousand times closer stays together 3.00 times as long in the middle (43 in 100 between 2.5 and 3.5): "typically".
+
+- Attractors, 12:58: "Show me: raise the heat slowly" beside the open panel, still passed by the lead (worlds/progress/attractors_1258_heat_beside_panel.jpg). Two real faults found there: "Follow one population" and "Follow 24 populations" ran 61 px out of the window with the panel open; mended, to be seen.
+
+- Attractors, 13:01: Hénon under our lamp (step 220): the lead says yes to motion, after app_att4 is frozen. Seen by the lead: gold and green are swapped against the flat 64-bit picture; a loose square of grains; sand too thin; figure too small on the phone. Cost .3 ms (1 place a cell) or 3.5 ms (4); 32 against 64 bits 2.8% of cells at step 220. The two faults of the board's version seen on screen: app_att3 1 of 4, mended copy 4 of 4.
+
+- 13:02: all six worlds opened in turn on the real page after the panel: drawn, no errors in the console (9 s each; a look, not a suite). worlds/progress/six_worlds_1302.jpg.
+
+- Attractors, 13:03: second strip of the show (40 to 95 s) passed by the lead from stills, but for 72 to 75 s, where the sand flies at the visitor while the sentence speaks of two grains. Hénon: the flat picture is right, the bed's two colour channels were swapped; found by eye, not by the check, which now reads the finished picture.
+
+- World 1, 13:06: on the real tree smoke 24 of 24 and worlds 17 of 17 (83fb0074e296 before and after): the shared engine with the panel is tested in a browser under all six worlds. Pair caption reworded by the lead ("The first weight stopped at the red magnet. The second started one grain away and stopped at the blue one."). Forgeries makes one sound object though nobody turned sound on: known, not mended.
+
+- Attractors, 13:08: change to act 3 rebuilt in the scratch copy (sand falls straight down in 1.4 s, the eye waits, the sentence comes with the grains, 4.6 s); unseen. Old fault mended there: over the table the bed was drawn in full on one frame in three only; its cost is being timed. To look at: two seconds with nothing to watch; "Show flying sand" pressed over the tree may throw sand at the visitor.
+
+- Chaos Game, 13:11: places of the shape after 2 jumps 62.7% darker than the sand on app_cg3 (limit 4%), 5.9% lighter on the new set. Nearer eye on the desktop passed by the lead (fern 65 to 69% of the height; worlds/progress/chaosgame_1311_nearer_eye_desk.jpg). New words: "Watch one grain" / "Stop", "Dice decide where it jumps next.", "The same sand now forms a different shape." A pkill by test name at about 13:08 may have ended a test of another builder; they are told.
+
+- World 1, 13:12: the high view at rest passed by the lead from four stills (390x844, 900x700, usual and strongest; nearest edge 14 px, measured within 2 px of the calculation). The check for rows of blue grains still misses its planted fault: counts as judged by eye only; does not hold the install.
+
+- Engineer, 13:13: Toy round 2 NOT YET (all six in): five planted faults unnoticed, the rest mended. Chaos Game round 3: 4 of 10 planted faults caught, six named to the builder; 34 pictures without a fault; verdict hangs on pictures left out with More open.
+
+- Toy, 13:14: the new small waves seen in stills on desktop and phone, passed by the lead: a wave is cut in two and both halves travel on (worlds/progress/toy_1318_*). The engineer's five planted faults are the same as in the new suite; their run goes with --first since it holds the freeze.
+
+- Chaos Game, 13:17: new suite hands.mjs (no browser) 9 of 9; the engineer's six unnoticed faults all caught by name, and one of the set's own (Undo did not end a game shown while the page played its own). It cannot run on app_cg3. Waiting: four browser runs, then the engineer's verdict, then the install.
+- Passer-by on app_att3: opening holds on both sizes; buttons to come.
+
+- 13:18, all builders alive. Mandelbrot's full run: all pass but long, 11 of 13 (a map takes 10.9 and 14.2 s at load 11, no late frame); two parts repeated in quiet. Forgeries' final run: failures in room, sea (1 of 3), views, chip (books of sand -.54), hard; touch ran nothing. The builder was waiting for the end of the run; woken by the lead. World 1: pair 13 of 13, 676 texts within three lines.

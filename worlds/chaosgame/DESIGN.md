@@ -203,6 +203,10 @@ In a scratch copy until all six have spoken. Checks: `first`, `parts`, `saves`, 
 - **The art director's four.** "The sand forms the fern again" comes when the fern stands (56.6 s of the round, before: 51.5 s), and on the way home from the Nautilus the last pieces join sooner. The plant one has left goes from the picture a second sooner after the way into a leaf. How much smaller a leaf is, is said in a whole sentence. The finished shapes sway two and a half times as far.
 - **Beside the page of explanation** the buttons stand clear of it, two plants fit in what is left, and on a phone the 1991 screen waits until it is shut.
 
+- **Why the places of the shape may be lighter than the sand beside them.** The check asks whether a dark drawing of the shape lies there before the grain has made it, so it has one side: at most 4% darker. The round 3 version was 62.7% darker after 2 jumps and 62.2% after 9. The new one is 5.9% and 5.2% lighter. The likely reason is the lamp, whose pool of light lies there and is brighter in the middle than at the sides where the comparison is taken. The other half of the check does not depend on light: no pixel shows sand that has not landed (before: 4%).
+- **The passer-by's.** The first game begins 9 s after the second plant starts to fall (before: 13.5 s), and the wind dies down in between, so the fern does not curl up a second time. "Start game" and "End game" are now "Watch one grain" and "Stop"; the captions say "Dice decide where it jumps next." and "The same sand now forms a different shape."
+- **Fewer pixels on a slow chip.** The switch judged by the middle one of 40 gaps, which does not show it when every fourth picture is left out. It now takes the mean without the two longest.
+
 ### Wishes, for after the board
 
 - More opens at the shapes; the three slips of paper inside a leaf on the phone; the second added rule lands away from the first (art director).

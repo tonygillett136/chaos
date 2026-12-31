@@ -48,7 +48,12 @@ Words that still sound odd [view]: "Back to 3D" (the tree is in 3D too); "Changi
 
 ## Beside the best Lorenz pieces
 
-The table in my round 1 report holds the pages I ran then. I queued a second look at five pages, some of them new; it had not had its turn when I wrote this, so nothing here rests on it.
+The table in my round 1 report holds the pages I ran then. This round I opened five pages, one still each after 8 to 12 s (`rival_5_other_pages.jpg`). None changes the verdict.
+
+- [Phenomena Studies, Lorenz](https://phenomenastudies.com/studies/05-lorenz/): one soft blue glow, no wings to be seen in my still. But its page text says at once who Lorenz was, that the subject is "a fluid layer heated from below", and gives the three numbers. That is exactly what our visitor is not told.
+- [Strange attractions](https://rowan.fyi/made/lorenz-flow/), Rowan: a small dotted butterfly on black. Its WebGPU particle version showed me an empty picture after 12 s; that may be my browser's fault.
+- [Fractal Chaos](https://fractalchaos.space/lorenz-attractor): I saw the article, not its simulator.
+- [glChAoS.P](https://brutpitt.github.io/glChAoS.P): I saw only its front page this time.
 
 **What this one still lacks beside them:**
 - **The equations.** Conlen's page makes the equation itself the control. Here I found no equations for the butterfly in the page's words [code].
@@ -68,4 +73,4 @@ The table in my round 1 report holds the pages I ran then. I queued a second loo
 
 Sound; motion, speed and all timings, including the dive that is over budget; the changed pinch measures; phones; the wheel and pinch on the tree; "Follow one value", "Cobweb plot" and "Plot over time"; Save, links and Undo; the finished small copies (my last look was 6 s after each press); the untouched show after 113 s; Hénon and Yorke, which I did not see on the page.
 
-Stills: `rival_1_0_to_66s.jpg`, `rival_2_69_to_111s.jpg`, `rival_3_by_hand.jpg`, `rival_4_grain_pair_copies.jpg`.
+Stills: `rival_1_0_to_66s.jpg`, `rival_2_69_to_111s.jpg`, `rival_3_by_hand.jpg`, `rival_4_grain_pair_copies.jpg`, `rival_5_other_pages.jpg`.

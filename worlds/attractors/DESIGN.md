@@ -250,3 +250,25 @@ Figures marked P are from the processor alone, with the stand-in for the browser
 **Cheap wish:** 8/3 can be typed.
 
 **For later:** a mark to leave in the tree, with its r in print, and the gaps between three marks compared, so that a reader can find 4.669 for himself; the sine curve beside the logistic one, to find it again (`CURVES.sine` is there, no button reaches it); the name of the number that was changed before "At 100.5:".
+
+## After the lead's look at the untouched show (31 December, in the scratch copy, not installed)
+
+The three acts are approved. Changed since the first strip (P: processor only, no browser yet):
+
+- **Sand raining over the two grains.** Falling sand kept its place in the model's units; when rho went from 330 back to 28 the shape was drawn about four times larger, and sand still in the air was carried up with it (cause read from the code). It now keeps its place in the room. The faint dust that stood behind a pair, and half of which fell as they parted, is gone: while two grains part nothing else moves. `rain.mjs` checks both, on the phone first.
+- **The dotted line is never alone.** It comes together with the two grains, and they start as soon as the air obeys 28.
+- **Act 2 on a wide window.** The butterfly's height, not the tree, set how near the eye could come. It hangs .2 lower there, and the eye goes along with the brass line over the last half of the tree, then draws back until the finished tree spans the window. This holds for the sweep begun by hand too. P: the front of the tree is drawn about a third larger than before while the line travels.
+- **A cut at the change of act.** The eye left the closing view in a single frame (P: 1.97 on the desktop, .84 on the phone, in the copy of the first strip; limits .0393 and .0325). It now leaves from where it stood (P: .0022 and .0019). `ride.mjs` follows the eye and its aim through the whole show, at both sizes.
+- **A followed grain's line** shows about its last four turns, the older ones thinner.
+- **A pair that parts early** no longer cuts short what is being said (`alone.mjs`).
+
+`finger.mjs`, in the browser, on `app_att3`: 12 of 20; eight of the thirteen desktop places fail, .1874 at 1220,560. The phone's seven pass.
+- **The brass line** begins just before the sand on a wide window and has no handle there: the handle would lie under the slider.
+- **The butterfly lets go and falls straight down** before the two grains come (lead, second strip). It used to be drawn twice as large while it was still letting go, and the eye was going in at the same moment, so the sand flew at the visitor. Now, from its seat over the tree, the sand lets go within 1.4 s, loses its way and falls; size, place and eye wait 2.5 s for that. Then the hand clears the bed, the eye goes in, and the sentence comes together with the grains. A visitor who presses "Try a tiny change" there gets the same fall, but the sentence at once.
+- **An old fault found on the way:** over the table one value wavered in a round of three frames, so that the bed was drawn in full on one frame of three only (P: 208, 208 and 208 of 624 frames; now 624 of 624 in full). What this costs is to be measured before the install.
+
+**Beside the explaining panel.** The first visit in the browser gave 27 of 34. Four of the seven failures were real, and mended: the line of the values (one value and 24 values, at both sizes) went out of the window, at 1280 up to 61 px on the left. On the phone the top of the butterfly was cut off; mended too. In the other three the page was right and the test was changed:
+
+- **The butterfly's tree at 1280 (400 px outside).** While the sweep runs, the eye goes along with the brass line and comes near it. The start of the tree is meant to leave the picture then, and comes back when the eye draws away at the end. The test asked for the whole bed at every moment; while the dial goes by itself it now asks for the butterfly over the brass line and for the place where the sand lands. That the finished tree is all in the picture is not asked here; the strips of the show are where it was seen.
+- **The small copy at 1280 (2162 px outside).** The page first shows the whole tree, until the gap with three values is poured, and then dives into it. At the test's first look the eye was on its way into the small window, and everything outside that window must leave the picture. The size of the number is the size of the enlargement. The test now leaves out this one look and judges the view the eye arrives at.
+- **The small copy at 390 (291 px outside).** The same dive, the same look; the enlargement on a narrow window is smaller, so the number is.

@@ -76,17 +76,17 @@ ${colour} is the name of the magnet: gold, red, blue and so on.
 | Button | Almost the same | Try a tiny change |
 | Button, second offer | A hair over / One grain over / A few grains over / A fair way over | Again, slightly to one side / Again, one grain away / Again, a few grains away / Again, further away |
 | Pair let go | Two this time, a hair apart. / one grain apart. / about ${n} grains apart. | Two weights start together, less than one grain apart. / one grain apart. / about ${n} grains apart. |
-| Pair let go together, at different magnets | (a sentence about the distance and one about "the weight") | The second weight started ${distance} and stopped at the ${b} magnet, but the first at the ${a} one. |
-| Pair let go together, both at the same magnet | (a sentence about the distance and one about "the weight") | The second weight started ${distance} and stopped at the ${a} magnet, like the first. |
-| Pair let go together, the second at no magnet | (a sentence about the distance and one about "the weight") | The second weight started ${distance} and stopped at no magnet, but the first at the ${a} one. |
-| Pair let go together, the first at no magnet | (a sentence about the distance and one about "the weight") | The second weight started ${distance} and stopped at the ${b} magnet, but the first at none. |
-| Pair let go together, both at no magnet | (a sentence about the distance and one about "the weight") | The second weight started ${distance}, and neither weight stopped at a magnet. |
+| Pair let go together, at different magnets | (a sentence about the distance and one about "the weight") | The first weight stopped at the ${a} magnet. The second started ${distance} and stopped at the ${b} one. |
+| Pair let go together, both at the same magnet | (a sentence about the distance and one about "the weight") | The first weight stopped at the ${a} magnet. The second started ${distance} and stopped at the same one. |
+| Pair let go together, the second at no magnet | (a sentence about the distance and one about "the weight") | The first weight stopped at the ${a} magnet. The second started ${distance} and did not stop at a magnet. |
+| Pair let go together, the first at no magnet | (a sentence about the distance and one about "the weight") | The first weight did not stop at a magnet. The second started ${distance} and stopped at the ${b} magnet. |
+| Pair let go together, both at no magnet | (a sentence about the distance and one about "the weight") | The second weight started ${distance}. Neither weight stopped at a magnet. |
 | Pair let go together, the second still moving | (a sentence about the distance and one about "the weight") | The first weight stopped at the ${a} magnet. The second was still moving when we stopped watching. |
 | Pair let go together, the first still moving | (a sentence about the distance and one about "the weight") | The second weight stopped at the ${b} magnet. The first was still moving when we stopped watching. |
 | Pair let go together, both still moving | (as above) | Both weights were still moving when we stopped watching. |
-| Pair let go together, the first at no magnet, the second still moving | (as above) | The first weight stopped at no magnet. The second was still moving when we stopped watching. |
-| Pair let go together, the second at no magnet, the first still moving | (as above) | The second weight stopped at no magnet. The first was still moving when we stopped watching. |
-| Any of these lines, longer than 120 letters | (as above) | The same line without the distance. |
+| Pair let go together, the first at no magnet, the second still moving | (as above) | The first weight did not stop at a magnet. The second was still moving when we stopped watching. |
+| Pair let go together, the second at no magnet, the first still moving | (as above) | The second weight did not stop at a magnet. The first was still moving when we stopped watching. |
+| Any of these lines, longer than 120 letters | (as above) | The same line without the distance: "The second stopped at the ${b} one." |
 | ${distance} in these lines | (as before) | less than one grain away / one grain away / about ${n} grains away |
 | Searching | Looking for a place close by that ends differently. / Looking for a near place that ends differently. | Looking for a starting point nearby that ends differently. |
 | Button while searching | Stop looking | Stop looking |

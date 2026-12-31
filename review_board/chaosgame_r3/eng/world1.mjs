@@ -1,3 +1,5 @@
 // World 1 (app_r6) left to run by itself at 2560x1440: pictures drawn against frames. node world1.mjs [seconds]
-import{launch,say,load,BIG}from'./lib.mjs';import{counter,begin,end,tell}from'./drawn.mjs';const b=await launch(),sec=+(process.argv[2]??90);say('load',load());
+import{launch,say,load,BIG}from'./lib.mjs';import{counter,begin,end,tell}from'./drawn.mjs';// First, in the same turn, the first run of app_cg3 again in its own order (panel open), where 222 of 961 pictures were missing.
+{const{spawnSync}=await import('node:child_process');const r=spawnSync(process.execPath,['minute.mjs','big','more,other,leaf,pull,twins'],{encoding:'utf8',timeout:150000});console.log(r.stdout+r.stderr)}
+const b=await launch(),sec=+(process.argv[2]??90);say('load',load());
 try{const p=await(await b.newContext(BIG)).newPage(),errs=[];p.on('pageerror',e=>errs.push(e.message));await p.addInitScript(counter);await p.goto('http://127.0.0.1:8798/app_r6/index.html');await p.waitForFunction(()=>window.W1&&document.querySelector('canvas.up'),null,{timeout:30000});await begin(p);await p.waitForTimeout(sec*1000);const r=await end(p);say('World 1',tell(r));say('each second [second, frames, pictures, longest ms, chip ms]',r.seconds);say('canvas',await p.evaluate(()=>[...document.querySelectorAll('canvas')].map(c=>c.width+'x'+c.height)));say('errs',errs)}finally{await b.close()}

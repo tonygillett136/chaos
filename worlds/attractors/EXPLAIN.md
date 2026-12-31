@@ -6,22 +6,22 @@ Two stories. The page shows the first with the flying sand and with the diagram 
 
 ## What you're looking at
 
-Imagine a shallow layer of water, warmed from below, in which warm water rises on one side and cool water sinks on the other. Three numbers describe the water at any moment: one for how fast it turns, and two for how the warmth is spread. A grain of sand here is not a bit of the water. It stands for one possible state of all the water, and the three numbers say where the grain hangs in the air. The wing a grain is on tells you which way the water turns in that state.
+This shape comes from a model by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. The model describes a shallow layer of fluid, such as water, heated from below, in which warm water rises on one side and cool water sinks on the other. Three numbers describe the water at any moment: one for how fast it turns, and two for how the warmth is spread. A grain of sand here is not a bit of the water. It stands for one possible state of all the water, and the three numbers say where the grain hangs in the air. The wing a grain is on tells you which way the water turns in that state.
 
 Each new cloud of sand starts small, half gold and half green, so its grains stand for states that are almost the same. All the grains follow the same rule, and for a moment they travel together. Then the cloud is stretched and folded until it fills a shape with two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern.
 
 ## The story behind it
 
-In 1961 the meteorologist Edward Lorenz visited a colleague, Barry Saltzman, who was calculating how warmed water turns over. Saltzman's calculation kept track of seven numbers, and one of his results never came to rest. Lorenz noticed that four of the seven soon became very small, so the next morning he gave his own computer just the other three and found the same restless motion, which Saltzman thought was a quirk.
+In 1961 Lorenz visited a colleague, Barry Saltzman, who was calculating how warmed water turns over. Saltzman's calculation kept track of seven numbers, and one of his results never came to rest. Lorenz noticed that four of the seven soon became very small, so the next morning he gave his own computer just the other three and found the same restless motion, which Saltzman thought was a quirk.
 
 Lorenz published the three equations in 1963, and few people outside his own field noticed them for years. A shape like this one is now called a strange attractor, and Warwick Tucker proved in 2002 that the shape is really there in the equations, and is not an error made by the computer. The butterfly effect was named after a talk that Lorenz gave in 1972, whose title asked whether a butterfly in Brazil could set off a tornado in Texas. The likeness between this picture and a butterfly is a coincidence, though it helped the name to stick.
 
 ## Things to try
 
-**Compare two grains.** Two grains start in almost the same place and draw their paths, which separate after about six seconds. Two grains that start a thousand times closer together stay together only about three times as long.
+**Compare two grains.** Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Two grains that start a thousand times closer together typically stay together only about three times as long.
 [Show me]
 
-**Turn down the heat.** The heating from below is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.
+**Turn down the heat.** The heating in Lorenz's model is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.
 [Show me]
 
 **Raise the heat slowly.** The heating, rho, rises from 28 to 330, and the sand below records how high the path climbs on each turn. Where the sand is spread out, the heights keep changing. Where it makes one, two or four thin lines, the path repeats itself.
@@ -116,6 +116,8 @@ Checked = I ran it, or read it in the source named. Reported = a search result o
 | Published 1963; few outside the field noticed | Physics Today: fewer than 20 citations in twelve years | Checked |
 | Tucker's proof, 2002 | Foundations of Computational Mathematics 2, 53 to 117 (2002), abstract. Announced in 1999 | Checked |
 | Talk of 1972, its title, the likeness a coincidence that helped the name | Physics Today, text and caption of figure 2 | Checked |
+| Lorenz an American meteorologist who studied why weather is hard to predict | MIT News obituary, 16 April 2008, https://news.mit.edu/2008/obit-lorenz-0416 (born in West Hartford, Connecticut; "tried to explain why it is so hard to make good weather forecasts") | Read |
+| "Usually" about six seconds, "typically" three times as long | builder's runs with the page's own code. The button always starts one fixed pair: it parts after about 6.4 s, and the pair a thousand times closer stays together 3.04 times as long. 3,000 pairs from anywhere on the shape: middle value about 5.7 s (80 in 100 between 3.1 and 9.1 s); closer pair, middle value 3.00 times as long (half between 2.5 and 3.8) | Checked by the builder |
 | Six seconds, three times as long | Own run: 3.95 and 12.0 units; pace 0.62 units a second from the builder | Checked |
 | Rho 14 comes to rest | Referee, round 2: 99% within 0.007 of a still point | Checked by the referee |
 | The sweep and its heights | Referee, round 2 | Checked by the referee |

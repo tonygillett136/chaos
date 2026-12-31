@@ -75,4 +75,13 @@ export const FAULTS = {
   first_old_sand: ['stage.js', 'S.ease(.1, 1.3, g.age), by', '0, by', 'the finished shape lies there from the start', 'first', 'desk'],
   first_line: ['ui.js', "line.textContent = ''; /*", "0; /*", 'the scale line stays in the page', 'first', 'desk'],
   first_edge: ['into.js', 'HOLD = .7', 'HOLD = -2.8', 'the neighbouring leaves are gone at once', 'first', 'desk'],
+  over_hidden: ['shaders.js', 'let top = u32(clamp((z - GRAIN * .5 * p.w - u.range.x)', 'let top = u32(clamp((z + GRAIN * 9. * p.w - u.range.x)', 'grains are left out that can still be seen', 'hidden', ''],
+  curl_again: ['become.js', '1 - ease(FALLS + 2.5, FALLS + 6.5, t)', '1', 'the fern curls once more before the first game', 'round', ''],
+  hand_place: ['stage.js', 'begin(bare(px, py), 3)', 'begin(null, 3)', 'the grain, put somewhere, starts from its usual place', 'hands', ''],
+  hand_dice: ['sound.js', 'for (const l of knock) hop(l);', '', 'the dice are not heard', 'hands', ''],
+  hand_drag: ['world.js', 'stage.adopt(); stage.panBy(p[0] - g.p[0], p[1] - g.p[1])', 'stage.adopt()', 'dragging the sand does not move the picture', 'hands', ''],
+  hand_redo: ['world.js', 'e.shiftKey ? ui.redo() : stage.undo()', 'stage.undo()', 'Ctrl Shift Z undoes instead of redoing', 'hands', ''],
+  hand_drop: ['ui.js', 'build(dropRule(own(), map), R_.last);', '', 'Remove this rule does nothing', 'hands', ''],
+  hand_nine: ['words.js', 'This tree is made with four rules.', 'This tree is made with nine rules.', 'the show says a wrong number of rules', 'hands', ''],
+  hand_own: ['stage.js', ' && !game.byShow, stands', ', stands', 'Undo does not end a game shown while the page played its own', 'hands', ''],
 };
