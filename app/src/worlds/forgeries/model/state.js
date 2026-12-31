@@ -1,12 +1,12 @@
 // This world's one state, as engine/store.js needs it: plain data, how to start, how to check. The land itself is never in it or in a link: it is made again from the
 // seeds and the list of what was done, step by step, or put back from the saved land the store keeps beside the step.
 import { obj, num, one, list, no } from '../borrowed.js'; import { waterRules } from './water.js'; import { OPENING } from './best.js';
-export const LIMITS = { seed: [0, 4294967295], H: [.05, 1], relief: [0, .1], tilt: [0, .5], grit: [0, .01], dune: [0, .08], wind: [0, .001], unit: [0, 1], pour: [0, 2e-5], step: [0, 60000], done: 1200, eye: [-9, 9], ruler: [0, 5],
+export const LIMITS = { seed: [0, 4294967295], H: [.05, 1], relief: [0, .1], tilt: [0, .5], grit: [0, .01], dune: [0, .08], low: [0, 64], wind: [0, .001], unit: [0, 1], pour: [0, 2e-5], step: [0, 60000], done: 1200, eye: [-9, 9], ruler: [0, 5],
   rain: { rain: [0, .05], drops: [100, 2e6], steps: [1, 20000], after: [0, 20000], g: [.5, 3], fric: [0, .05], blend: [.6, 1], cap: [0, 2000], rate: [0, .05], rest: [.2, 4], slip: [0, .12], creep: [0, 3], dry: [0, 1e-3], dryAfter: [0, 1e-3], base: [1, 8], out: [0, .05] } };
 export const SHOWS = ['sand', 'planet', 'clouds', 'mountain', 'map'];
 export const initial = () => ({ v: 1, cells: OPENING.cells, ground: { ...OPENING.ground }, storm: { seed: OPENING.storm, ...waterRules(), ...OPENING.rules }, leftOut: [], done: [], step: 0, let: null, against: null, show: 'sand', ruler: 0, eye: null });
 const L = LIMITS, whole = (v, name, r) => Number.isInteger(num(v, name, r)) ? v + 0 : no(name + ' is not a whole number'), WHOLE = ['drops', 'steps', 'after', 'base'];
-const ground = g => { const keys = ['seed', 'H', 'relief', 'tilt', 'grit', 'dune', 'wind']; obj(g, 'ground', keys); return Object.fromEntries(keys.map(k => [k, (k === 'seed' ? whole : num)(g[k], k, L[k])])); };
+const ground = g => { const keys = ['seed', 'H', 'relief', 'tilt', 'grit', 'dune', 'wind']; if (g?.low !== undefined) keys.push('low'); obj(g, 'ground', keys); return Object.fromEntries(keys.map(k => [k, (k === 'seed' ? whole : num)(g[k], k, L[k])])); };
 const storm = r => { const keys = Object.keys(L.rain); obj(r, 'storm', ['seed', ...keys]); return { seed: whole(r.seed, 'storm seed', L.seed), ...Object.fromEntries(keys.map(k => [k, (WHOLE.includes(k) ? whole : num)(r[k], k, L.rain[k])])) }; };
 const out = a => Array.from(list(a, 'leftOut', 1), k => whole(k, 'left out drop', [0, 2e6]));
 /** Rain from the hand, in order: at which step, where, how much. Places are whole 4096ths and amounts whole 2^-28ths, so that a link holds them exactly. */
@@ -23,6 +23,11 @@ const pack = s => { const u = waterRules(); let was = 0; return { ...s, storm: O
 const unpack = s => { const a = list(s.done, 'done', 4 * L.done), d = []; let at = 0; if (a.length % 4) no('done'); for (let i = 0; i < a.length; i += 4) { at += a[i]; d.push({ at, x: a[i + 1] / X, y: a[i + 2] / X, v: a[i + 3] / V }); } return { ...s, storm: { ...waterRules(), ...s.storm }, done: d }; };
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b), share = (next, old) => { for (const k of ['ground', 'storm', 'done']) if (same(next[k], old[k])) next[k] = old[k]; return next; };
 export const definition = { name: 'forgeries', version: 1, check, initial, pack, unpack, share, worth: () => false, budget: 192e6, stamps: 6 };
-/** One slider from smooth dunes (0) to broken hills (1): the dunes sink, and made land whose waves shrink more slowly rises in their place. */
-export const roughGround = (r, seed) => ({ seed, H: Math.round((.95 - .45 * r) * 1000) / 1000, relief: Math.round(.03 * r * 1e5) / 1e5, tilt: .25, grit: 0, dune: Math.round(.035 * (1 - .75 * r) * 1e5) / 1e5, wind: Math.round(.0003 * (1 - r) * 1e6) / 1e6 });
+/** One slider from smooth dunes (0) to broken hills (1). The dunes, which are the large hills, stay as they are; made land is laid on them, without its waves longer than a sixth of the map. */
+const FINE = 6;
+export const roughGround = (r, seed) => ({ seed, H: Math.round((.95 - .45 * r) * 1000) / 1000, relief: Math.round(.03 * r * 1e5) / 1e5, tilt: .25, grit: 0, dune: .035, wind: Math.round(.0003 * (1 - r) * 1e6) / 1e6, ...(r > 0 && { low: FINE }) });
+/** The dimension the slider asks for. Dunes alone, with nothing rough in them, ask for a smooth surface: 2. */
+export const askedOf = g => g.relief ? 3 - g.H : 2;
+/** The slider's place for a dimension asked for. */
+export const roughFor = d => Math.max(0, Math.min(1, (d - 2.05) / .45));
 export const roughOf = g => Math.max(0, Math.min(1, g.relief / .03));

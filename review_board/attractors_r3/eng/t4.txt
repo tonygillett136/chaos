@@ -1,0 +1,15 @@
+[slot] waited 1009 s
+[slot] load at the start: 6.1 4.8 5.4
+     testing app_att3
+size 2560x1440
+before 7.1 7.0 6.0 6.1 7.0 7.1 6.4 6.4
+tree   7.9 7.8 7.7 7.8 7.8 7.9 7.9 8.2 8.3 7.9 8.0 8.2 8.1 8.6 7.9 7.6 7.6 7.7 8.5 8.6 8.2 8.2 8.2 8.5 7.9 7.6 7.7 7.7 7.8 7.7 7.7 7.7 7.6 7.7 7.7 7.6 7.8 7.6 8.2 8.4 8.6 8.5 8.4 8.3 8.4 8.3 8.4 8.3 8.5 8.5 8.2 7.6 7.5 7.5
+back   8.5 8.5 8.4 6.4 6.8 6.9 6.5 6.5
+passes {"move":1.59,"drift":0.95,"settle":0.37,"half":4.57,"softer":5.23,"count":0.7,"s1":0.27,"s2":1.93,"sum":0.29,"sx":0.09,"sy":0.28,"draw":1.13,"light":5.52,"sift":5.66,"melt":6.06,"end":6.21,"all":6.55}
+ok   the whole tree was measured, at full size 
+ok   the worst second of the tree is within 9 ms 8.59 ms, second 20
+ok   and of the way back 8.54 ms, second 2
+ok   no frame keeps the page itself busy for more than 8 ms 3.0 ms
+4 of 4
+[slot] load at the end: 5.1 4.7 5.3
+done

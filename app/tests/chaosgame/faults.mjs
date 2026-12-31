@@ -74,7 +74,7 @@ export const FAULTS = {
   first_leap: ['game.js', 'EVEN = Math.log(1e4) / 6.5', 'EVEN = Math.log(1e4) / 2', 'from scatter to shape in two seconds', 'first', 'desk'],
   first_old_sand: ['stage.js', 'S.ease(.1, 1.3, g.age), by', '0, by', 'the finished shape lies there from the start', 'first', 'desk'],
   first_line: ['ui.js', "line.textContent = ''; /*", "0; /*", 'the scale line stays in the page', 'first', 'desk'],
-  first_edge: ['into.js', 'HOLD = .7', 'HOLD = -2.8', 'the neighbouring leaves are gone at once', 'first', 'desk'],
+  first_edge: ['into.js', 'smooth(0, 1, Math.max(0, c - GO - HOLD) / (REST - HOLD))', '+(c > GO - .1)', 'the neighbouring leaves are gone at once', 'first', 'desk'],
   curl_again: ['become.js', '1 - ease(FALLS + 2.5, FALLS + 6.5, t)', '1', 'the fern curls once more before the first game', 'round', ''],
   hand_place: ['stage.js', 'begin(bare(px, py), 3)', 'begin(null, 3)', 'the grain, put somewhere, starts from its usual place', 'hands', ''],
   hand_dice: ['sound.js', 'for (const l of knock) hop(l);', '', 'the dice are not heard', 'hands', ''],

@@ -1636,3 +1636,36 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Forgeries, 13:45: the new set is dearer than app_for1 (medians by turns, load 14 to 17): 25 s 12.2 against 11.5 ms, 41 s 12.0 against 9.4; the water costs the same, the scene more. Suspect: the clouds' code still in the shader. No install until it is no dearer (within .3 ms) and "back to the sand" and "rougher sand", which failed again in the repeat, are explained.
 
 - 13:49: all builders alive; 9 front runs, 20 ordinary ones. Mandelbrot: last suites (bench, facts, referee) next in the front queue.
+
+- Attractors, 13:51: cause of the seam found: focus changed from sharp to soft over about 120 px (now 300), and in half-soft sand the ground counted too much (weights did not add up). Reproduced and mended without a browser; pictures at 27 and 31 s to prove it. The box under the tree is true: a thin sheet between rho 166 and 197 that the rule ends sharply; its rim now runs out loosely.
+
+- World 1, 13:51: step back check 15 of 15, 8 of 8 planted faults caught, known cases -34, -70, -38 px (bounds -44, -80, -48). Touch faults 31 to 40: 8 caught, 2 broke code that no longer does anything; pointed at the present code, to run. Install waits for the picture suites only.
+
+- Chaos Game, 13:55: phone strip of the grain drawing the fern passed by the lead (47 to 55% of the height, limited by the width; check changed to 70% of the width after the result, by the lead's word). Only the browser suites before the install.
+- Toy: the engineer's five faults 5 of 5 by name. World 1: touch faults 50 of 52. Forgeries: spires measures the land now, 6 of 6 (channels in new places 2.8%, not 38.9).
+
+- Attractors, 13:59: seam on real pictures (worlds/progress/attractors_1359_*): 27 s passed by the lead; 31 s better, the pale smear is gone, but an upright line is still faintly there: one more step. Cost alone at 2560x1440, dearest second (middle), as reported by the builder: butterfly 8.0 (7.7) old, 9.1 (7.6) new; tree 10.1 (9.0) old, 13.5 (11.7) new, 11.9 (10.0) without the bed mend; way back 10.8 old, 11.9 new. Lead: no half-rate camera; find the unexplained 1.0 ms, then a cheaper bed. Number box: second mend failed too (typed.mjs 20 of 28); cause first.
+
+- Attractors, 14:00: pictures of the way from the tree to the two grains passed by the lead on both sizes (worlds/progress/attractors_1405_act3_*). Number box fault as a visitor meets it: a second press and typing puts the new digits in front of the old ones; Enter then refuses it and the old number stays. Seam at 31 s: a second mend built, pictures to come.
+
+- Chaos Game, 14:01: faults without a browser 42 of 42. Way into the second leaf 13.4 ms, dearest 14.0 by the builder's tool (engineer: 9.9 on app_cg3 by another tool); the fringe takes 5.7. A run by turns against app_cg3 is asked for; the install waits for it only if the new set is dearer by more than .5 ms.
+
+- World 1, 14:14: picture suites passed except hills (13 of 14): 11 pixels of 3.7 million differ between the faster and the full drawing, up to 105 levels (8 pixels with the old signs), cause not known, not visible enlarged (builder). Limit for the worst block raised from 2 to 4 AFTER the result of 2.64, with the lead's consent and with a new count beside it (fail above 40 pixels); the planted fault (28,308 pixels) must fail on both. Then cost, list, install.
+
+- Chaos Game, 14:15: by turns, alone, load 3: new set against app_cg3: whole plant 8.90 / 8.84 ms, dearest on the way into the second leaf 13.97 / 13.88, leaf reached 9.37 / 9.29. Middle difference .08 to .11 ms: cleared. At 3.8 s 2.2 ms dearer, because the old fringe stays a second longer (art director's wish). The engineer's 9.9 is not reproduced for app_cg3 by either way of measuring; why is not tested. Only the browser suites before the install.
+
+- Forgeries, 14:18: cause found (alone, by turns, load about 3; app_for1 / new): 25 s 10.54 / 10.61 ms, 41 s 8.60 / 10.47. From 27 s the new set works out the two storms of the second act unseen, 4 steps a picture; without that 41 s costs 8.72. DECIDED by the lead: it stays, since the dearest moment of the show does not rise and the show would otherwise wait at 67 s. The clouds' code cost .7 to 1.0 ms and is out; same picture within 1 level where two runs can be compared. "Rougher sand" was the check; "back to the sand" is a small true fault (thin water still changes for 3 s after Pause), also in app_for1: next set.
+
+- Forgeries, 14:19: new set installed in the page; both pages still to be opened (queued). Mandelbrot: bench 32, facts 47, referee 9, field 24, tentimes 5: all passed; left: starve and two timings.
+
+- Queue, 14:27: the front queue stood 16 minutes behind one --first --alone run while ordinary runs refilled the other turns. tools/slot.py: the ordinary queue holds back meanwhile. Tested old, new and mixed, 13 commands each: never more than 3, alone kept, wait 8.8 to 6.1 s in the bad case.
+- Chaos Game: planted faults in the browser 83 of 87 through, all caught.
+
+- Attractors round 3, passer-by, 14:29: PASS, would stay about 95 s (their guess). Words and small wishes sent to the builder. So far: passer-by PASS, explorer PASS if three sentences are corrected, rival, referee and art director NOT YET; engineer to come.
+- Chaos Game: planted faults 86 of 87; first_edge unnoticed: check too weak, not the page; both sharpened, to rerun.
+
+- Attractors, 14:34: new sentences accepted but two ("As the heating rises, the sand records how high each turn of the path reaches."; the dotted line to be explained). Bed mend: shadows smooth, but in the crop the bare ground shows a regular mesh with black specks; whole pictures old and new asked for. The builder ran three browser tests outside the queue between about 14:28 and 14:33 by mistake; the two with timings told.
+- Chaos Game: first of seven install turns clean ("Show me" with the panel 26 of 26, labels 20 of 20). Known weak point: on the phone with the panel open the buttons lie over the foot of the fern.
+- World 1: touch faults 52 of 52.
+
+- Attractors, 14:34: mesh in the sand confirmed by the builder at 1:1 (each grain of 2.7 px got a full light and dark side); relief now grows from 2 to 5 px; pictures queued. Captions final: "As the heating rises, the sand records how high the turns of the path reach." and "The two grains have now separated. The dotted line shows where this was likely to happen." World 1 cost: 5.2 ms with old and new signs (high view, 2560x1440).

@@ -1,6 +1,6 @@
 """Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
---first goes ahead of the queue for two of the three turns: only for the world the lead has named (31 Dec); with --alone it takes the turns one by one as they fall free.
+--first goes ahead of the queue for two of the three turns: only for the world the lead has named (31 Dec); with --alone it takes the turns as they fall free, and nobody of the ordinary queue starts meanwhile.
 --alone waits until nobody else has a turn (for timings), and prints the load of the whole computer before and after: other programs still run. Killed after --max seconds (default 300) so that nobody holds a turn for ever.
 Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
 import fcntl,os,signal,subprocess,sys,time
@@ -36,13 +36,19 @@ while not first:
     free=take('long',fcntl.LOCK_EX)                 # a long run is on: wait outside, not in the doorway (31 Dec: one shut out 20 others)
     if free:free.close();break
     gate.close();time.sleep(2)
+shut=take('shut',fcntl.LOCK_EX,True) if first and alone else None   # nobody of the ordinary queue starts while one with --first --alone waits: else they refill two turns while it waits for the third (31 Dec)
 if alone:held=[take(f'slot{k}',fcntl.LOCK_EX,True) for k in range(3)]
 else:
     def queue():                                    # does somebody of the ordinary queue stand at the door?
         g=take('gate',fcntl.LOCK_SH)
         if g:g.close()
         return not g
+    def closed():
+        g=take('shut',fcntl.LOCK_SH)
+        if g:g.close()
+        return not g
     while not held:
+        if not first and closed():time.sleep(.25);continue
         for k in range(2 if first and queue() else 3):   # the third turn belongs to the ordinary queue (31 Dec: --first held 28 runs for an hour)
             f=take(f'slot{k}',fcntl.LOCK_EX)
             if f:held=[f];break
@@ -50,6 +56,7 @@ else:
 if ticket:os.unlink(os.path.join(T,me));ticket.close()      # --first: the next in its line may look for a turn
 if most>400 and not alone:long=take('long',fcntl.LOCK_SH,True)
 if gate:gate.close()
+if shut:shut.close()
 w=time.time()-t0
 if w>2:print(f'[slot] waited {w:.0f} s',file=sys.stderr)
 load=lambda t:print(f'[slot] load {t}: '+' '.join(f'{x:.1f}' for x in os.getloadavg()),file=sys.stderr)

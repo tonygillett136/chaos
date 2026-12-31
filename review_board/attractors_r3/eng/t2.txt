@@ -1,0 +1,61 @@
+[slot] waited 1246 s
+[slot] load at the start: 3.2 5.0 8.4
+load 3.2
+big opening {"size":"2560x1440","level":0,"drawn":"3720 of 3720","worst":9.43,"each":[8.55,8.25,8.63,8.73,8.96,9.12,9.14,8.64,8.11,7.99,8.11,8.36,8.53,8.76,9,9.26,9.43,9.39,8.99,8.6,8.31,8.25,8.09,8.15,8.57,8.74,8.34,8.2,8.22,8.45,8.56,8.58,8.75,8.75,8.66,8.63,8.58,8.41,8.31,8.4,8.47,8.52,8.48,8.5,8.48,8.48,8.5,8.39,8.33,8.33,8.31,8.29,8.32,8.32,8.39,8.42,8.53,8.55,8.62,8.57,8.54,8.43],"errs":[]}
+mem [158.7,158.7,15]
+     testing app_att3
+close         {"ms":7,"move":3.3,"bed":2.3,"blur":4.7,"count":1.5,"s1":0.3,"s2":0.6,"sum":0.3,"sx":0.1,"sy":0.2,"early":0.5,"cover":0.1,"late":0.6,"light":6.9,"sift":7,"melt":7.3,"end":7.5,"all":7.7}
+drawing back  {"ms":6,"move":3.8,"bed":3,"blur":4.6,"count":1,"s1":0.3,"s2":0.8,"sum":0.3,"sx":0.1,"sy":0.1,"draw":0.8,"light":6.5,"sift":6.6,"melt":6.9,"end":6.4,"all":7.4}
+folding       {"ms":6.8,"move":1.5,"count":0.7,"s1":0.2,"s2":2.2,"sum":0.3,"sx":0.1,"sy":0.1,"draw":2,"light":5.4,"sift":5.6,"melt":5.9,"end":5.7,"all":6.4}
+marbled       {"ms":8.6,"move":1.6,"count":0.8,"s1":0.2,"s2":2,"sum":0.4,"sx":0.1,"sy":0.1,"early":1.8,"cover":0.2,"late":2.1,"light":7.7,"sift":7.8,"melt":8.2,"end":8,"all":8.7}
+letting go    {"ms":6.8,"move":1.6,"count":0.7,"s1":0.2,"s2":2.1,"sum":0.3,"sx":0.1,"sy":0.1,"draw":1.9,"light":5.6,"sift":5.8,"melt":6.1,"end":5.8,"all":6.6}
+falling       {"ms":6.8,"move":1.5,"count":0.7,"s1":2.1,"s2":0.2,"sum":0.3,"sx":0.1,"sy":0.1,"draw":1.9,"light":5.5,"sift":5.7,"melt":6,"end":5.6,"all":6.5}
+next pinch    {"ms":8,"move":1.5,"drift":0.8,"settle":0.4,"half":3.7,"softer":4.5,"count":1,"s1":1.4,"s2":1.1,"sum":0.9,"sx":0.1,"sy":0.2,"draw":2.9,"light":6.7,"sift":6.7,"melt":7.1,"end":6.9,"all":7.8}
+tree sweeping {"ms":5.4,"move":0.7,"drift":0.7,"settle":0.7,"half":3.3,"softer":3.5,"count":0.4,"s1":0.3,"s2":1.6,"sum":0.3,"sx":0.1,"sy":0.9,"draw":0.8,"light":4.1,"sift":4.3,"melt":4.6,"end":4.6,"all":5.3}
+tree whole    {"ms":4.4,"move":0,"drift":0.6,"settle":0.6,"half":2,"softer":2.3,"count":0.1,"s1":1.2,"s2":0.2,"sum":0.3,"sx":0.7,"sy":0.4,"draw":0.1,"light":3,"sift":3.1,"melt":3.5,"end":3.3,"all":4.2}
+one value     {"ms":4.4,"move":0,"drift":0.5,"settle":0.6,"half":1.9,"softer":2.2,"count":0.1,"s1":1.3,"s2":0.2,"sum":0.3,"sx":0.7,"sy":0.3,"draw":0.2,"light":3,"sift":3.1,"melt":3.4,"end":3.4,"all":4.1}
+one loop      {"ms":6.4,"move":1.5,"count":0.7,"s1":0.2,"s2":2,"sum":0.3,"sx":0.1,"sy":0.1,"draw":1.8,"light":5.2,"sift":5.4,"melt":5.7,"end":5.4,"all":6.1}
+     testing app_att3
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'toFixed')
+    at mid (eval at evaluate (:311:30), <anonymous>:2:182)
+    at eval (eval at evaluate (:311:30), <anonymous>:2:227)
+    at async <anonymous>:337:30
+    at /Volumes/SSD1/code/research/chaos/app_att3/tests/attractors/near.mjs:7:21 {
+  log: []
+}
+
+Node.js v22.17.1
+     testing app_att2
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'toFixed')
+    at mid (eval at evaluate (:311:30), <anonymous>:2:182)
+    at eval (eval at evaluate (:311:30), <anonymous>:2:227)
+    at async <anonymous>:337:30
+    at /Volumes/SSD1/code/research/chaos/app_att3/tests/attractors/near.mjs:7:21 {
+  log: []
+}
+
+Node.js v22.17.1
+     testing app_att3
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'toFixed')
+    at mid (eval at evaluate (:311:30), <anonymous>:2:182)
+    at eval (eval at evaluate (:311:30), <anonymous>:2:227)
+    at async <anonymous>:337:30
+    at /Volumes/SSD1/code/research/chaos/app_att3/tests/attractors/near.mjs:7:21 {
+  log: []
+}
+
+Node.js v22.17.1
+[slot] load at the end: 3.3 4.6 7.9
+done

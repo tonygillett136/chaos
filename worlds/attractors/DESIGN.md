@@ -296,3 +296,22 @@ Times are in model units; one second on screen is .62 of them. Every figure abou
 **A test that turned for ever.** One run of `alone.mjs` stood at full load for 65 minutes. Stopped in place by the debugger, it was at the line that prints where two results differ: if the same press gave the same result in one act and another in the other, it compared the equal pair beyond its end without a limit. The difference itself was the known one, a pair that had parted early ("Start them closer"). No code of the page was running. Mended, and every test built on `standin.mjs` is now ended from beside after 120 s with a FAIL (`LONGEST`; proved with a loop that never lets go).
 
 The page's own open loops were read through for the same fault. The show's draw-again stops at 200 tries. The one loop that could have run away, the points of a grain's line if the grain itself did, was tried at 750 settings to the ends of what the page accepts: the longest step is 319 units, none runs away.
+
+## The seam in the close pass (art director, round 3)
+
+At 2560x1440, about 27 and 31 s, a straight upright line stood in the folds, with pale patches beside it. Worked out on the processor (2 million places of the butterfly, the page's own eye, and SIFT, MELT and FINISH in plain arithmetic) the same line and the same washed-out strip appear. Depth clamp, shadow map and left-out grains are not needed for it. Two causes:
+
+1. **From sharp to soft over too short a way.** A sheet runs away from the eye, so places equally far out of focus lie on an upright line. The change took place between 1.4 and 4 pixels of blur, a strip of about 120 pixels. It now goes from 1 to 7.5 pixels, about 300 pixels wide.
+2. **The parts did not make one whole.** The sharp part of a pixel was replaced by the mean of all sharp things round it, and there the bare ground counted in full and the half-soft sand only in part. So the ground showed through closed sand. Now the sharp part and the soft part of the same sheet are added to one, and only what is really wanting is filled with what lies behind. A jump at one half in the old formula is gone too.
+
+There is no blur in blocks: the radius is chosen for each box of 4 by 4 pixels and spread smoothly. The proof in the browser is `seam.mjs`: both moments, old and new copy, also without the lens blur.
+
+**The art director's wishes.** The pale box under the tree is true sand: between rho 166 and 197 up to three tops in a hundred lie in a thin sheet under the lowest ridge, and the rule ends it sharply. All its sand is still poured, but strewn a few cells wide at the rim. The words about the small copy already wait until the pen has passed two splits of the copy (71 parts in a hundred of its width). On the phone the words over the tree go as soon as they can have been read. "Both wings of a butterfly." Not done: the thickness of a followed grain's line, the sliders for sigma and beta beside the logistic map.
+
+For later: on a tall window the 24 values start together again after 12 steps, but the panel says that they are spread after about fifteen.
+
+**The stretch label between 701 and 1040 px.** There the row of the tree close up holds four buttons and the label "3.849612 to 3.849634", and "Find a small copy" was cut off. The label is left out at those widths: the slider's own number says the same place. `combos.mjs` had expected it at every width; it now demands that it is out of sight there and in sight elsewhere.
+
+**The caption at a change of act.** When the slider's row goes, the fading sentence stays where it stood until it is gone (style.js: `bottom` waits half a second when a line is off).
+
+**The falling sand in the browser.** `rain.mjs` on the mended copy: 5 of 5. On `app_att3` 0 of 5.

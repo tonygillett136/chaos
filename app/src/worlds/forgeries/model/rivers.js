@@ -13,7 +13,7 @@ export function drain(h,n){const M=n*n,top=Float64Array.from(h),to=new Int32Arra
  for(let q=M-1;q>=0;q--){const i=order[q];if(to[i]>=0)area[to[i]]+=area[i]}
  return{n,top,to,order,area,water,pits}}
 export const channels=(d,share=SHARE)=>{const m=new Uint8Array(d.n*d.n),A=share*d.n*d.n;for(let i=0;i<m.length;i++)m[i]=d.area[i]>=A?1:0;return m};
-const grow=(m,n,r)=>{const o=new Uint8Array(m.length),R=Math.floor(r);for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(m[y*n+x])for(let j=-R;j<=R;j++)for(let i=-R;i<=R;i++)if(i*i+j*j<=r*r&&x+i>=0&&y+j>=0&&x+i<n&&y+j<n)o[(y+j)*n+x+i]=1;return o};
+export const grow=(m,n,r)=>{const o=new Uint8Array(m.length),R=Math.floor(r);for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(m[y*n+x])for(let j=-R;j<=R;j++)for(let i=-R;i<=R;i++)if(i*i+j*j<=r*r&&x+i>=0&&y+j>=0&&x+i<n&&y+j<n)o[(y+j)*n+x+i]=1;return o};
 /** Share of channel cells with no channel of the other map near them, both ways round. */
 export function moved(a,b,n,near=NEAR*n){const r=Math.max(1,near),A=grow(a,n,r),B=grow(b,n,r);let c=0,m=0;for(let i=0;i<a.length;i++){if(a[i]){c++;if(!B[i])m++}if(b[i]){c++;if(!A[i])m++}}return c?m/c:0}
 /** The measure of the design's first figure: mismatch of the busiest 5% of cells, with no allowance for a shift of one cell. */

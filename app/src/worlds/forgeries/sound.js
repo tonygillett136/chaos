@@ -9,8 +9,7 @@ export function createSound() {
     rain = band('bandpass', 3400, .5, 0, 1, 0); rivers = [-.7, 0, .7].map((pan, i) => band('bandpass', [230, 175, 260][i], .9, pan, .6, i));
     beads = [196, 246.94].map((hz, i) => { const o = cx.createOscillator(), g = cx.createGain(), p = cx.createStereoPanner(); o.frequency.value = hz; g.gain.value = 0; o.connect(g); g.connect(p); p.connect(out); o.start(); live.push(o); return { o, g, p, hz }; });
   }
-  // Built at once, asleep: a browser may take a tenth of a second over it, and nobody sees that while the world is still opening. The press only wakes it.
-  try { build(); cx.suspend(); } catch { cx = null; }
+  // Nothing is built here: no sound object may exist before the visitor presses Sound.
   return { get on() { return on; }, get levels() { return cx && { out: out.gain.value, rain: rain.g.gain.value, rivers: rivers.map(r => r.g.gain.value), beads: beads.map(r => r.g.gain.value) }; },
     async enable() { if (gone) return; if (!cx) build(); clearTimeout(sleep); on = true; if (hushed) return; await cx.resume(); if (on && cx && !hushed) to(out.gain, .8, .4); else if (hushed) cx?.suspend(); },
     /** Hidden, or behind another screen: silent at once, and as before afterwards. */

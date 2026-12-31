@@ -71,7 +71,7 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3 and app_att3 (one run each at a time), Mandelbrot until app_man2, and World 1 until app_r7, Toy Universes until app_toy3, Forgeries until app_for2 (one turn at a time each).
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3 and app_att3 (one run each at a time), Mandelbrot until app_man2, and World 1 until app_r7, Toy Universes until app_toy3, Forgeries until app_for2, and since 14:16 on 31 Dec the Chaos Game until app_cg4 (one turn at a time each).
 
 ## A check says what it saw (31 December)
 
@@ -91,3 +91,4 @@ A check of layout first asserts that the thing it measures is there: exactly the
 - Since 12:35 on 31 Dec, `--first` is first come, first served among itself as well. Take a waiting run out of the queue when a newer one replaces it.
 - End only processes you started yourself, by their number. Never `pkill` or `killall` by name: other builders' tests have the same names (31 Dec, 13:08).
 - Every test ends by itself: give it a limit (120 s for tests without a browser). On 31 Dec one turned for 65 minutes at full load and made every timing worse.
+- Since 14:27 on 31 Dec, while a `--first --alone` run waits, nobody of the ordinary queue starts: before, two turns were refilled while it waited for the third, and the front queue stood behind it. Ask for `--alone` only for timings, and put several timings into one run.

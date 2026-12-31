@@ -1,11 +1,11 @@
 // The water model of model/water.js on the graphics chip. Same rules, same order, same numbered drops; tests/forgeries/chip.mjs compares the two.
 // Passes for one step: rain (drops add to whole-number counters, so their order cannot matter), fall (counters into the water), flux, cell.
 // cell = d (sand gained or lost), h (water), s (sand in the water), w (water dried here so far, for the books).
-import { waterRules, dropAt } from './model/water32.js';
+import { waterRules, dropAt, digging, drying } from './model/water32.js';
 const TICKS = 2 ** 34, BATCH = 64, SLOT = 256, POURS = 8;                   // counters: 2^-34 of a cell a tick, so a cell can take .25 in a step
 const CODE = n => /* wgsl */`
 struct P { g: f32, fric: f32, cap: f32, rate: f32, rest: f32, slip: f32, restD: f32, slipD: f32, creep: f32, out: f32, th: f32, tn: f32, dig: f32, n: f32, wide: i32, seed: u32, skip: i32, parts: u32, pad0: u32, pad1: u32 };
-struct T { first: u32, count: u32, dry: f32, ticks: f32, at: vec2f, parts0: u32, parts: u32, more: u32, pad0: u32, pad1: u32, pad2: u32 };
+struct T { first: u32, count: u32, dry: f32, ticks: f32, at: vec2f, parts0: u32, parts: u32, more: u32, pad0: u32, digs: f32, pad2: u32 };
 @group(0) @binding(0) var<uniform> p: P; @group(0) @binding(1) var<storage, read> b0: array<f32>; @group(0) @binding(2) var<storage, read_write> A: array<vec4f>; @group(0) @binding(3) var<storage, read_write> B: array<vec4f>;
 @group(0) @binding(4) var<storage, read_write> F: array<vec2f>; @group(0) @binding(5) var<storage, read_write> G: array<vec2f>; @group(0) @binding(6) var<storage, read_write> R: array<atomic<u32>>; @group(0) @binding(7) var<storage, read> stamp: array<vec4f>;
 @group(1) @binding(0) var<uniform> t: T;
@@ -59,13 +59,15 @@ fn eta(i: i32) -> f32 { return (b0[i] + A[i].x) + A[i].y; }
   if (t.more > 0u) { let r = atomicLoad(&R[i]); if (r > 0u) { h += f32(r) * ${1 / TICKS}; atomicStore(&R[i], 0u); } } // the next step's rain, if it follows at once
   B[i] = vec4f(d, h, s, w);
 }`;
+// After the rain: digging in water32.js. A pipeline of its own, so that the rain's is not compiled anew and its last bits stay.
+const after = code => { const q = code.replace('if (x > 0.) { let o = b0[i] + a.x;', 'x *= t.digs; if (x > 0.) { let o = b0[i] + a.x;').replace('h -= e; w += e;', 's -= s * (e / h) * (1. - t.digs); h -= e; w += e;'); if (!q.includes('x *= t.digs') || !q.includes('(1. - t.digs)')) throw Error('the rule after the rain is missing'); return q; };
 const round = R => { const c = [], k = Math.floor(R); let t = 0; for (let j = -k; j <= k; j++) for (let i = -k; i <= k; i++) { const q = 1 - (i * i + j * j) / (R * R); if (q > 0) { c.push([i, j, q, 0]); t += q; } } for (const q of c) q[2] /= t; return c; };
 
 /** The layouts, and one function for each pipeline: createChip and the page's own preparing use the same. */
 export function chipWorks(kit, n, breakIt) {
   const { device } = kit; let code = CODE(n); if (breakIt) { const was = code; code = code.replace(...breakIt); if (code === was) throw Error('nothing was broken'); }
-  const l0 = kit.layout(['uniform', 'read', 'write', 'write', 'write', 'write', 'write', 'read'], 'compute'), l1 = kit.layout(['moving'], 'compute'), layout = device.createPipelineLayout({ bindGroupLayouts: [l0, l1] }); let module;
-  return { l0, l1, build: ['rain', 'fall', 'flow', 'cell'].map(entryPoint => async () => device.createComputePipelineAsync({ label: entryPoint, layout, compute: { module: await (module ??= kit.shader('water', code)), entryPoint } })) };
+  const l0 = kit.layout(['uniform', 'read', 'write', 'write', 'write', 'write', 'write', 'read'], 'compute'), l1 = kit.layout(['moving'], 'compute'), layout = device.createPipelineLayout({ bindGroupLayouts: [l0, l1] }); let module, late;
+  return { l0, l1, build: ['rain', 'fall', 'flow', 'cell'].map(entryPoint => async () => device.createComputePipelineAsync({ label: entryPoint, layout, compute: { module: await (module ??= kit.shader('water', code)), entryPoint } })).concat(async () => device.createComputePipelineAsync({ label: 'cell after the rain', layout, compute: { module: await (late ??= kit.shader('water after the rain', after(code))), entryPoint: 'cell' } })) };
 }
 /** kit: toolkit() whose buffers belong to a scope. ground: n*n heights. Same meaning as createWater. */
 export async function createChip(kit, ground, n, rules = waterRules(), { seed = 1, skip = -1, breakIt = '' } = {}) {
@@ -77,26 +79,28 @@ export async function createChip(kit, ground, n, rules = waterRules(), { seed = 
   const u = new DataView(new ArrayBuffer(80)); let rate = Math.min(.5, rules.rate * z);
   [rules.g, rules.fric * z, rules.cap, rate, rules.rest / n, rules.slip, rules.rest / n * Math.SQRT2, rules.slip / 2, Math.min(3, rules.creep / z), rules.out, rules.blend, (1 - rules.blend) / 2, 2e-7 * z, n].forEach((v, i) => u.setFloat32(4 * i, v, true));
   u.setInt32(56, Math.max(1, Math.round(rules.base / z)), true); u.setUint32(60, seed >>> 0, true); u.setInt32(64, skip, true); device.queue.writeBuffer(P, 0, u.buffer);
-  const { l0, l1, build } = chipWorks(kit, n, breakIt), [rain, fall, flow, cell] = await Promise.all(build.map(f => f()));
+  const { l0, l1, build } = chipWorks(kit, n, breakIt), [rain, fall, flow, cell, settle] = await Promise.all(build.map(f => f()));
   const groups = [0, 1].map(k => kit.group(l0, [P, b0, cells[k], cells[1 - k], flows[k], flows[1 - k], R, stamp])), times = kit.group(l1, [{ buffer: T, size: 48 }]);
-  const w = { n, seed, skip, vol, rules, steps, step: 0, next: 0, owed: 0, side: 0, pours: [], b0, get cells() { return cells[w.side]; }, get flows() { return flows[w.side]; } };
+  const w = { n, seed, skip, vol, rules, steps, step: 0, next: 0, owed: 0, side: 0, pours: [], last: 0 /* the step at which rain last fell from a hand */, b0, get cells() { return cells[w.side]; }, get flows() { return flows[w.side]; } };
   const G8 = Math.ceil(n / 8), Q = [], over = [];
   /** Rain from a finger, before the next step: a volume v (of a map one wide and one deep) over a round patch. The same as pour in water32.js. */
   w.pour = (x, y, v) => { w.pours.push([x, y, v]); };
   /** Everything as it was before the first drop, with another storm. */
-  w.reset = (storm = w.seed, leave = w.skip) => { const e = device.createCommandEncoder(); for (const b of [...cells, ...flows, R]) e.clearBuffer(b); device.queue.submit([e.finish()]); w.seed = storm; w.skip = leave; device.queue.writeBuffer(P, 60, new Uint32Array([storm >>> 0])); device.queue.writeBuffer(P, 64, new Int32Array([leave])); w.step = w.next = w.owed = 0; w.pours = []; };
+  w.reset = (storm = w.seed, leave = w.skip) => { const e = device.createCommandEncoder(); for (const b of [...cells, ...flows, R]) e.clearBuffer(b); device.queue.submit([e.finish()]); w.seed = storm; w.skip = leave; device.queue.writeBuffer(P, 60, new Uint32Array([storm >>> 0])); device.queue.writeBuffer(P, 64, new Int32Array([leave])); w.step = w.next = w.owed = w.last = 0; w.pours = []; };
+  /** Takes over another one's moment, and goes on from there with its storm. Both have the same land and rules. */
+  w.adopt = o => { const e = device.createCommandEncoder(); e.clearBuffer(R); e.copyBufferToBuffer(o.cells, 0, cells[w.side], 0, 16 * M); e.copyBufferToBuffer(o.flows, 0, flows[w.side], 0, 8 * M); device.queue.submit([e.finish()]); w.seed = o.seed; w.skip = o.skip; device.queue.writeBuffer(P, 60, new Uint32Array([o.seed >>> 0])); device.queue.writeBuffer(P, 64, new Int32Array([o.skip])); w.step = o.step; w.last = o.last; w.next = o.next; w.owed = o.owed; w.pours = []; };
   /** Another land under it all. Reset afterwards. */
   w.ground = g => device.queue.writeBuffer(b0, 0, Float32Array.from(g));
   /** Everything needed to go on from here: how many steps, then cells and flows as they lie. The drops fallen follow from the steps. */
-  w.save = async () => { const at = w.step, r = device.createBuffer({ size: 24 * M, usage: BU.MAP_READ | BU.COPY_DST }), e = device.createCommandEncoder(); e.copyBufferToBuffer(cells[w.side], 0, r, 0, 16 * M); e.copyBufferToBuffer(flows[w.side], 0, r, 16 * M, 8 * M); device.queue.submit([e.finish()]); try { await r.mapAsync(1); const o = new Float32Array(2 + 6 * M); o[0] = n; o[1] = at; o.set(new Float32Array(r.getMappedRange()), 2); return o; } finally { r.destroy(); } };
-  w.load = o => { if (o.length !== 2 + 6 * M || o[0] !== n) throw Error('this saved land does not fit'); w.reset(); device.queue.writeBuffer(cells[w.side], 0, o, 2, 4 * M); device.queue.writeBuffer(flows[w.side], 0, o, 2 + 4 * M, 2 * M); w.step = o[1]; for (let i = 0; i < Math.min(steps, w.step); i++) { w.owed += per; while (w.next <= w.owed - .999 && w.next < rules.drops) w.next++; } };
+  w.save = async () => { const at = w.step, last = w.last, r = device.createBuffer({ size: 24 * M, usage: BU.MAP_READ | BU.COPY_DST }), e = device.createCommandEncoder(); e.copyBufferToBuffer(cells[w.side], 0, r, 0, 16 * M); e.copyBufferToBuffer(flows[w.side], 0, r, 16 * M, 8 * M); device.queue.submit([e.finish()]); try { await r.mapAsync(1); const o = new Float32Array(3 + 6 * M); o[0] = n; o[1] = at; o[2] = last; o.set(new Float32Array(r.getMappedRange()), 3); return o; } finally { r.destroy(); } };
+  w.load = o => { if (o.length !== 3 + 6 * M || o[0] !== n) throw Error('this saved land does not fit'); w.reset(); device.queue.writeBuffer(cells[w.side], 0, o, 3, 4 * M); device.queue.writeBuffer(flows[w.side], 0, o, 3 + 4 * M, 2 * M); w.step = o[1]; w.last = o[2]; for (let i = 0; i < Math.min(steps, w.step); i++) { w.owed += per; while (w.next <= w.owed - .999 && w.next < rules.drops) w.next++; } };
   /** Adds up to 64 steps to a command encoder. Nothing is waited for. */
   w.go = (enc, count = 1, timestampWrites) => {
     if (count > BATCH) throw Error('at most ' + BATCH + ' steps at once'); const t = new DataView(new ArrayBuffer(SLOT * BATCH)); const plan = [];
     for (let i = 0; i < count; i++) {
-      const o = SLOT * i, first = w.next; let c = 0;
+      const o = SLOT * i, first = w.next; if (!i && w.pours.length) w.last = w.step; let c = 0;
       if (w.step + i < steps) { w.owed += per; while (w.next <= w.owed - .999 && w.next < rules.drops) { w.next++; c++; } }
-      t.setUint32(o, first, true); t.setUint32(o + 4, c, true); t.setFloat32(o + 8, (w.step + i < steps ? rules.dry : rules.dryAfter) * z, true); t.setFloat32(o + 12, vol * TICKS, true); t.setFloat32(o + 16, -1, true); t.setUint32(o + 24, 0, true); t.setUint32(o + 28, drop.length, true); plan.push(c); if (i && c) t.setUint32(o - SLOT + 32, 1, true);
+      t.setUint32(o, first, true); t.setUint32(o + 4, c, true); t.setFloat32(o + 8, (w.step + i < steps ? rules.dry : drying(w.step + i - steps, z, rules)) * z, true); t.setFloat32(o + 12, vol * TICKS, true); t.setFloat32(o + 16, -1, true); t.setUint32(o + 24, 0, true); t.setUint32(o + 28, drop.length, true); t.setFloat32(o + 40, digging(w.step + i - Math.max(steps, w.last), z), true); plan.push(c); if (i && c) t.setUint32(o - SLOT + 32, 1, true);
     }
     const wet = w.pours.splice(0, POURS); if (wet.length) { const p = new DataView(new ArrayBuffer(SLOT * wet.length)); wet.forEach(([x, y, v], i) => { const o = SLOT * i; p.setUint32(o, 0x7fffffff, true); p.setUint32(o + 4, 1, true); p.setFloat32(o + 12, v * M * TICKS, true); p.setFloat32(o + 16, x, true); p.setFloat32(o + 20, y, true); p.setUint32(o + 24, drop.length, true); p.setUint32(o + 28, finger.length, true); }); device.queue.writeBuffer(T, SLOT * BATCH, p.buffer); }
     device.queue.writeBuffer(T, 0, t.buffer, 0, SLOT * count);
@@ -104,7 +108,7 @@ export async function createChip(kit, ground, n, rules = waterRules(), { seed = 
     for (let i = 0; i < count; i++) {
       q.setBindGroup(0, groups[w.side]); q.setBindGroup(1, times, [SLOT * i]);
       if (!i && (plan[i] || wet.length)) { q.setPipeline(rain); if (plan[i]) q.dispatchWorkgroups(Math.ceil(plan[i] / 16)); wet.forEach((_, j) => { q.setBindGroup(1, times, [SLOT * (BATCH + j)]); q.dispatchWorkgroups(1); }); q.setBindGroup(1, times, [0]); q.setPipeline(fall); q.dispatchWorkgroups(G8, G8); }
-      q.setPipeline(flow); q.dispatchWorkgroups(G8, G8); if (plan[i + 1]) { q.setBindGroup(1, times, [SLOT * (i + 1)]); q.setPipeline(rain); q.dispatchWorkgroups(Math.ceil(plan[i + 1] / 16)); q.setBindGroup(1, times, [SLOT * i]); } q.setPipeline(cell); q.dispatchWorkgroups(G8, G8); w.side ^= 1;
+      q.setPipeline(flow); q.dispatchWorkgroups(G8, G8); if (plan[i + 1]) { q.setBindGroup(1, times, [SLOT * (i + 1)]); q.setPipeline(rain); q.dispatchWorkgroups(Math.ceil(plan[i + 1] / 16)); q.setBindGroup(1, times, [SLOT * i]); } q.setPipeline(w.step + i < steps ? cell : settle); q.dispatchWorkgroups(G8, G8); w.side ^= 1;
     }
     q.end(); w.step += count; return w;
   };
