@@ -1,0 +1,36 @@
+[slot] waited 860 s
+[slot] load at the start: 7.2 7.2 6.8
+load 7.2
+app_for2 {"size":"2560x1440","each":"1:8.84 1:8.15 2:8.48 3:8.33 4:8.64 5:9.54 6:9.87 7:10.34 9:10.58 10:10.6 11:10.45 12:10.69 13:10.76 14:10.75 15:10.99 16:10.91 17:11.54 18:11.57 19:11.56 20:12.15 21:12.36 22:12.06 22:12.37 23:12.71 24:12.99 25:12.74 26:10.46 27:11.81 28:10.72 29:10.52 30:10.41 31:10.15 32:9.81 33:9.49 34:9.48 35:10.63 36:11.49 37:12.13 38:12.47 39:12.86 40:12.86 41:12.72 42:12.63 43:12.61 44:12.72 45:12.85 46:8.95 47:6.93 48:5.74 49:5.17 50:4.65 51:4.49 52:5.62 53:7.05 54:6.8 55:6.67 56:6.59 57:6.76 58:6.68 59:6.69 60:5.53 61:4.63 62:5.42 63:7.72 64:12.46 65:11.04 66:10.05 67:12.97 68:14.17 69:14 70:14.17 71:14.01 72:13.85 73:13.4 74:13.01 75:10.81 76:9.97 77:10.08 78:9.95 79:9.81 80:10.37 81:14.25 82:13.88 83:13.91 84:13.98 85:13.77 86:13.49 87:13.15 88:12.83 89:10.06 90:9.9 91:9.87 92:9.87 93:9.82 94:9.97 95:10.09 96:10.22 97:10.03 98:10.16 99:10.14 100:10.06 101:9.98 102:9.82 103:10.11 104:10.13 105:9.78 106:9.85 0:8.54 1:8.13 2:7.95 3:8.05 4:8.37 5:8.75 6:9.32 7:9.8 8:9.99 9:10.13 10:10.08","worst":14.25,"over9":"89 of 118","errs":[]}
+load 7.7
+app_for1 {"size":"2560x1440","each":"1:8.76 1:8.33 2:8.59 3:8.29 4:8.59 5:9.06 6:9.73 7:9.99 9:10.14 10:10.07 11:10 12:10.09 13:10.14 14:10.32 15:10.53 16:10.83 17:11.04 18:11.16 19:11.09 20:11.36 21:11.46 22:11.73 22:12.22 23:12.28 24:12.46 25:12.21 26:10.01 27:8.83 28:8.12 29:7.67 30:7.59 31:7.54 32:7.42 33:6.9 34:6.94 35:7.55 36:8.32 37:8.96 38:9.66 39:9.98 40:9.91 41:9.95 42:9.81 43:10.05 44:9.86 45:9.89 46:10 47:9.96 48:9.88 49:9.93 50:9.86 51:9.73 52:9.69 53:9.69 54:9.7 55:9.62 56:9.84 57:9.88 58:10.07 59:9.93 60:10.15 61:10.05 62:10.04 63:9.99 64:9.96 65:9.98","worst":12.46,"over9":"50 of 66","errs":[]}
+load 7.1
+the show {"script 50/99%":[0.2,0.4],"slowest":[[3.8,27,"show"],[0.7,0,"show"],[0.6,40.9,"show"],[0.6,67,"show"]],"size":"2560x1440","t":11.6}
+   late at []
+   7079 pictures in 7079 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13.1 / 35.1 ms
+   chip middle by second 9 12.3 12.4 12.3 12.6 12.6 13.3 13.3 13.7 13.7 13.6 13.5 13.5 13.6 13.9 13.9 13.4 12.8 12.7 12.6 12.9 13.9 13.8 13.8 14.1 13.4 13.6 12.4 13.3 13.6 13.9 13.9 13.3 12.6 12.2 13.2 13.6 13.5 13.7 13.7 13.2 13.4 13.4 13.1 13.7 13.5 12.4 9.5 8.2 9.5 9 8.8 8.4 8.3 8.4 8.6 8.4 8.6 8.5 8.5 8.7 8.9 9.3 11.5 13.2 13.5 13.5 14.6 14.3 14.3 14.3 14 13.9 14.7 14.4 13.6 13.6 13.5 13.6 13.5 15 14.4 14.6 14.5 14.3 14.7 14.9 14.4 13.5 14.4 14.1 14.4 14.6 14.2 14.3 14.3 14.3 14.6 14.4 14.5 14.4 14.5 14.5 14.8 14.4 14.7 11.9 12.2 13.9 13.7 13.6 12.6 12.6 13.3 13.4 13.4 13.6 13.3
+what happened [real s, show s, level, , , words] 0,0,0,,, ; 0.4,0.4,0,,,This is smooth, dry sand. No water has run over it yet. ; 2.9,2.9,0,,, ; 3.2,3.2,0,,,It starts to rain, and each drop moves a few grains of sand. ; 8.5,8.5,0,,, ; 13,13,0,,,The channels that collect more water grow into rivers. ; 18,18,0,,, ; 20.5,20.5,0,,,The rain carved these river valleys. ; 25.5,25.5,0,,, ; 31,31,0,,,Two drops start side by side on top of a ridge. ; 35.5,35.5,0,,, ; 40,40,0,,,The two drops started side by side and are now in different rivers, with a hill between them. ; 45.5,45.5,0,,, ; 47,47,0,,,The same sand is bent into a ball, and a sea is added. ; 52,52,0,,, ; 53,53,0,,,The two drops reached the sea in different places. ; 59,59,0,,, ; 61,61,0,,,Your turn. Hold to make it rain, or click to let go of one drop. ; 66.4,66.4,0,,, ; 67,67,0,,being made,The same rain falls again, but with one drop missing. ; 67,67,0,,,The same rain falls again, but with one drop missing. ; 67.1,67.1,0,raining in sight,,The same rain falls again, but with one drop missing. ; 74.1,74.1,0,raining in sight,, ; 75.1,75.1,0,,, ; 75.3,75.3,0,,,One drop of 192,000 was left out. The rivers ran in the same places. ; 80.3,80.3,0,,being made,Just as many drops fall, but in different places. ; 80.3,80.3,0,,,Just as many drops fall, but in different places. ; 80.4,80.4,0,raining in sight,,Just as many drops fall, but in different places. ; 87.4,87.4,0,raining in sight,, ; 88.4,88.4,0,,, ; 88.5,88.5,0,,,Just as many drops fell, but in different places. About 37% of the rivers ran somewhere else this time. ; 93.5,93.5,0,,,To see where two neighbouring drops go, press Drop two on a ridge. ; 103.5,103.6,0,,, ; 106.4,0,0,,,The show starts again with the same smooth sand, but the drops fall in different places. ; 109.7,3.2,0,,,It starts to rain, and each drop moves a few grains of sand. ; 115,8.5,0,,,
+a hand raining {"script 50/99%":[0.2,0.4],"slowest":[[0.5,25.1,"yours"],[0.5,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"]],"size":"2560x1440","t":25.1}
+   late at []
+   539 pictures in 539 frames (0.0% left out), 0 late, longest picture 17 ms, chip 15 / 17.5 ms
+   chip middle by second 15.5 15.7 15.7 15.5 15.8 14.7 15.1 15.3 15.2
+More open {"script 50/99%":[0.2,0.6],"slowest":[[1.6,25.1,"yours"],[0.6,25.1,"yours"],[0.5,25.1,"yours"],[0.5,25.1,"yours"]],"size":"2560x1440","t":25.1}
+   late at []
+   179 pictures in 179 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.6 / 30.3 ms
+   chip middle by second 12.5 12.2 13
+planet {"script 50/99%":[0.2,0.4],"slowest":[[0.4,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"]],"size":"2560x1440","t":25.1}
+   late at []
+   480 pictures in 480 frames (0.0% left out), 0 late, longest picture 17 ms, chip 7.3 / 15.3 ms
+   chip middle by second 11.8 8.7 8.1 7.3 7.1 7.1 7 6.8
+mountain {"script 50/99%":[0.2,0.3],"slowest":[[0.6,25.1,"yours"],[0.4,25.1,"yours"],[0.4,25.1,"yours"],[0.3,25.1,"yours"]],"size":"2560x1440","t":25.1}
+   late at []
+   300 pictures in 300 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.9 / 17 ms
+   chip middle by second 8 12.2 13.1 11.6 12
+one drop left out, by hand {"script 50/99%":[0.3,0.7],"slowest":[[0.7,25.1,"yours"],[0.7,25.1,"yours"],[0.7,25.1,"yours"],[0.7,25.1,"yours"]],"size":"2560x1440","t":25.1}
+   late at [[1.4,33.4],[1.6,33.4],[2,33.3],[2.5,33.3],[2.8,33.3],[3.4,33.3],[3.8,33.3],[4.2,33.2]]
+   651 pictures in 651 frames (0.0% left out), 8 late, longest picture 33 ms, chip 14.7 / 103.2 ms
+   chip middle by second 17.7 87.4 85.2 85.2 69.7 14.3 14.6 14.2 14.4 14.3 13.3
+memory MB now, peak, objects; errors [216.7,240.3,50,[]]
+page errors []
+[slot] load at the end: 6.2 6.8 6.7
+done

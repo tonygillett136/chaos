@@ -5,6 +5,24 @@ Old words are quoted exactly from `app/`. Buttons that all worlds share are deci
 Words used throughout: **weight** (the thing that hangs and swings), **magnet**, by its colour ("the gold magnet"), **map** (the coloured picture), **edge** (where two colours meet), **friction**, **grain** (one grain of sand on the map). Not used: hill, bob (except on the 1991 screen), nudge, stamp, held, hair, aim as a noun.
 {click} is "click" with a mouse and "tap" on a touch screen, and {Click} is the same with a capital.
 
+## For the set after the board
+
+Not on the page yet. These lines replace the present ones when that set is installed.
+
+| Where | Present words | New words |
+|---|---|---|
+| Button, after the first zoom (about 50 times) | (none) | Zoom in further |
+| End of the second zoom (about 1,000 times), if the stripes are nearly straight there | From here on there is less detail. | Seen this close, the stripes are almost straight. |
+| End of the second zoom, all other cases | From here on there is less detail. | unchanged |
+| The offer after it, if friction is not yet low | With less friction, you may be able to zoom in further. | With less friction, you may find more detail. |
+| Button, while the whole map is shown | Show my starts only | Hide the map |
+| Caption after it, if the visitor has let a weight go | (none) | Only the places where you let a weight go are still coloured. |
+| Radio | Show: my starts, whole map, nothing | Show: my starting points, whole map, nothing |
+| "Try a tiny change" pressed, second weight at most 10 grains away | The weight starts about ${n} grains away, at the closest place we found that ends differently. | unchanged |
+| The same, more than 10 grains away | (same) | We found no tiny change here that leads to another magnet, so the second weight starts about ${n} grains away. |
+
+The button "Try a tiny change" keeps its name, which it shares with other worlds.
+
 ## The show (`show/words.js`)
 
 | When | Old words | New words |

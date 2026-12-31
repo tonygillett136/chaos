@@ -339,3 +339,16 @@ For later: on a tall window the 24 values start together again after 12 steps, b
 **New sentences** in act 2 and act 3 say what the sand does, not "they". The act begins with "Its turns reach only a few heights."; "two heights" comes at 157, where it is true.
 
 **For the set after.** On the phone "More" covers the drawing. Marks in the tree, the sine curve, naming the number that was changed, the 24 values on tall windows.
+
+## For the board, round 4 (draft; what is not yet run is marked OPEN)
+
+**The two faults of `app_att3` that we reported ourselves (31 December, 12:05).** The engineer counted them and did not look at them, so please do.
+1. *"Try a tiny change" after another rho.* The two grains flew their first moments under the old number, because sand in the air keeps its rule until it has fallen; so they parted at the wrong time and the dotted forecast was wrong. Mended: the two wait until the air obeys 28. Shown without a browser by `shows.mjs` (61 of 61 on the new copy; it compares the time of parting with one worked out apart from the page), on the screen by `after.mjs` with real presses, after "Coming to rest" (14) and after 350. OPEN: screen run on the final copy.
+2. *The brass line stayed where it was* when "Change one number" was pressed again after the slider had been used. Mended: it opens at 28 and sweeps by itself. Same two tests. OPEN: screen run on the final copy.
+
+**The finger.** The planted slip was caught in 8 of the engineer's 15 places. Where it was missed, on three phone places at least, the slip is only 2 to 7 pixels, and the test allowed 25. Without a fault the cloud strays 0 pixels in all 15, so 1 is now allowed. OPEN: the planted run with the new limit.
+
+**For the release list.** The dive costs 10.4 to 10.6 ms a picture at its dearest (engineer; 11.4 on `app_att2`) against a budget of 9. It stands on this Mac.
+
+**Next set, not in this one.** The sharpness gauge tries the full size again about once a minute on a machine that is always too slow. In a separate copy each failed try doubles the wait up to eight minutes. On machines made up in `gauge.mjs` the tries come after 27, 51, 99, 195 and 387 s, and late pictures fall from 2.0 to .4 in a hundred; three busy spells still give the full size back in 21 to 22 s. The price: a machine that was busy for many minutes may wait up to eight for its full size.
+

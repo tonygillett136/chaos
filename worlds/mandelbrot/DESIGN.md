@@ -170,3 +170,8 @@ Asked for by the lead, to be done once the first board's list is green:
 **The panel (`explain.js`) and "Show me" are not in app_man2.** The panel follows right after the freeze as its own small set, checked at five sizes; "Show me" after that. The brief says so in one line.
 
 After the freeze also: a rough picture first, sharpened while it is looked at.
+
+## After app_man2
+- **A leap whose slopes overflow is not allowed** (`CARRY` in `model/leaps.js`). At -2, i and -1.62 (from 1e-8 wide) its reach was not a number, so it was always taken and the whole picture came out black. `needle.mjs` holds these places to a plain 160-bit count; app_man2 passes 4 of its 12.
+- **Counts near Seahorse Valley, in 32 bits as the chip counts [M, model only]**: 5 to 11 in 100 dots are more than one iteration off, from 1e-4 to 1e-12 wide. The dots that are off by .01 or more in log2 all lie within about a hundredth of a grain of the set, and for 6 to 16 of 2,000 the count does not occur within a grain of the spot. Stricter leaps would not help: without any leaps the 32-bit rounding alone gives as many. Not mended.
+- **"Find pi" shows the neck and counts in the caption**, for only one sheet of paper is open at a time. The product has as many decimals as the distance.

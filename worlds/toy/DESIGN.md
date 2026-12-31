@@ -245,4 +245,5 @@ Another bed, or another moment, may decide differently; the page goes by what th
 6. A push only under the hand.
 7. Two style rules let the buttons at the foot wrap on a phone (`.mp-foot` for narrow windows, and `.mp.slim .mp-foot`). The second decides; take the first one's wrapping out, if the checks at all widths still pass.
 8. Two remarks of the engineer's, for the editor: "Swimmers" and "small waves" are two names for one thing, and "the shifted one" could be "the one with the moved cut".
+9. Swimmers chosen by name over running waves: the rule is turned up over about 22 seconds and nothing says so. The line exists ("The pattern will change slowly.") and is said when crowding is changed by hand; it should be said here too.
 

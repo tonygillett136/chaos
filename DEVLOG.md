@@ -1726,3 +1726,51 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Attractors round 3, engineer, 15:40: NOT YET (by the two faults the builder reported), report nearly written; freeze on choosing a value mended, lost device 16 of 16, memory 0 MB left; new: faint level stripes in bare sand when the table opens. Sent on.
 
 - 15:45: Mandelbrot's installed page read, console empty over 130 s; app_man2 sent to all six (round 2).
+
+- Chaos Game, 15:45: a side free of the old plant exists for only 81 of 464 leaves, so the old plant now falls as loose sand everywhere instead of sliding (scratch copy y6, not yet seen on a screen). 84 leaves, 1,200 grains each, sliding / falling: most added in front after arrival 44 / 14, a second later 99 / 8, left on the glass at the end 150 / 0. Limits 18 and 12 set after the numbers; four planted faults running. Cabbage's far grains are not the old plant's; cause open.
+- 15:45: falling approved for every leaf; leaving.mjs caught 4 of 4 planted faults (no browser). Strips of the way in and out still to be seen.
+
+- Attractors round 3 complete, 15:46. Engineer: NOT YET, only for the two faults the builder reported himself (not looked at by the engineer). Longest gap on choosing a value 16.8 ms, was 150; live 1 late of 9,779 at 2560x1440 (load 14.1 to 11.8), phone 0 of 7,861; dive 10.4 to 10.6 ms at its dearest (app_att2 11.4), on the release list. Small: sharpness gauge retries once a minute on a slightly slow machine (node only); planted finger slip caught in 8 of 15 places. Round: 2 PASS (passer-by; explorer if three sentences are corrected), 4 NOT YET. Next: app_att4.
+
+- Forgeries round 2, art director, 15:48: NOT YET, three small musts: the words say rain falls 17 s before it does (87.7 s against about 105 s, chip shared); "close" and "far" printed on top of each other in More; pale dots in rows on the sea in Mountain. All three musts of round 1 mended; "one of the best minutes in the set".
+- Passer-by, not yet written: the dull 24 s are gone; new fault: two holds on one cliff leave a square woven patch (worlds/progress/forgeries_1550_square_ring.jpg).
+
+- Attractors, 15:48: both faults behind the engineer's NOT YET mended in r7: grains wait until the sand in the air obeys 28; "Change one number" opens at 28 and sweeps by itself (shows.mjs 61 of 61, no browser; screen check queued). Finger check allowed 25 px while the cloud strays 0 px without a fault; the missed slips were 2 to 7 px; limit now 1 px, planted run queued. Sharpness gauge doubles its wait after each failed try, up to 8 min (separate copy, after the install). Stripes: cause open.
+
+- Mandelbrot, 15:48: panel set built in scratch: a story for the map and one for Julia sets, six "Show me", each one Undo step. "Find pi" goes to the neck and counts in the caption instead of opening More; approved, with 3.143 in place of 3.14300. Installs after five sizes and planted faults. The 49 faults still wait for a turn.
+- 15:50: Mandelbrot's panel set gets the front queue, one turn at a time, until installed; its 49 older faults go against app_man2 and no longer hold the panel. Attractors' three against three with app_att3 is running alone.
+
+- 15:53: Attractors three against three running: first pairs, worst second of the tree 9.49 and 10.48 (new) against 9.37 (app_att3); means close. Toy: clumsy 8 of 8, touch 21 of 22 (no swimmers after choosing them by name), panel 29 of 30 (four lines at 740 px). Queue 26 runs.
+
+- Attractors, 15:55: r7 does not go in. Three against three at 2560x1440, load about 5, app_att3 / r7: tree, median of worst seconds 9.5 / 10.7 ms; mean after second 40 9.13 / 10.21; way back 9.5 / 9.4. Probable cause (shares calculated, effect inferred): full bed over the half bed on 43% of the closing look, 8% before. The two savings are not picture-neutral (.09% of pixels, up to 51 of 255), being taken out. Decided: floor45 (one threshold, 3.2 to 4.5 px) if its pictures pass, then the eye 5% back; within .5 ms of app_att3 it stands.
+
+- 15:57: Forgeries, words for app_for3 settled (worlds/forgeries/WORDS.md): rivers and smaller streams counted apart, a sentence per case, limits 25% and 50% to be confirmed on 24 lands; "Fractal dimension", "Pattern number"; the explanation's "moves many of the rivers" to be replaced with them. Chaos Game y6: all suites without a browser pass. Toy: joint 28, chip 13, clumsy 8 clean; claims running.
+
+- Magnets round 4, referee, 16:00: NOT YET, one item: the "broad patch" example starts in a thin stripe, 7 grains from another colour; (.35, .75) proposed, 78 grains clear. Every other statement tested is true. The mends of round 3 confirmed by reading, not live. Early warning on Mandelbrot: typed places on the needle (-2, i, -1.62) all black close in; with the builder.
+
+- Mandelbrot, 16:02: the referee's warning is a true fault. Against a plain 160-bit count: -2 and i 100% black from width 1e-4 down, -1.62 from 1e-8 down, plain 0%. Cause: slopes overflow in long leaps, the leap's reach becomes not-a-number and the broken leap is always taken. One line in model/leaps.js; needle.mjs 12 of 12 (4 of 12 on app_man2); tables of the opening unchanged in 9 million numbers. Browser check to come; goes in with the panel set. Open: near Seahorse Valley one dot in ten is more than one iteration off.
+- Toy: 69 of 69 planted faults caught at least once (most browser ones before today's two mends); claims, joint, chip, clumsy, sound clean; five groups and the live minute left.
+
+- Chaos Game, 16:04, first strips (y6): way out passed by the lead; way in failed (cloud before the leaf for most of a second, then gone within .2 s). y7: what stands before the leaf falls during the last second of the way (100 to 20 of 1,200 grains in front on arrival). Cabbage's far grains were a true fault: at the start of the show's own game a slice of the next shape's words was lost below about 45 pictures a second, 1.6% of grains wrong; mended in y7. The lead's guess (rare true points) was wrong.
+- Mandelbrot, Seahorse Valley: dots with a wrong count lie within about a hundredth of a grain of the edge, at most 12 of 2,000 in a colour that does not belong there; 32-bit rounding, not the leaps; model only, not compared on the chip. No mend.
+
+- 16:04: Lorenz's coffee story dated "around 1960" instead of 1961 (a 2024 BAMS paper says 1959; Lorenz's own lecture gives no year); goes in with the next magnets set.
+
+- Forgeries round 2, explorer, 16:08: NOT YET but close; all six points of round 1 mended. New: the second rain falls on land already carved, so "the same places" proves nothing; the land must go smooth again before our eyes first. "Move one hill" is a must; both go into app_for3. So far 1 PASS, 3 NOT YET; passer-by and engineer to come.
+- Magnets: "broad patch" example now starts well inside red (63 grains to the next colour, both stop at red), confirmed by the writer with the page's model; on the page still to be seen.
+
+- Magnets round 4, rival, 16:12: PASS; the explanation "better than any I found at a museum or on another site" (two museums seen through summaries, two sites only in search listings). To take: a "Show me" in the first view of the panel; the visitor's own deep zoom should end in curls, not flat stripes; "Your turn" longer. So far 1 PASS, 1 NOT YET (one start point).
+- Attractors: the engineer's stripes are the grooves the sweeping hand leaves, alone for a moment after it has gone; now fade first (not yet seen). Forgeries: 36 to 42% of the smaller streams moved on each of 24 lands. Chaos Game y7: 17 of 1,200 grains before the leaf on arrival (y6 100), at most 37% falls within .2 s (y6 77%); strips to come.
+
+- Chaos Game, 16:14: y7 strips: the leaf appears behind the thinning cloud, passed; new fault, what stays at the edge is cut off as with a ruler. y8 makes the edge ragged by chance; if it does not look natural at once, nothing stays at the edge (rule set by the lead). turns 10 of 10 (Cabbage mended on the chip), first 13 of 13, on y7.
+
+- Magnets, 16:15: "Show me" at the top of the panel built in scratch (one optional field in explain.js; goes in when the engine opens). The visitor's zoom: folds are found in .2 to 1.1 s but only down to about 50 times; deeper the stripes are straight. Decided: first press ends on a fold at 50 times, a second goes deeper.
+
+- Mandelbrot round 2, referee, early findings, 16:19: the needle's black confirmed on the screen; a second false black: at rest a grain is given up after 5,000 leaps, so at -1.25 + .0003i (width 1e-6, 200,000 iterations) all is black though 63% run away within the count; typing three numbers fast loses one (script speed). Good: at 1e-14 and 1e-20 all 1,798 sampled land grains have the right colour on the chip. Sent to the builder.
+
+- Forgeries round 2, passer-by, 16:21: PASS; would look away at about 83 s now (47 s last time). So far 2 PASS (rival, passer-by), 3 NOT YET (referee, art director, explorer), engineer to come. Mandelbrot: the lost typed number is real at normal speed too (the page fills the other two boxes from the old picture); mended, in with the panel.
+
+- Forgeries, 16:24: app_for3 in work. Sea dots: loose grains along river banks kept their sand colour in painted views; mended, picture check queued. Square patch: not the heights by the model; guess, being tested: a hand's pit is steeper (2.1) than the ray step assumes (1.15). Second act: valleys fill in 1.75 s, then all 4,500 steps in sight in about 10 s, nothing worked out unseen. "Moved" now means no channel is left there; count repeated. Forgeries and Attractors get the front queue, one turn at a time.
+
+- Mandelbrot panel, 16:24, pictures at 1280 and 390 passed by the lead (worlds/progress/mandelbrot_1622_*). "Find pi" failed only a new limit on the share of black; the picture is right, the check becomes "sand in view on both sides", changed after seeing the picture. The lower number at 390 still 7 px over the upper set.
+- Toy: guard 25 of 25, bench 23 of 23, seen through; acts, touch, panel and the live minute left.

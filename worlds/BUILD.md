@@ -71,7 +71,7 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3, app_att3, app_for2, app_r7 and app_man2 (one run each at a time), Toy Universes until app_toy3, and since 14:16 on 31 Dec the Chaos Game until app_cg4 (one turn at a time each).
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg3, app_att3, app_for2, app_r7 and app_man2 (one run each at a time), Toy Universes until app_toy3, and since 14:16 on 31 Dec the Chaos Game until app_cg4 (one turn at a time each). Since 15:50 on 31 Dec also Mandelbrot for the panel set, one turn at a time, until it is installed. Since 16:20 on 31 Dec also Forgeries until app_for3, one turn at a time (the strip first). Since 16:25 on 31 Dec also Attractors until app_att4, one turn at a time.
 
 ## A check says what it saw (31 December)
 

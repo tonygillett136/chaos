@@ -119,6 +119,9 @@ Each is a whole sentence. The old word "Nought" and the prefix "The orbit of nou
 | undecided | Nought not decided in 20,000 steps. | After 20,000 iterations it is still not clear whether this c belongs to the Mandelbrot set. |
 | pi, counting | Nought has taken ${n} steps, and is still here. | Starting from 0, the values have not run away after ${n} iterations. |
 | pi, done | Nought leaves after ${n} steps. ${n} × ${e} = ${p}. Nearer the pinch, this comes closer and closer to pi. | Starting from 0, the values run away after ${n} iterations. ${n} × ${e} = ${p}. If c moves straight towards −0.75, this product approaches pi. |
+| "Show me" at "Find pi", caption while the count runs | (none) | Counting iterations: ${n} |
+| The same, first count done, for 5 seconds (no full stop after the number) | (none) | This point is 0.001 above the neck. Its values run away after 3,143 iterations: 3,143 × 0.001 = 3.143 |
+| The same, second count done, until the visitor does something (no full stop) | (none) | Ten times closer, the values run away after 31,417 iterations: 31,417 × 0.0001 = 3.1417 |
 
 ## Hidden texts
 

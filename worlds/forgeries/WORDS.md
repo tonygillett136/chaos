@@ -147,6 +147,62 @@ A line is made of two sentences. The first says what was done, the second what c
 | The box with the link | Link to this land | Link to this landscape |
 | No graphics support | This needs a browser with WebGPU. | See the shared list. |
 
+## For the small next set (app_for3)
+
+Not on the page yet. These lines replace the present ones when that set is installed.
+On the whole page a **river** is a channel that drains at least 1/20 of the land. A smaller one, down to 1/400, is a **smaller stream**. Never "large rivers", because "river" already means the large ones.
+
+### Captions when two rains are compared
+
+| When | New words |
+|---|---|
+| Before any second rain, while the valleys fill (about 2 s) | The river valleys are smoothed away. |
+| One drop left out, rain begins | The same rain falls again, but with one drop missing. |
+| "Move one hill", while the hill moves and the rain begins | One hill is moved a little, and then the same rain falls again. |
+| The two lines that begin with "Calculating" | Delete. Nothing is calculated beforehand any more. |
+| Just as many drops elsewhere, rain begins | The same number of drops falls again, but in different places. |
+| Result, just as many drops elsewhere | Only the sentence from the next table. What was done has already been said when the rain began. |
+| Result, one drop left out | One drop of ${drops} was left out. (Or: A different drop was left out this time.) Then the sentence from the next table. |
+| Result, one hill moved | One hill was moved a little. Then the sentence from the next table. |
+| After the result, if anything is marked | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
+| After the result, if nothing moved (the picture then shows the rivers in gold) | The gold lines are the rivers, which ran in the same places both times. |
+
+R is the share of the rivers that moved, S the share of the smaller streams, in percent. Take the first row that is true. ${S} is a whole number. If S is under 1 in the last two rows, say only "Some of the rivers moved." or "Many of the rivers moved."
+
+| R | S | New words |
+|---|---|---|
+| under 0.05 | under 0.05 | The rivers and the smaller streams stayed where they were. |
+| under 0.05 | 0.05 to under 1 | The rivers stayed where they were, and less than 1% of the smaller streams moved. |
+| under 0.05 | 1 or more | The rivers stayed where they were, but about ${S}% of the smaller streams moved. |
+| up to 25 | under 1 | Most of the rivers and nearly all of the smaller streams stayed where they were. |
+| up to 25 | 1 or more | Most of the rivers stayed where they were, but about ${S}% of the smaller streams moved. |
+| over 25, under 50 | any | Some of the rivers moved, and so did about ${S}% of the smaller streams. |
+| 50 or more | any | Many of the rivers moved, and so did about ${S}% of the smaller streams. |
+
+### Under More
+
+| Where | Present words | New words |
+|---|---|---|
+| Note, something moved | Gold lines show where the rivers ran before. Silver lines show where they ran this time. | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
+| Note, nothing moved | The gold lines are the rivers, which ran in the same places both times. | unchanged |
+| Marks on the scale | wanted, dry, close, far | asked for, measured dry, small details, large shapes |
+| Marks that meet | (none) | Joined with "and", in that order: asked for and measured dry / small details and large shapes. Three: measured dry, small details and large shapes. If the words do not fit, leave them out, because the note says it. |
+| Number field for the dimension | Set dimension | Fractal dimension |
+| Number field for the sand | Sand number | Pattern number |
+| The same, spoken | Number of the sand. Type another whole number to get different sand. | Pattern number. Type another whole number to get different hills. |
+| Its tooltip | The same number and dimension always give the same dry sand. | The same pattern number and fractal dimension always give the same hills before the rain. |
+| Button | Different sand | Different hills |
+| Caption after it | The sand has changed. The same rain falls on it. | These are different hills, and they get the same rain. |
+| Button | (none) | Move one hill |
+| Note, one hill moved | (none) | The hill was moved by about 2% of the width of the sand. |
+| Note, dry, 2.00 asked for | The dry sand is smooth. | unchanged |
+| Note, dry, 2.01 to 2.05 asked for (the page makes 2.00) | The dry sand is smooth. | You asked for ${q}, but the page makes smooth sand for any number below 2.06. |
+| Note, dry, 2.06 or more asked for, measured under 2 | The dry sand is smooth. | You asked for ${q}. The sand is a little rough, but too little for our way of measuring to show. |
+| Note, planet | The sea and the pole were added. The back of the ball is a mirror image of the front. | (If the added land at the top cannot be noticed in the picture, only: The sea was added. The back of the ball is a mirror image of the front.) The sea and the land at the very top of the ball were added. The back of the ball is a mirror image of the front. |
+| Chosen: sand | This is the sand itself. | This is the normal view of the sand. |
+| Chosen: mountain | These are the same hills in the colours of a mountain range, from blue sea to white snow. | These are the same hills, coloured like a mountain range with a blue sea and white snow. |
+| Explanation page, "Different rain" | Just as many drops fall, but in different places. Unlike leaving out a single drop, this moves many of the rivers to other places, and the page tells you how large a share. | Just as many drops fall, but in different places. When only a single drop is left out, the rivers nearly always stay in place. This change moves many of the smaller streams, and the page tells you how large a share. |
+
 ## For the next set: roughness up to 3.00
 
 Not on the page yet. These lines replace the present ones only when the builder says that the wider range is in.
@@ -154,7 +210,7 @@ Not on the page yet. These lines replace the present ones only when the builder 
 | Where | Present words | New words |
 |---|---|---|
 | Slider or button gives rougher sand | This sand is rougher. The same rain falls on it. | This sand is rougher, and it gets the same rain. |
-| "Different sand" | The sand has changed. The same rain falls on it. | The sand has changed, and it gets the same rain. |
+| "Different hills" | These are different hills, and they get the same rain. | unchanged |
 | Set dimension, spoken | Fractal dimension to make the sand with, from 2 to 2.50 | Fractal dimension to make the sand with, from 2 to 3 |
 | Dimension out of range | Please type a number from 2 to 2.50. | Please type a number from 2 to 3. |
 | Note, dry, more than 2.50 asked for and at least 0.10 less measured | You asked for ${q}, and the dry sand measures ${a}. | You asked for ${q}, and the dry sand measures ${a}. Our way of measuring gives low values for very rough sand. |

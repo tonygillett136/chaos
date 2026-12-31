@@ -1,8 +1,8 @@
 # Strange Attractors, round 3: the engineer
 
-**NOT YET.** VERDICTLINE
+**NOT YET.** Everything of last time is mended and this copy runs as smoothly as the last. What stops it are the two faults the builder reports himself; I add one small fault of the picture.
 
-Frozen page `app_att3`, headless Chrome, this Mac mini, 31 December 2026, 13:27 to ENDTIME. Timings alone on the chip; the load of the whole machine stands beside them. Scripts and raw output: `review_board/attractors_r3/eng/`.
+Frozen page `app_att3`, headless Chrome, this Mac mini, 31 December 2026, 13:27 to 15:46. Timings alone on the chip; the load of the whole machine stands beside them. Scripts and raw output: `review_board/attractors_r3/eng/`.
 
 ## Last time's list
 
@@ -15,22 +15,22 @@ Frozen page `app_att3`, headless Chrome, this Mac mini, 31 December 2026, 13:27 
 | | Late frames | Pictures left out | Load |
 |---|---|---|---|
 | 2560x1440: opening, tree, number typed, dial dragged, back, there again, back, "Try a tiny change", Enter | 1 of 9,779 (33 ms, 18.7 s into the tree) | 0 | 14.1 to 11.8 |
-| Phone size: opening, tree, back, "Try a tiny change" | PHONELATE | 0 | 4.5 to 2.9 |
+| Phone size: opening, tree, back, "Try a tiny change" | 0 of 7,861 | 0 | 4.5 to 2.9 |
 
 Full size throughout. The tree's worst second costs 8.59 ms a picture, the way back 8.54, against 9 (load 6.1 to 5.1).
 
-**The dive:** DIVE
+**The dive:** over budget, no dearer than before. 2560x1440, 22 to 34 s of the opening, `app_att3`, `app_att2`, `app_att3` by turns (load 6.3 to 7.0): dearest second 10.6, 11.4 and 10.4 ms a picture. Over 9 ms at 23, 26, 27, 30 and 31 s in all three runs. The builder said 9.9 to 10.0; I get a little more, on a busier machine.
 
 ## The changed measures
 
 - **The finger: a fair measure.** 15 of 15 places pass; the largest jolt is .0282, at 290, 420 on the phone, against .0325 allowed. With a jolt planted, 0 of 15 pass; with the cloud slipping from the finger, 7 of 15. So the slip is caught in eight places only, and the three phone places I kept passed it with 2 to 7 px. If a slip that small is meant to be allowed, say so in the suite.
 - **The pinch that leaves the finger near the edge:** at 1220, 560 on the desktop 14% of the grains are in sight at the worst moment, and under 60% for .13 s. I would let that pass; nobody can judge a cloud in .13 s.
-- **The dive over budget:** DIVEJUDGE
+- **The dive over budget:** I would let it stand for this Mac. The same seconds ran live with 0 late of 2,700 frames, and six milliseconds of room are left. A chip a little over half as fast would be late here first, so it belongs on the list for the release.
 
 ## Must change
 
 1. **The two faults the builder reports himself** (brief, 12:05). Not looked at, counted as he asks: "Try a tiny change" after another rho lets the two grains fly under the old number, so the forecast is wrong; and the brass line stays where it was after Butterfly. The first makes the page say something untrue.
-2. **Fine level stripes in the bare sand when the tree's table opens.** 1280x720, first press on "Change one number", before the pen starts (rho still 28): right of the middle, a patch of thin horizontal lines with a slanting straight right-hand edge. Gone in the next picture, at rho 53. Faint, but it is the emptiest moment of the picture. `eng/shots/desk_b2.png`, around 900 to 990 across, 80 to 250 down. It is in `app_att2` too (`attractors_r2/eng/shots/desk_b2.png`); I missed it last time. I do not know the cause, nor how long it stands.
+2. **Fine level stripes in the bare sand when the tree's table opens.** 1280x720, first press on "Change one number", before the pen starts (rho still 28): right of the middle, a patch of thin horizontal lines with a slanting straight right-hand edge. Gone in the next picture, at rho 53. Faint, but it is the emptiest moment of the picture. `eng/shots/desk_b2.png`, about 860 to 1000 across, 80 to 240 down. It is in `app_att2` too (`attractors_r2/eng/shots/desk_b2.png`); I missed it last time. I do not know the cause, nor how long it stands.
 
 ## Holds
 
@@ -49,7 +49,7 @@ The words are plain. These made me stop:
 ## Wishes
 
 - The builder's `near.mjs` stops with an error on this copy and on `app_att2`: it asks for a pass called "draw", which is three passes while hidden grains are skipped. My mended copy is `eng/dive.mjs`.
-- 305 MB is the most of any world I have measured.
+- 305 MB of graphics memory at rest is a lot: Forgeries and The Chaos Game hold about 150 to 165 at the same size.
 
 ## Not checked
 
