@@ -53,6 +53,7 @@ Words used throughout: **zoom**, **edge**, **small copy** (always "almost", neve
 
 | When | Old words | New words |
 |---|---|---|
+| A new picture takes longer than 1.5 s (typed place, link, more iterations) | (none) | Calculating the new picture, which can take several seconds. |
 | Limit reached | This is as deep as this chip’s numbers can be trusted. Up goes back. | This is as far as you can zoom in here. Press Zoom out to go back. |
 | Typed deeper than that | That is deeper than this chip’s numbers can be trusted. | You cannot zoom in that far here. |
 | Link deeper than that | That link goes deeper than this chip’s numbers can be trusted. | This link leads to a place that is too deep to show here. |

@@ -48,3 +48,34 @@ page.evaluate: Error: no button less
 
 Node.js v22.17.1
 == film.mjs phone
+[slot] waited 2274 s
+a01 [1.2,"show","sand",1,"Smooth sand. No valley anywhere.",0]
+a05 [5.4,"show","sand",137,"",0]
+a09 [9.5,"show","sand",931,"Rain. Each drop moves a few grains.",0]
+a14 [14.7,"show","sand",2131,"Every small channel draws more water, and grows.",0]
+a20 [20.9,"show","sand",3567,"Nobody drew these valleys. Water did.",0]
+a26 [27.1,"show","sand",4773,"",0]
+a31 [32.2,"show","sand",4905,"Two drops, let go side by side.",0]
+a36 [37.4,"show","sand",5003,"",0]
+a44 [45.6,"show","sand",5106,"",0]
+b_more [45.6,"yours","sand",5129,"Side by side, then about half the land apart.",0]
+c_mountain [45.6,"yours","mountain",5129,"",0]
+c_map [45.6,"yours","map",5129,"",0]
+c_planet [45.6,"yours","planet",0,"Rougher sand, the same rule.",0]
+c_clouds [45.6,"yours","clouds",0,"",0]
+d_sand [45.6,"yours","sand",737,"The land as it lies.",0]
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: no button less
+    at window.press (<anonymous>:2:252)
+    at eval (eval at evaluate (:311:30), <anonymous>:1:5)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /Volumes/SSD1/code/research/chaos/review_board/forgeries_r1/eng/film.mjs:5:73 {
+  log: []
+}
+
+Node.js v22.17.1
+== hidden.mjs

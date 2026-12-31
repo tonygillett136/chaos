@@ -3,10 +3,10 @@ export class PictureError extends Error { constructor(reason, message) { super(m
 
 export async function openDevice() {
   if (!navigator.gpu) throw isSecureContext
-    ? new PictureError('missing', 'This needs a browser with WebGPU.')
-    : new PictureError('insecure', 'This needs https: browsers only allow WebGPU on a secure page.');
+    ? new PictureError('missing', 'This browser cannot show these pictures, because it does not support WebGPU. Please try an up-to-date version of Chrome, Edge or Safari.')
+    : new PictureError('insecure', 'The pictures only work at a secure address. Please open this page again at an address that starts with https.');
   const adapter = await navigator.gpu.requestAdapter({ powerPreference: 'high-performance' });
-  if (!adapter) throw new PictureError('no-adapter', 'This browser has WebGPU, but could not reach the graphics chip.');
+  if (!adapter) throw new PictureError('no-adapter', 'The browser could not use the graphics chip of this device. Restarting the browser may help.');
   const timed = adapter.features.has('timestamp-query');
   const device = await adapter.requestDevice({ requiredFeatures: timed ? ['timestamp-query'] : [] });
   return { device, timed };

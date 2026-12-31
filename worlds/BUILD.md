@@ -71,8 +71,12 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the Chaos Game, until app_cg3 is frozen (Toy Universes was, 09:47 to 10:12).
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: Attractors, until app_att3 is frozen.
 
 ## A check says what it saw (31 December)
 
 A check of layout first asserts that the thing it measures is there: exactly the intended buttons visible, two rows where two are meant, the panel really open. Toy's fit check passed 30 of 30 without ever showing the extra buttons; a planted fault gave it away. Forgeries and world 1: the same before your suites run.
+
+**A press on the caption** (31 Dec). Either it does something (World 1: opens its page) and the pointer shows a hand, or it goes through to the sand. Never nothing.
+
+**Timings and the load** (31 Dec). `--alone` keeps others off the graphics chip, not off the processor, and Tony works on this Mac too. slot.py now prints the load before and after every `--alone` run. A timing that fails with a load above 8 is repeated, never explained away; one that passes counts. Never stop or slow a program that is not ours. All our own processor work runs at `nice -n 10`, at most two at once per builder while the load is above 15.

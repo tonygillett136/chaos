@@ -77,10 +77,10 @@ A line is made of two sentences. The first says what was done, the second what c
 | kind `fewer` | One drop fewer. | One drop of ${drops} was left out. |
 | kind `another` | Another drop left out. | A different drop was left out this time. |
 | kind `other` | As many drops, elsewhere. | Just as many drops fell, but in different places. |
-| one drop, p under 0.05 | The rivers do not notice. | The rivers still run in the same places. |
-| other, p under 0.05 | No river moved. | The rivers still run in the same places. |
+| one drop, p under 0.05 | The rivers do not notice. | The rivers ran in the same places. |
+| other, p under 0.05 | No river moved. | The rivers ran in the same places. |
 | p from 0.05 to under 1 | ${p}% of the rivers moved. | Less than 1% of the rivers moved. |
-| p of 1 or more | ${p}% of the rivers moved. | About ${p}% of the rivers now run somewhere else. (Whole numbers.) |
+| p of 1 or more | ${p}% of the rivers moved. | About ${p}% of the rivers ran somewhere else this time. (Whole numbers.) |
 
 ## The panel under More
 
@@ -117,7 +117,7 @@ A line is made of two sentences. The first says what was done, the second what c
 | Button | Leave out one drop | Leave out one drop |
 | Button | Other rain | Different rain |
 | Note, nothing moved | Brass: the rivers, before and now. | The gold lines are the rivers, which ran in the same places both times. |
-| Note, something moved | Brass: the rivers before. Steel: where they run now instead. | Gold lines show the rivers before. Silver lines show where they have moved to. |
+| Note, something moved | Brass: the rivers before. Steel: where they run now instead. | Gold lines show where the rivers ran before. Silver lines show where they ran this time. |
 | Note | Here we left out 150 drops, one at a time. No river moved much. | We tried this with 150 drops, leaving out one at a time. No river moved much. |
 | Group | The shore and its ruler | How long is the shore? |
 | Buttons | Measure, Shorter, Longer | Measure, Shorter ruler, Longer ruler |

@@ -1,5 +1,5 @@
 // The opening: what the rule, the height, the hand and the eye are at each moment. A function of time alone, so that any moment can be drawn by itself.
-import { grasp } from './model/hold.js'; import { FERN } from './model/presets.js'; import { tie, seat, box } from './model/rules.js'; import { bendRule, gust, resize, through, WINDS, UNFURL } from './model/winds.js'; import { table, layTable, mix } from './model/address.js';
+import { FALLS, windy, airy } from './become.js'; import { grasp } from './model/hold.js'; import { FERN } from './model/presets.js'; import { tie, seat, box } from './model/rules.js'; import { bendRule, gust, resize, through, WINDS, UNFURL } from './model/winds.js'; import { table, layTable, mix } from './model/address.js';
 export const fern = tie(FERN, 1e-9), GRAINS = 940000, SPENT = 33000, SCALE = .335, SIT = [-.02, -1.02], UP = 1.02;
 const b0 = box(fern), SPAN = Math.hypot(b0[2] - b0[0], b0[3] - b0[1]), PARTS = ['turn', 'grow', 'twist', 'lop', 'slide', 'swing'];
 export const ease = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
@@ -16,18 +16,20 @@ const DANCE = [[11.2, {}], [18.4, peak(1, .45)], [22, mirror(peak(1, .3, .6))], 
   PLAIN = [...DANCE.filter(d => d[0] < 30), [32.5, mirror(peak(1, .2, .35))], [36.5, mirror(peak(1, .2, .55))], [40.5, peak(1, .2, .3)], [44, mirror(peak(1, .2, .5))], [48, peak(2, .3, .5)], [52, mirror(peak(1, .3, .7))], [56.5, peak(0, .3, .5)], [61, {}]], keyed = D => ({ T: D.map(d => d[0]), B: D.map(d => flat(d[1])) }), WIDE = keyed(DANCE), NARROW = keyed(PLAIN); let steps = WIDE;
 const later = [[0, .62, 0], [1, .42, 0], [3, .45, 1], [2, .5, 1], [4, .5, 0], [1, .45, 1], [0, .6, 1], [2, .55, 0]]; // after the first minute the winds go on, one every 15 seconds, for as long as anyone watches
 export const wander = t => { const k = Math.floor(t / 15), [w, q, m] = later[((k * 5) % 8 + 8) % 8], x = (t - 15 * k) / 15, s = Math.sin(Math.PI * x) ** 2, b = peak(w, q, .95 * s); return m ? mirror(b) : b; };
-const dance = t => t > 61 ? wander(t - 61) : t <= steps.T[0] ? {} : full(steps.B[0].map((_, j) => through(steps.T, steps.B.map(b => b[j]), t)));
+const dance = t => t > 61 ? add({}, wander(t - 61), windy(t)) : t <= steps.T[0] ? {} : full(steps.B[0].map((_, j) => through(steps.T, steps.B.map(b => b[j]), t)));
 const uncoil = t => gust(coil, Math.max(1e-6, t - OPEN));
 // The hand that shows how: it takes the end of a leaf, draws it down and lets go. The bend is the one a visitor's own pull would give.
 export const GHOST = { from: 23.9, to: 29.1, word: [3, ...Array(14).fill(1), 2, 1, 1, 1, 1, 1, 1, 1, 1], pull: [2.3, -2.6] };
 let pulled; const ghost = () => { if (!pulled) { const g = grasp(fern, GHOST.word), h = [g.home[0] + GHOST.pull[0], g.home[1] + GHOST.pull[1]]; let r; for (let k = 1; k <= 40; k++) r = g.to([g.home[0] + GHOST.pull[0] * k / 40, g.home[1] + GHOST.pull[1] * k / 40]); for (let k = 0; k < 20; k++) r = g.to(h); pulled = r.bend; } return pulled; };
 export const pull = t => { const a = t - GHOST.from, off = t - (GHOST.to - 1.6); return a < 0 ? 0 : off < 0 ? ease(.5, 2.9, a) : Math.exp(-2.4 * off) * Math.cos(7 * off); };
-export const bend = t => { let b = trailing(uncoil, t); b = add(b, trailing(dance, t)); const k = pull(t); if (Math.abs(k) > 1e-3) b = add(b, ghost(), k); return add(b, air(t, 1.5 * ease(3, 9, t))); };
-export const rule = t => apart(resize(bendRule(fern, bend(t), { tol: 1e-4 }), SPAN), ease(SECOND.at - 2.5, SECOND.at + 1.5, t));
+export const bend = t => { let b = trailing(uncoil, t); b = add(b, trailing(dance, t)); const k = pull(t); if (Math.abs(k) > 1e-3) b = add(b, ghost(), k); return add(b, air(t, 1.5 * ease(3, 9, t) * airy(t))); };
+export const rule = t => apart(resize(bendRule(fern, bend(t), { tol: 1e-4 }), SPAN), ease(SECOND.at - 2.5, SECOND.at + 1.5, t) * paired(t));
+/** 1 while two plants stand, 0 when the second has gone. */
+export const paired = t => 1 - ease(FALLS + 1.5, FALLS + 8.5, t);
 /** With two plants up, neither may reach the other: one that would is drawn in towards its root by just enough. k: how much of that is done, 0 to 1. */
 export function apart(r, k, b = k > 0 ? box(r, 1e-2) : null) { if (!(k > 0) || !b) return r; const f = Math.min(1, SECOND.room / (SCALE * (b[2] - b[0]))), q = 1 + (f - 1) * k; return q === 1 ? r : { maps: r.maps.map(m => ({ ...m, e: m.e * q, f: m.f * q })), stem: r.stem }; }
 /** On a tall screen the second plant stands close behind the first, rooted in the same strip of sand where it begins to rise, so that it looks out over the first. h: how high the eye is then; wide: how much of the pair's width it takes in. */
-export const TALL = { beside: [.52, .7], from: [.5, -1.6], room: 2.3, size: 1.27, h: .7, wide: .45 };
+export const TALL = { beside: [.52, .7], from: [.53, -1.6], room: 2.3, size: 1.27, h: .7, wide: .45 };
 export function settle(tall) { const b = tall ? TALL.beside : [2.75, -.55]; if (SECOND.beside === b || String(SECOND.beside) === String(b)) return; SECOND.beside = b; steps = tall ? NARROW : WIDE; SECOND.from = tall ? TALL.from : [2.3, -1.75]; SECOND.room = tall ? TALL.room : 2.62; SECOND.size = tall ? TALL.size : 1; mids.clear(); }
 /** The plant breathes: it leans out over us a little and back. Its leaves lie to either side of flat. */
 export const lift = t => { const b = 1 + .10 * Math.sin(.83 * t) + .06 * Math.sin(1.37 * t + 1); return { tip: 1.1 * b, bow: .6 * (1 + .15 * Math.sin(1.13 * t + 2)), splay: .10 + .035 * Math.sin(.71 * t) }; };
@@ -37,7 +39,9 @@ const middle = t => { let x = 0, y = 0, z = 0, a = 0, w = 0; for (let k = Math.f
 /** The second handful: when, from where, and where its plant stands. */
 export const SECOND = { at: 31.4, from: [2.3, -1.75], beside: [2.75, -.55], share: .4, lasts: 3.2, room: 2.62, size: 1 };
 // The eye: how far off, how high, how far round, how much it takes in the second plant.
-const EYE = [[0, .7, .4, -.1, 0], [2.4, 1.15, .2, 0, 0], [6, 1.6, .1, .10, 0], [9.5, 1.75, .1, .12, 0], [13, 1.8, .2, 0, 0], [17.5, 1.8, .1, -.16, 0], [22, 1.8, .16, 0, 0], [26, 1.85, .16, .06, 0], [29.4, 1.95, .24, .02, 0], [32.5, 2.3, .3, -.04, 1], [42, 2.3, .16, -.08, 1], [52, 2.35, .26, .06, 1], [62, 2.35, .3, .04, 1]], ET = EYE.map(e => e[0]), at = (j, t) => through(ET, EYE.map(e => e[j]), t);
+const EYE = [[0, .7, .4, -.1, 0], [2.4, 1.15, .2, 0, 0], [6, 1.6, .1, .10, 0], [9.5, 1.75, .1, .12, 0], [13, 1.8, .2, 0, 0], [17.5, 1.8, .1, -.16, 0], [22, 1.8, .16, 0, 0], [26, 1.85, .16, .06, 0], [29.4, 1.95, .24, .02, 0], [32.5, 2.3, .3, -.04, 1], [42, 2.3, .16, -.08, 1], [52, 2.35, .26, .06, 1], [62, 2.35, .3, .04, 1]], ET = EYE.map(e => e[0]);
+// When the second plant goes, the eye comes back to the first. This is laid over the way above, which stays as it is up to the fall.
+const ALONE = [[69.5, 1.95, .24, .03, 0], [78, 1.9, .2, 0, 0]], at = (j, t) => { const a = through(ET, EYE.map(e => e[j]), t), k = ease(FALLS, FALLS + 8.5, t); return k > 0 ? a + (through(ALONE.map(e => e[0]), ALONE.map(e => e[j]), t) - a) * k : a; };
 /** An eye that looks at (x, height) on the plant from so far off, so high, so far round. */
 export function eye(p) { return { ...room(p), p }; }
 /** bounce: what the room gives back where the lamp does not reach, so that the dark is brown and never black. pour: how wide the lamp's pool is. */

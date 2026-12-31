@@ -71,3 +71,9 @@ errs [[],[]]
 * asked for, and hidden at once {"hidden":0,"on":true}
 * stopped, hidden {"going":0.02472,"stopped":0.009434,"stopped, hidden":0.00021}
 == memory.mjs held
+[slot] waited 2343 s
+2560x1440 graphics MB [now, peak, objects] {"show":[163.4,163.4,15],"two plants":[163.4,163.4,15],"another":[163.4,163.4,15]}
+  heap [used, arrays] [2.8,1.4]
+phone graphics MB [now, peak, objects] {"show":[134.9,134.9,15],"two plants":[134.9,134.9,15],"another":[134.9,134.9,15]}
+  heap [used, arrays] [2.9,1.4]
+== memory.mjs left

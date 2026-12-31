@@ -54,7 +54,7 @@ export default {
           {
             "formula": "d*v*/d*t* = *u* − *v*"
           },
-          "With *g* = 0 this is a model that Dwight Barkley published in 1991. Under More, *b* is called threshold, *a* wave width, *e* delay and *g* crowding. *S* is an average of *u* around the patch, and range sets how far it reaches. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the swimmers, *b* is 0.07 and *g* is 2.5. We found the numbers for the swimmers by trying many, and waves held together by crowding were known before.",
+          "With *g* = 0 this is a model that Dwight Barkley published in 1991. Under More, *b* is called threshold, *a* wave width, *e* delay and *g* crowding. *S* is an average of *u* around the patch, and range sets how far it reaches. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.",
           "A real reaction has many more substances in it, and heart muscle is more complicated still. The left edge of the sand is joined to the right edge and the top to the bottom. The heights of the dunes, the colours and the sliding of the grains are ours, and the rule never looks at them."
         ],
         "read": [
@@ -71,13 +71,13 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. At every step a cell takes the average of its eight neighbours and adds a little, until it reaches the highest number allowed. Then it drops to the bottom and starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves."
+          "Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. A cell that is climbing takes the average of its eight neighbours at every step and adds a little, until it reaches the highest number allowed. At the next step it drops to 0. There it stays until the average of its neighbours is at least 1, and then it starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves."
         ]
       },
       {
         "head": "The story behind it",
         "text": [
-          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. The number in a cell says how ill it is. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry.",
+          "Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. The number in a cell says how ill it is. A healthy cell stays well until its neighbours are ill enough to infect it. After that it usually gets worse from step to step, and once it has been as ill as it can be, it is suddenly well again. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry.",
           "A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote this part of the program."
         ]
       },
@@ -91,7 +91,7 @@ export default {
           },
           {
             "title": "Make the cells climb more slowly.",
-            "text": "The number called Increment is what a cell adds at every step. When it is lowered from 5 to 2, a cell takes more than twice as long to climb from the bottom to the top, and the neat spirals break up into irregular patches.",
+            "text": "The number called Increment is what a climbing cell adds to the average of its neighbours. When it is lowered from 5 to 2, a cell takes more than twice as long to go from 0 to the top and back, and the neat spirals break up into irregular patches.",
             "show": "slow"
           }
         ]

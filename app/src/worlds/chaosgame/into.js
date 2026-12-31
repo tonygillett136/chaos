@@ -22,12 +22,30 @@ export function into(rule, lift, word, s, mirrored = false) {
   return { out: after(S, F), leaf: after(S, W), mirrored: turned, times: Math.sqrt(Math.abs(L[0] * L[3] - L[1] * L[2])) };
 }
 /** The leaf a grain lies in: its word up to the first letter that is not the stem's. Without a stem, up to where the piece is under half the size of the whole. */
-export function leafOf(rule, word) { if (rule.stem) { const i = word.findIndex(l => l !== rule.stem.to); if (i < 0 || i > 24) return null; const w = word.slice(0, i + 1); if (w[i] === rule.stem.map) { w[i] = rule.maps.findIndex((m, j) => m.w > 0 && j !== rule.stem.to && j !== rule.stem.map); } return w; } let k = 1; for (let i = 0; i < word.length; i++) { const m = rule.maps[word[i]]; k *= Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)); if (k < .5) return word.slice(0, i + 1); } return null; }
+export function leafOf(rule, word) { if (rule.stem) { const i = word.findIndex(l => l !== rule.stem.to); if (i < 0) return null; const w = [...word.slice(0, Math.min(i, 8)), word[i]]; if (w.at(-1) === rule.stem.map) { w[w.length - 1] = rule.maps.findIndex((m, j) => m.w > 0 && j !== rule.stem.to && j !== rule.stem.map); } return w; } let k = 1; for (let i = 0; i < Math.min(16, word.length); i++) { const m = rule.maps[word[i]]; k *= Math.sqrt(Math.abs(m.a * m.d - m.b * m.c)); if (k < .5) return word.slice(0, i + 1); } return null; }
 
 const smooth = (a, b, x) => { x = Math.min(1, Math.max(0, (x - a) / (b - a))); return x * x * (3 - 2 * x); }, table = A => [A[0], A[1], A[4], 0, A[5], A[6], A[9], 0, A[10], A[11], A[12], A[13], A[14]];
-/** For the chip: `depth` leaves deep on the road `path` (a list of words); 1.5 is halfway from the first leaf into the second. The leaf is given as many grains as keep it as thick as the plant was, and on arrival all. */
-export function dive(rule, lift, path, depth, shares) {
-  let mirrored = false, times = 1; const n = Math.min(path.length - 1, Math.floor(depth)); for (let i = 0; i < n; i++) { const g = into(rule, lift, path[i], 1, mirrored); mirrored = g.mirrored; times *= g.times; }
-  const s = Math.min(1, depth - n), g = into(rule, lift, path[n], s, mirrored), part = path[n].reduce((p, l) => p * shares[l], 1), given = Math.min(1, Math.max(part * (g.times ** 2 - 1), smooth(.45, 1, s))), gone = given + (1 - given) * (1 - smooth(.55, 1, s));
-  return { deep: [...table(g.leaf), given, gone, 1, ...table(g.out), 0, 0, 0], times: times * g.times, mirrored: s >= 1 ? g.mirrored : mirrored };
+/** The journey into a leaf takes GO seconds, quick at first and then slowly settling, and for REST more the plant one has left goes on out of sight. */
+export const GO = 3, REST = 3, LEAVE = GO + REST;
+export const way = c => { const x = Math.min(1, Math.max(0, c / GO)), y = x * x * 1.09 / (x + .09); return { s: 1 - (1 - y) ** 2.6, past: smooth(0, 1, Math.max(0, c - GO) / REST) }; };
+/** Where one is after the leaves `road`: the mirror image or not, and how many times smaller than the first plant. */
+export function depthOf(rule, lift, road) { let mirrored = false, times = 1; for (const w of road) { const g = into(rule, lift, w, 1, mirrored); mirrored = g.mirrored; times *= g.times; } return { mirrored, times }; }
+/** The near parts of the plant one leaves: stretches of its stem about the joint, and the leaves there. The word, whether it is a stalk, its share of the grains. */
+function parts(rule, word) {
+  const live = rule.maps.map((m, i) => i).filter(i => rule.maps[i].w > 0), t = rule.stem; if (!t) return live.filter(l => l !== word.at(-1)).slice(0, 8).map((l, i, a) => [[...word.slice(0, -1), l], 0, Math.min(.06, .36 / a.length)]);
+  const j = word.length - 1, on = k => Array(k).fill(t.to), leaves = live.filter(l => l !== t.to && l !== t.map), o = []; if (t.map >= 0) for (const k of [j, j + 1, j + 2, j - 1]) if (k >= 0) o.push([on(k), 1, .035]);
+  for (const k of [j, j + 1, j - 1]) if (k >= 0) for (const l of leaves) if (o.length < 8 && !(k === j && l === word[j])) o.push([[...on(k), l], 0, .06]); return o;
 }
+/** For the chip, c seconds into the journey into `word`. eye: { cam, tgt, lens, aspect } that will be there on arrival; room(v): a place of the plant in the room. */
+export function journey(rule, lift, word, mirrored, c, shares, eye, room) {
+  const { s, past } = way(c), g = into(rule, lift, word, s, mirrored), F = flip(mirrored), W = whole(rule, lift, word), share = word.reduce((p, l) => p * shares[l], 1), k = g.times, zero = [0, 0, 0, 0], J = room(at(after(F, W), zero));
+  // The leaf's own foot is on the sand well before it is grown, so that it never hangs in the air.
+  { const r0 = at(after(F, W), zero), r = at(g.leaf, zero), down = 1 - smooth(0, .7, s); [4, 9, 14].forEach((o, i) => { const d = r0[i] * down - r[i]; g.leaf[o] += d; g.out[o] += d; }); } const A = room(at(g.leaf, zero)), V = after(F, whole(rule, lift, rule.stem ? word.slice(0, -1) : [])), up0 = room(at(V, zero)), up1 = room(at(V, [0, 7, 0, .8])), tip = room(at(after(F, W), [0, 8, 0, 1]));
+  // The plant one leaves keeps upright, grows about the joint, and slides to the side its stem leans to (or, if it is upright, away from the leaf): on arrival its stem stands at the edge of the glass.
+  const lean = up1[0] - up0[0], side = Math.abs(lean) > .25 * Math.abs(up1[1] - up0[1]) ? Math.sign(lean) : tip[0] >= J[0] ? -1 : 1, f = eye.tgt.map((v, i) => eye.cam[i] - v), n = Math.hypot(...f), near = .12 * n, z = n - near, half = z * eye.aspect / eye.lens, end = room([0, 0, 0, 0]), go = smooth(.12, .97, s), X = eye.tgt[0] + side * .84 * half - end[0] + side * past * (1.5 * half + 4.4), push = [X * go, f[1] / n * near * go * .5, f[2] / n * near * go];
+  const w = [...word, ...Array(16).fill(0)].slice(0, 16), L = parts(rule, word), rowsOf = [], along = []; let sum = 0; for (const [p, stalk, q] of L) { const T = whole(rule, lift, p); sum += q; rowsOf.push(T[0], T[1], T[4], T[15], T[5], T[6], T[9], T[16], T[10], T[11], T[12], T[13], T[14], T[18], stalk, sum); along.push(T[19]); }
+  while (rowsOf.length < 128) rowsOf.push(0); while (along.length < 8) along.push(0);
+  return { deep: [...table(g.leaf), Math.min(.3, share * (k * k - 1)), 1, smooth(.15, .85, s), ...table(g.out), word.length, 1 - smooth(0, .3, s), mirrored ? -1 : 1, ...w, ...J, k, ...A.map((v, i) => v + push[i]), k ** .7, sum, L.length, 0, 0, ...along, ...rowsOf], s, times: k, mirrored: g.mirrored, out: g.out, leaf: g.leaf };
+}
+/** At rest in a leaf that is the mirror image. */
+export const REST_MIRRORED = (() => { const a = new Array(196).fill(0); a[14] = 2; return a; })();

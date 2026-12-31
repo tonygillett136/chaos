@@ -1,7 +1,7 @@
 """Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
 --first goes ahead of the queue: only for the world the lead has named (31 Dec); with --alone it takes the turns one by one as they fall free.
---alone waits until nobody else has a turn (for timings). Killed after --max seconds (default 300) so that nobody holds a turn for ever.
+--alone waits until nobody else has a turn (for timings), and prints the load of the whole computer before and after: other programs still run. Killed after --max seconds (default 300) so that nobody holds a turn for ever.
 Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
 import fcntl,os,signal,subprocess,sys,time
 D=os.path.join(os.environ.get('SLOTS','/tmp/chaos_slots'));os.makedirs(D,exist_ok=True)
@@ -31,6 +31,8 @@ if most>400 and not alone:long=take('long',fcntl.LOCK_SH,True)
 if gate:gate.close()
 w=time.time()-t0
 if w>2:print(f'[slot] waited {w:.0f} s',file=sys.stderr)
+load=lambda t:print(f'[slot] load {t}: '+' '.join(f'{x:.1f}' for x in os.getloadavg()),file=sys.stderr)
+if alone:load('at the start')
 p=subprocess.Popen(cmd,start_new_session=True)
 def stop(*_):
     for s in (signal.SIGTERM,signal.SIGKILL):
@@ -42,4 +44,5 @@ signal.signal(signal.SIGTERM,lambda *_:(stop(),sys.exit(143)))
 try:code=p.wait(most)
 except subprocess.TimeoutExpired:print(f'[slot] stopped after {most:.0f} s',file=sys.stderr);stop();code=124
 except KeyboardInterrupt:stop();code=130
+if alone:load('at the end')
 sys.exit(code)

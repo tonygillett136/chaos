@@ -267,3 +267,22 @@ Built in a scratch copy, not yet installed. What has been checked is said beside
 - The dimension stops at **2.50 for now**. The water is proven to 3.00 (WATER_AT_FULL_ROUGHNESS.md). Still to do for 3.00: a lower relief, the slider's place and the steepness taken from the land, a rain that waits a few seconds, and pictures, which nobody has seen above 2.5.
 - The drawing's height ceiling is the land's own highest point plus .03, and .30 at least. At 2.50 four sands reach .304 to .315, so the old fixed .30 cut their tops.
 - The page states what it measures on the visitor's own sand beside what was asked: at 2.50 the four sands measure 2.46 to 2.48.
+
+## The opening's pair, and the drying land (31 December, 10:31, working copy)
+
+- **The pair is chosen 24 steps after the last drop, not 80.** At 80 one of the two drops on the opening's own ridge ended in a hollow, so another ridge was taken, with its lines partly on dry sand and its ends outside the picture. In the 32-bit model at 768 cells the opening's ridge serves from step 0 to step 40 after the rain: both drops reach the edge, on two shores .37 apart, and 94% or more of each way lies in water after the first tenth. The check on the chip is queued.
+- **Do rivers stay as the land dries?** Visible water keeps to its old beds: none in a new place, under either rule, 80 to 800 steps after the rain (opening land). The lowest way down the sand does move: about a quarter of the channel network by 800 steps, 25.3% with the new settling rule and 26.4% with the old. So no sentence may say that rivers stay.
+- **Known weak:** some two minutes after the rain the great valley's bed has filled with settled sand and stands up as a bank.
+- **Clouds** are drawn from softened heights, and without the drops' ways.
+
+## The land after the rain, the drops' ways, and Clouds (31 December, 11:06, working copy)
+
+This replaces three points above: the settling rule for the drying film (dropped, it made no measured difference with the new rule), "Known weak: ... bank", and the made-up clouds.
+
+- **After the last drop the water does no more digging. This is a choice, not physics.** Over 100 steps its power to pick up and to lay down sand fades to nothing. What it still carries is taken away with it as it dries, and is counted as washed out. Reason: at the last drop the opening's rivers carry nearly as much sand as they have cut (.0082 against .0094), and in the model all of that settled in their own beds. Stopping only the digging did not cure it.
+- **Also a choice:** the air dries the land as slowly as in the rain at first, and fully only 500 steps after the last drop, so that the rivers still run while the two drops go down them.
+- **Depth of the largest river below its banks,** median, on the chip at 768 cells, in map widths, at the last drop / about 2 minutes / about 5 minutes later. Opening land .0103 / .0085 / .0084 (old rule .0103 / -.0053 / -.0142, so the bed stood above its banks). Land 5: .0023 / .0018 / .0018 (old -.0077 at the end). Land 6: .0022 / .0019 / .0019 (old -.0085). No needles on any of the three; the old rule built up to 125.
+- **The rain itself is unchanged:** the same checksum as the installed water at the last drop (step 4500, opening land).
+- **A drop in deep water keeps to the river's bed.** Before, it took the straightest way over the water's nearly flat surface and crossed shallows that are drawn as sand, while the words said "river". Share of the ways lying in drawn water after they first reach it, by a processor model of the drawing: 1.00 and 1.00 at step 24 (before .84 and .94), .85 and 1.00 at step 400 or so (before .62 and .73). My earlier figure of 87 to 96% counted water too thin to be drawn.
+- **Clouds is left out of this set.** After a second try, white heaps on blue still read as snow or a coast. The button is gone, an old link to it opens the sand, and the code stays.
+- **Cost of the rain:** worst second 13.9 ms of 16.7 at 2560x1440, measured by the engineer on app_for1. Not measured again on this copy.

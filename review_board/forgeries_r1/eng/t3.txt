@@ -1,1 +1,6 @@
 == minute.mjs big 72
+[slot] waited 2566 s
+load 4.7
+big {"o":{"the show":{"late":"0 of 4320","longest":17,"at":[],"drawn":4321,"script 50/99%":[0.1,0.5],"slowest":[[1.5,0,"show"],[0.8,1.4,"show"],[0.6,0,"show"],[0.6,1.3,"show"]],"level":0,"size":"2560x1440"},"a hand raining":{"late":"0 of 600","longest":17,"at":[],"drawn":601,"script 50/99%":[0.2,0.5],"slowest":[[0.6,24.9,"yours"],[0.6,24.9,"yours"],[0.5,24.9,"yours"],[0.5,24.9,"yours"]],"level":0,"size":"2560x1440"},"More open":{"late":"0 of 180","longest":17,"at":[],"drawn":181,"script 50/99%":[0.2,0.6],"slowest":[[2.2,24.9,"yours"],[0.6,24.9,"yours"],[0.6,24.9,"yours"],[0.6,24.9,"yours"]],"level":0,"size":"2560x1440"},"planet":{"late":"0 of 539","longest":17,"at":[],"drawn":540,"script 50/99%":[0.2,0.5],"slowest":[[0.6,24.9,"yours"],[0.5,24.9,"yours"],[0.5,24.9,"yours"],[0.5,24.9,"yours"]],"level":0,"size":"2560x1440"},"clouds":{"late":"0 of 540","longest":17,"at":[],"drawn":541,"script 50/99%":[0.2,0.5],"slowest":[[0.8,24.9,"yours"],[0.6,24.9,"yours"],[0.5,24.9,"yours"],[0.5,24.9,"yours"]],"level":0,"size":"2560x1440"},"mountain":{"late":"0 of 360","longest":17,"at":[],"drawn":361,"script 50/99%":[0.2,0.5],"slowest":[[0.6,24.9,"yours"],[0.5,24.9,"yours"],[0.5,24.9,"yours"],[0.5,24.9,"yours"]],"level":0,"size":"2560x1440"}},"mb":[150.6,178.9,32],"errs":[]}
+page errors []
+done

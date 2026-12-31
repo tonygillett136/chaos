@@ -15,3 +15,5 @@ Your job is to find what is wrong, not to approve. Claims made by the builder an
 Rules: every browser command goes through `python3 tools/slot.py --max SECONDS -- cmd` (timings with `--alone`); launch through `app_toy2/tests/ui/lib.mjs`. The queue for the chip can be long: plan few runs, each with many pictures. One command per turn, no waiting loops. No command over about two minutes. Change nothing outside your own report and scratch folder. Nothing is published, nothing goes into git.
 
 Write `review_board/toy_r2/<your name>.md`: PASS or NOT YET first; then the list of last time; then what must change now, most important first, each with how you saw it (time, size, steps, picture); then wishes, kept apart. Say what you did not check. Reply in ten lines at most.
+
+**Added 31 Dec, after the freeze, found by the builder reading the code:** a press that lands on the caption does nothing in this copy, though the pointer shows a hand; a cut that starts there is lost. Mended in the next set: presses go through the words to the sand. You need not report it again.

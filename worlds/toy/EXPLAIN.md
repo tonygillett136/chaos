@@ -39,7 +39,7 @@ There are 304 × 171 patches, and each has two numbers. The first, *u*, is how s
 d*u*/d*t* = *u*(1 − *u*)(*u* − (*v* + *b* + *gS*)/*a*)/*e* + the flow of *u* from the neighbouring patches
 d*v*/d*t* = *u* − *v*
 
-With *g* = 0 this is a model that Dwight Barkley published in 1991. Under More, *b* is called threshold, *a* wave width, *e* delay and *g* crowding. *S* is an average of *u* around the patch, and range sets how far it reaches. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the swimmers, *b* is 0.07 and *g* is 2.5. We found the numbers for the swimmers by trying many, and waves held together by crowding were known before.
+With *g* = 0 this is a model that Dwight Barkley published in 1991. Under More, *b* is called threshold, *a* wave width, *e* delay and *g* crowding. *S* is an average of *u* around the patch, and range sets how far it reaches. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.
 
 A real reaction has many more substances in it, and heart muscle is more complicated still. The left edge of the sand is joined to the right edge and the top to the bottom. The heights of the dunes, the colours and the sliding of the grains are ours, and the rule never looks at them.
 
@@ -49,11 +49,11 @@ To read next: Arthur Winfree's *When Time Breaks Down*, about waves in chemistry
 
 ## What you're looking at
 
-Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. At every step a cell takes the average of its eight neighbours and adds a little, until it reaches the highest number allowed. Then it drops to the bottom and starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves.
+Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. A cell that is climbing takes the average of its eight neighbours at every step and adds a little, until it reaches the highest number allowed. At the next step it drops to 0. There it stays until the average of its neighbours is at least 1, and then it starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves.
 
 ## The story behind it
 
-Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. The number in a cell says how ill it is. A healthy cell catches something from its neighbours, gets worse from step to step, and is suddenly well again when it is as ill as it can be. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry.
+Hodge was invented by Martin Gerhardt and Heike Schuster at the University of Bielefeld in Germany, and their name for it was the hodgepodge machine. The two told it as the story of a disease. The number in a cell says how ill it is. A healthy cell stays well until its neighbours are ill enough to infect it. After that it usually gets worse from step to step, and once it has been as ill as it can be, it is suddenly well again. On the screen this imaginary epidemic produced spirals like those seen in certain chemical mixtures, although the rule has nothing to do with chemistry.
 
 A. K. Dewdney described the machine in his *Scientific American* column in August 1988. The version here comes from CHAOS: The Software, the 1991 program by Autodesk on which this site is based. The writer and mathematician Rudy Rucker wrote this part of the program.
 
@@ -62,7 +62,7 @@ A. K. Dewdney described the machine in his *Scientific American* column in Augus
 **Watch Hodge begin.** The grid starts from random numbers, and you can watch the first blots turn into waves.
 [Show me]
 
-**Make the cells climb more slowly.** The number called Increment is what a cell adds at every step. When it is lowered from 5 to 2, a cell takes more than twice as long to climb from the bottom to the top, and the neat spirals break up into irregular patches.
+**Make the cells climb more slowly.** The number called Increment is what a climbing cell adds to the average of its neighbours. When it is lowered from 5 to 2, a cell takes more than twice as long to go from 0 to the top and back, and the neat spirals break up into irregular patches.
 [Show me]
 
 ## The maths
@@ -171,7 +171,7 @@ The state of this world is a list of events (`log` in `model/state.js`), so each
 | `spirals.shift` | Make the same cut slightly to one side | the same start and cut, then Try a tiny change | gold patches, then the line with the share that differs |
 | `spirals.swim` | Watch the small waves swim | rule Swimmers with its own start | small waves that travel |
 | `spirals.halve` | Cut a small wave from front to back | Swimmers, with a cut from nose to tail through one of them, start 'swimmers' seed 1 block 4; at step 400 a cut from (36.5, 84.8) to (36.5, 52.8), width 4 | five small waves where there were four |
-| `hodge.hodge` | Watch Hodge begin | rule Hodge, start Random (1991) | noise, then waves |
+| `hodge.hodge` | Watch Hodge begin | rule Hodge, start Random cells (called Random (1991) before) | noise, then waves |
 | `hodge.slow` | Make the cells climb more slowly | Hodge running, then `i` from 5 to 2, cells kept | the curls stay for about a second, then break up; after some 5 seconds irregular patches with few curls |
 | `eat.eat` | Watch the spirals form | rule Eat with its own start (1991, seed 1, block 20) | patches, then large spirals within half a minute (at 40 steps a second) |
 | `eat.every` | Let every neighbour eat | rule 'Eat, crisp' (Deterministic 1) from the same start | a very fine pattern that is settled after about 5 seconds |
@@ -187,6 +187,7 @@ Checked: I ran it, or read it in the source named. Reported: a search result or 
 | Statement | Source | State |
 |---|---|---|
 | The rule, its numbers, 304 × 171, joined edges | `model/excitable.js`, DESIGN.md | Checked |
+| Hodge: what a cell does at 0, while climbing and at the top | `table91` in `model/rules1991.js`, read; own run, two starts, 60 steps after step 300: a climbing cell rose in more than 99 of 100 steps at increment 5, and in about 91 to 92 at 2, hence "usually" | Checked |
 | Hodge from random numbers: blots at 20 to 50 steps, curls by 100, about 12 s at the page's pace | builder's run, one seed | Checked by the builder |
 | Smaller increment: more than twice as long, spirals break up | builder's run, one seed: back to 0 every 19 steps, not 9; my own program from the manual's rule, another start: every 22.7, not 9.0 | Checked for the time by both, for the look by the builder |
 | A front-to-back cut gives one more small wave | builder's run, 24 of 24 | Checked by the builder |
