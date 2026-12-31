@@ -1845,3 +1845,21 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 
 - Toy Universes, 17:54: set 3 opened from app/ without errors, World 1 after it. Frozen as app_toy3, round 3 brief in review_board/toy_r3, sent to all six. The engine in app/src/engine is open to the engine builder from now.
 - app_cg4 opened: 32 requests, none outside the copy, no errors.
+
+- Committed and pushed 45426f7 at 17:55 after the privacy scan.
+
+- 17:57: the Mac's own disk at 11 GB free, our scratch 84 GB (scratch copies of app/ with 850 MB of old pictures each). Rule added to BUILD.md; every builder asked to delete their own superseded copies.
+
+- Disk, 18:00: about 38 GB freed by the builders from their own copies; 49 GB free on the Mac's disk. S/forgeries (2.2 GB) and S/forg_water (5.2 GB) left as they are, no hurry.
+- Magnets: the false sentence reproduced on the old copy (6 places); the mend's run did not open (a name used twice), queued again. Hills: eyes gone, cones right at every strength, but at friction .7 and 5 a round table with a sharp edge and a huge shadow, in app/ and app_r7 too: not approved.
+- Chaos Game, next set: followed grain out of sight 0 s in the show on both sizes (model only). Way into a leaf: 60% fewer grains of the falling plant to be tried, strips first. Late picture falls at 0.0 s, as the page opens.
+- Forgeries: at most two pictures in flight written, pile.mjs queued; suites stopped after 4 of 42 (a drop out of the picture after "Try a tiny change" found and mended), all 42 again.
+- Mandelbrot panel set: labels 29, facts 47, needle 7 on the chip, all clean.
+- Chaos Game, 18:01: the 12 to 14 ms for the way into a leaf were measured before the fall of the old plant existed; app_cg4 never timed there. Corrected in the brief; timing queued. Step 1 (60% fewer grains while falling) saves little by the model.
+
+- Rival, Chaos Game round 4, 18:10: PASS (both musts mended, "the best stretch of the page"; scale line after two leaves out still to be looked at again). Wishes: the still stretch at 88 to 96 s, the change into Nautilus, the rust plant's foot behind the buttons at 60 s.
+
+- Chaos Game, next set, 18:20: after the fern drawn by one grain the untouched show goes into one of its leaves; the old plant falls as sand, the leaf stands alone, the Cabbage grows from it. Strips passed by the lead (worlds/progress/chaosgame_1830_into_grains_leaf.jpg), change to the Cabbage 2 s sooner. To try: the red leaf stays red until entered. Late pictures over three live runs 1, 1, 0, at 0.0 s.
+- Magnets: phone offers 9 of 9, still passed by the lead; planted faults of the return by the strip 3 of 3 caught; ball on strong hills not seen inside the hill at the usual places.
+
+- Passer-by, Magnets round 4, 18:20: PASS. "What's going on here?" answers what they wanted to know; the coffee story is what they would retell; about two minutes' stay. Wishes: shorter, the line about the blue grain nearer the top, "dark sand" looks orange. Magnets 2 PASS, 3 NOT YET, engineer to come. app_toy3 opened: 37 requests, none outside the copy, no errors.

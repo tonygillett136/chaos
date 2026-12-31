@@ -16,6 +16,8 @@ Rules: every browser command goes through `python3 tools/slot.py --max SECONDS -
 
 Write `review_board/chaosgame_r4/<your name>.md`: PASS or NOT YET first; then the list of last time; then what must change now, most important first, each with how you saw it (time, size, steps, picture); then wishes, kept apart. Say what you did not check. Reply in ten lines at most.
 
+**Correction (18:01):** the 12 to 14 ms for the way into a leaf were measured on an earlier copy, before the old plant fell; the frozen set is being timed now.
+
 **Queue:** `--first` is allowed for you, one run at a time.
 
 **Known and coming to every world with the next step of the shared engine, no need to report:** "Show me" at the top of the explanation; Undo beside the "Show me" just pressed; a world you have touched comes back as you left it when you return by the strip.

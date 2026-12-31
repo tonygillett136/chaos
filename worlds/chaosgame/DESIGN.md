@@ -248,3 +248,36 @@ On an upright phone the grain of a visitor's own game begins outside the left ed
 - **For the next set: the grain hops out of the picture.** After hard pulls its landings can lie outside. 150 runs of 20 s: the longest stretch 1.6 s, `app_cg3` 5.1 s. `clumsy.mjs` looks at a single moment and failed once on it.
 - **`deep_thin` is missed**: with 60% of the old plant's grains gone the edge looks a little sparser, but the plant is as solid as before (.896 against .895). To be sharpened by counting its grains (739,000 against 444,000 in that picture).
 - **Checks changed after failing:** `first` lost its check of the neighbours, `deep` got its waits back, `choose` waits 1.5 s by the real clock. The reasons are in ROUND4.md.
+
+## For the next set (begun 31 December 2026; nothing of it is installed)
+
+**The grain stays in the picture.** [model] It was lost for two reasons: it is put down beside the plant while the eye needs 3 s to get there, and after hard pulls that place is far outside; and who zoomed in during the first hops came nearer to the middle of them and not to the grain. Now it is put down as near to its place as can be seen, and while single hops can be followed the eye goes along just enough to keep it off the edge, at 3.5 units a second at most. The show's own game keeps its start and its eye exactly (`round.mjs`). `sight.mjs`, 40 games each on a wide window and a phone, longest time out of sight:
+
+| | y9, installed | next set |
+|---|---|---|
+| wide | 1.33 s | 0 s |
+| wide, zooming in meanwhile | 1.85 s | .77 s |
+| phone | 1.72 s | 0 s |
+| phone, zooming in meanwhile | 1.90 s | .32 s |
+
+Three planted faults fail it. Its limits (.5 s, .8 s, and .15 units for the eye in one picture) were set after the numbers. First try: the correction by small steps shot off near the horizon; it is now worked out from the floor under the edge. Not yet seen in a browser.
+
+**The way into a leaf, from 12 to 14 ms down to 9: a first idea.** On the way in, about 100,000 grains, a tenth, touch 60 to 70% of all picture points that are worked on (leaf 2 at 2.6 s: 13.6 of 18.9 million), because each of them is large. [model, without the fall] The drawing pass measured on 31 December follows them: about 1.1 ms and .37 ms for each million points touched by grains over 4 points in radius, within .4 ms at the six moments compared. The rest of a picture there costs about 7.7 ms (place 2.6, light and finish about 3.5, the others 1.6), so drawing may take 1.3 ms, not 5.7.
+
+1. **Fewer grains for the plant one leaves.** With 60% of its own grains gone it looked nearly as solid (.896 against .895; the edge a little sparser): that was the planted fault `deep_thin`. With its near parts thinned as much, drawing should fall to about 3 ms and the whole to about 10.7. [calculated]
+2. **The large grains drawn as small squares by the chip's own drawing units** and not point by point in a compute pass. How much that saves is not known; a trial has to say.
+3. If 1 and 2 do not reach 9: light and finish at a smaller size on the way, and only there.
+
+The first step is what `deep_thin` calls a fault. If it is built, the check must guard what is seen, how solid the plant looks, and the fault must be one that shows: with 95% of the grains gone the plant was still .835 solid, and the check's limit of .68 did not see that either.
+
+**The late picture is the first one.** In the repeat, y9 had one late picture again, and it came at 0.0 s, as the page opens; `app_cg3` had none. In the second pair neither had one. So in three runs y9 had 1, 1 and 0; the first run did not note its second. The coordinator: nobody sees it, no mend.
+
+**Correction (31 December, evening): the 12 to 14 ms were measured before the fall was built.** `leafcost.mjs` ran at 13:58; the installed set, in which the old plant falls, was made at 16:26 and has not been timed on the way in. ROUND4.md gives the figure as if it were the installed set's. By the model the fall has already made the drawing cheaper: 3.2 ms at its worst for the first leaf, where the older set took 4.1 in the timing. Being timed now.
+
+**Step 1 as the coordinator allows it** (the plant is untouched until it falls; `y11`, scratch): from the moment the fall begins, 60% of the old plant's grains go within half a second. By the model that takes about 1 ms off the drawing at 2.1 s, but only .2 to .4 at 1.7 to 1.9 s, where it is dearest, for until then the plant stands whole.
+
+**After the rival's pass in round 4, in the coordinator's order.**
+
+1. **88 to 96 s, the fern hardly changes.** Sketch (`y12`, scratch): at 90.2 s, three seconds after the fern stands, the untouched show goes into one of its leaves, with "This leaf is a small copy of the whole plant." on arrival. It need not come out again: the leaf is the plant, grain for grain (a leaf that is no mirror image), and the next change begins from there. "Press More to choose another shape." moves from 95.5 to 98 s. It happens in the rounds in which the grain draws the fern, the first and the third.
+2. **102 s, torn dark pieces.** This is the change into the *Cabbage* (first round), not into the Nautilus, which comes in the third. Both go through loose pieces of fern.
+3. **60 s, the foot of the rust plant is behind the buttons.**

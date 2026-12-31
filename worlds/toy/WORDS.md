@@ -2,8 +2,21 @@
 
 Old words are quoted exactly from the version being prepared on 31 December. Buttons that all worlds share are decided in `worlds/shared/WORDS.md`.
 
-Words used throughout: **wave** (the raised, coloured sand that moves), **small wave** (one of the moving pieces under high crowding), **spiral**, **rest**. "Swimmers" is only the name in the list of rules. Not used: wake, crowd, mind, bed, curl as a noun, pinch, grain as a measure, brass.
+Words used throughout: **wave** (the raised, coloured sand that moves), **small wave** (one of the moving pieces under high crowding), **spiral**, **rest**. "Swimmers" is the name in the list of rules only up to the set app_toy3; after that it is not used. Not used: wake, crowd, mind, bed, curl as a noun, pinch, grain as a measure, brass.
 {drag} needs no second version: "drag" is right for mouse and finger.
+
+## For the set after app_toy3
+
+Not on the page yet. These lines replace the present ones when that set is installed. "Swimmers" is then no longer used anywhere on the page. The name inside links and in the code stays, so that old links go on working.
+
+| Where | Present words | New words |
+|---|---|---|
+| Card and button of the rule | Swimmers | Small waves |
+| The rule chosen, once there is at least one small wave | Swimmers are small waves that travel on their own. Try cutting one from front to back. | These small waves travel on their own. Try cutting one from front to back. |
+| Starting pattern, only under that rule | Swimmers | Four small waves |
+| Help for "range" | Further: bigger swimmers. | Higher values make the small waves larger. (The rest of that help is in the table below.) |
+| Two different counts | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the shifted one. | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the one beside it. |
+| Explanation page, The maths | For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. | For the small waves, *b* is 0.07 and *g* is 2.5. |
 
 ## The shows (`scenes.js`)
 

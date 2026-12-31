@@ -1,0 +1,17 @@
+[slot] waited 799 s
+refused shader [words, exact, sorry, unhandled, errs] ["The map could not be drawn for these magnets. The swinging weights are still correct.",false,"",null,["map Error: planted\n    at GPUDevice.createComputePipelineAsync (<anonymous>:2:183)\n    at Object.compute (http://127.0.0.1:8798/app_r7/src/engine/gpu/gpu.js:56:21)"]]
+undo brings the map back; redo to the refused table says [true,"The map could not be drawn for these magnets. The swinging weights are still correct."]
+deep shader refused in a fall [words, view w, falling, exact, errs] ["The map could not be drawn for these magnets. The swinging weights are still correct.",null,true,false,["map Error: planted\n    at GPUDevice.createComputePipelineAsync (<anonymous>:2:182)\n    at Object.compute (http://127.0.0.1:8798/app_r7/src/engine/gpu/gpu.js:56:21)","map Error: planted\n    at GPUDevice.createComputePipelineAsync (<anonymous>:2:182)\n    at Object.compute (http://127.0.0.1:8798/app_r7/src/engine/gpu/gpu.js:56:21)"]]
+throws every frame ["Magnets and a pendulum has stopped because of an error. You can still use the other worlds. Play the 1991 version instead",6]
+throws five of every six ["",75]
+link good ["pendulum.1.1rhgjsc1wg23mc.eyJ2IjoxLCJydW","",1,[]]
+link another world ["boids.1.1rhgjsc1wg23mc.eyJ2IjoxLCJydWxlc","This link does not work, perhaps because part of it is missing.",0,[]]
+link cut short ["pendulum.1.1rhgjsc1wg23mc.eyJ2IjoxLCJydW","This link does not work, perhaps because part of it is missing.",0,[]]
+link one letter changed ["pendulum.1.1rhgjsc1wg23mc.eyJ2ajoxLCJydW","This link does not work, perhaps because part of it is missing.",0,[]]
+link no name ["1.1rhgjsc1wg23mc.eyJ2IjoxLCJydWxlcyI6eyJ","This link does not work, perhaps because part of it is missing.",0,[]]
+four films [type, s, MB]; heap before, after; gpu MB [[["video/mp4",11.2,19.6],["video/mp4",11.2,16.4],["video/mp4",11.2,19.3],["video/mp4",11.2,15.8]],[4,3],[6,3],[155.9,2,null,""],[]]
+device lost mid-film [["made",11.214700000762939,13242356],[false,null,true,null],[]]
+device gone for good mid-film ["The graphics chip has stopped responding. Please reload the page. Play the 1991 version instead","pending",["made",90.01480000019073,12810333],[]]
+hidden mid-film (said to the page, not a real hidden tab) [["AbortError","Stopped."],[false,null,true,""],[]]
+1991 opened 4 s mid-film [button in reach, outcome] [0,["made",15.334300000190735,22132489],[false,null,true,null],[]]
+done
