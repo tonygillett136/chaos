@@ -54,3 +54,34 @@ a_dust ["A pinch of dust, half ochre, half green.",28,0,1]
 b1 ["Sand marks the top of every swing.",28,0.45,1]
 b2 ["Sand marks the top of every swing.",28,1,1]
 b3 ["",55.8,0.97,1]
+b4 ["",128.2,1,1]
+b5 ["",214.6,0.99,1]
+b6 ["The storm has calmed into one loop.",330,0.99,1]
+b7 ["",330,0.97,1]
+b8 ["",330,0.97,1]
+c1 ["",330,0.76,1]
+c2 ["",330,0.34,1]
+c3 ["",330,0,1]
+c4 ["",330,0,1]
+c5 ["",330,0,1]
+c6 ["",330,0,1]
+d1 ["They should part on the dotted stretch.",330,0,1]
+d2 ["Now they part, on the dotted stretch.",330,0,1]
+errs [[],[]]
+== hidden.mjs
+[slot] waited 1213 s
+* never asked for ["no sound made","",false]
+* on {"seen":0.051564,"hidden":0.001219,"hiddenLater":0,"contextHidden":"running","jump":0.04,"again":0.036654}
+* on, then off, then hidden and shown [0.012134,"suspended",0.012134,"suspended",false]
+* off and hidden at once [0.011739,"suspended"]
+* asked for, and hidden at once {"hidden":0,"on":true,"shown":0.047418}
+* one value {"seen":0.043709,"hidden":0.00046,"again":0.044852}
+* its own tree {"seen":0.04222,"hidden":0.000509,"again":0.042431}
+* stopped {"going":0.054462,"stopped":0.000106,"stopped, hidden and shown":0}
+== memory.mjs held
+[slot] waited 1641 s
+2560x1440 graphics MB [now, peak, objects] {"open":[305.2,305.2,32],"its own tree":[254,305.2,32],"simplest rule":[254,305.2,32],"one value":[254,305.2,32],"dust":[305.2,305.2,32],"almost the same":[305.2,305.2,32]}
+  heap [used, arrays] [2.9,9.8]
+phone graphics MB [now, peak, objects] {"open":[277.3,277.3,32],"its own tree":[277.3,277.3,32],"simplest rule":[277.3,277.3,32],"one value":[277.3,277.3,32],"dust":[277.3,277.3,32],"almost the same":[277.3,277.3,32]}
+  heap [used, arrays] [3,9.8]
+== memory.mjs left

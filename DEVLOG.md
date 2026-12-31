@@ -968,3 +968,138 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 ## 31 Dec 2026, 07:55: Attractors: the small mend passed its checks on the installed page
 
 - Hanging dust 7/7 (up to 161,890 grains left standing before), page suite 6/6, typing 20/20 on the identical copy (2/20 before). One 404 in the console, probably the tab icon, to be confirmed. A link to 99.96 still stops the page about 50 ms until stage 3 goes in.
+
+## 31 Dec 2026, 07:59: Chaos Game round 2, referee: NOT YET, by a little
+
+- review_board/chaosgame_r2/referee.md. All five old points mended; the hopping game is honest on six sets. Must change: "One grain has drawn all of it." untrue on close-up sets (Atilla shows 7% of the hops, Faces 12%, Mtnrd 15%); the 1991 card covers the dice (already in work); after a finished game another set starts a new game from bare ground.
+- Triangle to fern: new way, the mirror of tree to triangle, small triangles become little ferns and gather; seen as a processor sketch only. Repo pushed, 0e0e525.
+
+## 31 Dec 2026, 08:02: Round of checks
+
+- 32 runs queued or running, oldest waiting 15 min; every builder has work queued. Toy Universes' planted faults, first two batches of the full run: 13 of 14 noticed; "both halves are said to live when they did not" was missed and needs a sharper test before the freeze.
+
+## 31 Dec 2026, 08:02: Chaos Game round 3 copy: the stops are gone, the referee's points mended
+
+- Longest frame, app_cg2 against the copy: opening at 30.4 s 28.7 to 2.1 ms; opening More 24.3 to 7.5; all the shapes 57.6 to 11.2; choosing a shape 35.6 to .7. Late frames 7 to 0. The press on a shape itself took 8.6 ms against the builder's limit of 8; the limit was changed to press plus frame under 16 ms and none late. Not rerun.
+- Close-up sets open whole for the game; a finished game is over; model checks 17/17 (app_cg2: 6). Dealing shader in Chrome 9/9, planted wrong deal caught.
+- Not installed. Strips of One grain and of changes 1, 2, 4 still to be seen.
+
+## 31 Dec 2026, 08:02: Attractors stage 3: the 24 values live without a late frame
+
+- 0 late of 4,441 at 2560x1440, longest 16.8 ms, full size (copy from before the last small changes: phone eye, single value's sand, lighter spill). With the tree's run both live conditions are met. Ragged start passed by the builder on film.
+- Left before app_att3: pinch rerun, link to 99.96 on both copies, phone film, small pictures under More, then all suites on the final copy.
+
+## 31 Dec 2026, 08:03: Forgeries: one raised cell does not move the rivers either
+
+- At 128 cells, 40 tries: a cell raised by .0001 of the width or one drop left out moves no river, though up to 45% of heights differ in some digit; raised by .001, none in 17 of 20, at most .53%. Every later drop elsewhere from the start: 39% smooth, 9% rough. So one drop is nothing, another storm is much. Check at 768 cells queued. The errata test was not found; what separates it is inferred.
+- Voss credited in README (Crossref record looked up; chapter not read). Not said to have coined the word: JSTOR Daily is reported to give it to Mandelbrot too.
+
+## 31 Dec 2026, 08:03: Mandelbrot: the long bare moment is on app_man1 and not on the present page (one run each)
+
+- Engineer's script, whole opening at 2560x1440 on a busy chip: app_man1 jumps to light 161 at 92.1, 92.9, up to 95.8 s and once at 66.7 s, largest step 150; present page largest step 4.9 in 7,153 frames. Light, not bare ground; the count over the whole opening is still to come.
+- Errors at a double loss: reported to come from the engine, not Mandelbrot: prepare.js calls other worlds' prepare without a device. starve 14/14 on the present page.
+
+## 31 Dec 2026, 08:03: Forgeries: the errata test does not contradict "The rivers do not notice"
+
+- The rival read the article (errata.page, watershed-shared-erosion-world-ai-agents) and code, ran nothing: it counts heights differing by more than 1e-9, about 87% of cells after one cell is lowered by a ten-millionth; it gives no share of rivers moved. To be set beside our "up to 45% of heights differ in some digit". Why 87 there and 45 here is not known.
+
+## 31 Dec 2026, 08:04: Chaos Game round 2, rival: NOT YET; the second minute decided
+
+- review_board/chaosgame_r2/rival.md (stills only). One grain is the best thing here, but the untouched page never shows it in 88 s; a shape chosen during a game starts from a dot; "One pull bends every leaf." stays after Undo; three changes in a row look like a screen saver.
+- Decided: after the first minute the show plays the game once on the dark stain, then makes one change, a different one each round. Walking into a leaf starts from the leaf's own rule colour.
+
+## 31 Dec 2026, 08:05: Chaos Game round 2, passer-by: PASS, with one repair
+
+- review_board/chaosgame_r2/passerby.md. All three old musts mended; "the untouched minute is the best of the worlds so far". One grain, from the press: dots until about 10 s, plainly a fern at 17 s (desktop), 19 s (phone), one run each. Repair: a shape chosen after One grain starts from one dot (in work). They would mention the game after "Your turn" if the fern is plain by about 8 s.
+
+## 31 Dec 2026, 08:10: Forgeries round 1, rival: NOT YET
+
+- review_board/forgeries_r1/rival.md (stills only). "These heights again" untrue for Planet and Clouds, which take new sand, and going back does not restore the rained-on land; the one-drop answer unreadable after zooming in; 45 to 66 s nearly one picture, no planet, cloud or coast in 87 s untouched. Their one change: the land you carved curls up into the planet, and the two drops run to different seas.
+- Chaos Game verdicts so far: passer-by PASS; explorer, referee, rival NOT YET; art director and engineer to come.
+
+## 31 Dec 2026, 08:12: Chaos Game round 3 copy: the second minute is written, nobody has seen it move
+
+- 74.5 s the fern lies down as a stain and the grain plays, standing again by about 92 s; "Press Play it. The dice are yours." at about 100 s; then one change a round: fern to Cabbage, tree to triangle, fern to Nautilus; rounds 80 s apart. A chosen shape pours at once and ends the game.
+- Arithmetic checks 11/11, 17/17, 35/35. No check yet that Undo clears the line about the pull. Strips queued.
+
+## 31 Dec 2026, 08:15: Chaos Game round 3 copy: the show plays the game; passed as strips
+
+- Lead saw the start of One grain on both sizes and the show playing it by itself (74 to 100 s): passed. Plainly drawn at 10 s (app_cg2: 17 and 19), a shape on the screen all the time. "It looks like nonsense. Wait." is no longer true and becomes "Nobody tells it where the fern is."
+- Forgeries: the referee's own 200 storms with one drop left out, five new pairings of storm and land: at most .09% of the rivers moved.
+- Attractors: pinch stays under the finger, suite 5/7; on the phone the eye moves too fast after release; slower release was the wrong remedy, a new one queued, limit unchanged.
+
+## 31 Dec 2026, 08:15: Forgeries: the carved land can become the planet
+
+- worlds/forgeries/evidence/world_paper_still.png (land 4, storm 7, 256 cells, drawn on paper, not by the page): map over half the ball, its mirror over the other half, slope kept so that rivers run to a coast; the two drops reach two shores about 70 degrees apart. Sea, pole and mirrored half are added and must be said. One land tried.
+- Approved as the end of the first minute, from about 46 s, on condition of stills in the page's own grain for three lands, a better pole, and then the curl in one movement. The rain comparisons follow after it.
+- Rival's three faults mended in the copy, test queued.
+
+## 31 Dec 2026, 08:21: Chaos Game round 3 copy: Cabbage, triangle and Nautilus passed as strips
+
+- app/tests/chaosgame/stills/show_cabbage.png, show_triangle.png, show_nautilus.png: passed by the lead. Found by the builder in the strips and mended, not filmed again yet: one empty picture between the fern's stain and the tree's; the triangle's way home ran without the new gathering.
+- Walking into a leaf merged into a second scratch copy; not yet run in a browser.
+- Forgeries, referee interim: the sea in Mountain climbs the hillside; one of the two drops stopped halfway down. Being tested by the referee.
+
+## 31 Dec 2026, 08:23: Mandelbrot: the bare ground check sees the long moment on app_man1
+
+- app_man1, whole opening, sand given three tenths of its time: 3,132 of 6,875 frames show bare ground, the dive into the last pool among them; 3/6. Scratch copy, a tenth of the time, last leg from 14 s before the landing: 0 of 4,925; 6/6. Whole opening on the present page and the scratch copy still to run.
+- Engineer's script on the present page, second run, at 1280x720: largest step 5.1 in 4,508 frames. dive 7/7.
+
+## 31 Dec 2026, 08:27: Forgeries: the two drops did not always arrive; mended in the copy
+
+- Referee's live run on app_for1: .64 of the land apart (claimed .43 to .47), the steel drop stuck halfway. Confirmed by the builder: a drop stopped at any dip, even a full river pool, and which dips exist shifts with the moment. "Two different rivers" never checked that both arrived.
+- Copy: a drop runs on over standing water; only a pair in which both arrive is used, else no words. 128 cells: two shores at 30 of 30 moments on the page's own land (25 before), 2 of 20 on two other lands, where real basins lie. 768 queued.
+- Sea climbing in Mountain: likely a slant from taking the table's slope out before setting the level; not reproduced yet.
+
+## 31 Dec 2026, 08:28: Round of checks
+
+- 35 runs waiting or running, oldest 28 min; a timing run alone on the chip holds the others at the moment. Every builder has work queued. Toy's third batch of planted faults: 4 of 5 noticed; "no beds are set aside on the way" missed.
+- Forgeries' new first minute seen as a strip: strong. Asked: repeated rains at most 8 s, river lines finer.
+
+## 31 Dec 2026, 08:31: Mandelbrot: why frames came late
+
+- Measured: a strip of sand takes as long as its longest single grain (86% of the measured time explained, 39% by the average grain the page reckoned with). A grain at the fixed limit of 4,000 turns held a strip about 11 ms. Mend in the scratch copy, not timed: each sheet its own limit, 2,000 to 4,000. Cost: on the worst sheet 1.71% of the land drawn black while moving, .89 before, under the 2% the notes promise.
+- Hum while paused shown on app_man1: .014 against .058 running, as the engineer measured. Mended copy queued.
+- Chaos Game: leaf, own shapes, stamps, saved pictures built in the scratch copy, none run in a browser. Forgeries: hidden first part of the repeated storms, fine nets, wet paths, level sea built, none seen.
+
+## 31 Dec 2026, 08:33: Chaos Game round 2, art director: PASS
+
+- review_board/chaosgame_r2/art_director.md. "Nothing must change; it stands beside world 1." Pair on the phone and background mended. So far passer-by and art director PASS; explorer, referee, rival NOT YET; engineer to come. stops.mjs 9/9 on the round 3 copy before the leaf was merged.
+
+## 31 Dec 2026, 08:34: Engine: the mend of prepare.js made smaller
+
+- First check timed out on both files, so nothing shown. Lead's decision: after a lost device the preparing ahead may stop for good (it only saves about half a second at a first opening); what must hold is no call without a device, nothing in the console, the page back, other worlds still open. Real tree with the trial flag: smoke 24/24, meets 8/8.
+
+## 31 Dec 2026, 08:36: Forgeries round 1, explorer: NOT YET
+
+- review_board/forgeries_r1/explorer.md. Clouds and Planet throw the land away; "Nearest ridge" feeble in 4 of 6; the ruler contradicts itself while the land moves; a checkerboard patch at full roughness; the slider changes the hills too (.42 agreement between its ends). Unsaid find: rain takes the dimension from 2.00 to 2.17 on smooth ground and from 2.50 to 2.00 on rough. Needed for a pass: type and show dimension and seed; move one hill.
+- Passer-by, hands off, interim: held 6 to 28 s and 33 to 43 s, gone at about 47 s.
+
+## 31 Dec 2026, 08:45: Chaos Game set closed; a real fault found; Attractors has a round 3 candidate
+
+- Chaos Game: in One grain the finger was looked for at the height of a standing plant, up to 57 pixels from the grain seen, so a press could restart the game. Also in app/ and app_cg2. Mended in the final copy (finger finds it at 30 of 30 hops, 5 of 30 before; browser run to come). Set closed, 32 files with checksums. The first 61 s must equal the old; from 61 s the rust plant falls into the second minute.
+- Attractors: candidate for round 3 put together, six small pictures under More, suites queued. Pinch on the phone .151 and .155 a frame against .147; the builder now measures jolts instead of speed; limit to be fixed from motions already passed before the rerun is read.
+- Forgeries, referee live: one drop left out moved nothing in 4 of 6 and .06% in two; other rain 36%.
+
+## 31 Dec 2026, 08:48: Chaos Game: the final copy did not open; mended
+
+- The More panel used a button before it was made. The node suites never built the page. New opens.mjs (no browser): broken copy fails with the browser's own error, mended copy 4/4, 80 buttons pressed. One browser turn lost. Noted in worlds/BUILD.md for all builders.
+- On the phone the eye leapt 37% nearer in one frame when One grain was pressed with both ferns standing (also in app/); now 4.7% at most. 36 planted faults.
+- Attractors: the limit for a jolt comes from motions the board has passed, measured on app_att2, written down before the result.
+
+## 31 Dec 2026, 08:49: Chaos Game: own shapes, stamps and saved pictures work in the browser
+
+- own.mjs 15/16 on the final copy; the sixteenth was the test's own mistake (it wanted a number refused that is allowed), queued again. Lead saw own_rule_more.png and own_phone.png: right.
+
+## 31 Dec 2026, 08:49: Forgeries round 1, referee: NOT YET
+
+- review_board/forgeries_r1/referee.md. The sea runs uphill in Map, Mountain and the shore (36 to 45% of the ground on the wrong side of a level sea); the printed dimension: the opening land measures 1.49 by the page's own way and 2.00 is printed, four of eleven places do so, and after rain no single number fits; "Every small channel draws more water, and grows." untrue for about a third of the wet ground; the two drops depend on timing.
+- Holds: one drop fewer (200 more drops, 191 moved nothing, at most .09%), other rain 36%, the ridge is a true watershed, the ruler's lengths at all five rulers.
+
+## 31 Dec 2026, 08:52: Forgeries: the carved land as a planet, in the page's own grain: passed as a still
+
+- worlds/progress/forgeries_two_lands_as_planets.png and forgeries_planet_close.png. The curl may now be built. To come: planet larger in the frame, paths long enough to follow. On the opening land the two drops reach the sea .12 of the land apart, either side of one headland.
+- Built in the copy, not run on the chip: nearest ridge at least a quarter apart (25 of 25 places at 256 cells), one level sea, two figures for the dimension after rain, large hills kept by the slider (.86 to .93 agreement, .12 to .38 before).
+- Rain roughened the ground in 30 of 30 runs at sliders 0, .3 and .6 and smoothed it in 30 of 30 at full (128 cells, two measures); near and far still to be told apart. Not said on the page yet.
+- The builder's test script had been running old tests; results from it before today do not count for the new copy.
+- A second agent started: chip against exact model at full roughness, and whether dimension 3 can be had.

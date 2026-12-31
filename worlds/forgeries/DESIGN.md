@@ -194,3 +194,41 @@ One numbered drop left out at a time, the storm run to its end, the rivers compa
 - **Tried for the rain and left out:** coarser drops, grains and sheen save nothing measurable. About 2.7 ms is each pixel's ray finding the land. Rays that stop early save 1.1 ms but move far slopes by 7 to 11 pixels; longer steps along the slope and an exact crossing cost what they save. Light worked out in quarters saves .25 ms of its own pass, hardly seen in the total.
 - **Sound** is built, silent, when the world opens: no gap at the first press.
 - **Planted faults:** 32, all noticed on the frozen copy. Six got past the tests at first, among them a wrong share of rivers moved and a left-out drop that fell all the same.
+
+## One cell raised, one drop fewer, or every later drop elsewhere (31 December, 08:02)
+
+"errata" (https://errata.page/articles/watershed-shared-erosion-world-ai-agents/, code github.com/ikorfale/errata-worlds; read by the rival, not by me, and not run) lowers one cell of an eroding island by a ten-millionth of its relief, lets the same drops fall on both copies, and after 33 ticks finds 87% of 65,536 heights apart by more than 1e-9. It counts heights, not moved rivers. A near neighbour, and worth naming. What follows is about this model only. Land 4, storm 7, 128 cells, the page's rules on the processor (`tools/onecell.mjs`, `tools/later_drops.mjs`). A river counts as moved when none of the other land's lies within a hundredth of the width.
+
+| Change | Tried | Rivers moved | Cells whose height differs at all | Cells differing by over .0001 of the width |
+|---|---|---|---|---|
+| One cell raised by .0001, same rain | 20 smooth | 0 in all 20 | 26% in the middle, 45% at most | .5% at most |
+| One cell raised by .001, ten times as much, same rain | 20 smooth | 0 in 17, .53% at most | 27%, 47% | 3.8% at most |
+| One drop left out, all others the same | 20 smooth | 0 in all 20 | 16%, 41% | .2% at most |
+| Every drop from the start elsewhere | 1 smooth, 1 rough | 39%, 9% | 97% | about 90% |
+| Every drop after the first tenth elsewhere | 1, 1 | 32%, 8% | 97% | not measured |
+| Every drop after half the storm elsewhere | 1, 1 | 14%, 5% | 97% | not measured |
+
+- **How it is counted matters:** a cell that differs in its last digit is "different", and by that count one small change here reaches up to 45% of the land while no river moves.
+- **What else falls matters more:** the same number of drops falling elsewhere does move rivers. (This is not what happens in "errata": there the later drops are the same for both. Why 87% there and at most 45% here is not known: grid, drops, rule and threshold all differ.)
+- So the sentence names the change: "One drop fewer." It never says "a small change".
+
+## Can the carved land become the planet? (31 December, 08:15)
+
+Asked by the rival and the lead. On paper, with the page's own land and storm at 256 cells: yes. Still: `evidence/world_paper_still.png`.
+
+- **Keep the slope, do not level it.** The high side of the land lies round the pole, its low edge under the sea. So rivers run downhill to a shore, at the roughness the land has (measured 2.00 when dry).
+- **No seam:** the map goes half round and its mirror image the other half. Left and right edges differ by .0017 of the width on average; mirrored they differ by nothing. The price: seen from the side the land is its own mirror image. The ball should show its face and sway, not turn all the way round.
+- **The sea** stands where 35% of the land lies under it. No low place is cut off from it.
+- **The two drops** from the ridge reach the shore .39 of the map's width apart, about 70 degrees, on two coasts with a headland between. It is one ocean: "two shores", not "two seas".
+- **Not true to scale:** the top of the map is squeezed towards the pole and the lower part stretched; the pole and the southern ocean are added.
+- Only this land has been tried.
+
+## Do the two drops always arrive? (31 December, 08:27)
+
+The referee saw the steel drop stop halfway. Confirmed: my earlier ".43 to .47 apart" held for the moments I had looked at, not for every moment.
+
+- **Cause:** a drop stopped in any hollow deeper than .001 of the width, counted on bare ground. A pool in a river bed is such a hollow, although it is full and the river runs through it. Which hollows there are changes with the moment the land is read.
+- **Now:** a drop runs over the water that stands there; only a hollow that is not full stops it. The opening takes only a pair in which both drops reach the edge, and first of all one that comes to two shores. If there is none, none is let go and the two lines about them are not said.
+- **At 128 cells, exact rules, land 4, storms 7, 8 and 9, ten moments each:** a pair with two shores at 30 of 30 moments; on bare ground at 25 of 30, and the old choice did not even look for it. (`tools/pairs.mjs`)
+- **Lands 5 and 6 (storms 8 and 9):** dunes close real basins there. Two shores at 1 of 10 moments each. Nothing may promise them on other sand.
+- At the page's own 768 cells: test written (`arrive.mjs`), result to follow.

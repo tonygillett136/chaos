@@ -56,3 +56,7 @@ World 1's row fits and stays as it is until the set is judged together.
 ## This folder is public now
 
 Since 31 December the folder is its own git repository, pushed to a public place. Only the lead commits and pushes. Write nothing private in any file: no names of other programs or projects on this machine, no personal details.
+
+## Open the page without a browser before you queue (31 December)
+
+A turn on the chip costs about 25 minutes of waiting. The Chaos Game lost one because its page stopped while loading, which its node suites could not see. Before you queue anything on a changed copy, build the whole page on a stand-in, run some seconds of frames and press every button; the Chaos Game's `opens.mjs` does it in under two minutes and can be copied. It does not see pictures or shader mistakes.

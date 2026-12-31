@@ -15,3 +15,30 @@
 * twice, a tenth of a second apart [true,{"made":3,"lost":2},{"mode":"show","t":[4.17,6.68],"drawn":110,"grains":467110,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":false,"level":0,"words":"Each grain finds its own way home.","errs":[],"unh":[],"sorry":""}]
 * five, two seconds apart [[[130.2,15],[130.2,15],[130.2,15],[130.2,15],[130.2,15]],{"mode":"show","t":[11.9,12.82],"drawn":38,"grains":133200,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":false,"level":0,"words":"","errs":[],"unh":[],"sorry":""}]
 == slow.mjs press,more,sharp
+[slot] waited 752 s
+* more {"More opened: handler":5.3,"gaps":{"late":"0 of 180","longest":17,"at":[]},"slowest frames":[19.3,18.8,15.2,14.5,13.1,12.3,12,10.9],"all shapes: handler":0.2,"gapsAll":{"late":"3 of 294","longest":50,"at":[[0.8,49.9],[1.2,50],[1.6,50]]},"slowestAll":[53.6,53,48.7,27.1,24.8,23.2,21.7,21.2],"1991 screen: handler":5.3,"gaps91":{"late":"0 of 180","longest":17,"at":[]},"slowest91":[6.6,5.2,4.9,4.7,4.6,4.5,4.5,4.4],"another shape with the 1991 screen open":[[6.2,37.4],[1.6,20.9],[0.9,12.6],[2.3,25],[1.5,29.3],[1,26.2],[2.7,28.3],[1.2,13.5]]}
+* press {"a press on a leaf, ms":7.8,"nextFrame":2.9,"let go":0.1,"a handful":0.3,"under the pointer, two plants":11.5,"another plant [press, slowest frame after]":[[0.6,45.1],[0.8,22.3],[0.7,28.4],[0.4,10.3],[0.5,15.4],[0.9,17.6],[0.6,26.3],[0.4,14.7],[0.6,21.9],[0.3,24.5],[0.5,29.3],[0.6,31.9]]}
+* sharp {"before, after 9 slow s, then every 8 s":[[0,"1280x720"],[3,"640x360"],[3,"640x360"],[3,"640x360"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"],[0,"1280x720"]],"now":{"late":"0 of 180","longest":17,"at":[]}}
+== film.mjs desk
+[slot] waited 1642 s
+a01 [2.6,"show","","","",0]
+a08 [9.9,"show","","","",0]
+a20 [22.2,"show","","","",0]
+a32 [34.4,"show","","","Another handful, from the wrong side.",0]
+a45 [47.7,"show","","","",0]
+a62 [64.9,"show","","","",0]
+b02 [67.1,"yours",1,"hop","One grain. Dice choose each hop.",0]
+b06 [71.4,"yours",7,"hop","",0]
+b12 [77.6,"yours",130,"hop","It looks like nonsense. Wait.",0]
+b18 [83.9,"yours",10833,"hop","",0]
+b24 [90.2,"yours",939999,"rise","",0]
+b28 [94.4,"yours",939999,"melt","One grain has drawn all of it.",0]
+b31 [97.6,"yours","","","One grain has drawn all of it.",0]
+b34 [100.8,"yours","","","",0]
+b40 [107.1,"yours","","","",0]
+c1 [108.3,"yours","","","You threw it there.",0]
+c4 [111.5,"yours","","","It still makes the same plant.",0]
+d1 [114.8,"yours","","","It still makes the same plant.",0]
+d2 [119,"yours","","","",0]
+errs [[],[]]
+== film.mjs phone

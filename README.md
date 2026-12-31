@@ -47,4 +47,6 @@ GNU General Public License, version 3: see `LICENSE`. The 1991 program was relea
 
 `app/src/worlds/pendulum/x1991/data91.js` contains fixed data from the 1991 release: palette, icons, layouts and letter shapes. The letter shapes come from `SYSTEM72.FNT`, a font that came with MetaWINDOW, and whether the 1991 release's licence covers them has not been settled.
 
+The sixth world takes its title from the 1991 program. Richard F. Voss wrote "Random Fractal Forgeries" (in *Fundamental Algorithms for Computer Graphics*, Springer, 1985, pp. 805–835).
+
 This project is not affiliated with Autodesk, James Gleick or the original authors.
