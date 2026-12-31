@@ -1,0 +1,24 @@
+cycles 60000
+run metashel /i && gamex
+wait 1.5
+key n*8
+wait 7
+shot gamex/preset_08_spirals
+key n
+wait 7
+shot gamex/preset_09_nooks
+key n
+wait 7
+shot gamex/preset_10_koch
+key n
+wait 7
+shot gamex/preset_11_chaos
+key n
+wait 7
+shot gamex/preset_12_surf
+key n
+wait 7
+shot gamex/preset_13_pincher
+key n
+wait 7
+shot gamex/preset_14_diamond

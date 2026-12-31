@@ -1,0 +1,3 @@
+cycles 20000
+wait 0.4
+seq start/boot 3 1

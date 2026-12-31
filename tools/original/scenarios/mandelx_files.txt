@@ -1,0 +1,16 @@
+cycles 100000
+run metashel /i && mandelx
+wait 1
+key alt+i alt+i
+load MSUN
+wait 20
+shot mandelx/file_MSUN
+load MCHARYBD
+wait 20
+shot mandelx/file_MCHARYBD
+load CJKITE
+wait 20
+shot mandelx/file_CJKITE
+load CJDRAGS
+wait 20
+shot mandelx/file_CJDRAGS

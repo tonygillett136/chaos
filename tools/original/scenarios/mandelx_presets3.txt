@@ -1,0 +1,24 @@
+cycles 100000
+run metashel /i && mandelx
+wait 1
+key alt+i alt+i
+key +*14
+wait 18
+key +
+wait 18
+shot mandelx/preset_15_mbozo
+key +
+wait 18
+shot mandelx/preset_16_feather
+key +
+wait 18
+shot mandelx/preset_17_nose
+key +
+wait 18
+shot mandelx/preset_18_seahorse
+key +
+wait 18
+shot mandelx/preset_19_warp
+key +
+wait 18
+shot mandelx/preset_20_lotus

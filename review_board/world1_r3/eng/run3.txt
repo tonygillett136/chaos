@@ -1,0 +1,8 @@
+desk MB [now, peak, count] [{"start":[177.9,177.9,32],"held":[274.8,283,48],"freed":[170.2,283,33],"fall":[274.9,275,49],"13 s later":[321.7,321.8,50],"3 more falls":[355,369.2,56],"held after falls":[388.7,388.7,68]},[],[]]
+phone 3x MB [now, peak, count] [{"start":[172.1,172.1,32],"held":[277.2,277.2,48],"freed":[166,277.2,34],"fall":[230.3,232.9,43],"13 s later":[265.8,265.8,44],"3 more falls":[272.2,272.3,44],"held after falls":[310.7,310.7,55]},[],[]]
+device lost in a fall [3 s later, at the end] [{"w":null,"falling":true,"exact":false,"ready":true,"sorry":""},{"w":0.001,"falling":false,"exact":true,"ready":true,"sorry":""},[]]
+rules changed, then held, in a fall [{"w":null,"falling":false,"exact":true,"ready":true,"sorry":""},{"w":null,"falling":false,"exact":true,"ready":true,"sorry":""},[]]
+25 stops and starts [{"w":2.289102634335146,"falling":false,"exact":true,"ready":true,"sorry":""},[260.7,[],561],[]]
+1000 let go [runs kept, MB of paths, link letters], frames a second after [[130,1.739584,62880],59,[]]
+the 4,097th start [["ok",4096,5000],[]]
+done

@@ -1,0 +1,2 @@
+import fs from 'node:fs'; import zlib from 'node:zlib'; // reads only the PNGs written by zoom/run.mjs (filter 0, RGB8)
+export const load = f => { const b = fs.readFileSync(f); let o = 8, z = [], W, H; while (o < b.length) { const n = b.readUInt32BE(o), t = b.toString('latin1', o + 4, o + 8), c = b.subarray(o + 8, o + 8 + n); if (t === 'IHDR') { W = c.readUInt32BE(0); H = c.readUInt32BE(4); } if (t === 'IDAT') z.push(c); o += 12 + n; } return { W, H, r: zlib.inflateSync(Buffer.concat(z)) }; };

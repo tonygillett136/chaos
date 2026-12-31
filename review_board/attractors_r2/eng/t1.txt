@@ -1,0 +1,23 @@
+== minute.mjs big opening,crown,typed,drag,back,again,back2,same,enter
+[slot] waited 538 s
+load 25.9
+big opening {"pressed":0,"size":"2560x1440","scale":1,"frames":2700,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[1.9,"pinch 11",-1,"at 41.1"],[1.3,"pinch 11",-1,"at 40.9"],[1.1,"pinch 11",-1,"at 41.1"],[1,"pinch 11",-1,"at 41"]],"errs":[]}
+big crown {"pressed":5.4,"size":"2560x1440","scale":1,"frames":3120,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.9],"slowestScript":[[2.2,"pinch 11",1.18,"at 2.2"],[1.3,"pinch 11",1.23,"at 2.3"],[1.2,"pinch 11",1.2,"at 2.3"],[1.2,"pinch 11",7.49,"at 21.2"]],"errs":[]}
+big typed {"pressed":16.2,"size":"2560x1440","scale":1,"frames":361,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.3],"slowestScript":[[0.4,"pinch 11",15.47,"at 1.1"],[0.3,"pinch 11",15.19,"at 0.2"],[0.3,"pinch 11",15.19,"at 0.2"],[0.3,"pinch 11",15.2,"at 0.2"]],"errs":[]}
+big drag {"pressed":0.3,"size":"2560x1440","scale":1,"frames":240,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.3],"slowestScript":[[0.4,"pinch 11",17.15,"at 0.7"],[0.4,"pinch 11",17.36,"at 1.4"],[0.3,"pinch 11",16.93,"at 0.1"],[0.3,"pinch 11",16.99,"at 0.2"]],"errs":[]}
+big back {"pressed":2.2,"size":"2560x1440","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[0.3,"pinch 11",17.99,"at 0"],[0.3,"pinch 11",18,"at 0.1"],[0.3,"pinch 11",18.01,"at 0.1"],[0.3,"pinch 11",18.04,"at 0.2"]],"errs":[]}
+big again {"pressed":1.9,"size":"2560x1440","scale":1,"frames":480,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.3],"slowestScript":[[0.7,"pinch 11",21.08,"at 2.2"],[0.5,"pinch 11",21.4,"at 3.6"],[0.4,"pinch 11",21.23,"at 2.9"],[0.4,"pinch 11",21.47,"at 3.9"]],"errs":[]}
+big back2 {"pressed":2.2,"size":"2560x1440","scale":1,"frames":600,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[0.3,"pinch 11",22.48,"at 0.1"],[0.3,"pinch 11",22.51,"at 0.2"],[0.3,"pinch 11",22.56,"at 0.4"],[0.3,"pinch 11",22.63,"at 0.7"]],"errs":[]}
+big same {"pressed":2,"size":"2560x1440","scale":1,"frames":1200,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.5],"slowestScript":[[0.9,"pinch 13",-1,"at 1.7"],[0.8,"pinch 13",-1,"at 18.3"],[0.7,"pinch 13",-1,"at 1.4"],[0.6,"pinch 13",-1,"at 1.3"]],"errs":[]}
+big enter {"pressed":0.4,"size":"2560x1440","scale":1,"frames":240,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.9],"slowestScript":[[1.4,"pinch 13",-1,"at 3.7"],[1.2,"pinch 13",-1,"at 3.5"],[0.9,"pinch 13",-1,"at 1.8"],[0.4,"pinch 13",-1,"at 1.9"]],"errs":[]}
+page errors []
+== minute.mjs phone crown,drag,back,same,enter
+[slot] waited 694 s
+load 6.7
+phone crown {"pressed":3.7,"size":"1170x2532","scale":1,"frames":3120,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.7],"slowestScript":[[2,"pinch 10",1.12,"at 2.2"],[1.1,"pinch 10",10.79,"at 34.1"],[1,"pinch 10",4.62,"at 11.7"],[1,"pinch 10",9.36,"at 28.4"]],"errs":[]}
+phone drag {"pressed":0.2,"size":"1170x2532","scale":1,"frames":240,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.4],"slowestScript":[[0.5,"pinch 10",15.85,"at 2.7"],[0.4,"pinch 10",15.95,"at 3.1"],[0.4,"pinch 10",15.08,"at 0"],[0.4,"pinch 10",15.52,"at 1.3"]],"errs":[]}
+phone back {"pressed":2.6,"size":"1170x2532","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[0.3,"pinch 10",16.19,"at 0.1"],[0.3,"pinch 10",16.25,"at 0.4"],[0.3,"pinch 10",16.7,"at 2.2"],[0.3,"pinch 10",17.22,"at 4.4"]],"errs":[]}
+phone same {"pressed":1.4,"size":"1170x2532","scale":1,"frames":1200,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.4],"slowestScript":[[0.9,"pinch 12",-1,"at 1.7"],[0.8,"pinch 12",-1,"at 1.3"],[0.7,"pinch 12",-1,"at 18.3"],[0.6,"pinch 12",-1,"at 1.6"]],"errs":[]}
+phone enter {"pressed":0.2,"size":"1170x2532","scale":1,"frames":240,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[0.3,"pinch 12",-1,"at 0.7"],[0.3,"pinch 12",-1,"at 2.5"],[0.3,"pinch 12",-1,"at 3.2"],[0.3,"pinch 12",-1,"at 3.7"]],"errs":[]}
+page errors []
+done

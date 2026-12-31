@@ -1,0 +1,6 @@
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+key d*3
+seq attractx/tl_horseshoe 9 0.5 log

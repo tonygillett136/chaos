@@ -1,0 +1,71 @@
+== all | /Volumes/SSD1/code/research/chaos/review_board/chaosgame_r1/eng/planted.mjs
+planted: never_softer | the picture never gives way on a slow machine
+planted: throw_elsewhere | a handful falls on the other side from where you pressed
+planted: faster_dead | Faster does nothing
+planted: wheel_dead | the wheel does nothing
+planted: even_dead | Even out does nothing
+planted: one_sound | the note never sinks as the stem bends
+planted: wrong_plant | every plant of 1991 is the next one in the list
+planted: undo_twin | undo of a handful leaves its plant standing
+planted: buffers_leak | closing frees none of its buffers
+planted: words_wrong | the words after a handful say the opposite
+planted: link_no_throws | a link forgets the handfuls
+[slot] waited 623 s
+seen {"thrown at 1.5, falls at":-1.5,"after undo a second plant stands":true,"handfuls in the link":0,"speed":1,"wheel moved the eye":false,"Even out changed the weights":false,"landed":"It makes a different plant.","MB left after closing":114.4}
+== all | app_cg1/tests/chaosgame/hand.mjs
+planted: never_softer | the picture never gives way on a slow machine
+planted: throw_elsewhere | a handful falls on the other side from where you pressed
+planted: faster_dead | Faster does nothing
+planted: wheel_dead | the wheel does nothing
+planted: even_dead | Even out does nothing
+planted: one_sound | the note never sinks as the stem bends
+planted: wrong_plant | every plant of 1991 is the next one in the list
+planted: undo_twin | undo of a handful leaves its plant standing
+planted: buffers_leak | closing frees none of its buffers
+planted: words_wrong | the words after a handful say the opposite
+planted: link_no_throws | a link forgets the handfuls
+[slot] waited 697 s
+17 of 17 passed (17 expected)
+== all | app_cg1/tests/chaosgame/bench.mjs
+planted: never_softer | the picture never gives way on a slow machine
+planted: throw_elsewhere | a handful falls on the other side from where you pressed
+planted: faster_dead | Faster does nothing
+planted: wheel_dead | the wheel does nothing
+planted: even_dead | Even out does nothing
+planted: one_sound | the note never sinks as the stem bends
+planted: wrong_plant | every plant of 1991 is the next one in the list
+planted: undo_twin | undo of a handful leaves its plant standing
+planted: buffers_leak | closing frees none of its buffers
+planted: words_wrong | the words after a handful say the opposite
+planted: link_no_throws | a link forgets the handfuls
+[slot] waited 839 s
+27 of 27 passed (27 expected)
+== all | app_cg1/tests/chaosgame/clumsy.mjs 3 14
+planted: never_softer | the picture never gives way on a slow machine
+planted: throw_elsewhere | a handful falls on the other side from where you pressed
+planted: faster_dead | Faster does nothing
+planted: wheel_dead | the wheel does nothing
+planted: even_dead | Even out does nothing
+planted: one_sound | the note never sinks as the stem bends
+planted: wrong_plant | every plant of 1991 is the next one in the list
+planted: undo_twin | undo of a handful leaves its plant standing
+planted: buffers_leak | closing frees none of its buffers
+planted: words_wrong | the words after a handful say the opposite
+planted: link_no_throws | a link forgets the handfuls
+[slot] waited 750 s
+8 of 8 passed (8 expected)
+== all | app_cg1/tests/chaosgame/chip.mjs
+planted: never_softer | the picture never gives way on a slow machine
+planted: throw_elsewhere | a handful falls on the other side from where you pressed
+planted: faster_dead | Faster does nothing
+planted: wheel_dead | the wheel does nothing
+planted: even_dead | Even out does nothing
+planted: one_sound | the note never sinks as the stem bends
+planted: wrong_plant | every plant of 1991 is the next one in the list
+planted: undo_twin | undo of a handful leaves its plant standing
+planted: buffers_leak | closing frees none of its buffers
+planted: words_wrong | the words after a handful say the opposite
+planted: link_no_throws | a link forgets the handfuls
+[slot] waited 739 s
+8 of 8 passed (8 expected)
+done

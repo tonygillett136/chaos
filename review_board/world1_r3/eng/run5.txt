@@ -1,0 +1,21 @@
+app_r2 load 3.3 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"3 of 236","2566x1443"],[4,"66 of 173","2566x1443"]],"ms each, back to back":[5.63,5.63,5.7,5.71,5.72]}
+app_r3 load 2.8 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"73 of 167","2566x1443"],[4,"105 of 126","2566x1443"]],"ms each, back to back":[7.83,7.89,7.89,7.92,7.92]}
+app_r3 load 2.3 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"73 of 168","2566x1443"],[4,"104 of 124","2566x1443"]],"ms each, back to back":[7.95,7.95,7.97,7.98,8.07]}
+app_r2 load 2.3 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"4 of 235","2566x1443"],[4,"69 of 171","2566x1443"]],"ms each, back to back":[5.68,5.69,5.76,5.78,5.79]}
+app_r2 load 1.9 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"4 of 235","2566x1443"],[4,"68 of 172","2566x1443"]],"ms each, back to back":[5.67,5.68,5.72,5.74,5.76]}
+app_r3 load 1.3 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"72 of 168","2566x1443"],[4,"104 of 125","2566x1443"]],"ms each, back to back":[7.88,7.91,7.93,7.94,7.94]}
+app_r3 load 1.4 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 240","2566x1443"],[3,"72 of 167","2566x1443"],[4,"103 of 123","2566x1443"]],"ms each, back to back":[7.94,8,8.02,8.02,8.03]}
+app_r2 load 1.3 {"exact":true,"redraws":[[1,"0 of 240","2566x1443"],[2,"0 of 241","2566x1443"],[3,"6 of 234","2566x1443"],[4,"70 of 169","2566x1443"]],"ms each, back to back":[5.68,5.69,5.78,5.79,5.81]}
+== lostcheck
+{"lost":true,"ready":false,"stopped":false,"words":""}
+FAIL planted: a lost device is never rebuilt -> a lost graphics device comes back: spread 38.6
+ok   planted: the twin is never found -> the first offer lets one go that ends elsewhere: 2 "Every place we tried ends the same way. Try moving a magnet."
+FAIL planted: touchstart prevented (a harmless change: it should not fail) -> a phone shows a picture: brightness 108, spread 47.8, a tap lets go: true
+FAIL planted: the picture is not told whom to tell when it fails -> a picture that cannot be drawn says so
+FAIL planted: the picture says it failed and nobody listens -> a picture that cannot be drawn says so
+FAIL planted: closing leaves the graphics device and the worker -> closing the world leaves nothing running: 0 frames asked for, 0 controls left 
+FAIL planted: the sand keeps drawing behind 1991 -> the sand goes on after 1991 is closed
+FAIL planted: sound goes on when hidden -> sound follows the motion: 0.0656 swinging, 0.0134 at rest
+FAIL planted: no way out of an endless start -> a slow start says so: false,true,false
+1 of 9 passed (9 expected)
+done

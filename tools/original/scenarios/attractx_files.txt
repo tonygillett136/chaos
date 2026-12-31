@@ -1,0 +1,25 @@
+cycles 60000
+run metashel /i && attractx
+wait 2
+key alt+i
+load RINGS
+wait 9
+shot attractx/file_RINGS
+load LOGZOOM
+wait 9
+shot attractx/file_LOGZOOM
+load LOG7
+wait 9
+shot attractx/file_LOG7
+load LOGCLASH
+wait 9
+shot attractx/file_LOGCLASH
+load HUMP5
+wait 9
+shot attractx/file_HUMP5
+load TRUMPETS
+wait 9
+shot attractx/file_TRUMPETS
+load YCURVES
+wait 9
+shot attractx/file_YCURVES

@@ -1,0 +1,161 @@
+# Toy Universes: groundwork design (30 December 2026)
+
+[M] measured here, by the test named. [R] reported by others. [E] estimated. [J] judgement. All steps, sizes and counts are on a bed of 304 by 171 cells that wraps, unless said.
+
+## The wonder
+
+**Cut it in half, and both halves grow back.**
+
+The risk test is a **yes** (`tests/swimmers.mjs`, `story.mjs`). It is not a separate world: it is the opening rule with one more number, *how much each ripple minds a crowd*. Turn that number to nothing and every swimmer opens into a pair of spirals that flood the bed. Turn it up slowly and the spirals tear into swimmers. So the plan's opening was sound but second best [J]: spirals breeding from a cut must be explained; this need not be.
+
+**The rule.** Barkley's excitable medium (1991), with waking made harder by the average firing within reach: `u' = u(1-u)(u-(v+b+gS)/a)/e + lap u`, `v' = u-v`. Ripples: b .06, g 0. Swimmers: b .07, g 2.5, S over a round-topped patch reaching 54 cells. No training, no copied pattern; the numbers came from our own search. Travelling spots held together by long-range inhibition are known: Krischer and Mikhailov, *PRL* 73 (1994) 3165 [abstract read]. I found nothing on cutting them, after two searches only: **claim no novelty**.
+
+| Test | Result [M] |
+|---|---|
+| Half wiped away, any angle | 72 of 72 angles regrew whole; at 10 of them, two whole swimmers. 16 of 16 again in the test |
+| Cut nose to tail, 4 cells wide | Two whole swimmers |
+| Careless cut, 4 wide, any angle through it | 40 trials: two in 32, one in 8, none dead. 10 wide: 6 of 40 die |
+| Same line, a hair thinner | 3.08 cells closes, 3.13 makes two |
+| Left alone | 20,000 steps: one swimmer, 64 to 72 firing cells |
+| Control: crowd number at 0 | Floods the bed, no size of its own |
+| Grid twice as fine | Still regrows (8 of 8) and divides; 16% larger, 13% faster |
+| 32-bit | Regrows and divides |
+| Lenia's Orbium, halved | Died 24 of 24 [R, design round 1]. I did not search other Lenia species |
+
+## The first minute (`tests/story.mjs`, `evidence/first_minute.png`)
+
+120 steps a second. The view starts close, about 120 cells wide, and draws back [J]; the swimmer is small on the whole bed.
+
+| Time | What happens | Proof [M] | Words |
+|---|---|---|---|
+| 0 s | One ripple swims across bare sand, trailing a wake | 1 piece, 68 cells | |
+| 5 s | A finger cuts it nose to tail | 29 + 29 | Cut it in half. |
+| 10 s | Two whole swimmers. Each is cut again | 72 + 72; uncut, still one | |
+| 23 s | Four, all whole. The crowd number falls to nothing | 69, 67, 69, 71 | Now nothing holds them back. |
+| 28 s | Each opens into two opposite spirals | 8 centres; dial left alone, none | |
+| 30 s | Ripples reach the whole bed | all of 722 sampled places | |
+| 42 s | One long cut through them | still 8 just before | |
+| 52 s | More spirals, from the cut ends | 18; uncut, still 8 | Your turn. |
+
+If untouched after that, the number is turned up over 20 s and the bed tears into about 13 swimmers. **Turned at once, everything dies** (4 of 4), so our dial always takes its time.
+
+**Touch:** drag to cut. **Look closer:** the crowd number, first.
+
+## What the explorer can find
+
+- **Spirals only come in pairs.** On a wrapping bed every gain from a cut was even, and nothing else changed the count: 2 stayed 2 for 8,000 steps.
+- **Which cuts breed.** 16 random cuts of each size gained spirals: 80 cells long, width 2: 0; 3: 13; 4: 15; 6: 15; 10: 16. Length 20, width 4: 10. A quarter of the bed long and 4 cells (24 grains) wide is reliable.
+- **The plan's 24 of 24 is reproduced** (24 of 24, and 12 of 12 with rounder ripples). **Its 0 of 18 for crisp Eat is not quite:** in my 18, two cuts raised the count, by under 1%. Say "a cut closes", not "never adds a centre".
+- **Static.** Patches, not fizz: blocks of 45 to 56 cells give 2 to 4 spirals; one-cell static died in 6 of 6. Five checked seeds are in `places.js`.
+- **Almost the same.** One cell changed is usually forgotten: Hodge 34 of 40, NLUKY 35, Tube 34, crisp Eat 28, ripples 23 of 24. The finder looks for one that matters; in Hodge it found a cell whose difference ran 1, 195, 743, 1,754, 2,991 cells over 200 generations. For ripples the better nudge is the **width of the cut**.
+- **Copier** (four neighbours, odd or even): any drawing becomes four exact copies of itself after 16, 32, 64 steps. Two paces a second at most, for flashes.
+
+## Must-haves
+
+| Must | State |
+|---|---|
+| **Rule numbers live** (gate) | Done, ranges safe under random visits |
+| Hodge, NLUKY, Eat, Tube by name | Done. **Every cell of 140 photographs of the 1991 program matches** (`captures.mjs`): all four rules, all seven files, its random screen |
+| A rule change keeps the cells | Exact among the 1991 rules, and among ripples. Between the two kinds the pattern is translated; say so |
+| Single step, randomise from a seed, live count | Done (`tick(1)`, `start`, `holds`) |
+| Undo, links | Shared store. Undo restores the bed (32-bit copy); a link holds the story, 605 letters for the whole minute |
+| Zoom | View only; the picture's work |
+
+**The door:** exact at all ten doublings to 1,024 rows, equal to Pascal's odd numbers and to the Chaos Game's addresses (`door.mjs`).
+
+## The graphics chip
+
+- **Do not run one cell per grain.** At 1,824 by 1,026 the rule works (152 spirals; 20 cuts made 216) but ripples are 21 grains apart, 87 across the bed: stripes. Coarser static there gives 6 spirals with ripples just as fine. Keep 304 by 171 and let each grain read a smooth curve between cells: 6 grains a cell, ripples about 125 grains apart, 14 across.
+- Memory: two fields, two copies, 32-bit: 0.83 MB; a twin doubles it. Work: 2 steps a frame, about 24 million cell reads with the crowd, near 0.2 ms [E, scaled from the Lenia timing in research/05].
+- **32 bits are enough:** after 6,000 steps the same centres in the same places, 3 of 24,000 cells on the other side of firing. Add the crowd box by box, not by running sums (`excitable32.js`). Whole-number rules are exact. Different chips may round differently, so a flock seen through a link may drift apart; spirals should not [inferred].
+- Flashes: a cell under spirals fires 0.6 times a second. At the paces in `places.js`, 99 cells in 100 stay under 1.4 a second in every 1991 rule tested. That counts cells, not rendered frames.
+
+## What could fail
+
+- **Stripes.** Fourteen moving ripples may still be too many for photosensitive viewers. Test on rendered frames; the remedy is low contrast or a closer view.
+- **Crowding.** Swimmers that meet destroy each other: 24 put down became 3 to 6. In a crowd the halves of a cut are often squeezed out, so the opening begins with one.
+- **Wrapping shows:** a swimmer leaves one side and enters at the other. Without it, half-swimmers cling to the edge.
+- It is a sliver with a wake, not an animal. Whether people feel for it is untested; so is whether they cut it unprompted.
+- Ripples run 21% slower than theory on our grid; quote no speeds.
+
+## Decisions: the picture, step 1 (30 December)
+
+- **Where:** `app/toy.html`, `app/src/worlds/toy/`, `app/tests/toy/`. The still is `worlds/toy/stills/still_1.png`; its settings are in `stills.js`. Remake it with `tests/toy/still.mjs`.
+- **The rule is untouched.** Each cell carries two extra things that the rule never reads: the pigment of whichever neighbour woke it, and the sand that waking threw up. That sand settles slowly and slides where it stands too steep. So a ripple is a small dune: steep in front, thinning out behind to bare bed.
+- **Colour belongs to a ripple, not to a height.** Each separate ripple at the start has one pigment, so colours mostly meet where ripples collide. This, with bare sand between ripples, is the answer to zebra stripes. Chalk on every crest was tried and looked like icing.
+- **A closer view, a few ripples across and not fourteen,** taken early (880 steps), while the gaps are still uneven.
+- **Beyond the rule:** slow swells vary the height of ripples from place to place. That is dressing, not mathematics.
+- **Not done:** frame time, motion, the seam where the bed wraps, slower machines, the swimmer's own still.
+
+## Decisions: motion, step 2 (30 December)
+
+- **See it:** `app/toy.html?play` plays the twenty seconds in a loop. The scene is `scenes.js`; frames come from `tests/toy/film.mjs`.
+- **The scene:** one long dune crosses bare sand. At 4 seconds a finger is drawn straight across it. A stub comes out of the furrow, opens into a horseshoe and becomes two curls that go on turning. A cut among crowded spirals was tried first: the rule makes new curls there too, but they stay small and nobody would notice them.
+- **Pace:** 40 steps a second, so a curl goes round once in about five seconds. The bed can go faster (`PACE`); this was chosen from still frames and wants a person's eye.
+- **Sand:** waking calls for sand, which is heaped at a fixed rate, so the front face has one slope and a sharp crest. Grains are carried forward with it and slide back as it settles.
+- **Grains:** each has one fixed threshold and one fixed shade. Where two grains meet inside a pixel, the pixel shows some of each; without that, slow gliding made pixels jump.
+- **Bare sand between the arms is clean,** as the art director asked: no strays, no dark specks.
+- **Very close, grains are beads** with real gaps, or the bed looks like leather.
+- **After about 15 seconds the bed repeats** every turn. The film must cut, or the visitor must touch it, before then.
+
+## Decisions: the minute, the touch and the bench, steps 3 and 4 (30 December)
+
+- **See it:** `app/toy.html`. It opens with a stand-in host (`host.js`), to be thrown away; `world.js` keeps to `engine/HOST.md`. It takes only `gpu.device`, `format` and `context`, and frees what it made itself, so it does not use `gpu.scope()` yet.
+- **The minute:** a ridge of sand wakes and sends out one long wave; a finger cuts it, twice; curls crowd the bed; a flat hand sweeps it bare; one creature swims by, is cut, and both halves swim on. Three such minutes, other places and pigments, then round again. The sweep hides a change to a second bed that runs under the creature's two numbers: the words say two numbers changed.
+- **Two new starts,** `ridge` and `handful`: heaps half awake and half tired, so a wave can only run one way round and both ends curl.
+- **The model decides, the chip draws.** The 64-bit model runs beside the chip, at a quarter to one millisecond a step, and puts the chip's two numbers right every 600 steps. Words, sound, counts and links come from the model.
+- **The four 1991 rules run on the processor** and tell the chip how high to heap each cell. The heights are ours, not 1991's colours.
+- **Undo** keeps the last 20 beds on the chip, sand and all. Older ones, and links, are run again from the start, quickly, in view.
+- **Almost the same** rewinds to before the last cut and runs both, the second one cell to the right. Usually one cell makes almost no difference, and the words say so. Whatever is drawn after that is drawn in both. A link carries only the visitor's own cut.
+- **Swimmers from the ripples** turn the numbers slowly (2,400 steps), because turned at once everything dies.
+- **Shimmer.** Working the light out once a grain did not change the measure; the twinkle is grains gliding by less than a pixel. Mixing half of the last picture in, found again under the moving camera, did.
+- **What gives way on a slower machine:** pixels only, to 80, 64, then 50% each way. Never the rule or the number of cells. Not tried on a slower machine.
+- **After a lost chip** the bed comes back exact, but its pigments are dealt out afresh and undo steps are run again.
+
+## Decisions: the pass before the board
+
+- Three heaps are ridges now, one of each pigment, so vermilion, ultramarine and chalk-gold curls meet in one place. The places were searched for on the processor (seeds 1 to 139): the first wave must be free where it is cut, and at 18 to 24 s one view must hold curls of all three with no pigment under a quarter. The camera sits there, lower than elsewhere, from 17.5 s until the hand sweeps at 25 s.
+- The creature is cut 1.8 s after the bed changes. A second swims 60 cells behind it, passes between the halves and is in the middle for "Your turn".
+- The furrow is shallower and wider and fills in about twice as fast. Its walls are never steep enough to go black.
+- On a face steeper than any ripple the grains are laid on the face from the side. Eat, Tube and NLUKY stand about a quarter lower than before.
+- The rule's name and its numbers do not scroll above 1100 wide; the rest scrolls, with an arrow at the cut edge.
+- Sand and pigments are read back once a second and put back after a lost chip, so at most a second of their movement is lost.
+- Under the rules of 1991 the sand carries its grains a third as far (4, not 13): that, more than steepness, was what drew them out into bristles.
+- Whole page after this pass, alone, 2560 wide: 6.6 ms (one bed), 8.6 (both running, 20 s), 7.1 (creature), 8.1 (side by side).
+
+## Decisions: after round 1 of the board (31 December)
+
+- **The minute keeps its spirals.** One bed throughout. "Your turn" from 17 to 32.4 s, over three colours; then a second cut, a low journey to another meeting place and the widest view at 61 s. No sweep. For whoever stays: a second minute like it, then the square mazes of NLUKY.
+- **Swimmers are a choice under More, not a show.** I made a show of them in three pigments and took it out: up close they were blocks with their bowed side hidden. By name they arrive as a grown flock of four (320 steps run first), from starts 1, 3 or 8: there each of 24 cuts from nose to tail made two; flocks of six managed 21 of 40 when cut straight across the picture. The words say how to cut, and "both halves have grown whole" only once there is one more.
+- **Almost the same is one bed with brass** on every cell that differs. The second bed runs on the processor only. The camera draws back, ripples run at twice their pace. Side by side is gone: nobody could tell the two apart. Nothing is said until it has healed or 20 s have passed; then every 20 s the share of sand not at rest that differs, with the figure before. It does not say whether the patch is spreading: it once said "no longer spreading" over a patch that then grew.
+- **No jumps.** Whenever a bed changes all at once, the old one is held on the chip and the picture goes from it to the new one in 0.9 s, sand sinking and growing. Between two places (start again, a link, bringing a bed back) it goes dark for 0.35 s.
+- **A named rule brings a start on which it lives,** as one step to undo. A number changed by hand keeps the cells. If everything stops, the page says so and offers a fresh start, which tries the visitor's own numbers first and gives the named rule if they die.
+- **Words follow events:** "a ring runs out" only when one is found around the pinch; nothing is said to die.
+- **No long stops.** At most 6 ms of catching up a frame. Undo beds: 20 on the chip, 40 more read back to memory, and one every 600 steps, thinned to 24. A press while a story is being run again stops it there; Undo goes back to the whole. Copy link runs nothing.
+- **Sharpness comes back** after 6 s of quick frames; if that fails, the next try waits twice as long, up to 2 minutes.
+- **Hidden or quiet:** the sound falls away and its clock stops; it comes back over about a second.
+- **After a lost chip** kept beds are still good: their cells are in memory, and their sand too if it had been read back; otherwise it is heaped again from the cells.
+- **Tests test the page they lie beside** (`app/tests/toy/page.mjs`); `PAGE=` names another copy, `FAULT=` plants one of `faults.mjs`. `planted.mjs` runs them all. `rules.mjs` holds the page's own rules against the photographs of the 1991 program.
+- **More** is a panel at the right, 340 wide, or a slip from the foot on a phone, under 45 in 100 of the height: six small pictures, numbers, starts, time, yours. The camera moves so that what it looks at stands in the middle of what is left free. Undo stands at the foot too. `panel.mjs` presses all of it.
+
+### Round 1: what each reviewer said must change
+| Who | What | State |
+|---|---|---|
+| Passer-by 1 | Second half empties; "Your turn" too late | Done: spirals stay, asked at 17 s |
+| Passer-by 2 | Almost the same says "nothing" | Done: brass patch |
+| Art director 1 | Ending empty and still | Done: ends on the widest view; not by a crowd of swimmers |
+| Art director 2 | The new bed jumps in | Done: held and faded; `guard.mjs`, jump |
+| Art director 3 | The creature does not look alive | Partly: grown, bowed, three pigments, but smaller in the picture than asked; no longer in the show |
+| Art director 4 | Words and picture disagree | Done: those lines are gone |
+| Referee 1 | Eat kills the bed | Done: each name has a start on which it lives; `claims.mjs` |
+| Referee 2 | "Almost no difference" unsound | Done: figures and times only |
+| Referee 3 | "Everything would die" | Done: never said |
+| Referee 4 | A ring that is not there | Done: said when found |
+| Referee 5 | "sharp" backwards | Done: "slow" |
+| Referee 6 | "alone" while two swim | Done: line gone |
+| Referee 7 | "1 cells" | Done |
+| Engineer 1 | Page stops | Done: 6 ms a frame; `guard.mjs`, long |
+| Engineer 2 | Stays soft | Done |
+| Engineer 3 | Hiss in a hidden tab | Done; not tried in a really hidden tab |
+| Engineer 4 (lead) | Undo after a lost chip; 1.7 MB left | Done |
+| Engineer 5 (lead) | Tests miss faults; load from the live page | Done: `planted.mjs`, `PAGE=` |

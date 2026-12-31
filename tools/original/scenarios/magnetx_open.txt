@@ -1,0 +1,6 @@
+cycles 20000
+run metashel /i && magnetx
+wait 2
+shot magnetx/default_waiting
+key enter
+seq magnetx/tl_layout1 20 0.5

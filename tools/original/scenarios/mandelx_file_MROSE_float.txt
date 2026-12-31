@@ -1,0 +1,7 @@
+cycles 200000
+run metashel /i && mandelx -f
+wait 1
+key alt+i alt+i
+load MROSE
+wait 90
+shot mandelx/file_MROSE_float

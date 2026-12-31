@@ -1,0 +1,7 @@
+== minute.mjs big hover,other
+[slot] waited 1051 s
+load 3.3
+big hover {"size":"2560x1440","level":0,"late":"0 of 301","longest":17,"at":[],"pictures drawn of frames":[301,302],"script 50/99%":[0.7,10.1],"slowestScript":[[16.3,1.4],[11.1,4.3],[10.3,5.8],[10.1,4.2]],"errs":[]}
+big other {"size":"2560x1440","level":0,"late":"0 of 600","longest":17,"at":[],"pictures drawn of frames":[600,601],"script 50/99%":[1.7,2.5],"slowestScript":[[29.4,6.4],[2.6,10.4],[2.6,16.3],[2.5,8.4]],"errs":[]}
+page errors []
+done

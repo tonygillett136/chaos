@@ -1,0 +1,20 @@
+cycles 60000
+run metashel /i && attractx
+wait 2
+key alt+i
+key d
+wait 3
+key w
+wait 12
+shot attractx/yorke_klein
+key w
+wait 12
+shot attractx/yorke_projective
+key w
+wait 3
+load BIKESEAT
+wait 40
+shot attractx/file_BIKESEAT
+load LOGMOIRE
+wait 40
+shot attractx/file_LOGMOIRE

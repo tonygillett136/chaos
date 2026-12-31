@@ -1,0 +1,10 @@
+== memory.mjs left
+[slot] waited 239 s
+empty page [MB, objects, listeners] [0,0,14]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,14,0,0],["sound",0,0,14,0,0],["two beds",0,0,14,0,0],["link",0,0,14,0,0],["finger down",1.7,1,14,0,0],["reading back",1.7,1,14,0,0],["sound being switched on",1.7,1,14,0,0],["being mended",1.7,1,14,0,0],["no device",1.7,1,14,0,0],["my bed behind Undo",1.7,1,14,0,0]]
+heap before, after [[1.9,6.1],[2.6,6.1]]
+errs [[],[[],null]]
+left while opening 0
+real page, to Attractors and back ten times [first, second, tenth] [[[196.2,26,21],[92,27,22]],[[196.2,26,21],[92,27,22]],[[196.2,26,21],[92,27,22]],{"made":1,"lost":0},[],""]
+errs []
+done

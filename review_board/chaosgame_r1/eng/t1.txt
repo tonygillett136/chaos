@@ -1,0 +1,40 @@
+== minute.mjs big opening,pull,twins
+[slot] waited 540 s
+load 6.4
+big opening {"size":"2560x1440","level":0,"late":"0 of 3781","longest":17,"at":[],"pictures drawn of frames":[3780,3782],"script 50/99%":[0.4,0.8],"slowestScript":[[1.6,4.5],[1.5,47],[1.4,5],[1.4,20.5]],"errs":[]}
+big pull {"size":"2560x1440","level":0,"late":"0 of 481","longest":17,"at":[],"pictures drawn of frames":[482,482],"script 50/99%":[0.3,0.5],"slowestScript":[[1.4,64.5],[0.8,69.7],[0.6,64.5],[0.5,67]],"errs":[]}
+big twins {"size":"2560x1440","level":0,"late":"0 of 720","longest":17,"at":[],"pictures drawn of frames":[721,721],"script 50/99%":[0.4,0.6],"slowestScript":[[1.4,82.6],[0.9,72.5],[0.7,72.6],[0.7,77.2]],"errs":[]}
+page errors []
+== cost.mjs big opening,twins,near
+[slot] waited 660 s
+load 3.6
+big opening {"size":"2560x1440","level":0,"drawn":"3720 of 3720","worst":10.19,"each":[8.96,8.72,9.17,9.38,9.73,9.88,10.03,9.37,8.78,8.65,8.73,9.03,9.31,9.54,9.71,10.05,10.19,10.09,9.66,9.21,8.92,8.78,8.62,8.7,9.26,9.33,8.88,8.67,8.77,8.92,9.09,9.08,9.23,9.26,9.19,9.09,9,8.83,8.76,8.86,8.93,8.96,8.95,8.95,8.92,8.94,8.88,8.82,8.81,8.8,8.71,8.68,8.73,8.74,8.87,8.87,9.06,9.09,9.05,8.96,8.98,8.9],"errs":[]}
+big twins {"size":"2560x1440","level":0,"drawn":"480 of 480","worst":9.15,"each":[8.89,9.05,9.15,8.93,8.73,8.5,8.4,8.46],"errs":[]}
+big near {"size":"2560x1440","level":0,"drawn":"240 of 240","worst":10.74,"each":[10.74,10.68,10.7,10.64],"errs":[]}
+mem [158.7,158.7,15]
+== cost.mjs big plants
+[slot] waited 819 s
+load 3.6
+big every plant, one second each, dearest first [["Our fern",9.37,60],["Demons, 1991",8.5,60],["Trilobit, 1991",8.44,60],["Zigzag, 1991",8.4,60],["Chaos, 1991",8.21,60],["Wheat, 1991",8.18,60],["Diamond, 1991",8.12,60],["Britain, 1991",8.05,60]]
+mem [158.7,158.7,15]
+== minute.mjs big hover,other
+[slot] waited 747 s
+load 4.0
+big hover {"size":"2560x1440","level":0,"late":"0 of 301","longest":17,"at":[],"pictures drawn of frames":[301,302],"script 50/99%":[0.4,3.7],"slowestScript":[[15.9,1.4],[4.2,1.5],[3.9,1.8],[3.7,2.2]],"errs":[]}
+big other {"size":"2560x1440","level":0,"late":"0 of 600","longest":17,"at":[],"pictures drawn of frames":[600,601],"script 50/99%":[1.1,1.7],"slowestScript":[[22.5,6.4],[2.3,6.5],[2.1,7.3],[1.9,7.3]],"errs":[]}
+page errors []
+== minute.mjs phone opening,pull,twins
+[slot] waited 693 s
+load 2.5
+phone opening {"size":"780x1688","level":0,"late":"0 of 3781","longest":17,"at":[],"pictures drawn of frames":[3781,3782],"script 50/99%":[1.2,2.7],"slowestScript":[[4,47],[3.7,57],[3.6,59.5],[3.6,35.5]],"errs":[]}
+phone pull {"size":"780x1688","level":0,"late":"1 of 481","longest":33,"at":[[0,33.4]],"pictures drawn of frames":[482,482],"script 50/99%":[0.8,2.2],"slowestScript":[[2.3,65.5],[2.2,64.5],[2.2,65.5],[2.2,69.2]],"errs":[]}
+phone twins {"size":"780x1688","level":0,"late":"0 of 720","longest":17,"at":[],"pictures drawn of frames":[721,721],"script 50/99%":[1.1,2.1],"slowestScript":[[3.3,72.5],[2.2,73.5],[2.2,73.6],[2.2,73.6]],"errs":[]}
+page errors []
+== cost.mjs phone opening,twins,near
+[slot] waited 1233 s
+load 2.9
+phone opening {"size":"780x1688","level":0,"drawn":"3720 of 3720","worst":7.27,"each":[7.27,6.33,6.47,6.17,6.24,6.29,6.37,6.26,6.33,6.54,6.57,6.4,6.32,6.94,6.64,6.5,6.54,6.53,6.66,6.69,6.18,6.48,6.46,6.17,6.38,6.48,6.72,6.75,6.77,6.22,6.2,6.51,6.73,6.37,6.47,6.34,6.35,6.49,5.95,6.33,6.33,6.21,6.25,6.25,6.57,6.04,6,6.17,6.36,6.23,5.93,6.06,6.07,6.24,6.42,6.19,6.01,6.06,6.21,6.15,6.13,6.28],"errs":[]}
+phone twins {"size":"780x1688","level":0,"drawn":"480 of 480","worst":6.89,"each":[6.34,6.72,6.89,6.36,6.38,6.37,6.16,5.94],"errs":[]}
+phone near {"size":"780x1688","level":0,"drawn":"240 of 240","worst":6.97,"each":[6.76,6.97,6.83,6.58],"errs":[]}
+mem [130.2,130.2,15]
+done

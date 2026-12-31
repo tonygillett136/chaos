@@ -1,0 +1,91 @@
+<!doctype html><meta charset="utf-8"><title>attractor splat bench</title><script type="module">
+import { init, pipeline, storage, upload, uniform, read, run, med } from './gpu.js';
+const N = 1<<18, K = 64;                        // walkers, iterations per dispatch: 16.8M points
+const P = [1.641, 1.902, 0.316, 1.525];         // de Jong a b c d
+const seedState = (dim) => { const s = new Float32Array(N*4); let r = 12345; const f = () => (r = (Math.imul(r,1664525)+1013904223)>>>0)/4294967296;
+  for (let i=0;i<N;i++){ s[4*i]=f()*2-1; s[4*i+1]=f()*2-1; s[4*i+2]=dim===3?f()*2+20:0; s[4*i+3]=1; } return s; };
+const HEAD = (w,h,k,p=P) => `
+const W=${w}u; const H=${h}u; const K=${k}u;
+const pa=${p[0]}; const pb=${p[1]}; const pc=${p[2]}; const pd=${p[3]};
+@group(0) @binding(0) var<storage,read_write> st: array<vec4f>;
+@group(0) @binding(1) var<storage,read_write> hist: array<atomic<u32>>;
+@group(0) @binding(2) var<storage,read_write> outside: atomic<u32>;
+fn jong(p:vec2f)->vec2f{ return vec2f(sin(pa*p.y)-cos(pb*p.x), sin(pc*p.x)-cos(pd*p.y)); }
+fn lz(p:vec3f)->vec3f{ return vec3f(10.*(p.y-p.x), p.x*(28.-p.z)-p.y, p.x*p.y-2.6666667*p.z); }
+fn rk4(p:vec3f,h:f32)->vec3f{ let a=lz(p); let b=lz(p+.5*h*a); let c=lz(p+.5*h*b); let d=lz(p+h*c); return p+h/6.*(a+2.*b+2.*c+d); }
+fn pix(q:vec2f)->i32{ let u=vec2i(floor(q)); if(u.x<0||u.y<0||u.x>=i32(W)||u.y>=i32(H)){return -1;} return u.y*i32(W)+u.x; }
+`;
+const jongPix = `let i=pix(vec2f(f32(W)*.5+p.x*f32(H)*.24, f32(H)*.5+p.y*f32(H)*.24));`;
+const wrap = (init, body, fini) => `@compute @workgroup_size(256) fn main(@builtin(global_invocation_id) g:vec3u){ let id=g.x; ${init} var miss=0u; for(var k=0u;k<K;k++){ ${body} } ${fini} if(miss>0u){atomicAdd(&outside,miss);} }`;
+const J0='var p=st[id].xy;', J1='st[id]=vec4f(p,0.,1.);', L0='var p=st[id].xyz;', L1='st[id]=vec4f(p,1.);';
+// Lorenz projection: rotate about z, simple perspective, 1 px splat
+const lproj = `let c=.8;let s=.6; let r=vec3f(c*p.x-s*p.y, s*p.x+c*p.y, p.z-25.); let dep=90.+r.y; let i=pix(vec2f(f32(W)*.5+r.x/dep*f32(H)*1.4, f32(H)*.5-r.z/dep*f32(H)*1.4));`;
+const V = {
+  jong_iterate_only: { ch:1, code:(w,h,k)=>HEAD(w,h,k)+wrap(J0,`p=jong(p);`,J1+` if(p.x>1e9){atomicAdd(&hist[0],1u);}`), nosplat:true },
+  jong_splat_1ch:    { ch:1, code:(w,h,k,p)=>HEAD(w,h,k,p)+wrap(J0,`p=jong(p); ${jongPix} if(i>=0){atomicAdd(&hist[i],1u);}else{miss++;}`,J1) },
+  jong_splat_3ch:    { ch:3, code:(w,h,k)=>HEAD(w,h,k)+wrap(J0,`let o=p; p=jong(p); let v=vec2u(abs(p-o)*64.); ${jongPix} if(i>=0){atomicAdd(&hist[3*i],1u);atomicAdd(&hist[3*i+1],v.x);atomicAdd(&hist[3*i+2],v.y);}else{miss++;}`,J1) },
+  lorenz_rk4_splat:  { ch:1, dim:3, code:(w,h,k)=>HEAD(w,h,k)+wrap(L0,`p=rk4(p,.004); ${lproj} if(i>=0){atomicAdd(&hist[i],1u);}else{miss++;}`,L1) },
+};
+const res = { checks:[], rows:[] }; const check=(name,ok,detail)=>res.checks.push({name,ok:!!ok,detail});
+try {
+  const g = await init(); res.info = { features:[...g.device.features], arch:g.adapter.info.architecture };
+  const T3=['storage','storage','storage'];
+  async function bench(name, W, H, reps=5, k=K) {
+    const v=V[name], pipe=await pipeline(g, v.code(W,H,k), T3), st=upload(g, seedState(v.dim)), hist=storage(g, W*H*4*v.ch), out=storage(g,16);
+    const job={ pipe, bg:pipe.group([st,hist,out]), x:N/256 };
+    await run(g,[job,job]);                                   // warm up, reach the attractor
+    const D=8, t=[], w=[]; for(let r=0;r<reps;r++){ const q=await run(g,Array(D).fill(job)); t.push(q.gpu); w.push(q.wall); }
+    const pts=N*k*D, h=await read(g,hist), o=(await read(g,out))[0], s=await read(g,st,Float32Array);
+    let sum=0, lit=0; for(let i=0;i<h.length;i+=v.ch){ sum+=h[i]; if(h[i])lit++; }
+    const total=(2+reps*D)*N*k;
+    if(!v.nosplat) check(`${name} ${W}x${H}: every point accounted for`, sum+o===total, { sum, outside:o, expected:total, litPixels:lit });
+    const moved=s.some((x,i)=>i%4<2&&Math.abs(x-seedState(v.dim)[i])>1e-3); check(`${name} ${W}x${H}: state moved and finite`, moved && s.every(Number.isFinite));
+    res.rows.push({ name, W, H, points:pts, gpuMs:med(t), gpuMin:Math.min(...t), gpuMax:Math.max(...t), wallMs:med(w), Gpts_s:pts/med(t)/1e6, Gpts_s_wall:pts/med(w)/1e6 });
+    for(const b of [st,hist,out]) b.destroy(); return h;
+  }
+  for (const n of Object.keys(V)) await bench(n,2560,1440);
+  await bench('jong_splat_1ch',5120,2880,3);
+
+  // --- correctness 1: single step against a CPU float64 step
+  { const pipe=await pipeline(g, V.jong_splat_1ch.code(2560,1440,1), T3), s0=seedState(), st=upload(g,s0), hist=storage(g,2560*1440*4), out=storage(g,16);
+    await run(g,[{pipe,bg:pipe.group([st,hist,out]),x:N/256}]); const s=await read(g,st,Float32Array); let e=0;
+    for(let i=0;i<N;i++){ const x=s0[4*i],y=s0[4*i+1]; e=Math.max(e,Math.abs(s[4*i]-(Math.sin(P[0]*y)-Math.cos(P[1]*x))),Math.abs(s[4*i+1]-(Math.sin(P[2]*x)-Math.cos(P[3]*y)))); }
+    check('de Jong one step matches CPU float64 (max abs err < 1e-5)', e<1e-5, { maxAbsErr:e }); }
+  { const pipe=await pipeline(g, V.lorenz_rk4_splat.code(2560,1440,1), T3), s0=seedState(3), st=upload(g,s0), hist=storage(g,2560*1440*4), out=storage(g,16);
+    await run(g,[{pipe,bg:pipe.group([st,hist,out]),x:N/256}]); const s=await read(g,st,Float32Array); let e=0; const f=p=>[10*(p[1]-p[0]),p[0]*(28-p[2])-p[1],p[0]*p[1]-8/3*p[2]], ad=(p,k,h)=>p.map((x,i)=>x+h*k[i]);
+    for(let i=0;i<20000;i++){ const p=[s0[4*i],s0[4*i+1],s0[4*i+2]],h=.004,a=f(p),b=f(ad(p,a,h/2)),c=f(ad(p,b,h/2)),d=f(ad(p,c,h)); for(let j=0;j<3;j++) e=Math.max(e,Math.abs(s[4*i+j]-(p[j]+h/6*(a[j]+2*b[j]+2*c[j]+d[j])))); }
+    check('Lorenz RK4 one step matches CPU float64 (max abs err < 2e-5)', e<2e-5, { maxAbsErr:e }); }
+
+  // --- correctness 2: the invariant density, coarse 64x36, against an independent CPU float64 orbit; the control has one parameter 1% off and must fail
+  const W=2560,H=1440, coarse=h=>{ const c=new Float64Array(64*36); let t=0; for(let y=0;y<H;y++)for(let x=0;x<W;x++){const v=h[y*W+x]; c[((y/40)|0)*64+((x/40)|0)]+=v; t+=v;} return c.map(v=>v/t); };
+  const cpu=(seed,n)=>{ const c=new Float64Array(64*36); let x=seed,y=.1; for(let i=-1000;i<n;i++){ const nx=Math.sin(P[0]*y)-Math.cos(P[1]*x); y=Math.sin(P[2]*x)-Math.cos(P[3]*y); x=nx; if(i>=0)c[Math.floor((H/2+y*H*.24)/40)*64+Math.floor((W/2+x*H*.24)/40)]++; } return c.map(v=>v/n); };
+  const tv=(a,b)=>a.reduce((s,v,i)=>s+Math.abs(v-b[i]),0)/2;
+  const refA=cpu(.3,2e7), refB=cpu(-.2,2e7), density=async p=>{ const pipe=await pipeline(g, V.jong_splat_1ch.code(W,H,K,p), T3), st=upload(g,seedState()), hist=storage(g,W*H*4), out=storage(g,16), job={pipe,bg:pipe.group([st,hist,out]),x:N/256};
+    await run(g,Array(4).fill(job)); const e=g.device.createCommandEncoder(); e.clearBuffer(hist); g.device.queue.submit([e.finish()]); await run(g,Array(12).fill(job)); return coarse(await read(g,hist)); };
+  const good=tv(await density(P),refA), bad=tv(await density([P[0]*1.01,P[1],P[2],P[3]]),refA), noise=tv(refA,refB);
+  check('de Jong density matches CPU orbit (total variation < 0.01)', good<.01, { gpuVsCpu:good, cpuVsCpu:noise });
+  check('CONTROL: 1% wrong parameter is caught by the density check', bad>.01, { gpuWrongVsCpu:bad });
+
+  // --- 64-bit depth+payload splat (Chrome 157+ atomic-vec2u-min-max): throughput and an exact scatter check
+  if (g.has('atomic-vec2u-min-max')) {
+    const code=(k)=>'enable atomic_vec2u_min_max;\n'+HEAD(W,H,k).replace('array<atomic<u32>>','array<atomic<vec2u>>')+wrap(L0,`p=rk4(p,.004); ${lproj} if(i>=0){atomicStoreMax(&hist[i],vec2u(id,bitcast<u32>(1000./dep)));}else{miss++;}`,L1);
+    const pipe=await pipeline(g,code(K),T3), st=upload(g,seedState(3)), hist=storage(g,W*H*8), out=storage(g,16), job={pipe,bg:pipe.group([st,hist,out]),x:N/256};
+    await run(g,[job,job]); const t=[]; for(let r=0;r<5;r++)t.push((await run(g,Array(8).fill(job))).gpu);
+    res.rows.push({name:'lorenz_rk4_depth64',W,H,points:N*K*8,gpuMs:med(t),gpuMin:Math.min(...t),gpuMax:Math.max(...t),Gpts_s:N*K*8/med(t)/1e6});
+    const c2=`enable atomic_vec2u_min_max;
+@group(0) @binding(0) var<storage,read_write> h: array<atomic<vec2u>>;
+@compute @workgroup_size(64) fn main(@builtin(global_invocation_id) g:vec3u){ let a=(g.x*2654435761u)^(g.x>>7u); atomicStoreMax(&h[(a>>8u)%4096u], vec2u(g.x, (a*1597334677u)>>4u)); }`;
+    const p2=await pipeline(g,c2,['storage']), b=storage(g,4096*8); await run(g,[{pipe:p2,bg:p2.group([b]),x:4096}]); const got=await read(g,b), exp=new Uint32Array(8192);
+    for(let i=0;i<4096*64;i++){ const a=(Math.imul(i,2654435761)^(i>>>7))>>>0, c=(a>>>8)%4096, d=Math.imul(a,1597334677)>>>4; if(d>exp[2*c+1]||(d===exp[2*c+1]&&i>exp[2*c])){exp[2*c]=i;exp[2*c+1]=d;} }
+    check('64-bit atomicStoreMax scatter equals CPU exactly', got.every((v,i)=>v===exp[i]), { cells:4096, writes:4096*64 });
+  }
+  // --- full-screen resolve pass cost: log-density tone map of the 1440p histogram to rgba packed
+  { const h=upload(g,new Uint32Array(W*H).map((_,i)=>i%977)), o=storage(g,W*H*4), pipe=await pipeline(g,`
+@group(0) @binding(0) var<storage,read_write> h: array<u32>; @group(0) @binding(1) var<storage,read_write> o: array<u32>;
+@compute @workgroup_size(16,16) fn main(@builtin(global_invocation_id) g:vec3u){ if(g.x>=2560u||g.y>=1440u){return;} let i=g.y*2560u+g.x; let v=f32(h[i]); let a=log(1.+v)/log(978.); o[i]=pack4x8unorm(vec4f(a,a*a,sqrt(a),1.)); }`,['storage','storage']);
+    const job={pipe,bg:pipe.group([h,o]),x:160,y:90}; await run(g,[job]); const t=(await run(g,Array(40).fill(job))).gpu/40; const r=await read(g,o); const a=Math.log(1+976)/Math.log(978);
+    check('tone map pass output correct at a sample', Math.abs((r[976]&255)-a*255)<1.01, { got:r[976]&255, want:a*255 }); res.rows.push({name:'log_tonemap_pass',W,H,gpuMs:t}); }
+  check('no uncaptured WebGPU errors', g.errors.length===0, g.errors); res.expectedChecks=16;
+} catch(e){ res.fatal=String(e.stack||e); }
+globalThis.__result=res;
+</script>

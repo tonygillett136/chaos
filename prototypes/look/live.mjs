@@ -1,0 +1,5 @@
+// real-time run: frame gaps and brightness of a coarse grid, 30 s from a chosen moment is not possible live, so from the start
+import {createRequire} from 'module';import {spawn} from 'child_process';const {chromium}=createRequire('/Volumes/SSD1/code/research/galaxy_collisions/package.json')('playwright-core');
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--enable-gpu','--use-angle=metal','--enable-unsafe-webgpu']});const p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:2});
+await p.goto('http://127.0.0.1:8797/?perf=1');await p.waitForFunction(()=>window.R?.ready);await p.waitForTimeout(+process.argv[2]*1000);
+console.log(JSON.stringify(await p.evaluate(()=>{const g=R.gaps.slice(5).sort((a,b)=>a-b),q=x=>+g[Math.floor(g.length*x)].toFixed(1);return{frames:g.length,median:q(.5),p95:q(.95),p99:q(.99),worst:+g.at(-1).toFixed(1),over25:g.filter(x=>x>25).length,gpu:R.ms,errs:R.errs,settled:R.log,pass:R.pass,st:R.state()}})));await p.screenshot({path:process.argv[3]});await b.close();

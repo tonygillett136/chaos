@@ -1,0 +1,4 @@
+== slow.mjs fast
+[slot] waited 226 s
+fast {"ripples":{"late":"0 of 300","script ms, middle and 95 in 100":[0.3,0.5],"level":0},"ripples, 4 times":{"late":"0 of 299","script ms, middle and 95 in 100":[0.6,0.8],"level":0},"ripples, two beds, 4 times":{"late":"0 of 301","script ms, middle and 95 in 100":[1.2,1.5],"level":0},"swimmers":{"late":"0 of 299","script ms, middle and 95 in 100":[1.1,1.9],"level":0},"swimmers, 4 times":{"late":"0 of 299","script ms, middle and 95 in 100":[4.4,5.2],"level":0},"swimmers, two beds, 4 times":{"late":"0 of 300","script ms, middle and 95 in 100":[8.6,10.3],"level":0}}
+done

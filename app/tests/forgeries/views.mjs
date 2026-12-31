@@ -1,0 +1,5 @@
+// Several looks at one held moment. node views.mjs OUTDIR SECONDS '{"name":{look...}}' [query]   (through tools/slot.py)
+import { launch, open } from './kit.mjs'; import fs from 'fs';
+const [out, t, looks, q = ''] = process.argv.slice(2); fs.mkdirSync(out, { recursive: true }); const b = await launch(), p = await open(b, 'film&' + q, { view: { viewport: { width: 1280, height: 720 }, deviceScaleFactor: +(process.env.SCALE ?? 2) } }); console.log(JSON.stringify(await p.evaluate(t => R.to(t), +t)));
+for (const [name, look] of Object.entries(JSON.parse(looks))) { const dark = await p.evaluate(async look => { const w = R.w.parts, c = document.getElementById('c'); Object.assign(w.pic.S, look); w.s.held = 1; for (let i = 0; i < 2; i++) { const e = R.device.createCommandEncoder(); w.pic.draw(e, c.getContext('webgpu').getCurrentTexture().createView(), c.width, c.height, { dt: 0, rate: w.s.rate }); R.device.queue.submit([e.finish()]); await R.device.queue.onSubmittedWorkDone(); } return R.errs.slice(0, 2); }, look); await p.screenshot({ path: `${out}/${name}.png` }); console.log(name, dark.join(' ').slice(0, 500)); }
+await b.close();

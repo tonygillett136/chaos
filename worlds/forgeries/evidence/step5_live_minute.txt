@@ -1,0 +1,9 @@
+[slot] waited 827 s
+sound before it is asked for: {"t":8.516,"out":0,"rain":0,"rivers":[0,0,0],"beads":[0,0]}
+{"t":11.016,"out":0.798,"rain":0.219,"rivers":[0.029,0.034,0.026],"beads":[0,0]}
+{"t":20.016,"out":0.8,"rain":0.219,"rivers":[0.102,0.112,0.076],"beads":[0,0]}
+{"t":29.016,"out":0.8,"rain":0,"rivers":[0.013,0.017,0.004],"beads":[0,0]}
+{"t":36.015,"out":0.8,"rain":0,"rivers":[0.006,0.009,0.001],"beads":[0.073,0.06]}
+{"t":45.015,"out":0.8,"rain":0,"rivers":[0.003,0.005,0],"beads":[0,0.06]}
+the show began again with storm 8
+{"dry":{"pictures":598,"middle":16.7,"slowest5":16.8,"worst":16.8,"late":"0.0%"},"rain":{"pictures":1140,"middle":16.7,"slowest5":16.7,"worst":16.8,"late":"0.0%"},"parting":{"pictures":2400,"middle":16.7,"slowest5":16.7,"worst":16.8,"late":"0.0%"},"long":[],"width":2560,"mode":"show","errs":[]}

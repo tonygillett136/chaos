@@ -1,0 +1,10 @@
+// Two coarse measurements of a still: node app/tests/toy/look.mjs PICTURE.png    Lightness spread (OKLab L, 5th to 95th percentile), and stripes:
+// blurred over 1/160 of the width to remove grain, the most light-dark pairs met along any row, column or diagonal of a window a third of the picture wide and high; a pair counts
+// when its bright side passes 50 cd/m2 on a 200 cd/m2 screen and is 1.5 times its dark side. The limit is 5. This does not replace the release test.
+import{readPng}from'../../../worlds/toy/tests/png.mjs';
+const lin=v=>(v/=255)<=.04045?v/12.92:((v+.055)/1.055)**2.4;
+export function spread({W,H,rgb}){const L=[];for(let k=0;k<W*H;k+=7){const[r,g,b]=[lin(rgb[k*3]),lin(rgb[k*3+1]),lin(rgb[k*3+2])];L.push(.2104542553*Math.cbrt(.4122214708*r+.5363325363*g+.0514459929*b)+.793617785*Math.cbrt(.2119034982*r+.6806995451*g+.1073969566*b)-.0040720468*Math.cbrt(.0883024619*r+.2817188376*g+.6299787005*b))}L.sort((a,b)=>a-b);return[.05,.5,.95].map(q=>L[L.length*q|0])}
+export function stripes({W,H,rgb},parts=160){const s=W/parts|0,w=W/s|0,h=H/s|0,Y=new Float32Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++){let t=0;for(let j=0;j<s;j++)for(let i=0;i<s;i++){const k=((y*s+j)*W+x*s+i)*3;t+=.2126*lin(rgb[k])+.7152*lin(rgb[k+1])+.0722*lin(rgb[k+2])}Y[y*w+x]=200*t/s/s}
+ const ww=w/3|0,hh=h/3|0;let most=0;const run=(x,y,dx,dy,n)=>{let lo=1e9,hi=0,up=true,c=0;for(let i=0;i<n;i++){const v=Y[(y+dy*i)*w+x+dx*i];if(up){lo=Math.min(lo,v);if(v>50&&v>1.5*lo){c++;up=false;hi=v}}else{hi=Math.max(hi,v);if(v<hi/1.5){up=true;lo=v}}}most=Math.max(most,c)};
+ for(let Y0=0;Y0+hh<=h;Y0+=4)for(let X0=0;X0+ww<=w;X0+=4){for(let y=0;y<hh;y++)run(X0,Y0+y,1,0,ww);for(let x=0;x<ww;x++)run(X0+x,Y0,0,1,hh);for(let x=0;x+hh<=ww;x+=2){run(X0+x,Y0,1,1,hh);run(X0+x+hh-1,Y0,-1,1,hh)}}return most}
+if(process.argv[1]===import.meta.filename)for(const f of process.argv.slice(2)){const p=readPng(f),s=spread(p);console.log(f,'lightness',s.map(v=>v.toFixed(2)).join(' '),'spread',(s[2]-s[0]).toFixed(2),'| most pairs, blurred over 1/160, 1/107 and 1/80 of the width:',stripes(p),stripes(p,107),stripes(p,80))}

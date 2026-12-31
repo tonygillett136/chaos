@@ -1,0 +1,41 @@
+# The five traces on Layout 2, a short trace, and the clear key while moving
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key f3
+wait 0.5
+key enter
+wait 0.3
+key space
+wait 0.4
+shot t_1
+key shift+t
+key shift+space
+wait 0.3
+key space
+wait 0.4
+shot t_2
+key shift+t l*5
+key shift+space
+wait 0.7
+key space
+wait 0.4
+shot t_3
+key shift+t
+key shift+space
+wait 0.7
+key space
+wait 0.4
+shot t_4
+key shift+t
+key shift+space
+wait 0.3
+key space
+wait 0.4
+shot t_0
+key alt+r
+key shift+space
+wait 0.3
+key space
+wait 0.4
+shot t_clear

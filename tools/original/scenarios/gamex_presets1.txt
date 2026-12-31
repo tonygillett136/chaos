@@ -1,0 +1,24 @@
+cycles 60000
+run metashel /i && gamex
+wait 1.5
+key n*1
+wait 7
+shot gamex/preset_01_fern
+key n
+wait 7
+shot gamex/preset_02_sierpinski
+key n
+wait 7
+shot gamex/preset_03_cloud
+key n
+wait 7
+shot gamex/preset_04_dragon
+key n
+wait 7
+shot gamex/preset_05_manyleg
+key n
+wait 7
+shot gamex/preset_06_peitgen_tree
+key n
+wait 7
+shot gamex/preset_07_zigzag

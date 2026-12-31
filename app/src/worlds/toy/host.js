@@ -1,0 +1,7 @@
+// A stand-in for engine/host.js: one page, one device, the contract of engine/HOST.md. To be thrown away when the host is in. ?still: frames only when a test asks.
+import{world}from'./world.js';import{openDevice}from'./gpu.js';
+const T=window.T={errs:[]},q=new URLSearchParams(location.search),canvas=document.querySelector('canvas'),motion=matchMedia('(prefers-reduced-motion:reduce)');
+try{const make=async()=>{const device=await openDevice(),format=navigator.gpu.getPreferredCanvasFormat(),context=canvas.getContext('webgpu');context.configure({device,format});device.onuncapturederror=e=>T.errs.push(e.error.message);const g={device,format,context,timed:device.features.has('timestamp-query'),errors:T.errs};device.lost.then(async()=>{if(T.gpu!==g)return;await T.world.furnish(null);T.gpu=await make();await T.world.furnish(T.gpu);T.back=(T.back??0)+1});return g};
+ T.gpu=await make();const host={canvas,root:document.querySelector('#controls'),link:location.hash.slice(1),get gpu(){return T.gpu},get calm(){return motion.matches},arriving:null,old:null,go(){},onFail(w,e){T.errs.push(w+' '+e)}};T.open=()=>world.open(host);
+ T.world=await T.open();T.ready=true;addEventListener('hashchange',()=>location.hash.length>9&&T.world.openLink(location.hash.slice(1)));if(!q.has('still')){let was;const go=t=>{if(T.stop)return;T.world.frame(was?Math.min(.05,(t-was)/1000):0);was=t;requestAnimationFrame(go)};requestAnimationFrame(go)}
+}catch(e){T.errs.push(String(e.stack??e))}

@@ -1,0 +1,61 @@
+== minute.mjs big opening,same
+[slot] waited 487 s
+load 2.6
+big opening {"size":"2560x1440","scale":1,"frames":3600,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.6],"slowestScript":[[17.8,"pinch 11",-1],[0.7,"pinch 11",-1],[0.7,"pinch 11",5.19],[0.7,"pinch 10",0.19]],"errs":[]}
+big same {"size":"2560x1440","scale":1,"frames":1440,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.7,1.2],"slowestScript":[[1.6,"pinch 12",-1],[1.3,"pinch 12",-1],[1.3,"pinch 12",-1],[1.3,"pinch 12",-1]],"errs":[]}
+page errors []
+== minute.mjs big tree,one,back,loop,still
+[slot] waited 426 s
+load 4.3
+big tree {"size":"2560x1440","scale":1,"frames":1676,"late":4,"longest":34,"lateAt":[[0.1,33.3],[0.2,33.3],[0.2,33.3],[0.3,33.5]],"script 50/99%":[0.4,0.9],"slowestScript":[[1.3,"pinch 11",-1],[1.3,"pinch 11",-1],[1,"pinch 11",-1],[1,"pinch 11",-1]],"errs":[]}
+big one {"size":"2560x1440","scale":1,"frames":540,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.6],"slowestScript":[[2,"pinch 11",-1],[0.7,"pinch 11",-1],[0.7,"pinch 11",-1],[0.6,"pinch 11",-1]],"errs":[]}
+big back {"size":"2560x1440","scale":1,"frames":480,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.4,0.6],"slowestScript":[[11.3,"pinch 11",-1],[0.6,"pinch 11",-1],[0.6,"pinch 11",-1],[0.6,"pinch 11",-1]],"errs":[]}
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: no button Back to the dust
+    at window.press (<anonymous>:2:253)
+    at eval (eval at evaluate (:311:30), <anonymous>:1:12)
+    at eval (eval at evaluate (:311:30), <anonymous>:1:931)
+    at eval (<anonymous>)
+    at UtilityScript.evaluate (<anonymous>:311:30)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /Volumes/SSD1/code/research/chaos/review_board/attractors_r1/eng/minute.mjs:4:136 {
+  log: []
+}
+
+Node.js v22.17.1
+== cost.mjs big opening,tree,one,same,loop
+[slot] waited 386 s
+load 3.2
+big opening {"size":"2560x1440","scale":1,"worst":9.77,"each":[9.21,8.62,7.14,6.96,7.65,7.73,7.54,7.21,7.34,7.12,7.09,7.31,7.36,7.12,7.1,7.47,7.37,7.14,7.17,7.4,7.52,7.27,7.23,7.43,7.33,7.19,7.31,7.42,7.32,7.27,7.47,7.51,7.52,7.53,7.46,7.41,7.31,7.35,7.47,7.39,7.62,8.58,9.06,9.77,9.41,8.16,7.28,7.23,7.85,8.09,7.66,7.88],"errs":[]}
+big tree {"size":"2560x1440","scale":1,"worst":10.66,"each":[9.38,10.66,9.76,6.91,6.13,6,6.14,6.14,6.07,5.05,5.15,5.2,5.09,5.18,5.25,5.23,5.28,5.19,5.32,5.34,5.2,5.27,5.35,5.09],"errs":[]}
+big one {"size":"2560x1440","scale":1,"worst":5.29,"each":[5.13,5.29,5.14,5.14,5.2,5.17,5.18],"errs":[]}
+big same {"size":"2560x1440","scale":1,"worst":6.15,"each":[6.15,6.02,5.55,5.39,5.47,5.44,5.48,5.49,5.44,4.48,4.52,4.49,4.46,4.43,4.46,4.5,4.4,4.43,4.43,4.45,4.6,4.58,4.41,4.48],"errs":[]}
+big loop {"size":"2560x1440","scale":1,"worst":7.98,"each":[5.42,5.51,5.47,6.06,6.44,6.76,6.94,7.61,7.98,7.79,7.72,7.66,7.63,7.73],"errs":[]}
+mem [295.8,295.8,26]
+== minute.mjs phone opening,same
+[slot] waited 405 s
+load 4.0
+phone opening {"size":"1170x2532","scale":1,"frames":3600,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.5],"slowestScript":[[7.7,"pinch 11",-1],[1,"pinch 11",4.09],[0.7,"pinch 10",0.19],[0.7,"pinch 11",-1]],"errs":[]}
+phone same {"size":"1170x2532","scale":1,"frames":1440,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,0.9],"slowestScript":[[2.3,"pinch 12",-1],[1.1,"pinch 12",-1],[1,"pinch 12",-1],[1,"pinch 12",-1]],"errs":[]}
+page errors []
+== minute.mjs phone tree,one,loop,treefast
+[slot] waited 419 s
+load 5.5
+phone tree {"size":"1170x2532","scale":1,"frames":1680,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.4],"slowestScript":[[1.1,"pinch 11",-1],[1,"pinch 11",-1],[0.6,"pinch 11",-1],[0.6,"pinch 11",-1]],"errs":[]}
+phone one {"size":"1170x2532","scale":1,"frames":540,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.3],"slowestScript":[[1.2,"pinch 11",-1],[0.3,"pinch 11",-1],[0.3,"pinch 11",-1],[0.3,"pinch 11",-1]],"errs":[]}
+phone loop {"size":"1170x2532","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.1,0.2],"slowestScript":[[5.9,"pinch 12",-1],[1.4,"pinch 12",-1],[0.3,"pinch 12",2.01],[0.3,"pinch 12",2.07]],"errs":[]}
+phone treefast {"size":"1170x2532","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.5],"slowestScript":[[1.2,"pinch 13",-1],[0.8,"pinch 13",-1],[0.6,"pinch 13",-1],[0.6,"pinch 13",-1]],"errs":[]}
+page errors []
+== cost.mjs phone opening,tree,one,same,loop
+[slot] waited 533 s
+load 2.7
+phone opening {"size":"1170x2532","scale":1,"worst":7.84,"each":[6.1,6.02,5.94,6.01,6.04,6.07,6.15,6.03,6.02,6.02,5.96,6.17,6.17,6.02,6,6.26,6.18,6.06,6.14,6.15,6.25,6.16,6.28,6.19,6.16,6.11,6.17,6.26,6.13,6.2,6.21,6.27,6.29,6.32,6.25,6.21,6.19,6.21,6.24,6.19,6.54,7.03,7.4,7.84,7.17,6.44,6.61,6.48,6.67,6.42,6.15,6.18],"errs":[]}
+phone tree {"size":"1170x2532","scale":1,"worst":10,"each":[7.76,10,9.18,6.56,5.64,5.63,5.6,5.9,5.74,4.67,4.85,4.85,4.7,4.83,4.94,4.86,4.91,4.81,4.96,4.87,4.77,4.89,4.84,4.7],"errs":[]}
+phone one {"size":"1170x2532","scale":1,"worst":4.79,"each":[4.7,4.7,4.74,4.72,4.79,4.77,4.69],"errs":[]}
+phone same {"size":"1170x2532","scale":1,"worst":5.59,"each":[5.59,5.48,4.93,4.77,4.7,4.73,4.7,4.68,4.73,4.24,4.12,4.19,4.26,4.1,4.09,4.15,4.14,4.16,4.15,4.26,4.34,4.16,4.17,4.14],"errs":[]}
+phone loop {"size":"1170x2532","scale":1,"worst":6.83,"each":[5.02,4.93,4.78,5.3,5.71,5.93,6.25,6.78,6.83,6.23,6.19,6.13,6.15,6.4],"errs":[]}
+mem [269.7,269.7,26]
+done

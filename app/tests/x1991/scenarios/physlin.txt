@@ -1,0 +1,24 @@
+# Physical mode with the inverse linear force, step by step
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key enter
+wait 0.6
+key space
+wait 0.4
+shot p_start
+key e a
+key space*4
+wait 0.5
+shot p_4
+key space*8
+wait 0.5
+shot p_12
+key space*30
+wait 0.5
+shot p_42
+key shift+space
+wait 0.6
+key space
+wait 0.4
+shot p_run

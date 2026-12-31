@@ -1,0 +1,20 @@
+<!doctype html><script src="/emulators/emulators.js"></script><script>
+let ci=null, last=null, frames=0, lastW=0,lastH=0, frameLog=[], out='';
+async function boot(files, conf, x){
+  emulators.pathPrefix='/emulators/';
+  const init=[{dosboxConf:conf,jsdosConf:{version:'8'}}];
+  for(const f of files){const r=await fetch('/c/'+f); init.push({path:f,contents:new Uint8Array(await r.arrayBuffer())});}
+  ci=await emulators[x?'dosboxXWorker':'dosboxWorker'](init);
+  ci.mute();
+  const ev=ci.events();
+  ev.onFrameSize((w,h)=>{lastW=w;lastH=h;});
+  ev.onFrame((rgb,rgba)=>{ last={rgb:rgb&&new Uint8Array(rgb),rgba:rgba&&new Uint8Array(rgba),w:ci.width(),h:ci.height()}; frames++; });
+  ev.onStdout(s=>{out+=s;});
+  return [ci.width(),ci.height()];
+}
+function b64(u){let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode.apply(null,u.subarray(i,i+32768));return btoa(s);}
+function grab(){ if(!last)return null; const {w,h}=last; let rgb=last.rgb;
+  if(!rgb||rgb.length!==w*h*3){const a=last.rgba; if(!a||a.length!==w*h*4) return {err:'size',w,h,rgb:last.rgb&&last.rgb.length,rgba:a&&a.length};
+   rgb=new Uint8Array(w*h*3);for(let i=0,j=0;i<a.length;i+=4){rgb[j++]=a[i];rgb[j++]=a[i+1];rgb[j++]=a[i+2];}}
+  return {w,h,frames,t:performance.now(),d:b64(rgb)}; }
+</script>

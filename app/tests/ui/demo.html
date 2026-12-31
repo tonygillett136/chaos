@@ -1,0 +1,27 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="data:,"><title>Controls, over a stand-in picture</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#85766a}canvas{position:fixed;inset:0;width:100vw;height:100vh}</style><canvas id="c"></canvas><div id="root"></div>
+<script type="module">
+// demo.html          the controls over a stand-in picture, with the real model
+// demo.html?real     with the real picture; ?show adds the real show; ?bare leaves out sound, experiments and 1991
+import { createUI } from '../../src/worlds/pendulum/ui/ui.js';
+import { createStandIn } from './stand-in-picture.js';
+import { createStore } from '../../src/worlds/pendulum/model/store.js';
+import { createSim } from '../../src/worlds/pendulum/model/sim.js';
+import * as experiments from '../../src/worlds/pendulum/model/experiments.js';
+const Q = new URLSearchParams(location.search), c = document.getElementById('c'), root = document.getElementById('root'), store = createStore(), sim = createSim(store.state.rules), errs = [];
+addEventListener('error', e => errs.push(e.message)); addEventListener('unhandledrejection', e => errs.push(String(e.reason?.stack ?? e.reason)));
+if (location.hash.length > 1) store.fromLink(location.hash);
+let real = null; if (Q.has('real')) real = await (await import('../../src/worlds/pendulum/picture/picture.js')).createPicture(c, {});
+const picture = real ?? createStandIn(c, { image: 'ground.jpg' }), log = [];
+const sound = { on: false, enable() { log.push('sound on'); }, disable() { log.push('sound off'); }, tick() {}, attach() {} };
+const fake = { playing: null, touched() { log.push('touched'); if (this.falling) { this.falling = false; store.commit('fall', s => { s.view = { x: this.at.x, y: this.at.y, w: .5 }; }); return null; } if (this.playing === 'opening') { this.playing = null; return 'opening'; } if (this.playing === 'demo') { this.playing = null; return 'back'; } return null; }, falling: false, pair(a, b) { log.push(`pair ${a.id} ${b.id}`); }, land() { this.falling = false; store.commit('fall', s => { s.view = { x: this.at.x, y: this.at.y, w: this.at.to }; }); }, fall(p) { log.push('fall'); this.falling = true; this.at = p; }, idle() { log.push('idle'); }, leave() { this.playing = null; log.push('leave'); } };
+// Stand-ins for a slow film and a chosen place, so that the controls can be tested by themselves.
+const film = { can: { film: !Q.has('nofilm') }, still: async shape => { log.push('still ' + shape); return new Blob(['x'], { type: 'image/png' }); }, film: (shape, { onProgress, signal }) => new Promise((yes, no) => { log.push('film ' + shape); let k = 0; const t = setInterval(() => { onProgress(k = Math.min(1, k + .1)); if (k > .99) { clearInterval(t); yes({ blob: new Blob(['x'], { type: 'video/mp4' }), type: 'video/mp4', seconds: 13.6 }); } }, 120); signal.addEventListener('abort', () => { clearInterval(t); log.push('film stopped'); no(new DOMException('', 'AbortError')); }); }) };
+const asks = { ...experiments, ...(Q.has('show') ? {} : { dive: async rules => rules.g > .5 ? { found: false, why: 'none' } : { found: true, x: .4, y: .3, to: rules.g > .12 ? .003 : 1e-4, steps: [] } }) };
+let show = Q.has('show') ? null : fake;
+const ui = createUI({ root, store, sim, picture, show: () => show, sound, experiments: asks, clip: Q.has('bare') ? null : film, mode91: Q.has('bare') ? null : { open() { log.push('1991'); }, close() {} }, idle: +(Q.get('idle') ?? 60000) });
+if (Q.has('show')) { show = (await import('../../src/worlds/pendulum/show/show.js')).createShow({ store, sim, picture, ui, sound, createSim, root: document.body }); show.start(); }
+const pace = +(Q.get('pace') ?? 1.55); let last = performance.now();
+const loop = t => { const dt = Math.min(.05, Math.max(0, (t - last) / 1000)); last = t; const d = ui.time(dt); if (Q.has('show') && !ui.paused) show.tick(dt); sim.advance(d * pace); const f = Q.has('show') ? show.frame() : { runs: sim.runs.slice(-8), patches: [], fill: 0, slump: 1, ring: null }; picture.frame({ ...f, runs: [...f.runs, ...(ui.bob ? [ui.bob] : [])], dt: d }); requestAnimationFrame(loop); }; requestAnimationFrame(loop);
+window.T = { ui, store, sim, picture, show: () => show, fake, log, errs, experiments };
+</script></html>

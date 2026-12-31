@@ -1,0 +1,12 @@
+start/menu_default.png|The opening menu
+mandelx/default.png|Mandelbrot Sets: opening screen
+mandelx/file_MCHARYBD.png|Mandelbrot Sets: Charybdis
+magnetx/tl_layout2_008_t64.0s.png|Magnets and Pendulum: after a minute
+magnetx/tl_basins_layout7_009_t256.0s.png|Magnets: basins map, still filling in
+attractx/lorenz_flock_large.png|Strange Attractors: the Lorenz flock
+attractx/yorke_n2.png|Strange Attractors: Yorke
+gamex/preset_01_fern.png|The Chaos Game: fern
+gamex/preset_08_spirals.png|The Chaos Game: spirals
+forgex/render256_planet.png|Fractal Forgeries: planet
+forgex/render256_mountain.png|Fractal Forgeries: mountains
+toyx/hodge_60s.png|Toy Universes: Hodge, after a minute

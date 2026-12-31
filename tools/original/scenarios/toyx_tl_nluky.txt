@@ -1,0 +1,8 @@
+cycles 20000
+run metashel /i && toyx
+wait 1.5
+key f3*2
+key f5
+seq toyx/tl_nluky 24 1
+wait 25
+shot toyx/nluky_50s

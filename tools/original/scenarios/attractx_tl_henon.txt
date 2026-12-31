@@ -1,0 +1,6 @@
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+key d*2
+seq attractx/tl_henon 9 0.5 log

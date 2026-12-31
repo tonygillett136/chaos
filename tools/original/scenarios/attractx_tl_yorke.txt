@@ -1,0 +1,6 @@
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+key d*1
+seq attractx/tl_yorke 9 0.5 log

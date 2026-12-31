@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>chip</title><script type="module">
+import{openDevice}from'../../src/worlds/toy/gpu.js';import{createSim}from'../../src/worlds/toy/sim.js';
+import{OPENING,SWIMMERS,createField,cloneField,scatter,step,tips,at,cut}from'../../src/worlds/toy/model/excitable.js';import{step32}from'../../src/worlds/toy/model/excitable32.js';import{dice}from'../../src/worlds/toy/model/dice.js';import{pieces}from'../../src/worlds/toy/model/measure.js';import{splitLine}from'../../src/worlds/toy/model/finder.js';
+const errs=[],dev=await openDevice();dev.onuncapturederror=e=>errs.push(e.error.message);
+const F32=f=>({...f,real:Float32Array,u:Float32Array.from(f.u),v:Float32Array.from(f.v),u2:new Float32Array(f.u.length),v2:new Float32Array(f.v.length),s:null});
+async function chip(f,rule,n){const s=await createSim(dev,f);s.put(f);s.rule(rule);for(let k=0;k<n;k+=50){const e=dev.createCommandEncoder();s.steps(e,Math.min(50,n-k));dev.queue.submit([e.finish()]);if(k%500==0)await dev.queue.onSubmittedWorkDone()}const d=await s.read();s.free();const g=F32(f);for(let y=0;y<f.H;y++)for(let x=0;x<f.W;x++){const k=(y*f.W+x)*4,i=at(f,x,y);g.u[i]=d[k];g.v[i]=d[k+1]}return g}
+const off=(a,b)=>{let m=0,sum=0,side=0;for(let y=0;y<a.H;y++)for(let x=0;x<a.W;x++){const i=at(a,x,y),d=Math.max(Math.abs(a.u[i]-b.u[i]),Math.abs(a.v[i]-b.v[i]));m=Math.max(m,d);sum+=d;side+=(a.u[i]>.5)!==(b.u[i]>.5)}return{most:m,mean:sum/(a.W*a.H),side}};
+window.spirals=async(seed,block,n,bad=0)=>{const f=scatter(createField(304,171,{wrap:true}),dice(seed),block),g=await chip(f,{...OPENING,b:OPENING.b+bad},n),a=cloneField(f),b=F32(f);step(a,OPENING,n);if(!bad)step32(b,OPENING,n);return{to64:off(a,g),cpu32to64:bad?null:off(a,b),tips64:tips(a),tipsChip:tips(g),errs}};
+window.swimmer=async(n,bad=0)=>{const N=120,f=createField(N,N,{wrap:true});for(let y=54;y<66;y++)for(let x=40;x<52;x++){f.u[at(f,x,y)]=x>=46?1:0;f.v[at(f,x,y)]=x<46?.5:0}step(f,SWIMMERS,1500);const g=await chip(f,{...SWIMMERS,g:SWIMMERS.g+bad},n),a=cloneField(f);step(a,SWIMMERS,n);
+ const p=pieces(f)[0],l=splitLine(f,p),h=cloneField(f);cut(h,...l[0],...l[1],4);const hg=await chip(h,SWIMMERS,700);return{to64:off(a,g),alone:[pieces(a),pieces(g)].map(q=>q.map(t=>t.n)),halves:pieces(hg).map(t=>t.n),errs}};
+window.cutting=async(bad=0)=>{const f=scatter(createField(304,171,{wrap:true}),dice(1),38);step(f,OPENING,880);const s=await createSim(dev,f),a=cloneField(f);s.put(f);s.rule(OPENING);
+ const P=[[97,33.4],[113.8,70.2]],n=11,q=i=>P[0].map((v,j)=>v+(P[1][j]-v)*i/n);for(let i=0;i<n;i++){const e=dev.createCommandEncoder();s.press(e,...q(i),...q(i+1),6+bad);s.steps(e,4);dev.queue.submit([e.finish()]);cut(a,...q(i),...q(i+1),6);step(a,OPENING,4)}
+ const e=dev.createCommandEncoder();s.steps(e,300);dev.queue.submit([e.finish()]);step(a,OPENING,300);const d=await s.read(),g=F32(f);s.free();for(let y=0;y<171;y++)for(let x=0;x<304;x++){const k=(y*304+x)*4,i=at(f,x,y);g.u[i]=d[k];g.v[i]=d[k+1]}return{to64:off(a,g),tips:[tips(f).length,tips(a).length,tips(g).length],errs}};
+window.ok=1;
+</script>

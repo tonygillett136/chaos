@@ -1,0 +1,170 @@
+# Fractal Forgeries: groundwork (30 December 2026)
+
+[M] measured here; [S] reported by others; [E] estimated; [I] inferred. Runs are in `evidence/`, made by `tools/`; tests in `tests/`.
+
+## The wonder
+**Rain draws a country's rivers; then two drops let go side by side end half the country apart.**
+
+**The plan's wonder does not survive.** "Leave out one raindrop and 86% of channels move" reproduces, but only for the plan's own model and measure.
+*Channel:* a cell through which at least 1/400 of the map drains. *Moved:* no channel of the other map lies within 1% of the map's width (at least a cell and a bit).
+
+| Share moved, 24 lands each, 128 cells [M] | Identical rain | One drop out | Other rain |
+|---|---|---|---|
+| Plan's drop model and measure (busiest 5% of cells), smooth | 0 | 85% | 94% |
+| the same, rough | 0 | 30% | 33% |
+| Plan's model, the definition above, smooth / rough | 0 / 0 | 35% / 35% | 41% / 40% |
+| **Model chosen**, smooth / rough | 0 / 0 | **0.01% / 0%** | 42% / 9% |
+
+At 256 cells (6 lands) the chosen model gives 0.06% / 0.02% for one drop, 42% / 10% for other rain. Unrelated land scores 65 to 74%, the level of chance.
+- The plan's measure counts a shift of one cell as a move, and its model makes parallel scratches, not valleys. Each of its drops cuts hard. In a trial of four settings of that model, the one drop mattered (44 to 47%) only in the harshest; the three gentler ones gave 1 to 5% (one land each) [M]. The sensitivity looks like bluntness, not weather [I].
+- In the chosen model it takes about 10,000 of 192,000 drops to move 9% of channels on smooth ground, 4% on rough (8 lands) [M].
+
+**True and as good:** (1) the two drops; (2) *leave one drop out: nothing moves. Deal other rain: on smooth ground 42% of channels move, on hills 9%, because the hills decide.* Keep the raindrop button. Its honest answer is the surprise. MUSTS and DESIGN section 4 need rewording, which is Tony's decision.
+
+## The model: shallow water, chosen over drop by drop
+Water depth, flow across each cell edge, sand in the water, slumping (`model/water.js`; `water32.js` is its 32-bit twin).
+- **Looks right:** `evidence/opening_seed9.png`. Branching valleys, joined tributaries. The drop model gave combed fans. Stream-power was not built: it needs a sorted drainage network each step, awkward on a graphics chip [I], and round 1 found it insensitive too [S].
+- **Books** [M]: 64-bit, water to 1e-11, sand to 1e-14; 32-bit at 1,024 cells over 36 s, about 1e-5 and 1e-6.
+- **Stable at any speed:** speed is steps per frame, never a longer step, and no edge takes over 0.24 of a cell's water. 200 steps at once equal 200 singles, bit for bit.
+- **32-bit is enough:** rounding alone moved no channel (24 lands of each kind), so a link should redraw the same rivers on another chip [I].
+- **River laws are weak evidence.** Hack's exponent is 0.56 after rain (real rivers about 0.57 [S]) but 0.54 *before* it. The area tail (0.53, rivers 0.43 [S]) and slope-area (0.22, rivers 0.4 to 0.6 [S]) do not match rivers. What rain does change: a drop's run grows from 0.06 to 0.27 map widths, and cells in hollows fall from 12% to 5%. It is a sand table, not a prediction.
+
+## The first minute (land 9, storm 7, 1,024 cells, 240 steps a second)
+River: water at least 1/500 of the map's width deep. [M] unless marked.
+
+| Time | What happens | Proof |
+|---|---|---|
+| 0 s | Dry hills, low lamp | a drop runs 0.04 of the map before a hollow stops it |
+| 2 s | Rain; grains darken | river on 7% of the ground |
+| 6 s | Rivulets; hollows fill | river 28%; still water at its peak, 11%, by 8 s |
+| 10 s | **Hollows spill and rivers join**, all at once | largest joined river: 5% of the map at 8 s, 32% at 10 s |
+| 21 s | One river system | 40% of the map; a drop now runs 0.38 |
+| 25 s | Rain stops | |
+| 27 s | **Two drops, one cell apart**, on the ridge at (0.222, 0.149) | they run 1.09 and 0.91 map widths, and stop 0.48 apart (`opening_seed9_twins.png` shows three such pairs) |
+| 36 s | Rivers shrink to dry valleys | river 1% |
+| 42 s | Same hills, one raindrop left out, side by side: the same rivers | channels moved: see table |
+| 50 s | Smoothed ground, two different storms: different rivers | 42% moved |
+
+The last two rows were measured on the small grids, not staged at 1,024. Let the twins go **by 27 s**: drying drops sand in the channels and dams them, and a drop's run falls back to 0.14.
+
+## The touch
+Press: it rains there. Tap a ridge: a drop runs. **Almost the same:** its twin, one grain over. A blind twin parts 5, 2 and 0.7% of the time at 128, 256 and 1,024 cells; **find the ridge** worked from 400 of 400 random places, on average 0.02 of the map away [M].
+
+## Must-haves
+- **Leave out one raindrop** (gating): drops are numbered; `leftOut` in the state.
+- **Roughness before and after:** H asked .35, .5, .65, .8, .95 measures .36, .49, .63, .77, .92 (16 seeds, spread .04 to .07); .2 reads .24. No grain along the grid (1.000 +- .002; a lattice control .91).
+- **The coast's ruler, with a find:** "a coast is its land's dimension minus one" holds for all shores together, not for the one you walk. One shore: 1.31, 1.24, 1.15 at H .4, .6, .8 (theory, (3-H)/2: 1.30, 1.20, 1.10 [S, from memory]). All shores: 1.49, 1.32, 1.19 (theory 1.60, 1.40, 1.20). 14 lands each.
+- **Four views of one field:** `evidence/four_views.png`.
+- **1991:** seven files and ranges by name. Our contour of its opening land matches the captured 1991 screen on 100.0% of pixels (another seed 10%). Its misplaced term is kept, and can be mended.
+- **Doors.** Mountain as four maps: exact, 200,000 of 200,000 throws land on the outline; dimension 1.429 as theory. Pendulum as watershed: 50.7, 83.1, 100.0, 100.0% agree at friction .2, 1, 3, 10 (1,500 starts).
+
+## The graphics chip [E]
+- **Rivers on 1,024 cells, drawn on 1,824.** The seed gives finer land for the drawing. At 1,824 the same storm needs 10,700 steps, about 7 a frame and 20 ms: too slow.
+- 4 steps a frame at 1,024, two passes each, plus 32 drops a step stamped with whole-number atomics. About 1 ms a step (the earlier prototype measured 0.92 [M]), so 4 to 5 ms a frame. About 46 MB.
+- A saved land is 21 MB in 32-bit; the undo budget of 192 MB holds nine, and older steps are replayed (25 s of rain, so show it as rain).
+- Ridge finding: 0.7 s on the processor, in a worker [M, busy Mac].
+
+## What could fail
+- 4 to 5 ms leaves little for shadows inside the 6 ms picture budget. Fallback: 768 cells.
+- Two lands side by side double the cost: compute the second beforehand.
+- Small chequers one cell wide remain in drying valley beds. Soften in drawing, or settle sand more evenly.
+- Ridges are one cell wide, so the page must look them up on the live land.
+- Not tested: a graphics chip, the sand look, real people.
+
+## Decisions (picture, step 1, 30 December 2026)
+
+- **Colour is the cut.** A skin of ochre lies over flat beds of madder, chalk and deep ochre. The skin is all there is before the rain; where the water has cut more than .0085 of the map, the beds show along the valley sides. Sand laid down again is pale. So colour is read from the model's own cut depth and height, not painted.
+- **The two drops are world 1's beads**, brass and steel, let go one cell apart. Each leaves a line of its own metal on the grains (`almost.twin` on the land the chip made).
+- **Water is black glass**: it mirrors the hills, the beads and one dim window beyond them. It fills between the grains before it covers them. Its surface is smoothed over 7 cells in the picture only.
+- **Wetness** lasts 2.2 s once the water has gone, so crests are pale and valley sides dark. Picture only.
+- **Lamp** 16 degrees high, turned to 147 (world 1: 14 and 132), because at 14 the valleys fell wholly into shadow. Heights are drawn true, not stretched.
+- Grains are 800 across the map and of unequal size. Needs `float32-filterable`; the fallback is not written yet.
+- The chip follows the 32-bit rules of `water32.js`; `app/tests/forgeries/chip.mjs` compares it with the 64-bit model.
+
+## Decisions (motion, step 2, 30 December 2026)
+
+These replace step 1 where they differ.
+
+- **Shape first.** Lamp 14 degrees high, turned to 166; lower, closer camera; heights still true. Grains 1,150 across the map. Beds are few, broad and uneven, pale lines mostly gone, seen where water has cut.
+- **The ladder ripples** were not the grid's checkerboard mode: the bed is smooth, and the ripples are a train of waves in the water surface about 10 cells long. They are smoothed in the drawing only (Gaussian, 9 cells). The model is unchanged.
+- **Drawn water** follows the true surface with a short delay, so thin films do not flicker, and thin films mirror less. Wetness lasts 7 s. Picture only.
+- **Carried grains** (18,000) ride the model's own flow. Falling drops (4,000 at most) land where and when the model lets them fall; far ones are faded out.
+- **The table fades into the dark**, so there is no horizon.
+- **The parting** is found from the finished land while it runs. Let go at 30.6 s, steel 1.1 s after brass; the eye holds both, and draws back from 5.2 s after release.
+- **Without `float32-filterable`** heights are blended by hand (`?plain`). Mean difference from the normal picture .17 of 255 at 20 s and .16 at 40.6 s.
+- **Slower machines:** when over a fifth of recent pictures are late, 12% fewer pixels each way, repeated down to about 60%, and it stays there. This has not yet been seen to trigger: this machine never needed it.
+- **Cost, 2560x1440, run alone, first begin to last end, median:** 8 to 11 ms dry and at the parting, 15 to 17 ms in the rain (water 3.4 to 5.6 of it). Over the 9 ms budget. In real time 0.2% of pictures in the rain came late.
+
+## Decisions (smooth land and the first minute, step 3, 31 December 2026)
+
+These replace steps 1 and 2 where they differ.
+
+- **Land:** smooth dunes with faint wind ripples (land 4, storm 7), so the detail is the rain's work. The old rough hills stay as `ROUGH`, an explorer's choice.
+- **A rule changed:** creep (slow slumping) is .8, was .3. It rounds the banks. Deposition is unchanged.
+- **Grid:** 768 cells, 4,500 steps a storm. By eye the same rivers stand at 1,024. The ridge pair at (.322, .182) ends .43 to .47 of the map apart. The chip agrees with the 64-bit model over a whole storm on these dunes at 256 cells (sand off by .05%, no river moved) and for 200 steps at 768; a whole storm at 768 has not been compared.
+- **Marks of drops:** small, soft, gone in about 1.5 s; the first few hundred larger. The sand between darkens evenly with the rain fallen. Picture only.
+- **What counts as water in the picture:** a slow average of the depth, drawn from about .0021 of the map up. Measured at 9 to 17 s: short patches that lead nowhere are .0020 to .0026 deep, long threads mostly deeper. Speed does not tell them apart. So shallow water is in the model and not in the picture.
+- **Running water** glints in streaks smeared along the model's flow. Reflected land is dimmed: a sunlit crest mirrored whole was the hard gold line along the banks (found by leaving parts out one at a time).
+- **Edge of the bed:** the land goes on as its own mirror image, falls away and into shade. No stripes.
+- **Trails** .0020 of the map wide. **Grains** 1,400 across.
+- **Touch:** hold for rain, tap for one drop. A slip offers "Almost the same", then "Find the nearest ridge". Both lines stay. Two fingers, shift or the other button turn the land. Left alone, the show begins again at 66 s with another storm.
+- **Sound:** off until asked. Hiss from the rain, three murmurs from the flow in each third of the land, a tone for each bead. Levels were seen to follow the motion; nobody has listened yet.
+- **Less motion:** the camera holds still; the rain still falls.
+- **Slower machines** lose pixels only (88, 77, 68, 60% each way). Seen to work under added load: 2,560 to 1,741 wide, and it stays there. The rivers do not change.
+- **Lost device:** the storm is run again from its record; the land came back bit for bit.
+- **Cost, 2560x1440, alone, first begin to last end, median (worst):** dry 7.7 (10.2), parting 7.8 to 8.4 (10.4), wide view at 41 s 10.7 (13.1), rain 9.5 to 12.5 (14.5). The 9 ms aim is met dry and at the parting, not in the rain or the wide view. In real time 60 a second; .1% late in the rain, one gap of 117 ms, cause not found.
+- **Known weak:** a few short dark dabs at about 12 s, before the rills join.
+
+## Decisions (repairs after step 3, 31 December 2026, 04:07 GMT)
+
+These replace step 3 where they differ.
+
+- **Grain at every distance:** a grain smaller than about 2.3 pixels gives way, whole grain by whole grain, to one twice as wide. Seen in stills only, not judged while the camera moves.
+- **Strata** are thin uneven bands, ragged by whole grains, and stop at the edge of the land. Past the edge: plain, dim ground. Sand stays damp after rain.
+- **Rivers are drawn lower than the model's level when full** (up to .8 of the depth near by, beyond .0105). Picture only; the model is unchanged.
+- **Water reflections** no longer catch the pool's own ripples, which had made dark blocks at 20 s.
+- **Trails** .0052 wide with a shaded groove; brass is a deeper gold. Contrast beside the line, brass and steel: .479 and .480 at 2560 wide, .505 and .515 at 1280.
+- **Slower machines** climb back: one level after 5 s of on-time pictures, waiting longer after a failed climb. Under added load 2560 to 1536, then back to 2560. The test now adds load until pictures come late; its old fixed load no longer slowed this machine.
+- **Off the main thread:** the land and the ridge search run in a worker.
+- **Host:** the store is the engine's; `prepare` builds 18 pipelines; `quiet(true)` suspends the sound altogether.
+- **Without `float32-filterable`:** mean difference .17 to .36 of 255 at 3, 20, 33 and 50 s.
+- **Cost, 2560x1440, alone, first begin to last end, median ms (worst):** 3 s 6.6 (7.4); 14 s 8.7 (9.0); 20 s 9.2 (9.7); 25 s 10.1 (10.7); 32 s 6.0 (7.2); 41 s 8.6 (9.6). One round. Over 9 ms only in heavy rain.
+- **The long gap** (83 to 117 ms) comes once, at the first press of Sound: the browser took 109 ms to build its audio context, on the main thread. Not repaired.
+- **Known weak:** heavy rain over 9 ms; rivers are still flat and near black in close touch views; dark dabs before the rills join at 14 s; the ground past the left edge is lumpy.
+
+## Step 4: the planet (31 December, 05:12)
+
+- **The globe is not the map exactly.** The map goes twice round the ball. Its left and right sides do not match, so within an eighth of its width of either side each height is mixed with the height across the join, half and half at the join itself; heights and colours alike. Nothing is added that is not in the heights, but nobody may say that the globe shows the map unchanged.
+- Towards the poles the heights are lowered to nothing, and a cap of pale sand covers each pole.
+- The hills rise at most .022 of the radius; their light and shade are drawn more strongly than that height would give.
+
+## What the first board will look for (31 December, 05:34)
+
+From `design/MUSTS.md` and the explorer's table in `review_board/design_r1/explorer.md`. *Done*: built and seen to work in the copy to be installed; whether every test passes on the final files is reported at the install. *Later*: worth having, not built. *Not agreed*: asked for once, never taken on, or taken out.
+
+| Asked for | State | What there is |
+|---|---|---|
+| **Gate:** two drops side by side on a ridge end far apart | Done | In the first minute, and by "Nearest ridge" anywhere. The opening pair ends .43 to .47 of the land apart |
+| **Gate:** leave out one raindrop, with its honest answer | Done | "One drop fewer. No river moved." Beside it Other rain, 36% moved, old rivers in brass, new in steel |
+| Planet, clouds, mountain, map from one field | Done | Planet and Clouds first move the slider to .6. The globe is blended where the map's sides meet |
+| Stop, single step, resume, slower, faster | Done | |
+| Undo everything, 100 levels | Partly | Undo and Redo work for rain, other sand and a kept land. The engine's store holds 100 steps; this world has not been taken that deep |
+| A short row of presets | Not agreed | There are five pictures, Other sand and the slider, but no named settings |
+| Stamps that restore settings | Done | Keep; the land comes back bit for bit |
+| Choose any world directly, key 6 | Done by the host | To be seen again after the install |
+| Same land, other roughness | Done | The slider keeps the seed |
+| Is the roughness I set the one I get? Does rain change it? | Partly | The dimension is measured before and after rain. The value asked for is not shown beside it |
+| How long is this shore with a shorter ruler? | Done | Five rulers; 1.16, 1.61 and 1.88 lands at three of them |
+| Turn the land | Done | Two fingers, shift or the other button |
+| Copy a link to this land | Done | The link makes the same land bit for bit, on this machine |
+| Move one hill: do the rivers move? | Later | Only rain can be added by hand |
+| Type an exact dimension or seed | Later | The slider has eleven places, Other sand picks the seed |
+| Height of the sea, time of day | Later | The ruler's shore always stands where half the land lies lower |
+| Power of the heights | Later | |
+| Glide between two settings | Later | |
+| 1991 lands by name | Later | Ranges are in the model's groundwork, not on the page |
+| Doors from Chaos Game and Pendulum | Later | The mathematics is measured (see Doors above); nothing is on this page |
+| Four pictures side by side | Not agreed | Small pictures on the buttons instead |
+| Mesh, number of terms, film and drawing export | Not agreed | Dropped in the design review |
+
+**Expected complaints:** heavy rain costs more than 9 ms a picture; "no river moved" may be felt as a let-down; nobody has yet listened to the sound; no real visitor has tried it.

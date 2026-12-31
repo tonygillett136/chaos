@@ -1,0 +1,23 @@
+{
+ "layout1": {"seed": 0, "found": [6, 2285, 2183]},
+ "layout2": {"seed": 0, "found": [5, 2644, 13931]},
+ "layout3": {"seed": 0, "found": [5, 1231, 6398]},
+ "layout4": {"seed": 28466, "found": [5, 1558, 8166]},
+ "layout5": {"seed": 0, "found": [5, 1641, 8861]},
+ "layout6": {"seed": 0, "found": [6, 1665, 8752]},
+ "file_HIFRIC": {"seed": 0, "found": [1948, 8898]},
+ "file_HIFRIC2": {"seed": 0, "found": [705, 3451]},
+ "file_POLY": {"seed": 0, "found": [906, 4468]},
+ "file_REPEL": {"seed": 0, "found": [878, 841]},
+ "file_SCRIBBLE": {"seed": 0, "found": [1842, 8669]},
+ "file_SKEIN": {"seed": 0, "found": [1899, 9288]},
+ "file_URN": {"seed": 0, "found": [1263, 5997]},
+ "reverse": {"seed": 0, "found": [1984, 1083, 3669]},
+ "modes": {"seed": 0, "found": [796, 1037, 1142, 87]},
+ "physlin": {"seed": 0, "found": [927, 1616]},
+ "traces": {"seed": 0, "found": [618, 800, 1067, 1107, 736, 709]},
+ "club": {"seed": 28560, "found": [874, 840, 897, 1225, 1191, 1181]},
+ "basinsP": {"seed": 0, "found": []},
+ "walls": {"seed": 0, "found": [586, 1066, 1252, 1273]},
+ "drag": {"seed": 0, "found": [702, 501, 775, 785]}
+}

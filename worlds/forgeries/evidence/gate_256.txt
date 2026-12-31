@@ -1,0 +1,54 @@
+water smooth identical                               0 (0 to 0) sd 0 n 6
+water smooth identical (big rivers, 1/50)            0 (0 to 0) sd 0 n 6
+water smooth one drop (5000th)                       0.0006 (0 to 0.0022) sd 0.0009 n 6
+water smooth one drop (5000th) (big rivers, 1/50)    0.0042 (0 to 0.0252) sd 0.0103 n 6
+water smooth one drop (first)                        0.0003 (0 to 0.0019) sd 0.0008 n 6
+water smooth one drop (first) (big rivers, 1/50)     0 (0 to 0) sd 0 n 6
+water smooth other rain                              0.4202 (0.408 to 0.4303) sd 0.0087 n 6
+water smooth other rain (big rivers, 1/50)           0.666 (0.6274 to 0.7231) sd 0.0357 n 6
+water smooth 32-bit rounding only                    0 (0 to 0) sd 0 n 6
+water smooth 32-bit rounding only (big rivers, 1/50) 0 (0 to 0) sd 0 n 6
+water smooth unrelated land (chance)                 0.644 (0.6319 to 0.6655) sd 0.013 n 6
+ledger water smooth                                  0 (0 to 0) sd 0 n 6
+ledger sand smooth                                   0 (0 to 0) sd 0 n 6
+water rough identical                                0 (0 to 0) sd 0 n 6
+water rough identical (big rivers, 1/50)             0 (0 to 0) sd 0 n 6
+water rough one drop (5000th)                        0.0002 (0 to 0.0011) sd 0.0005 n 6
+water rough one drop (5000th) (big rivers, 1/50)     0.0009 (0 to 0.0051) sd 0.0021 n 6
+water rough one drop (first)                         0 (0 to 0) sd 0 n 6
+water rough one drop (first) (big rivers, 1/50)      0 (0 to 0) sd 0 n 6
+water rough other rain                               0.0995 (0.0824 to 0.1156) sd 0.0116 n 6
+water rough other rain (big rivers, 1/50)            0.1248 (0.0673 to 0.1801) sd 0.0433 n 6
+water rough 32-bit rounding only                     0 (0 to 0) sd 0 n 6
+water rough 32-bit rounding only (big rivers, 1/50)  0 (0 to 0) sd 0 n 6
+water rough unrelated land (chance)                  0.7344 (0.7038 to 0.7695) sd 0.0247 n 6
+rivers hack after                                    0.5039 (0.4415 to 0.5423) sd 0.0399 n 6
+rivers hack before                                   0.5153 (0.4688 to 0.5517) sd 0.0324 n 6
+rivers tail after                                    0.5246 (0.5014 to 0.5573) sd 0.0237 n 6
+rivers tail before                                   0.537 (0.4846 to 0.5799) sd 0.0324 n 6
+rivers hollow after                                  0.2003 (0.1575 to 0.2218) sd 0.0231 n 6
+rivers hollow before                                 0.1319 (0.0491 to 0.1857) sd 0.0485 n 6
+rivers pits after                                    0.0502 (0.01 to 0.1084) sd 0.0402 n 6
+rivers pits before                                   0.1463 (0.0981 to 0.1945) sd 0.0352 n 6
+rivers joins after                                   92.3333 (86 to 102) sd 5.4283 n 6
+rivers joins before                                  90.8333 (79 to 102) sd 7.6267 n 6
+pairs part before                                    0.0475 (0.0417 to 0.0506) sd 0.0036 n 6
+pairs part after                                     0.0233 (0.0153 to 0.0286) sd 0.0044 n 6
+pairs edge before                                    0.1045 (0.0806 to 0.1427) sd 0.0284 n 6
+pairs edge after                                     0.3813 (0.1281 to 0.8896) sd 0.29 n 6
+pairs run before                                     0.043 (0.0353 to 0.0522) sd 0.0055 n 6
+pairs run after                                      0.2937 (0.1564 to 0.5403) sd 0.1312 n 6
+ledger water rough                                   0 (0 to 0) sd 0 n 6
+ledger sand rough                                    0 (0 to 0) sd 0 n 6
+drops smooth identical (plan's measure)              0 (0 to 0) sd 0 n 6
+drops smooth identical                               0 (0 to 0) sd 0 n 6
+drops smooth one drop (plan's measure)               0.8682 (0.8406 to 0.8859) sd 0.0181 n 6
+drops smooth one drop                                0.2739 (0.2517 to 0.2967) sd 0.0158 n 6
+drops smooth other rain (plan's measure)             0.9524 (0.9408 to 0.9621) sd 0.0082 n 6
+drops smooth other rain                              0.334 (0.302 to 0.356) sd 0.0187 n 6
+drops rough identical (plan's measure)               0 (0 to 0) sd 0 n 6
+drops rough identical                                0 (0 to 0) sd 0 n 6
+drops rough one drop (plan's measure)                0.3087 (0.2249 to 0.3866) sd 0.0554 n 6
+drops rough one drop                                 0.2352 (0.1753 to 0.2757) sd 0.0346 n 6
+drops rough other rain (plan's measure)              0.3211 (0.2349 to 0.4039) sd 0.0598 n 6
+drops rough other rain                               0.282 (0.2168 to 0.3127) sd 0.0341 n 6

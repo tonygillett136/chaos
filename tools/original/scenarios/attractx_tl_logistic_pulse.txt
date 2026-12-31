@@ -1,0 +1,8 @@
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+key d*4
+wait 6
+key d
+seq attractx/tl_logistic_pulse 7 0.5 log

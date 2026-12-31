@@ -1,0 +1,6 @@
+// Every sentence on the picture that is not part of a show (those are in scenes.js): twelve words or fewer, each about what has just happened.
+export const YOURS={cut:{wave:'Cut. Watch the ends.',creature:'Cut straight through its middle, and one can become two.',bare:'Nothing was awake there. Cut across a wave.'},ring:'A pinch of sand, and a ring runs out.',spent:'It went out. Sand that has just fired must rest.',still:'Nothing here moves any more. Would you like a fresh start?',swimmer:'One more. If they meet, they may not survive.',two:'Same cut, six grains to one side. Brass marks what changes.',link:'Running it again, from its beginning.'};
+export const HEARD={yours:'The show has stopped. The bed is yours, as it lies.',show:'The show starts again. Undo brings your bed back.'};
+/** What became of the difference, with its time. d: stage.verdict(). */
+export function differs(d){const c=Math.round(d.share*100),when=`After ${d.secs} seconds`,how={spreading:'still spreading',shrinking:'now shrinking',still:'no longer spreading'}[d.kind];if(d.kind==='healed')return`Healed. ${when} the two cuts agree everywhere.`;
+ if(d.what!=='cells'&&d.a!==d.b)return`${when}, ${d.a} ${d.what} here, ${d.b} after the other cut.`;return`${when}, ${c<1?'under 1 grain':c===1?'1 grain':`${c} grains`} in 100 differ${c<=1?'s':''}, ${how}.`}

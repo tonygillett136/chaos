@@ -1,0 +1,17 @@
+// Run in a page before anything else: counts what is made and not given back, at the browser's own doors, as window.COUNT.
+export const watch = () => {
+  const C = window.COUNT = { listeners: 0, workers: 0, sounds: 0, repeats: 0, frames: 0, made: new Map(), get bytes() { let n = 0; for (const s of this.made.values()) n += s; return n; }, get things() { return this.made.size; } };
+  const BYTES = { rgba16float: 8, rgba32float: 16, r32float: 4, r16float: 2, rg8unorm: 2, r8uint: 1, rgba8unorm: 4, bgra8unorm: 4, rg16float: 4, r32uint: 4, depth24plus: 4 }, mine = new Map();
+  const make = (name, size) => { const f = GPUDevice.prototype[name]; GPUDevice.prototype[name] = function (d) { const o = f.call(this, d); C.made.set(o, size(d)); if (!mine.has(this)) mine.set(this, new Set()); mine.get(this).add(o); return o; }; };
+  make('createBuffer', d => d.size); make('createQuerySet', () => 0); make('createTexture', d => { const [w, h = 1, l = 1] = d.size.length ? d.size : [d.size.width, d.size.height, d.size.depthOrArrayLayers]; let n = 0; for (let m = 0; m < (d.mipLevelCount ?? 1); m++) n += Math.max(1, w >> m) * Math.max(1, h >> m) * l * (BYTES[d.format] ?? 4); return n; });
+  for (const K of [GPUBuffer, GPUTexture, GPUQuerySet]) { const f = K.prototype.destroy; K.prototype.destroy = function () { C.made.delete(this); return f.call(this); }; }
+  const end = GPUDevice.prototype.destroy; GPUDevice.prototype.destroy = function () { for (const o of mine.get(this) ?? []) C.made.delete(o); mine.delete(this); return end.call(this); };
+  const add = EventTarget.prototype.addEventListener, rem = EventTarget.prototype.removeEventListener, key = new WeakMap(), wide = t => t === window || t === document || t === null || t === undefined || t instanceof MediaQueryList || t === window.visualViewport, id = (t, e, f, o) => { const T = t ?? window; if (!key.has(T)) key.set(T, new Map()); return [key.get(T), e + (typeof o === 'object' ? !!o?.capture : !!o), f]; };
+  const drop = (t, e, f, o) => { const [m, k] = id(t, e, f, o), s = m.get(k); if (s?.delete(f)) C.listeners--; };
+  EventTarget.prototype.addEventListener = function (e, f, o) { if (wide(this) && f && !o?.signal?.aborted) { const [m, k] = id(this, e, f, o); if (!m.has(k)) m.set(k, new Set()); if (!m.get(k).has(f)) { m.get(k).add(f); C.listeners++; if (o?.signal) add.call(o.signal, 'abort', () => drop(this, e, f, o)); if (o?.once) add.call(this ?? window, e, () => drop(this, e, f, o), { once: true }); } } return add.call(this ?? window, e, f, o); };
+  EventTarget.prototype.removeEventListener = function (e, f, o) { if (wide(this) && f) drop(this, e, f, o); return rem.call(this ?? window, e, f, o); };
+  const W = window.Worker; window.Worker = class extends W { constructor(...a) { super(...a); C.workers++; } terminate() { if (!this.over) C.workers--; this.over = true; super.terminate(); } };
+  const A = window.AudioContext; window.AudioContext = class extends A { constructor(...a) { super(...a); C.sounds++; } close() { if (!this.over) C.sounds--; this.over = true; return super.close(); } };
+  const si = window.setInterval, ci = window.clearInterval, going = new Set(); window.setInterval = (...a) => { const i = si(...a); going.add(i); C.repeats = going.size; return i; }; window.clearInterval = i => { going.delete(i); C.repeats = going.size; return ci(i); };
+  const raf = window.requestAnimationFrame; window.requestAnimationFrame = f => { C.frames++; return raf(f); };
+};

@@ -1,0 +1,7 @@
+// Flat pictures for looking at, from the processor. Stand-in colours only: the look is not decided.
+import*as D from'../model/decimal.js';import{orbit,pixel64}from'../model/deep.js';import{escape,height,stepsFor,BANK}from'../model/field.js';
+const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t);
+/** A grid of the field at a view. x,y decimals, w a number; ref may be given with its offset from the view's centre. */
+export function grid(x,y,w,W,H,{max=stepsFor(w),ref=null,ox=0,oy=0,turn=0,each=null}={}){if(!ref){ref=orbit(x,y,max,D.bitsFor(w));ox=oy=0}const o=new Array(W*H),c=Math.cos(turn),s=Math.sin(turn);let sum=0,top=0;for(let j=0;j<H;j++)for(let i=0;i<W;i++){const a=((i+.5)/W-.5)*w,b=(.5-(j+.5)/H)*w*H/W,q=pixel64(ref,ox+a*c-b*s,oy+a*s+b*c,max,w);o[j*W+i]=q;sum+=q.n||max;top=Math.max(top,q.n)}o.mean=sum/(W*H);o.top=top;o.W=W;o.H=H;o.w=w;o.max=max;return o}
+/** Lit relief: one lamp from the upper left; the set is black glass. */
+export function shade(g){const{W,H,w}=g,out=new Uint8Array(W*H*3),el=.5,L=[-Math.cos(el)*.7071,Math.cos(el)*.7071,Math.sin(el)];const A=[222,205,160],B=[190,96,58],C=[52,72,128],E=[96,150,132];for(let k=0;k<W*H;k++){const q=g[k];let c;if(!q.n)c=[16,14,13];else{const d=q.d/w,px=1/W,slope=height(1,1e9)*0+2.2*Math.exp(-d/BANK)*Math.min(1,d/px),nx=-slope*q.gx,ny=-slope*q.gy,m=Math.hypot(nx,ny,1),l=Math.max(0,(nx*L[0]+ny*L[1]+L[2])/m);const t=(Math.log2(q.smooth+8)*1.1)%3,p=t<1?mix(A,B,t):t<2?mix(B,C,t-1):mix(C,A,t-2);c=mix(p,E,0).map(v=>v*(.25+1.15*l))}for(let i=0;i<3;i++)out[k*3+i]=Math.max(0,Math.min(255,c[i]))}return out}

@@ -1,0 +1,24 @@
+// How deep each arithmetic is true. The judge keeps every bit (BigInt), about 90 more than the width needs.
+import*as D from'../model/decimal.js';import*as C from'../model/copies.js';import*as P from'../model/deep.js';import{escape}from'../model/field.js';import{FALLS,at}from'../model/falls.js';import{ok,planted,done,rnd}from'./kit.mjs';
+const R=rnd(5),N=60;
+// Places at any depth: step off a point where branches meet, and find the nearest small copy. Near i the counts are low (easy); near the seahorse point they run to tens of thousands (hard).
+function meet(F,c,k,p){for(let s=0;s<40;s++){let z=[0n,0n],d=[0n,0n],a,b;for(let i=0;i<k+p;i++){if(i===k){a=z;b=d}d=F.mul(z,d);d=[2n*d[0]+F.one,2n*d[1]];z=F.add(F.mul(z,z),c)}const q=F.div(F.sub(z,a),F.sub(d,b));c=F.sub(c,q);if(q[0]*q[0]+q[1]*q[1]<100n)break}return c}
+function dig(cx,cy,k,p,e){const B=Math.ceil(e*2*3.33*1.6)+200,F=C.field(B),c=F.add(meet(F,F.from(cx,cy),k,p),F.from(10**-e*.6,10**-e*.8)),q=C.nearestPeriod(F,c,10**-e*.4,9000),n=C.centre(F,c,q),size=Math.hypot(...C.scale(F,n,q));return{F,n,q,w:size*8,B}}
+/** Right: same side; count within .02 (or the shore nearer than a dot); distance within half a dot of a 1440 picture, or 2%. */
+const right=(a,T,w)=>(a.n>0)===(T.n>0)&&(!T.n||((Math.abs(a.smooth-T.smooth)<.02||T.d<w/1440)&&(Math.abs(a.d-T.d)<w/2880||Math.abs(Math.log(a.d/T.d))<.02)));
+const rows=[];for(const[name,x,y,k,p,list]of[['easy',0,1,2,2,[3,8,15,17,20,30,40]],['hard',-.77568377,.13646737,23,2,[2.5,4,8,12,15,17,20,25,30]]])for(const e of list){const{F,n,q,w,B}=dig(x,y,k,p,e),ref=P.orbit(n[0],n[1],0,B,q),r32=P.single(ref),E=Math.floor(Math.log2(w)),M=w/2**E,max=Math.max(3000,q*12),g=[0,0,0,0,0];let it=0,out=0;
+ for(let i=0;i<N;i++){const u=R()-.5,v=(R()-.5)*.6,c=F.add(n,F.from(u*w,v*w)),T=P.truth(c[0],c[1],max,B),h=F.num(c);it+=T.n||max;out+=T.n>0;[escape(Math.fround(h[0]),Math.fround(h[1]),max),escape(h[0],h[1],max),P.pixel32(r32,u*w,v*w,max,w),P.pixel32x(r32,u*M,v*M,E,max),P.pixel64(ref,u*w,v*w,max,w)].forEach((a,j)=>{g[j]+=right(a,T,w)})}
+ rows.push({name,w,q,mean:it/N,out,g});console.log(`     ${name} width ${w.toExponential(1).padEnd(8)} period ${String(q).padEnd(5)} mean steps ${String(Math.round(it/N)).padEnd(6)} right of ${N}: plain32 (count in 64) ${g[0]}, plain64 ${g[1]}, orbit32 ${g[2]}, orbit32 with powers ${g[3]}, orbit64 ${g[4]}`)}
+const all=(f,j,least)=>{const r=rows.filter(f);return r.length>1&&r.every(q=>q.g[j]>=least)};
+ok('orbit in 64-bit: every dot right, all the way to 1e-59',all(()=>true,4,N),rows.length*N+' dots');
+ok('orbit in 32-bit: every dot right down to 1e-22',all(q=>q.w>1e-23,2,N));
+ok('orbit in 32-bit: at least 19 in 20 right to 1e-28, 5 in 6 to 1e-33',all(q=>q.w>5e-29&&q.w<=1e-23||q.w>5e-31&&q.w<2e-30,2,.95*N)&&all(q=>q.w>1e-34&&q.w<=1e-23,2,N*5/6));
+planted('32-bit past its range (below 1e-38) falls apart',rows.filter(q=>q.w<1e-38).length>=2&&rows.filter(q=>q.w<1e-38).every(q=>q.g[2]<N/2));
+ok('32-bit with separate powers: easy places all right to 1e-59',all(q=>q.name==='easy',3,N-1));ok('32-bit with separate powers: hard places at least 5 in 6 right to 1e-58',all(q=>q.name==='hard',3,N*5/6));
+planted('plain 64-bit fails by 1e-15',rows.filter(q=>q.w<1e-14).every(q=>q.g[1]<N/2)&&all(q=>q.w>1e-11,1,N));planted('plain 32-bit is already wrong at 1e-5',rows.filter(q=>q.w<1e-5).every(q=>q.g[0]<N/2));
+{let bad=0,n=0,g=0,m=0,un=0;for(const f of FALLS){const c=C.copyNear(D.parse(f.x),D.parse(f.y),f.size*.1),ref=P.orbit(c.c[0],c.c[1],0,c.F.P,c.period),r=P.single(ref);for(const s of[4,9,14,19,23,28]){const v=at(f,s);for(let i=0;i<150;i++){const a=(R()-.5)*v.w+v.ox,b=(R()-.5)*v.w*.56+v.oy,p=c.F.add(c.c,c.F.from(a,b)),T=P.truth(p[0],p[1],v.steps,c.F.P);n++;if(!right(P.pixel64(ref,a,b,v.steps,v.w),T,v.w))bad++;if(!right(P.pixel32(r,a,b,v.steps,v.w),T,v.w))g++}}}
+ ok('along the three falls: 64-bit all right, 32-bit at least 99 in 100',bad===0&&g<=n/100,`${n} dots; wrong: ${bad} in 64-bit, ${g} in 32-bit`)}
+{// no rebasing: the old fault, blobs of wrong colour
+ const{F,n,q,w,B}=dig(-.77568377,.13646737,23,2,8),ref=P.orbit(F.add(n,F.from(.3*w,.2*w))[0],F.add(n,F.from(.3*w,.2*w))[1],9000,B),o=[.3*w,.2*w];const naive=(ox,oy,max)=>{let x=0,y=0;for(let k=1;k<=max;k++){if(k>ref.n)return{n:0,smooth:0,d:0};const a=2*ref.Z[2*k-2]+x,b=2*ref.Z[2*k-1]+y,t=a*x-b*y+ox;y=a*y+b*x+oy;x=t;const X=ref.Z[2*k]+x,Y=ref.Z[2*k+1]+y;if(X*X+Y*Y>1e6)return{n:k}}return{n:0}};
+ let bad=0,good=0;for(let i=0;i<200;i++){const u=(R()-.5)*w,v=(R()-.5)*w*.6,c=F.add(n,F.from(u,v)),T=P.truth(c[0],c[1],6000,B);bad+=naive(u-o[0],v-o[1],6000).n!==T.n;good+=P.pixel64(ref,u-o[0],v-o[1],6000,w).n!==T.n}ok('an orbit that leaves, far from the best choice, still serves',good===0,`${good} of 200 wrong`);planted('without starting again it does not',bad>20,`${bad} of 200 wrong`)}
+done(11);

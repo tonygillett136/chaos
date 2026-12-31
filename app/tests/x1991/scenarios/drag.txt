@@ -1,0 +1,40 @@
+# Take a magnet with the club, carry it, drop it, take it again and delete it, then keep the layout with N and come back to it
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key enter
+wait 0.4
+key space
+wait 0.4
+shot g_start
+key right*4 up*6
+wait 0.3
+shot g_take
+key right*5 up*3
+wait 0.3
+key shift+space
+wait 0.5
+key space
+wait 0.4
+shot g_carry
+key enter
+key shift+space
+wait 0.5
+key space
+wait 0.4
+shot g_drop
+key right down
+wait 0.3
+key del
+wait 0.4
+shot g_delete
+key n
+wait 0.5
+shot g_keep
+key f3*7
+wait 0.5
+key enter
+wait 1
+key space
+wait 0.4
+shot g_back

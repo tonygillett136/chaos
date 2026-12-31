@@ -1,0 +1,11 @@
+5 quick, 66 s good, 2 more [lost,stopped,ready] [[false,false,true],[false,false,true],[false,false,true],[false,false,true],[false,false,true],[false,false,true],[false,false,true]]
+then more until it gives up [11,"The graphics chip stopped responding. Reloading the page usually brings it back. Play the 1991 version instead","Play the 1991 version instead",[]]
+1991 opens from there true
+16 s start at .7 s, 3.7 s, 13 s; 1991 opened meanwhile; then after closing it [["hidden",""],["visible","Getting the sand ready."],["visible","Getting the sand ready. Play the 1991 version meanwhile"],true,[false,"Getting the sand ready.Play the 1991 version meanwhile"],[true,"up"],[]]
+no timers: start, then 4 x 5 s late, then 4 x 20 s free [[["2022x1137",1],["1456x819",0.72],["1011x569",0.5],["1011x569",0.5],["1011x569",0.5],["1011x569",0.5],["1213x682",0.6],["1213x682",0.6],["1456x819",0.72]],[]]
+four films [type, s, MB]; heap before, after; gpu MB [[["video/mp4",7,10.8],["video/mp4",7,11.8],["video/mp4",7,12.2],["video/mp4",6.9,12.6]],[4,2],[4,2],[159,2,null,""],[]]
+device lost mid-film [["made",6.91839999961853,9953808],[false,null,true,null],[]]
+device gone for good mid-film ["The graphics chip stopped responding. Reloading the page usually brings it back. Play the 1991 version instead",["made",6.931899999618531,11554485],["made",6.931899999618531,11554485],[]]
+hidden mid-film (said to the page, not a real hidden tab) [["AbortError","Stopped."],[false,null,true,null],[]]
+1991 opened 4 s mid-film [button in reach, outcome] [0,["made",10.954900000572204,18139630],[false,null,true,null],[]]
+done

@@ -1,0 +1,11 @@
+// Draws the pictures in evidence/ for judging shapes by eye. node tools/evidence.mjs
+import{FERN}from'../model/presets.js';import*as R from'../model/rules.js';import*as W from'../model/winds.js';import*as D from'../model/address.js';import*as A from'../model/almost.js';import*as P from'../model/places.js';import*as Z from'../model/zoom.js';import*as X from'../model/doors.js';import{grasp}from'../model/hold.js';import{PRESETS}from'../model/presets1991.js';import{asRule}from'../model/game91.js';import{sheet}from'./draw.mjs';
+const F=R.tie(FERN,1e-9),out=n=>new URL('../evidence/'+n+'.png',import.meta.url).pathname,view=[-7.6,-1.8,7.6,10.4],w=270,h=217;
+sheet(out('winds'),W.WINDS.map(q=>[.08,.2,.35,.5,.62,.78,.92].map(t=>({rule:W.blow(F,q,q.seconds*t),view,n:60000}))),w,h);
+const who=D.lay(F.maps,40000,{start:R.seat(F)}).who;
+sheet(out('opening_and_throw'),[[0,1.5,3,4.5,6,7.5,9].map(s=>({rule:W.unfurl(F,s),view,n:60000})),[0,.6,2,5,9,14,24].map(s=>({rule:F,view,who,xy:A.handful(F,P.HANDFUL.at,1,s,40000)}))],w,h);
+const T=W.blow(F,W.WINDS[1],22*.45);
+sheet(out('falls'),[...P.FALLS.map(f=>[F,P.fall(F,f.word)]),[T,P.falls(T,{long:4,keep:1})[0]]].map(([r,f])=>[1,.3,.1,.03,1e-2,1e-4,1e-7].map(k=>{const v={x:f.x,y:f.y,w:9*k,h:7.2*k},g=Z.deal(r,v,Z.pieces(r,v),60000);return{rule:r,...g,view:[-.5,-.4,.5,.4]}})),w,h);
+sheet(out('doors'),Object.values(X.ROADS).map(([p,q])=>[0,.12,.25,.4,.6,.8,1].map(t=>({rule:R.evenWeights(X.road(p,q,t),.01),view:[-11.3,-2,11.3,13],n:60000}))),w,h);
+const G=D.gates(F.maps),holds=[Array(40).fill(1),[1,1,1,3,...Array(30).fill(1)],[2,...Array(40).fill(1)]].map(L=>[[0,0],[2,-1],[4,-3],[-3,-2],[-4,-4],[1,1.5],[-1.5,2]].map(m=>{const g=grasp(F,L);let z;for(let k=1;k<=40;k++)z=g.to([g.home[0]+m[0]*Math.min(1,k/20),g.home[1]+m[1]*Math.min(1,k/20)]);const q=D.lay(z.rule.maps,60000,{start:R.seat(z.rule)}),xy=new Float64Array(120000+1200),c=new Uint8Array(60600);xy.set(q.xy);c.set(q.who);for(let i=0;i<600;i++){xy[120000+2*i]=z.at[0]+.13*Math.cos(i)*Math.sqrt(i/600);xy[120001+2*i]=z.at[1]+.13*Math.sin(i)*Math.sqrt(i/600);c[60000+i]=6}return{rule:z.rule,view:[-9,-3,9,11.5],xy,who:c}}));sheet(out('holding'),holds,w,h);
+sheet(out('rules_of_1991'),[0,1,2].map(j=>PRESETS.slice(j*7,j*7+7).map(p=>({rule:asRule(p),view:p.window,n:60000}))),w,h);

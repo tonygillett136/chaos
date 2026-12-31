@@ -1,0 +1,14 @@
+cycles 60000
+run metashel /i && forgex
+wait 4
+load NOISE
+wait 1
+key 1 f6
+wait 9
+key 2 f4
+wait 7
+key 3 f5
+wait 5
+key 4 f7
+wait 5
+shot forgex/file_NOISE

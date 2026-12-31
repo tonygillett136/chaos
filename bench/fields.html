@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><title>fields bench</title><script type="module">
+import { init, pipeline, storage, upload, read, run, med } from './gpu.js';
+const W=2560,H=1440, res={checks:[],rows:[]}; const check=(name,ok,detail)=>res.checks.push({name,ok:!!ok,detail});
+const row=(name,work,unit,t)=>res.rows.push({name,work,unit,gpuMs:med(t),gpuMin:Math.min(...t),gpuMax:Math.max(...t),rate_per_s:work/med(t)*1e3});
+try { const g=await init();
+  // 1. Splat worst case: integer-hash positions uniform over the whole 1440p buffer. Exact CPU replay on a subset.
+  { const code=n=>`@group(0) @binding(0) var<storage,read_write> h: array<atomic<u32>>;
+@compute @workgroup_size(256) fn main(@builtin(global_invocation_id) g:vec3u){ var s=g.x*747796405u+2891336453u; for(var k=0u;k<64u;k++){ s=s*1664525u+1013904223u; let v=((s>>((s>>28u)+4u))^s)*277803737u; atomicAdd(&h[((v>>22u)^v)%${W*H}u],1u); } }`;
+    const pipe=await pipeline(g,code(),['storage']), h=storage(g,W*H*4), small={pipe,bg:pipe.group([h]),x:16};
+    await run(g,[small]); const got=await read(g,h), exp=new Uint32Array(W*H); for(let i=0;i<4096;i++){ let s=(Math.imul(i,747796405)+2891336453)>>>0; for(let k=0;k<64;k++){ s=(Math.imul(s,1664525)+1013904223)>>>0; const v=Math.imul((s>>>((s>>>28)+4))^s,277803737)>>>0; exp[(((v>>>22)^v)>>>0)%(W*H)]++; } }
+    check('random splat histogram equals CPU exactly', got.every((v,i)=>v===exp[i]), {points:4096*64});
+    const job={...small,x:1024}, t=[]; for(let r=0;r<5;r++)t.push((await run(g,Array(8).fill(job))).gpu); row('uniform_random_splat_1440p',8*1024*256*64,'points',t); }
+  // 2. Magnetic pendulum basins: 3 magnets, damped, RK4 fixed step, one trajectory per pixel.
+  { const S=600, dt=.02, M=[[1,0],[-.5,.8660254],[-.5,-.8660254]];
+    const code=`@group(0) @binding(0) var<storage,read_write> o: array<vec4f>; @group(0) @binding(1) var<uniform> b: vec4u;
+fn acc(p:vec2f,v:vec2f)->vec2f{ var a=-.5*p-.2*v; ${M.map(m=>`{let d=vec2f(${m[0]},${m[1]})-p; let q=dot(d,d)+.04; a+=d/(q*sqrt(q));}`).join('')} return a; }
+@compute @workgroup_size(8,8) fn main(@builtin(global_invocation_id) g:vec3u){ let y=g.y+b.x; var p=(vec2f(f32(g.x),f32(y))+.5-vec2f(${W/2}.,${H/2}.))/${H}.*4.; var v=vec2f(0.); let h=${dt};
+ for(var i=0u;i<${S}u;i++){ let a1=acc(p,v); let v2=v+.5*h*a1; let a2=acc(p+.5*h*v,v2); let v3=v+.5*h*a2; let a3=acc(p+.5*h*v2,v3); let v4=v+h*a3; let a4=acc(p+h*v3,v4); p+=h/6.*(v+2.*v2+2.*v3+v4); v+=h/6.*(a1+2.*a2+2.*a3+a4); }
+ o[y*${W}u+g.x]=vec4f(p,v); }`;
+    const pipe=await pipeline(g,code,['storage','uniform']), o=storage(g,W*H*16), B=6, jobs=[...Array(B).keys()].map(i=>({pipe,bg:pipe.group([o,upload(g,new Uint32Array([i*H/B,0,0,0]),GPUBufferUsage.UNIFORM|GPUBufferUsage.COPY_DST)]),x:W/8,y:H/B/8}));
+    await run(g,jobs.slice(0,1)); const t=[]; for(let r=0;r<3;r++)t.push((await run(g,jobs)).gpu); row(`pendulum_rk4_${S}steps_1440p`,W*H*S,'RK4 steps',t);
+    const got=await read(g,o,Float32Array), near=(x,y)=>M.map(m=>Math.hypot(x-m[0],y-m[1])).reduce((b,d,i,a)=>d<a[b]?i:b,0); let same=0, wrongDt=0, N=2000, cnt=[0,0,0], r=3;
+    const cpu=(px,py,h,S)=>{ let x=px,y=py,u=0,w=0; const A=(x,y,u,w)=>{let ax=-.5*x-.2*u,ay=-.5*y-.2*w; for(const m of M){const dx=m[0]-x,dy=m[1]-y,q=dx*dx+dy*dy+.04,k=1/(q*Math.sqrt(q));ax+=dx*k;ay+=dy*k;}return[ax,ay];};
+      for(let i=0;i<S;i++){const a=A(x,y,u,w),u2=u+h/2*a[0],w2=w+h/2*a[1],b=A(x+h/2*u,y+h/2*w,u2,w2),u3=u+h/2*b[0],w3=w+h/2*b[1],c=A(x+h/2*u2,y+h/2*w2,u3,w3),u4=u+h*c[0],w4=w+h*c[1],d=A(x+h*u3,y+h*w3,u4,w4); x+=h/6*(u+2*u2+2*u3+u4);y+=h/6*(w+2*w2+2*w3+w4);u+=h/6*(a[0]+2*b[0]+2*c[0]+d[0]);w+=h/6*(a[1]+2*b[1]+2*c[1]+d[1]);} return near(x,y); };
+    for(let k=0;k<N;k++){ r=(Math.imul(r,1664525)+1013904223)>>>0; const X=(r>>>3)%W; r=(Math.imul(r,1664525)+1013904223)>>>0; const Y=(r>>>4)%H, i=4*(Y*W+X), px=(X+.5-W/2)/H*4, py=(Y+.5-H/2)/H*4, c=cpu(px,py,dt,S); cnt[c]++; if(near(got[i],got[i+1])===c)same++; if(cpu(px,py,dt/2,2*S)===c)wrongDt++; }
+    check('pendulum basin equals CPU float64 at >=97% of random pixels, all 3 basins present', same/N>=.97&&Math.min(...cnt)>N*.15, {agree:same/N,basins:cnt,cpuAgreesWithHalfStep:wrongDt/N}); }
+  // 3. Lenia, direct convolution, R=13 ring kernel, toroidal; one step checked cell by cell.
+  for (const [n,R] of [[512,13],[1024,13]]) { const K=[]; let sum=0; for(let y=-R;y<=R;y++)for(let x=-R;x<=R;x++){ const q=Math.hypot(x,y)/R; if(q>0&&q<1){const w=Math.exp(4-1/(q*(1-q)));K.push([x,y,w]);sum+=w;} } K.forEach(k=>k[2]/=sum);
+    const code=`@group(0) @binding(0) var<storage,read_write> o: array<f32>; @group(0) @binding(1) var<storage,read> a: array<f32>; @group(0) @binding(2) var<storage,read> k: array<vec4f>;
+@compute @workgroup_size(8,8) fn main(@builtin(global_invocation_id) g:vec3u){ var u=0.; let p=vec2i(g.xy); for(var i=0u;i<${K.length}u;i++){ let q=(p+vec2i(k[i].xy))&vec2i(${n-1}); u+=k[i].z*a[q.y*${n}+q.x]; } let z=(u-.15)/.017; let i=g.y*${n}u+g.x; o[i]=clamp(a[i]+.1*(2.*exp(-.5*z*z)-1.),0.,1.); }`;
+    const pipe=await pipeline(g,code,['storage','read-only-storage','read-only-storage']); let r=9; const A=new Float32Array(n*n).map((_,i)=>{ r=(Math.imul(r,1664525)+1013904223)>>>0; const x=i%n,y=i/n|0; return (Math.sin(x*.21)*Math.sin(y*.17)>.3)?r/4294967296*.6:0; });
+    const a=upload(g,A), o=storage(g,n*n*4), k=upload(g,new Float32Array(K.flatMap(([x,y,w])=>[x,y,w,0]))), job={pipe,bg:pipe.group([o,a,k]),x:n/8,y:n/8}; await run(g,[job]); const got=await read(g,o,Float32Array); let e=0,ch=0;
+    for(let s=0;s<3000;s++){ r=(Math.imul(r,1664525)+1013904223)>>>0; const i=(r>>>5)%(n*n),x=i%n,y=i/n|0; let u=0; for(const [dx,dy,w] of K)u+=w*A[((y+dy)&(n-1))*n+((x+dx)&(n-1))]; const v=Math.min(1,Math.max(0,A[i]+.1*(2*Math.exp(-.5*((u-.15)/.017)**2)-1))); e=Math.max(e,Math.abs(v-got[i])); if(Math.abs(v-A[i])>1e-3)ch++; }
+    check(`Lenia ${n}^2 step equals CPU (max err < 2e-5, cells really change)`, e<2e-5&&ch>300, {maxErr:e,changed:ch,taps:K.length}); const t=[]; for(let q=0;q<5;q++)t.push((await run(g,Array(10).fill(job))).gpu/10); row(`lenia_direct_R${R}_${n}sq_per_step`,n*n*K.length,'kernel taps',t); }
+  check('no uncaptured WebGPU errors', g.errors.length===0, g.errors); res.expectedChecks=5;
+} catch(e){ res.fatal=String(e.stack||e); }
+globalThis.__result=res;
+</script>

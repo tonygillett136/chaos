@@ -1,0 +1,43 @@
+"""Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
+   python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
+--alone waits until nobody else has a turn (for timings). Killed after --max seconds (default 300) so that nobody holds a turn for ever.
+Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
+import fcntl,os,signal,subprocess,sys,time
+D=os.path.join(os.environ.get('SLOTS','/tmp/chaos_slots'));os.makedirs(D,exist_ok=True)
+a=sys.argv[1:]
+if '--' not in a:sys.exit(__doc__)
+i=a.index('--');o,cmd=a[:i],a[i+1:];alone='--alone' in o;most=float(o[o.index('--max')+1]) if '--max' in o else 300
+def take(name,how,wait=False):
+    f=open(os.path.join(D,name),'w')
+    try:fcntl.flock(f,how|(0 if wait else fcntl.LOCK_NB));return f
+    except BlockingIOError:f.close();return None
+t0=time.time();held=[]
+long=None
+while True:
+    gate=take('gate',fcntl.LOCK_EX,True)            # one at the door at a time, so whoever waits to be alone gets a turn
+    if not alone:break
+    free=take('long',fcntl.LOCK_EX)                 # a long run is on: wait outside, not in the doorway (31 Dec: one shut out 20 others)
+    if free:free.close();break
+    gate.close();time.sleep(2)
+if alone:held=[take(f'slot{k}',fcntl.LOCK_EX,True) for k in range(3)]
+else:
+    while not held:
+        for k in range(3):
+            f=take(f'slot{k}',fcntl.LOCK_EX)
+            if f:held=[f];break
+        else:time.sleep(.25)
+if most>400 and not alone:long=take('long',fcntl.LOCK_SH,True)
+gate.close();w=time.time()-t0
+if w>2:print(f'[slot] waited {w:.0f} s',file=sys.stderr)
+p=subprocess.Popen(cmd,start_new_session=True)
+def stop(*_):
+    for s in (signal.SIGTERM,signal.SIGKILL):
+        try:os.killpg(p.pid,s)
+        except (ProcessLookupError,PermissionError):return   # gone already (macOS says "not permitted" of a dead group)
+        try:p.wait(2)
+        except subprocess.TimeoutExpired:pass
+signal.signal(signal.SIGTERM,lambda *_:(stop(),sys.exit(143)))
+try:code=p.wait(most)
+except subprocess.TimeoutExpired:print(f'[slot] stopped after {most:.0f} s',file=sys.stderr);stop();code=124
+except KeyboardInterrupt:stop();code=130
+sys.exit(code)

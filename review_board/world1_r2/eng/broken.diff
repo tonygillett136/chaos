@@ -1,0 +1,39 @@
+--- ../../../app_r2/index.html	2026-12-30 13:41:31
++++ broken/index.html	2026-12-30 14:08:35
+@@ -15,7 +15,7 @@
+ #sorry[hidden]{display:none}
+ #sorry>div{background:#e9e0cd;padding:1.3em 1.5em;max-width:34em;box-shadow:6px 8px 18px #0006}
+ #sorry p{margin:0 0 .8em}#sorry button{font:inherit;color:inherit;background:none;border:0;border-bottom:2px solid #9a7430;padding:.5em 0;min-height:44px;cursor:pointer}
+-</style>
++@media(max-width:720px){#bed{display:none}}</style>
+ <canvas id="bed" aria-hidden="true"></canvas>
+ <div id="controls"></div>
+ <div id="sorry" role="alert" hidden></div>
+--- ../../../app_r2/src/main.js	2026-12-30 13:41:32
++++ broken/src/main.js	2026-12-30 14:08:35
+@@ -11,7 +11,7 @@
+ 
+ const $ = id => document.getElementById(id), canvas = $('bed');
+ let away = false;                                            // the 1991 screen is open, so the sand waits
+-const old = createMode91({ root: document.body, onClose: () => { away = false; } });
++const old = createMode91({ root: document.body, onClose: () => {} });
+ const mode91 = { open(layout) { away = true; old.open(layout); }, close() { old.close(); away = false; } };
+ 
+ function sorry(text) {
+@@ -29,7 +29,7 @@
+   catch (e) { console.warn(e); return sorry(e.reason ? e.message : 'The picture could not start on this computer.'); }
+ 
+   let show = null;
+-  const ui = createUI({ root: $('controls'), store, sim, picture, show: () => show, sound, experiments, mode91 });
++  const ui = createUI({ root: $('controls'), store, sim, picture, show: () => show, sound, mode91 });
+   show = createShow({ store, sim, picture, ui, sound, root: document.body });
+   // A link carries where things were let go, not where they stopped. The last one let go, with its near twins, swings again
+   // from the beginning; everything before it is finished at once. A start made under other rules, or whose rules changed on the way, cannot be replayed and stays a mark.
+@@ -64,7 +64,6 @@
+     sim.advance(swing * SPEED);
+     const f = show.frame();                                  // once only: reading it uses up the slump
+     if (recut && show.playing !== 'demo') { recut = false; picture.forgetFurrows(); f.runs = [...f.runs, ...sim.runs.filter(r => !f.runs.includes(r)).map(r => ({ ...r, a: 0 }))]; }
+-    sound.tick(ui.paused ? [] : f.runs, show.cam);
+     picture.frame({ ...f, runs: ui.bob ? [...f.runs, ui.bob] : f.runs, dt: swing });
+     if (!up && picture.ready) { up = true; canvas.classList.add('up'); }
+   }

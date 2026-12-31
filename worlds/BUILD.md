@@ -1,0 +1,54 @@
+# Building worlds 2 to 6 (from the night of 30 December 2026)
+
+Tony has judged world 1 ("yes", hypnotic, likes the sound): *"keep working on this through the night, take any decisions yourself... Looking forward to seeing the fabulous results!"* Decide, note it in your `DESIGN.md` under "Decisions", go on. Do not wait for answers.
+
+**The aim.** "Visually stunning, intellectually engaging... phenomenal, truly awe inspiring." His test, from 1991: each module was *strangely engaging to watch, almost hypnotic*, for people who cared nothing for the science and for those who had read the book. Beauty in motion comes first; a correct but dull world has failed.
+
+**Look at world 1 first**, as frozen in `app_r6/`: run `app/tests/show/look.mjs` or your own page and *look at the stills*. Yours must belong beside it: coloured pigment grains, one low lamp, real shadows, nothing glows, matt and tactile, dark and rich. DESIGN.md section 5 has the pigments and lamp.
+
+**Order of work. Do not skip ahead.**
+1. **One still** at 2560x1440 of your best moment, on the graphics chip, in the bed's look. Look at it hard, as a stranger would, beside world 1's. Redo it until you would hang it on a wall. Report back with its path. *The lead and the art director pass it before you go on.*
+2. **Twenty seconds in motion** of the opening: frames looked at, a contact sheet, and a timing at 2560x1440 (run alone). Report back.
+3. The first minute, the touch, 'almost the same' with both results left to see, words (12 at most, plain), sound (made from the motion, off until asked).
+4. The bench ('More'): gating must-have, presets, undo, link, pause, step, speed. Phone. Reduced motion.
+5. Random clumsy visits on the real page (see `app/tests/whole/clumsy.mjs`), lost device, closing and opening ten times.
+
+**Where.** Yours alone: `app/src/worlds/<name>/`, `app/tests/<name>/`, `app/<name>.html` (opens your world by itself, served at `http://127.0.0.1:8798/app/<name>.html`), and `worlds/<name>/`. Copy `worlds/<name>/model/` into `app/src/worlds/<name>/model/` once and work there from then on; the copy in `worlds/` stays as evidence. The server serves only `/app*`. Never touch another world, the rest of `app/`, or `app_r*/`.
+
+**Shape.** Export `world = { name, title, needs, open(host) }` as in `worlds/ENGINE_PLAN.md` section 2. The engine is being cut out of world 1 at the same time, so use a small stand-in host in your own folder, on your own device; free everything you make through one scope. Copy small pieces of world 1 that you need (lamp, tone, finish, grain hash) into one file, `borrowed.js`, saying where each came from, so they can be swapped for the engine's. Use `worlds/shared/store.js` through a copy named in `borrowed.js`.
+
+**The graphics chip is shared.** *Every* command that opens a browser goes through `python3 tools/slot.py -- ...` (at most three turns at once for everyone; `--alone` for timings, sparingly; `--max` seconds, 300 by default). Keep each turn under a minute if you can. Never start a browser outside it, and never leave one open. One other process at a time, 1.5 GB at most. Playwright helper: `app/tests/ui/lib.mjs`.
+
+**Budget** (Mac mini M4, 2560x1440): 60 frames a second, all passes within about 9 ms. Name what gives way on slower machines.
+
+**Rules.** No git, no publishing, no downloads, no installs, no messages to anyone outside. WGSL: `ref` is reserved, `layout:'auto'` prunes bindings, count uniform sizes, catch compile errors. Every claim from a run; each test can be shown to fail; report failures plainly. A picture that looks right is not evidence that the mathematics is: compare the chip's numbers with the 64-bit model. No claim to be first or new.
+
+**Reports to the lead: under 200 words, with paths of pictures.** Say what you think is weakest.
+
+**The host contract is written** (30 Dec, 22:20): `app/src/engine/HOST.md`. Build to it from step 3 on. World 1 now lives in `app/src/worlds/pendulum/`; shared pieces are arriving in `app/src/engine/`. Do not import from `app/src/picture`, `app/src/model` or `worlds/`: copy what you need into `borrowed.js`, or import from `app/src/engine/` once a file is there and HOST.md names it.
+
+**For every world** (lead's decisions): words and buttons are world 1's cream paper labels with dark serif at the foot; where 'almost the same' uses two things, they are steel and brass; Pause, Sound and More stand together at bottom right, in that order.
+
+**Styles leave with the world** (31 Dec): put your CSS in a `<style>` element inside `host.root`, never as a link in your own page; the worlds share class names. **The store** is now `app/src/engine/store.js`; import it from there and drop your copy.
+
+**Prepare your shaders** (31 Dec): export an optional `prepare(gpu)` on your `world`, giving a list of functions that each build one pipeline; see `app/src/engine/HOST.md`. The page then builds them quietly while another world plays. Do it before your frozen copy.
+
+**From Toy's engineer** (31 Dec), check each in your world before your copy is frozen:
+- Nothing may stop the page for more than a few ms: catching up after undo, a link or a long story is spread over frames.
+- If a slow spell lowers the picture's fineness, it must climb back once frames are quick, without see-sawing.
+- `quiet(true)` and a hidden tab: no sound at all.
+- Tests load everything from the page's own folder (`PAGE=app_xxx`), never from `/app/` by a fixed address, or a frozen copy tests somebody else's code.
+- Plant faults and show the tests catch them: Toy's caught 2 of 11.
+
+**What More opens** (lead, 31 Dec; replaces the single long row, which ran off the edge at 1280 wide in two worlds):
+- Desktop: a paper panel at the right, above the foot, at most 340 px wide, with short labelled groups stacked under one another, as Attractors' phone panel already has. It scrolls up and down if it must, never sideways. The picture moves over so that its subject stays in view.
+- Phone: a slip rising from the foot, at most 45% of the height, scrolling up and down, with the subject still visible above it.
+- Order of groups: pictures or presets first; what one can change; time (step, slower, faster); yours (undo, redo, keep, copy a link). Undo also stands at the foot whenever a hand has changed something.
+- Test at 1280x720 and 390x844: every control can be reached and none is cut off sideways.
+World 1's row fits and stays as it is until the set is judged together.
+
+**The queue for the chip** (lead, 31 Dec, 03:29): `tools/slot.py` changed. A run with `--max` over 400 counts as long, and whoever wants `--alone` now waits for it outside the door, so short runs go on beside it. Keep runs under 400 seconds and split longer ones; use `--alone` only for timings, never for pass or fail.
+
+**Tests must be shown to fail** (lead, 31 Dec): Toy's suites caught 2 of 11 planted faults and Attractors' none of 11. Every world's suites get a switch that plants faults one at a time in what is served, never in the files, and reports how many were caught. At least: sound while hidden, a wrong number, wrong words, a dead control, a dead Undo, a link that loses something. The engineer adds their own that you have not seen.
+
+**`app/` gets only whole, tested sets** (lead, 31 Dec, 05:08): edit in a scratch copy, and move files into `app/` together, once the page has been seen to open with exactly those files. Tonight a half-done shader edit in `app/` closed one world's page and spoiled another agent's run. Before each install, open your page once and read the console. After it, the page is byte for byte what you tested.

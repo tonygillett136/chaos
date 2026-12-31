@@ -1,0 +1,167 @@
+# Strange Attractors: groundwork (30 December 2026)
+
+[M] measured here, repeatable with `tests/`; [R] reported by others; [E] estimated; [J] judgement. Times assume a pace of 0.5 Lorenz units a second [J], about one turn of a wing every 1.5 s [E]. Pace is one number, `OPENING.pace`.
+
+**The wonder in one sentence.** A two-coloured pinch of dust goes round as one, is pulled like toffee into a marbled butterfly, and within half a minute nobody could say which grains began together.
+
+## The first minute
+| Time | What happens | Proof [M] |
+|---|---|---|
+| 0 s | A pinch 2.5 units across (a twentieth of the butterfly's height), half red, half blue | Fixed place and seed, `best.js` |
+| 2 s | Still one lump, on one wing | Spread 1.7 units, 100% on the right |
+| 4 s | A short bright arc | Spread 3.1 |
+| 5 s | Torn over both wings, red one way, blue the other | 57% right; colours 97% apart |
+| 8 to 12 s | Folds: ribbons within ribbons | `evidence/dust_...png` |
+| 15 s | A marbled butterfly | 57% of its mass where the finished one has it; colours 31% apart |
+| 15 to 35 s | It turns. At 21 degrees the right wing is a blade and its shadow a whole wing | Wing 28.5 by 2.5; its shadow 41.9 by 18.5, of 22.9 at most |
+| 30 s | The colours are lost | 12% apart; 9% at 40 s |
+| 35 s | Two grains leave together, 0.001 apart. The clock shows 46 to 58 s | Nine in ten pairs part in the band |
+| 50 to 55 s | A gap shows, then they are on opposite wings | Half a unit apart at 7.6 units, five at 9.9 |
+| 60 s | A fresh pinch. The mixed cloud alone has little left to show [J] | |
+
+**Three changes to the plan.**
+1. *Colour by half of the pinch, not by wing.* Coloured by wing the dust never changes; coloured by start, the folding is the picture. The split must lie across the direction that stretches: another direction left the colours only 33% apart at 5 s.
+2. *"The dust is a thin blade" is false for the whole butterfly.* Its wings lie in different planes; the thinnest it gets is 30.7 by 10.5. One wing alone is a blade, 11 to 1. So say "this wing", and light the shadow for it.
+3. *The tear is at 5 s, not 4.* A pinch small enough to look like a point tears into threads a grain wide; this larger one makes ribbons.
+
+**Opening pair:** chosen from 1,500, for parting late in its band and on opposite wings. Look closer must say so.
+
+## The clock
+Time to part (5 units) = ln(5 / gap) / rate, less 1.2; band from 4.0 before to 2.1 after the plain formula. On 6,000 unseen pairs, gaps 1e-2 to 1e-10, **89.8% fell inside** [M]. The plain formula give or take a tenth holds 54%. The band is about 6 units (12 s) wide at every gap: wide, and honest. Ten times closer buys 2.54 units, always. Any other rules: rate and band are learned live from 600 pairs (about 0.1 s); at rho 35, 60 and 180 that held 89 to 92%. Where neighbours do not part, the clock says so.
+It holds only for grains **on** the butterfly: let go anywhere in the box, 68%. So a press puts the grain on the nearest strand under the finger (`under()`), which also settles depth; then 89%. If the rule changes, a running clock is struck out.
+
+## The touch
+Drag turns it. Press places a grain; *Almost the same* lets it go again with a twin; a fresh pinch at the finger is the better first reward [J]. 1 to 80 grains; the 81st pushes out the oldest, and undo brings it back.
+
+## For the explorer
+- **Catch it doubling.** The plan's window near 100 is real: every 3 tops from 100.795 to 99.980, 6 to 99.629, 12 to 99.547, then 24 and 48. But it is 1.27 wide, takes 15 to 39 units to settle and splits by 0.9% of the height. **Send visitors to the top of the dial:** 2 above 229.44, 4 to 218.21, then 8; it settles in 5 to 6 units and splits by 2.5%. From 154.7 to 166 heights alone mislead; `repeats.js` counts the orbit.
+- **The surprise.** Those five doublings close in with ratios 4.31, 4.59, 4.65: Feigenbaum's 4.669, out of the butterfly itself, found in milliseconds. The logistic and sine maps give 4.669 at different places on the dial; a flat-topped hump gives 7.29 (7.285 [R]), so it is not true of every curve. This is a door from Lorenz to the logistic map that the plan did not have. Approximate for Lorenz.
+- **Logistic map:** endless sweep, pulse, cobweb, 1 to 80 starts, the sine beside it. Colour odd steps red, even blue: they never share a place until r = 3.6786, then do. The 1991 movable hump is the same map relabelled, so it stays in 1991 mode.
+- **A later piece:** the pinch painted by the wing each grain will be on. 0.3 colour changes across it at 4 s, 10 at 12 s, 55 at 16 s (`evidence/pinch_...png`).
+
+## Must-haves
+*Place a grain; the logistic map* (gating); sweep; pulse and cobweb; 1 to 80 points. All have models and tests here; none has a picture. **Later:** Rössler (door checked: 1, 2, 4, 8 as c rises, one hump), Hénon's area-preserving map (matches 1991), Yorke in three worlds, the horseshoe; all as rules in `old1991.js` and `later.js`, with the ten shipped files by name.
+
+## The graphics chip [all E unless marked]
+| Work | Size |
+|---|---|
+| Dust, 32-bit | 700,000 grains, 11 MB; 1.7 steps a frame. 400,000 cover 92% of the same area [M]: the first saving |
+| Light and shadow, as `look_attractor` | 128 x 128 x 64 twice, 8 MB; 1024 x 1024 twice, 8 MB |
+| Time | Under 1 ms for motion and splatting at the planned 2 billion points a second; lighting not measured here |
+
+**32 bits are enough** for the dust: at 15 s, 0.7% of grains are more than half a unit from the 64-bit place, and the picture differs less than a new seed's does. **Not enough** for a watched grain (leaves the 64-bit path in 5 to 19 units) or a pair (a gap of 1e-7 does not exist), or for the logistic map at r = 4, where runs loop by step 4,344 (middle of 300) and 19% stick at nought. All three run on the processor: 80 grains and the sweep are trivial there. After about 29 units 64 bits run out too; say so.
+
+## What could fail
+- No motion has been seen, only stills. The pace is a guess, and between 4 and 10 s the dust swings the whole width of the frame in about a second [E].
+- At 5 to 7 s most of the frame is bare; ribbons must be drawn bold.
+- After 30 s it is a still-looking cloud. Without fresh pinches it will not hold a passer-by.
+- A 12 s band may look like hedging to a stranger. "About now" with a soft band is truer than a needle.
+- Links replay grains exactly from their starts. A grain bent by a mid-flight rule change replays under the final rules only.
+
+## Decisions (building the picture)
+
+- The working copy is `app/src/worlds/attractors/`; the model here stays as evidence.
+- 2 million grains, drawn by compute into one number a pixel: 11 bits of nearness, 21 of grain. The bed is drawn once and only darkened by the shadow. 7.1 ms a frame at 2560 x 1440 on the Mac mini, timed alone.
+- Slower machines: grains go first (1 million takes 5.1 ms), then the soft focus on the near wing, then the size of the picture. The light and the shadow stay.
+- Folded dust is far thinner than a grain, so each grain keeps one fixed rank for coming to the front (within 0.03 of the scene's units). Without it the picture boils.
+- Pace: 0.35 model units a second while the pinch falls and stretches, easing to 0.2 between 2 and 4 units. One exact step a frame, of the frame's own length. The dust turns 1.2 degrees a second.
+- Lamp: upper left like world 1's, but 45 degrees up against 14. At 14 the shadow would be about four times as long as the dust is high and leave the frame, and the shadow is half of this world.
+- Light: only what the lamp hits is bright. The rounded edges of ribbons come from the dust's own density: a choice of the picture, not the mathematics.
+- Pigments: ochre and verdigris, one for each half of the pinch. They are close in lightness, so mixed dust goes calm instead of turning to confetti, and no other world wears them. The thin gold layer is gone.
+
+### Step 3: the endless cycle, the hand, two grains
+
+- **A cycle of about 35 to 45 seconds, for ever.** Five pinches out of twelve found by search (`app/tests/attractors/find-pinches.mjs`): the ones the eye can stay close to before they tear. Each is let go when its two colours have mixed. The dust then loses its hold over about 2.3 s, keeps some of its way, and falls. It lies as a drift and sinks slowly into the sand. The next pinch starts 4 s after the letting go.
+- **Every grain is used again.** A grain that lands is born into the present pinch and carried to where the pinch is by now, so no grain is lost and the new pinch is still the model's.
+- **Pace.** .13 units a second while the pinch hangs, .9 while it tears, .2 while it folds. The first butterfly stands by six seconds.
+- **A real pinch.** Crumbs, loose dust and single grains trailing off to one and a half times its size. The lamp's box closes round it, so that the crumbs shade each other.
+- **The eye's move is planned once for each pinch.** Sixty-four grains are followed ahead of time. At each moment the eye takes the closest view that holds them all, and it only ever draws back. The shape of the screen is part of the plan, so a phone crops nothing. The lamp stands at 64 degrees while the eye is close and at 45 when it is wide, for the shadow's sake.
+- **Turns.** Left alone it swings between -64 and -14 degrees (and the same half a turn on), where both wings read.
+- **Pigments.** Ochre and a matt mineral green; the green's highlight was lowered twice.
+- **The hand.** Drag: turn and tilt, with weight. Press: a pinch of your own, there. Long press: one grain, drawing its line. Arrow keys turn, Enter drops the next pinch. A visitor's own pinch lasts 9 units, whether or not it has mixed.
+- **Almost the same.** Steel and brass, a thousandth apart. The band held 91% of 600 pairs (`band.mjs`), which is why the caption may say "One in ten does".
+- **What gives way on a slower machine:** the fineness of the picture (.8, .62, .5), never the motion.
+- **Sound** is made from five followed grains, the falling sand and the pair. Off until asked.
+
+### Step 4: one number, and the bench
+
+- **One table of sand, two views.** *The tree*: a curtain of grains crosses as the dial r turns from 2.8 to 4, and each grain falls where one answer lies. Ochre for odd steps, green for even, so the colours keep to their own branches until the bands merge. *One value*: the cobweb and the pulse side by side, sharing one height, so the two beads move together. The rule is a brass wire, "the same again" a steel one, the steps are sand.
+- **Worked out in 64 bits, poured by the chip.** `number.mjs` reads the sand back and compares it with the rule.
+- **Hand.** Press the tree: that place on the dial opens as one value. Press the cobweb or the pulse: a new value starts there. "Almost the same": two values, a ten thousandth apart.
+- **Sound.** One pluck a step, higher as the value is higher: four values make a four-note figure.
+- **The words under one value** say "no repeat in 64 steps", because that is what is checked.
+- **Three rules for the dust.** 28 the butterfly, 14 two still points, 350 one loop. 160 was tried first and dropped: too much dust was still wandering when the pinch ended, so the caption was not true.
+- **The bed** is drawn at half fineness while the eye moves or dust lands, and in full when all is still. Over the table it is always drawn in full.
+- **State.** Buttons, undo and links change the store; the show follows it. A link carries the rule, the pinch, the dial and the view, not the moment.
+
+### Step 5: rough handling
+
+- `clumsy.mjs`: three seeded visitors press, drag, resize, type and pull dials at random; the device is destroyed in the dust, the tree and one value; it is lost again during a rebuild; the world is opened and closed ten times and every buffer, texture and query set is counted.
+- Found and mended. The state's limits were too tight for the third rule, so a press under it threw: x and y now go to 150, z to 460, a pinch to 30. A rebuild overtaken by a second loss could put a dead picture in place of the live one: an overtaken build now puts itself away.
+- After a lost device the dust is worked out again from the pinch. The table starts its drawing afresh; the old sand is not kept.
+
+### Before the board
+
+- **The depth of the sand is the density.** One column of the tree is one column of the sand's own cells. For each, 24,000 answers of the 64-bit rule are counted, and every cell the rule visits gets grains that carry exactly its share. `number.mjs` compares the sand with the rule cell by cell; an even speckle between the same edges fails. The bed's height grows with depth but ever more slowly, so a ridge is never a needle: deeper always stands higher, not in proportion.
+- **A later pass** brings back only what has sunk since the last, so the depth does not creep.
+- **The eye over the table** is fitted to the outline of the drawing, not to its box: 41 degrees above the tree, 52 above one value, steeper on a phone. The lamp is at 29 degrees there, and ridges shade the sand beside them.
+- **The hand.** When the mode or the rule changes, a palm goes over the bed from left to right, pushing a small ridge and leaving fine grooves that fade. It waits until most of the dust has landed.
+- **A cord, not a hair.** Under 14 and 350 the dust really does shrink to a line. Two changes: the pinch is let go over a time (2.4 units at 14; at 350 one full round, .3885), which is a true spread of starts, so the line has no gaps; and the grains are drawn 2.7 times as large, one in seven of them, which is only drawing. The thickness of the cord therefore means nothing.
+- **Grains near the lens** shrink away, when they fall and under those two rules.
+- **The opening's cost.** One young grain in four is counted for its shadow, for four; 5 in 100 are drawn, not 7; steps up to .0078.
+- **Foot:** this world's own buttons, then Pause, Sound, More. Digits belong to the page. The store is the engine's.
+- **Mended:** after a lost device the dust was worked out again under the butterfly's rule whatever rule was chosen.
+- **Opening.** All 17 pipelines are in one list, `pipes.js`. `open` builds them side by side; `prepare(gpu)` gives the same list to the page. `opening.mjs` changes every decimal in every shader a little on each load. Without that the system's own cache answers, and the time measured means nothing.
+
+### After the board's first round
+
+**Brought into `app/` in four stages, each seen in a browser and its suites run before the next.** An entry marked INTENDED is written but has not passed in a browser; the mark goes when it has.
+1. The referee's repairs, focus, framing, the pair with "Closer still" and the dotted forecast. In `app/` since 31 December 04:14. OPEN: near the marbled sheet a frame costs more than the 9 ms allowed. Much of the cost is grains that lie hidden behind others. Remedy, stage 2: a quarter of the grains first, then none that lies behind all that is still in sight in its tiles of 8 by 8 pixels. Not a pixel changes (`hidden.mjs`: 16 moments of 3.7 million pixels; planted fault 239,857); dearest moment 12.2 to 9.8 ms with the dust moving (04:43, alone on the chip); a live run of 54 s at 2560x1440 loses no frame. Thinning was tried and refused: it empties 14 to 17% of the pixels. In a second run (`near2.mjs`) the dearest second was 12.2 ms without the remedy, 10.0 with a quarter first, 10.3 with an eighth, 11.4 with a sixteenth; so a quarter stays. Two remedies were tried for the way back from the tree and refused (31 December): shaping the landed sand on every second frame saved about .1 ms, nothing by turns; working out the dust's shade and shadow on every second frame saved .9 to 1.3 ms, but at all nine moments looked at the moving dark edges jumped by 20 to 122 levels of 255 in blocks of 8 by 8 pixels, where 2 was the limit. For the board's second look the lead asks, of every world alike, no late frame in a live run at 2560x1440: here 4,441 frames over the tree and back, none late, worst 16.8 ms. Flat out the way back took 8.4 to 11.9 ms (the machine swings by 2). 9 ms stands for release, to be reached without a change anyone can see.
+2. The butterfly's own tree with its dial. In `app/` since 31 December 05:57; suites touch 33, lost device 10, number 9, words 9, sand 9, clumsy 10, page 6.
+3. The wide "One value", zoom, 1 to 80 points, keeping, links and undo, the new More panel. INTENDED.
+4. Hénon and Yorke. INTENDED.
+
+Every repair has a check that fails on the frozen copy `app_att1`; every test takes `PAGE=app_xxx` (`tests/attractors/where.mjs`).
+
+**The words are measured.**
+- *At rest* is said when 99 grains in 100 lie within a tenth of a unit of a still point, worked out ahead for that pinch; the dust then lies there for 5.5 units before it falls. Under that dial every grain is now let go at once.
+- *Most neighbours have parted* is said when at least two pairs in three, a hundredth apart at the start, are more than 5 units apart.
+- *The simplest rule's dial.* Next to a split an error dies away too slowly for any count of steps to tell the two sides apart, so it says "still settling". The test is the size of the round's own multiplier (over .985).
+- *The butterfly's dial.* `model/kinds.js` lets six far-apart grains settle, and a seventh that starts beside a still point; when they disagree, or stand close to a split, they are given five hundred units more. It then says rest, a loop with so many heights, a storm (no repeat in 24 tops), or two ends side by side.
+- *A pinch by hand* goes exactly where the finger points, at the depth of the nearest strand; where the rule cannot take it, it says "from the nearest strand".
+
+**Almost the same.** The first pair starts a tenth of a unit apart. It was chosen, from 6,000 places, to part after 3.96 units, 6.4 s; the same start a thousand times closer parts at 12.0 and a thousand times closer again at 20.3. Later pairs come from anywhere. The lines are drawn .4 units to either side of the true path and wind round each other, so that two lines in one place are seen as two; the numbers are never moved. INTENDED: the forecast is in the picture: the model runs ahead along the first grain's path, and the stretch where nine pairs in ten part is dotted. At a tenth of a unit the formula for the band does not hold, so that band is learned by itself.
+
+**Focus.** An unsharp grain is one soft disc that thins as it widens: soft pixels are gathered in boxes of four by four, each box is spread evenly over its disc, and the veil is laid over the sharp picture. No pixel chooses samples by chance, so there is nothing to speckle.
+
+**The eye** stands nearer, and once in each pinch goes in low among the sheets for 7.5 s. The buttons stay at the bottom right, as in every world. The lamp stands at 66 degrees, not 50, so that the shadow lies higher and further left: at 1280x720 its two eyes keep 50 px clear of the paper. While a pair runs the eye stands a little further off, because the lines fly higher than the dust.
+
+**The butterfly's own tree.** "One number" now turns rho from 28 to 330 with the dust in the air, in about 36 s, slower where the lines split and from 146 to 166. Across: the dial. Away from the eye: the height of each top of the flight, over rho. Depth of sand: how often that height is reached.
+The brass line waits for the sand: it stands where the dial was .87 s before, the mean time of the fall. When the last sand is down the eye sinks from 46 to 27 degrees and nearer over 6.5 s, the lamp from 34 to 22, rests about 3 s, and draws back as the dial is offered; with reduced motion it stays. No grain stands higher than the frame (`seat.mjs`). Wish, later: the shadows of the ridges are a little stepped close up.
+- The counts are the 64-bit model's: 640 places of the dial, 24 starts each, 2,000 tops from each, kept in `model/crown.bin` (made by `tests/attractors/tools/pour-crown.mjs`).
+- **How long it settles.** 632 of the 640 places: 120 units. Beside narrow windows the dust can storm for thousands of units before it finds its loop, so every place was compared with a run settled 4,000 units (`tools/resettle-crown.mjs`). Five differed (64.57, 140.54, 191.98, 193.39, 313.25) and were counted again after 4,000. All 640 were then compared with a run settled 8,000, from other starts; 82.03, 193.39, 313.72 and 326.93 still differed and were counted again after 16,000. What is drawn is what the dust does in the end, as far as those runs can tell; at 193.39 one start in 24 was still storming after 3,000.
+- **Two ends side by side near 327.** At 326.9328, 1,000 starts settled 16,000 units: 982 end in the one loop, 18 stay in three narrow bands of heights (1.1668 to 1.1677, 1.2894 to 1.3045, 1.4318 to 1.4490 times rho). The first six of the 18 were followed to 76,000 units and at half the step, with the same bands.
+  Checked by the referee with an integrator of their own: the loop is symmetric, exponent 0; the bands are chaotic, exponent about .87, visited strictly in turn; there are two of them, mirror images, so three ends in all; they found 982 and 18 too. They could follow the bands from 326.8837 to 328.0838 (repeating ends from 327.26 on); those limits are where the following failed, not proven borders.
+  Not new: ends side by side are reported for these equations by Dullin, Schmidt, Richter and Grossmann (arXiv nlin/0504024; reported by the referee, not read here). 2 in 100 is a share of the starts tried, not of all starts.
+  From 320 on every place is counted from 400 starts, 326.93 from 1,000 (`tools/two-ends.mjs`), so both ends lie in the shares found. The captions do not mention it, and "calmed into one loop" waits until 329; one sentence under More does. For every dial from 320 up it says "Nearly every grain finds one loop.".
+  325.05, settled by the referee of the second board: a real, rare end. 7 of 1,000 starts are still chaotic there after 4,000 units. "Nearly every grain finds one loop." holds.
+- The sand is let go from the last tops of three grains that go along with the dial, so it falls from the crown of the dust; the million grains in the air are not what is counted.
+- Ochre: higher than the top before it. Green: lower.
+- The end near 313 to 317 is two heights becoming one because the loop becomes symmetrical. It is not a split run backwards and is never called one.
+- While the dial turns each grain is nudged now and then by a few thousandths of the shape's size. Without that, dust that has once run together into a loop could not spread again when the storm returns.
+- Diagrams of this kind are well known for these equations. No claim to be new.
+- The likeness to the simplest rule is said only of 2, 4, 8 and then no pattern.
+
+**Into the tree.** INTENDED. A press goes five times closer; near a clean window it frames the small copy of the tree in it. "The tree inside the tree" finds the widest copy in view. Where a copy lies follows from the round through the top of the hump (`model/copies.js`). Down to 2e-8 wide. Close in, each column's sand is shared out among the answers that fall in view.
+
+**One value** INTENDED: it is the pulse right across the bed; the cobweb is there when asked for. One to eighty values; a press adds one.
+
+**Kept.** INTENDED. Grains, pairs, points and views are in the state, so undo and links carry them. A walk along a dial is one undo.
+
+**A slower machine.** `gauge.js` is Mandelbrot's and this world's together; only the sizes differ (1, .8, .62, .5). INTENDED (stage 3, 14 of 14 on made-up machines, not yet in a browser): only a try that failed doubles the wait, which never passes a minute; half a minute held at full size forgives the past; and when the eye has drawn off by a third the larger sizes are tried at once. Three busy spells of 8 s, three minutes apart: full size back after 21, 21 and 22 s; before this, 33, 141 and 574 s (found by the engineer of the second board). A machine that never bears the full size tries it about once a minute, with 2% of frames late.
+
+**While the device is away** a press, a link or a button is kept and done when it returns. A stopped map is poured again as far as it had come, then stops. `away.mjs`: 9 of 9.
+
+**The eye's path** is planned eight steps a frame while the old dust falls, not in one go.
+
+**What the dial says of a place.** (Stage 3, checked by `kinds-check.mjs` at all 30,201 places from 28 to 330.) Seven starts, 80 units; wherever they storm, or differ, or almost repeat, 500 units more. Near a split the shorter loop is closed exactly: if it still holds its grains, only its heights are named (229.55: two, not four). Where it says storm, a run of 1,500 units from two other starts repeats at one place, 175.48; at two more, 123.09 and 205.53, one of the two starts does. So it says only "nothing repeated while we watched". Right at 41 of 41 places beside the splits. The work, up to a third of a second, is spread at about 4 ms a frame; "Still settling." stands there meanwhile. INTENDED: not yet seen in a browser.

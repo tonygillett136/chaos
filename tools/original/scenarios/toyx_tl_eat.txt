@@ -1,0 +1,8 @@
+cycles 20000
+run metashel /i && toyx
+wait 1.5
+key f3*1
+key f5
+seq toyx/tl_eat 24 1
+wait 25
+shot toyx/eat_50s

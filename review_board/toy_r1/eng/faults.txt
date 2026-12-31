@@ -1,0 +1,30 @@
+[slot] waited 274 s
+13 of 13 passed (19 expected)
+[slot] waited 135 s
+4 of 4 passed (4 expected)
+[slot] waited 137 s
+21 of 21 passed (21 expected)
+planted: NLUKY counts one neighbour too many
+planted: the key listener outlives the world
+planted: after Start again, Undo does not bring the bed back
+planted: a link and undo forget that a rule was turned slowly
+planted: the picture is never made smaller on a slow machine
+planted: undo beds of the lost device are still used
+[slot] waited 62 s
+21 of 21 passed (21 expected)
+planted: the words name the wrong bed
+planted: a stroke while two are shown marks only one bed
+[slot] waited 264 s
+13 of 13 passed (19 expected)
+planted: beds kept for undo are not freed
+[slot] waited 58 s
+FAIL opened and closed ten times, nothing left behind | {"made":370,"gone":360,"left":0,"errs":[]}
+20 of 21 passed (21 expected)
+planted: notes come from a clock, not from the waves
+[slot] waited 32 s
+4 of 4 passed (4 expected)
+planted: the second cut is not moved at all
+[slot] waited 109 s
+FAIL both cuts run side by side | {"q":0,"age":101,"d":{"what":"curls","a":12,"b":12,"share":0,"age":101}}
+12 of 13 passed (19 expected)
+done

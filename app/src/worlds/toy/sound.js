@@ -1,0 +1,16 @@
+// Made live from the motion: a breath of sand as a front passes each of five places across the picture, with one low note each; a scrape while a finger draws. Off until asked. No samples.
+const NOTES=[110,146.83,164.81,196,246.94],CEILING=.6;
+export function createSound(){let ctx=null,on=false,out,posts=[],drag,hush,sleep,gone=false,was=[],run=[];const veils=new Set();const to=(p,v,tau)=>p.setTargetAtTime(v,ctx.currentTime,tau);
+ function build(){ctx=new AudioContext({latencyHint:'interactive'});const clip=ctx.createWaveShaper(),c=new Float32Array(2049);for(let i=0;i<2049;i++)c[i]=CEILING*Math.tanh((i/1024-1)/CEILING);clip.curve=c;clip.connect(ctx.destination);const top=ctx.createBiquadFilter();top.type='lowpass';top.frequency.value=4200;top.connect(clip);out=ctx.createGain();out.gain.value=0;out.connect(top);
+  const n=ctx.sampleRate*5,b=ctx.createBuffer(1,n,ctx.sampleRate),d=b.getChannelData(0),f=ctx.sampleRate*.05|0;let s=7;for(let i=0;i<n;i++){s=s*48271%2147483647;d[i]=s/1073741823.5-1}for(let i=0;i<f;i++){const k=i/f;d[i]=d[i]*Math.sqrt(k)+d[n-f+i]*Math.sqrt(1-k)}const src=ctx.createBufferSource();src.buffer=b;src.loop=true;src.loopEnd=4.95;src.start();run.push(src);
+  const band=(hz,q,pan)=>{const g=ctx.createGain(),w=ctx.createBiquadFilter(),p=ctx.createStereoPanner();g.gain.value=0;w.type='bandpass';w.frequency.value=hz;w.Q.value=q;p.pan.value=pan;src.connect(w);w.connect(g);g.connect(p);p.connect(out);return{g,w}};
+  posts=NOTES.map((hz,i)=>{const pan=(i-2)*.38,h=band(700+170*i,.8,pan),o=ctx.createOscillator(),g=ctx.createGain(),p=ctx.createStereoPanner();o.frequency.value=hz;g.gain.value=0;p.pan.value=pan;o.connect(g);g.connect(p);p.connect(out);o.start();run.push(o);return{...h,o,n:g}});drag=band(2300,.7,0);hush=band(420,.6,0)}
+ const swell=(p,peak,up,down)=>{const t=ctx.currentTime;p.cancelScheduledValues(t);p.setTargetAtTime(peak,t,up);p.setTargetAtTime(0,t+up*2.4,down)};
+ return{get on(){return on},get context(){return ctx},get levels(){return ctx&&{out:out.gain.value,posts:posts.map(p=>p.n.gain.value),drag:drag.g.gain.value}},
+  async enable(){if(gone)return;if(!ctx)build();clearTimeout(sleep);on=true;await ctx.resume();if(on&&ctx){out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,.85,.3)}},
+  disable(){if(!on)return;on=false;out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,0,.1);sleep=setTimeout(()=>ctx?.suspend(),800)},
+  /** Not to be heard for now, for one reason or another; the choice of Sound stays as it was, and it comes back gently. */
+  veil(why,v){v?veils.add(why):veils.delete(why);if(!on||!ctx)return;clearTimeout(sleep);if(veils.size){out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,0,.06);sleep=setTimeout(()=>ctx?.suspend(),500)}else ctx.resume().then(()=>{if(on&&ctx&&!veils.size){out.gain.cancelScheduledValues(ctx.currentTime);to(out.gain,.85,.7)}})},
+  /** now: for each place, whether a front stands there. scrape: 0 to 1. */
+  tick(now,scrape,moving){if(!on){was=now;return}now.forEach((v,i)=>{if(v&&!was[i]&&moving){swell(posts[i].g.gain,.34,.12,.55);swell(posts[i].n.gain,.12,.1,.9)}});was=now;to(drag.g.gain,.4*scrape,.05);to(hush.g.gain,moving?.03:0,.4)},
+  dispose(){gone=true;on=false;clearTimeout(sleep);for(const r of run)r.stop();ctx?.close().catch(()=>{});ctx=null}}}

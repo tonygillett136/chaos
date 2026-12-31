@@ -1,0 +1,55 @@
+# The club by arrow keys: hit the bob, add a magnet, drag one, drop it, delete one, then rings of magnets and random ones
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key enter
+wait 0.5
+key space
+wait 0.4
+shot c_start
+key up*4 right*3 o right*3 o
+wait 0.3
+shot c_club
+key enter
+key shift+space
+wait 0.5
+key space
+wait 0.4
+shot c_hit
+key ins
+wait 0.3
+key right*4 minus
+wait 0.3
+key shift+space
+wait 0.6
+key space
+wait 0.4
+shot c_insert
+key r
+wait 0.4
+key 4
+wait 0.4
+shot c_ring4
+key 9 minus shift+d
+wait 0.4
+key 2
+wait 0.3
+key 5 enter shift+space
+wait 0.8
+key space
+wait 0.4
+shot c_ring5
+key h
+wait 0.8
+key enter shift+space
+wait 0.8
+key space
+wait 0.4
+shot c_h
+key i
+wait 0.8
+key enter shift+space
+wait 0.8
+key space
+wait 0.4
+shot c_i

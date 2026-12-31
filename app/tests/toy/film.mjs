@@ -1,0 +1,4 @@
+// Frames of the film: python3 tools/slot.py -- node app/tests/toy/film.mjs OUTDIR 0,2.5,5 ['{"pace":30}']    SIZE=1280x720 for a quick look
+import{launch,AT}from'./page.mjs';import fs from'node:fs';const[w,h]=(process.env.SIZE??'1280x720').split('x').map(Number),[out,times,o]=process.argv.slice(2),b=await launch();fs.mkdirSync(out,{recursive:true});
+try{const p=await b.newPage({viewport:{width:w,height:h}});p.on('pageerror',e=>console.log('page:',e.message));p.on('console',m=>m.type()==='error'&&!/404/.test(m.text())&&console.log('console:',m.text()));await p.goto(AT+'tests/toy/film.html?wait');await p.waitForFunction(()=>window.ok,null,{timeout:30000});
+ await p.evaluate(o=>film(o),JSON.parse(o||'{}'));for(const t of times.split(',')){const e=await p.evaluate(t=>to(t),+t);if(e.length){console.log(e.slice(0,2));break}await p.screenshot({path:`${out}/${t}.png`})}}finally{await b.close()}

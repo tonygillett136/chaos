@@ -1,0 +1,48 @@
+cycles 20000
+run metashel /i && gamex
+wait 1.5
+key n*3
+wait 1
+key r
+seq gamex/tl_cloud 7 0.5 log
+key m
+wait 3
+shot gamex/cloud_map_icons
+key m f r
+wait 3
+shot gamex/cloud_flock_f1
+key f r
+wait 3
+shot gamex/cloud_flock_f2
+key f r
+key j r
+wait 6
+shot gamex/cloud_colouring_j1
+key j r
+wait 6
+shot gamex/cloud_colouring_j2
+key j r
+wait 6
+shot gamex/cloud_colouring_j3
+key j r
+wait 6
+shot gamex/cloud_colouring_j4
+key f4
+wait 3
+shot gamex/tweak_screen
+key w
+wait 1
+shot gamex/tweak_triangle_mode
+key esc
+key f1
+wait 1.5
+shot gamex/menu_f1
+key esc
+key f2
+wait 1.5
+shot gamex/menu_f2
+key esc
+key f5
+wait 1.5
+shot gamex/menu_f5
+key esc

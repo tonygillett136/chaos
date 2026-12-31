@@ -1,0 +1,7 @@
+cycles 400000
+run metashel /i && magnetx
+wait 1.5
+key f3*6
+wait 1
+key enter
+seq magnetx/tl_basins_layout7 10 1 log

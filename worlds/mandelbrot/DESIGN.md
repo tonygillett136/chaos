@@ -1,0 +1,147 @@
+# The Mandelbrot Sets: groundwork (30 December 2026)
+
+[M] measured by a test here; [S] sourced in `research/`; [E] estimated; [J] judgement. Nothing below has run on a graphics chip or been seen by a stranger. Sheets to look at: `evidence/`.
+
+**The wonder, in one sentence:** *fall far enough into the shore and the whole shape is waiting there, dressed in the country you fell through.*
+
+The plan's line, "it bends, until you cross the edge", suits the touch but is weak for the opening, where nobody sees an edge crossed. The sentence above is what the falls show. Three copies have the same black pool as the big set (98.9, 99.0 and 99.5% agreement) but 74, 90 and 82% of the ground round them lies within a twentieth of their size from the set, against 7% round the big one. See `evidence/four_shores.png`.
+
+## The first minute
+
+Two falls of 28 s from `model/falls.js`, steepest at about one doubling a second, turning slowly so the copy lands upright. Tenfold every 3 to 4 s in the middle, about 14 million times in all.
+
+| Time | What happens | What proves it [M] | Words |
+|---|---|---|---|
+| 0 s | Along the shore: black glass below, carved ground above, two shores closing | width 0.62; never faster than 0.35 widths a second sideways | |
+| 6 s | Between the two shores, rows of surf | width 0.025 | |
+| 12 to 14 s | Spirals in threes | drawn, and looked at | |
+| 18 s | The ground repeats on both sides of one point | twofold 0.93; beside it 0.25 | |
+| 21 s | Four arms, and a black speck between them | fourfold 0.74, beside it 0.10; pool a twentieth of the view at 20.8 s | |
+| 24 s | The speck has a shape | pool a quarter of the view at 23.7 s | The whole shape again. |
+| 28 s | At rest beside it, upright | period 61, size 8.4e-9, proven; its heart is the big heart to 0.03% of its size | |
+| 31 s | The big set's outline laid over the pool: it fits, and the shore does not | 98.9% against 74 and 7% | Same pool. Another shore. |
+| 35 s | Second fall, `elephants` | period 58, size 1.9e-8 | |
+| 63 s | Another copy, another shore | the copies' shores agree with correlation 0.39 at most | Your turn. |
+
+**Weak moment:** 8 to 12 s of the first fall is mostly bare ground (18% shore at the least). Move the path nearer one shore, or let the look carry it.
+**My advice:** make the second fall `lightning` (period 29, branches and no spirals). It has no valley of spirals, but the two copies then contrast more. Both are ready.
+
+**The best surprise.** Each time half of the remaining way (in powers of ten) is covered, the arms double: two with a quarter left, four with an eighth left, in all three falls. Counting arms tells you how near the copy is. Known to explorers of the set, I believe from memory; no search was made. Eightfold is faint (about 0.3) and not claimed.
+
+## The touch
+
+- **Press anywhere: go there.** The place under the finger stays under it to 1e-7 of a width at any depth [M].
+- **Two markers, two orbits, two Julia sets.** One piece, or dust. Decided by proof wherever we say so: algebra for the heart and disc, exact return (-2, i), a cycle proven with bounded error, or leaving proven with bounded error. Over 1,500 random places 2 stayed open after 2,000 steps, and those are labelled "not decided".
+- **Almost the same moves c, and c is the rule.** Look closer must say: "You did not move a grain. You changed the law a little." Inside the set a nudge of 0.01 from (-0.12, 0.74) moves the grains of the Julia set by 0.005 (middle) and the two orbits never part. From 0.249 it crosses the cusp and one piece becomes dust.
+- **Find the edge** answered from 150 of 150 random places, both ends proven, 12 ms each. It finds the smallest *it can*, in eight directions; from outside it also gives a proven least distance.
+- **Pi at the pinch.** Marker at -3/4 + e i: steps times e gives 3.3, 3.15, 3.143, 3.1417. The error is about e itself (0.35 to 1.41 times), so ten times nearer buys one figure. At the cusp it is about the square root of the distance.
+
+## The must-haves
+
+| Must | State |
+|---|---|
+| Exact c, readable and typed (the gate) | Places are decimal text, to 120 places; 4,000 typed places and 500 links came back figure for figure |
+| Typed centre, width, steps | Same; widths 1e-60 to 8, steps 10 to 200,000 or chosen from the width |
+| The five 1991 types by name, 3 fills, 6 slices, 21 built-in pictures, 51 files | In `rules91.js`, for 1991 mode. 27,802 of 27,816 sampled dots match the running program's opening picture. 19 of its 21 pictures match in 98% of dots or more |
+
+Two of those 21 (ANT 22, Cubic SPIRAL) do not match, because in 1991 the arithmetic ran out: ANT 22 redone in 28-bit whole numbers matches 2,048 of 2,050 dots, in 64-bit 1,462. For SPIRAL the same cause is inferred. `research/01` gives the picture 463 lines; the screen shows 459.
+
+**Doors.** *Attractors:* c = r(2-r)/4 is exact, step for step (1,200 exact comparisons), and the period above equals the period below at all 348 places tried. *Chaos Game:* two square roots and a coin land on the Julia set, but fill it badly: for the rabbit a million grains reach 78% of the cells it surely crosses. `julia.fill` uses the same two roots without going back over crowded ground and reaches 96% with 19,000. Show the coin, then finish with this, and say so.
+
+## Depth: where each arithmetic stops being true [M]
+
+Against BigInt with bits to spare: 960 dots at 16 places, seven easy (hundreds of steps), nine hard (up to 23,000).
+
+| Arithmetic | True down to a width of |
+|---|---|
+| 32-bit, plain | not even 1e-5 |
+| 64-bit, plain | 6e-7 in the test, 1e-10 in a longer run; most dots wrong at 4e-15 |
+| 32-bit from one exact orbit | 1e-22, every dot; 1e-28, 19 in 20; 1e-33, 5 in 6; nothing below 1e-38 |
+| The same with a power of two carried beside each number | 1e-59 at easy places; at hard ones 5 in 6 |
+| 64-bit from one exact orbit | every dot at every depth tried, to 1e-59 (and one place at 2e-80) |
+
+So the **honest floor**: the graphics chip alone to 1e-28; to 1e-60 with powers, where up to one dot in ten near the finest shore may be wrong at hard places, and look closer says so; the processor puts those right when the view is still. Links stop at 1e-60. The opening needs only 1e-8, where 32-bit was right in 2,700 of 2,700 dots. "Right" allows half a dot of a 1440-line picture. All 32-bit figures are `Math.fround` with small numbers flushed, not a real chip.
+
+## What the graphics chip must do [E unless marked]
+
+- **Orbit:** a copy's own centre is the reference, and closes after its period: 61 points, 488 bytes. Free places need up to 140,000 points (1.1 MB) at 1e-60.
+- **Pictures:** one ahead of the camera per doubling, 2560 by 1440, four 16-bit numbers a dot (count, distance, uphill x and y): 29 MB each, three held, 88 MB.
+- **Work [M]:** mean steps a dot are about 500 at the start, 100 to 200 in the valley, 1,000 to 1,170 at the end. At the bench's 54 billion steps a second [S] and twice that for the derivative, the end costs about 160 ms a picture, spread over at least a second: 16% of the chip, 2 to 3 ms a frame. Test heart and disc first; the glass is otherwise the dearest part.
+- **Relief:** height depends on distance divided by view width, so the bank never runs out. Leave at |z| = 1000, not 2: bands then join to 1e-6 where they jumped 40% [M]. In open ground the uphill direction is true to 0.7 degrees for 95% of dots [M]. Within three dots of the shore it is noise: average it, as the bed already does.
+
+## What could fail
+
+1. **Stripes and shimmer.** Rings round the spirals are drifting stripes; the board has flagged this. Not tested: it needs rendered frames.
+2. **As sand it may turn to grit.** By the end three quarters of the ground is shore. The lit bed has never drawn it.
+3. **Beauty was judged by me from flat pictures**, from 48 drawn out of 402 proven copies.
+
+## Decisions (phase 2, step 1, 30 December 2026)
+- **The first still is the end of `lightning`**, 8.6 copy-widths across, turned by -.3. `three` and `elephants` were drawn the same way and looked lumpy beside it.
+- **Three of world 1's pigments, one pass, no cycling**: ultramarine inland, vermilion, then chalk-gold at the water. The colour is the step count; one colour to a grain, one grain in ten left bare.
+- **The land stands .08 above the glass from its very first grain.** Height from distance alone left the shore level with the water, because fine threads keep the distance near nothing there. So the wall's height is ours; where it stands is the set's edge, to about a grain.
+- **The lamp's reflection is placed, not derived.** The light falls from 14 degrees; at this camera its true reflection would miss the pool. It is put where it reads.
+- **Camera about 45 degrees down.** Lower ones (15 to 25 degrees) lost the shape of the set and smeared the grains on the slopes.
+- **Copies smaller than a few grains are dimples, not glass**, in this view.
+
+### Step 2, the fall (replaces the wall, camera and lamp lines above)
+- **Nested sheets, each half as wide as the last.** A grain's size on the screen picks its sheet; grown grains give way one at a time. No whole sheet changes at once. Heights are worked out each frame from stored distances.
+- **The shore slumps**: its height comes from the distance to the glass, not to the set. Glass needs company of eight grains in 25, so smaller copies are not pools.
+- **Colour borders move with depth** (sampled along each fall, `bands.js`), one pass, no cycling. Each grain takes its colour from a neighbour, so borders scatter.
+- **Shutter open for .85 of a sixtieth.** Without it the sand moves farther than a grain each frame and boils.
+- **World 1's lamp**: 14 degrees, turn 132, fall-off .6, ambient .5. Its reflection is small, sharp, broken once, and still placed by hand.
+- **The camera sinks over the last 8 s**, from about 45 to about 30 degrees down.
+
+### Step 3, the minute, the touch, almost the same (replaces the reflection, camera-sinks and `bands.js` lines above)
+- **Ripples follow the levels of the potential**, so every plain shows which way the shore lies. They split as you fall and keep one size on the screen.
+- **No lamp in the glass.** What it shows is the lit wall and, in `almost the same`, the balls.
+- **Two falls.** `spirals` opens on the whole set, passes three spirals and lands on a copy 638 million times smaller, framed as the opening was. It sinks into the pool until all is black; `five` begins in the black heart of the big set. The join is a change of place hidden by the black, not one continuous fall.
+- **Colour borders are sampled when a path is made**, from the 64-bit count, so a pressed path has them too.
+- **Frames are joined**, each dot of ground followed to where it moved. The sand is drawn at .8 of the screen's size each way and the joining fills it in.
+- **What gives way on slower machines: that share, 1 to .67.** Twinkle did not change over that range. Nothing chooses it by itself yet.
+- **A press searches for a true copy near the finger**, 4 ms a frame, while the fall goes on. The new path starts in the present view exactly, at the present speed; camera and colours cross over in two seconds. In the glass, the nearest shore is taken.
+- **Almost the same**: -.737+.109i (proven in the heart) and -.755+.117i (leaves after 26 steps). Chosen for room on both sides, so each ball stands plainly on its own ground. Both Julia sets are counted grain by grain; near the middle the open sand of the two is blended, which is ours, not mathematics.
+- **Sound**: a tone that sinks for ever, an octave for every four times narrower, and sand running with the speed. Not yet heard by anyone.
+- **Pan with the width.** The goal closes in as the view's width to the power 1.35, and each sheet is centred .9 octaves on, or the view slides off its sheets. `tests/mandelbrot/cover.mjs` checks whole paths and 216 presses. A goal more than .85 of a view away is reached through the dark.
+- **Heights fall back** to the nearest sheet that covers a place whole. They once looked only one sheet back, and sand appeared in the pool.
+
+### Steps 4 and 5, the endless fall and the bench (replaces "Two falls" and the share line above)
+- **One fall, never cut.** The whole shape holds still for its line, then: 640 million times down to a copy; 3 s; over its shore to a copy inside it; 3 s; and again, to 170 million trillion. The width there is 4e-20; the chip's numbers are trusted to 1e-22. Then into the black pool, and up out of the first one. The only change of picture is made while all is black. It is about 100 s, and begins again if nobody presses.
+- **Leaps.** Many steps are taken at once where they are nearly linear (`model/leaps.js`). Without them the inside of a copy of a copy cannot be laid in time. Checked against the count without them.
+- **Two short cuts for black.** Well inside a copy's own heart or disc nothing is counted (`heart.mjs`). While the view moves, a grain that costs 4,000 leaps is taken for black: at most 1.7 in 100 of the grains that leave on the worst sheet measured (sheet 56, third leg, view 1e-16 wide; the referee's count, 14 of 824), all within a grain of a rim. An earlier note here said under 1 in 100, which was wrong. `referee.mjs` holds the sheets of the third leg to 2 in 100. Typed places use neither the cap nor fewer steps.
+- **Laying is paced by cost**, 6 ms a frame, reckoned from 192 grains of each sheet.
+- **Relief where all is shore**: there distance says nothing, so the land climbs with the count.
+- **Ripples die away on wide plains.**
+- **What gives way on slower machines**: the size the sand is drawn at (.8, .67, .55, .45), and the laying with it. `gauge.js` judges by the gaps between frames, and puts the size back if it does not help.
+- **Phones** (short side under 600): 1,216 grains a side, not 1,824, on the same bed; two dots to a point at most; the eye higher.
+- **Memory**: count and distance to a grain, sixteen bits for its colour, heights at one point to four grains.
+- **Steel is the first, brass the second**, as in world 1, but satin: a mirror over black glass looked like a bubble.
+- **A typed place is the end of a fall from the whole set**, so Up climbs out of it. Its text is kept as typed. Steps are raised until under 1 grain in 100 leaves late.
+- **While `One rule` is open a press puts c there** instead of falling.
+- **1991's cubic pictures open on a 1991 screen**, in its colours; the quadratic ones are laid in sand at its places and steps.
+- **Less motion**: the same fall as still pictures, the lamp going down between them; a press goes straight there.
+
+
+### After the board's first look (31 December 2026)
+Results of the suites are in the report, not here. What was decided, and why:
+- **Why pressed copies came out bare or black.** Two causes. A moving view capped each grain at 4,000 leaps and called dearer ones black; and sand that was not laid in time showed as bare ground. Now the fall is held back when its next sheet is not ready, the coarser sheet stays until the finer one is laid, and at rest every hasty sheet is laid again without the cap.
+- **A press lands in about 12 s.** A copy that would need more than about 10 s of laying is passed over for a cheaper one along the shore. If no copy is near, the press goes 100, 30, 10 or 3 times closer, whichever first has land and cheap sand, down to 1e-22. The opening keeps its own pace.
+- **Words that name a shape wait until the shape can be seen.**
+- **Walls are of grains**, cells placed by depth, so the cliffs look dug and not drawn. The grain is ours; the line of the cliff is the set's edge.
+- **Dust is drawn as crumbs.** The real dust is finer than any screen, and a thin line of rim made it look whole. The crumbs mark where the count is high; their size and spacing are ours. The words are "One holds. One is dust."
+- **The balls leave footprints**: a dent in sand, a small heap of pale grains on the black, the oldest fading after thirty.
+- **On a phone the two Julia sets stand one above the other.**
+- **Wheel, pinch, + and −** move about the place under the pointer. The page itself never grows. Into solid black the wheel stops and says so.
+- **Set beside set** shows the pair that *Find the edge* found. A link to two sets opens two.
+- **Julia sets can be entered**: wheel, or centre and width typed, to 1e-3 wide.
+- **Undo draws steps again. Keep this** saves the picture and the place.
+- **"Periodic" is kept for cycles that come back to nought.** For c = i: "it lands on a cycle of 2 after 2 steps"; for c = -2, "of 1 after 2 steps".
+- **Chosen for the journey from the map to a Julia set**: c = 0.349371783438970306190262315387152282645301 + 0.512074445978292255902631775906779405288539i, four arms.
+- **Sheets on the way to a dear place have a cap of their own**, a third more than 98 in 100 of their sampled land grains need. Without it the black pool a fall passes over was counted to the end, and a press did not land in 45 s. At rest they are laid again with no cap.
+
+Asked for by the lead, to be done once the first board's list is green:
+- Wheel and pinch: as the view closes on black, slide towards the nearest shore, so that about a tenth of the screen at least is coast; held straight for the middle of a pool, stop while coast still shows.
+- The resting frame after a press: choose it so that the shape fills more of the view.
+- The deep check compares the count, or its colour band, at the sampled dots with the model, and not only land or black, so that the shapes at 1e-14 are confirmed too.
+- Colours at a landing: red and cream always sit where the threads are, relative to the counts in view there, so that no landing is blue on blue (as the third at 820,430 was). They must not jump during the fall while that settles. (12.5 s once in twelve landings: accepted.)
+- **The brake lets go when a path has no finer sheet to come.** For some hours it did not, and the opening stopped for good in the dive at the end of its third leg (found by `whole.mjs`).
+- **Laying goes easier, down to six tenths, when there is time in hand.** Seven of eight late frames lay together, all on the dearest rows of one sheet that was not wanted yet.

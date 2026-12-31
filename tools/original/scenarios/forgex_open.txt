@@ -1,0 +1,4 @@
+cycles 20000
+run metashel /i && forgex
+wait 0.5
+seq forgex/tl_opening 14 0.5

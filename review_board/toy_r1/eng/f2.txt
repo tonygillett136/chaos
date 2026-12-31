@@ -1,0 +1,18 @@
+== lost.mjs show,finger
+[slot] waited 275 s
+real page, in the show [true,{"mode":"show","moves":true,"agree":8.2e-7,"log":3,"undo":false,"errs":[],"unh":[]}]
+real page, finger down {"after up":{"mode":"yours","moves":true,"agree":5.8e-7,"log":9,"undo":true,"errs":[],"unh":[]},"after undo":{"mode":"yours","moves":true,"agree":1,"log":2,"undo":false,"errs":["[Buffer (unlabeled)] is associated with [Device], and cannot be used with [Device].\n - While encoding [CommandEncoder (unlabeled)].CopyBufferToBuffer([Buffer (unlabeled)], 0, [Buffer (unlabeled)], 0, 831744).\n - While finishing [CommandEncoder (unlabeled)].\n","[Invalid CommandBuffer] is invalid due to a previous error.\n - While calling [Queue].Submit([[Invalid CommandBuffer]])\n"],"unh":[]},"after another stroke":{"mode":"yours","moves":true,"agree":1,"log":8,"undo":true,"errs":["[Buffer (unlabeled)] is associated with [Device], and cannot be used with [Device].\n - While encoding [CommandEncoder (unlabeled)].CopyBufferToBuffer([Buffer (unlabeled)], 0, [Buffer (unlabeled)], 0, 831744).\n - While finishing [CommandEncoder (unlabeled)].\n","[Invalid CommandBuffer] is invalid due to a previous error.\n - While calling [Queue].Submit([[Invalid CommandBuffer]])\n"],"unh":[]}}
+   page errors ["[Buffer (unlabeled)] is associated with [Device], and cannot be used with [Device].\n - While encoding [CommandEncoder (unlabeled)].CopyBufferToBuffer([Buffer (unlabeled)], 0, [Buffer (unlabeled)], 0, ","[Invalid CommandBuffer] is invalid due to a previous error.\n - While calling [Queue].Submit([[Invalid CommandBuffer]])\n"]
+real page, finger lifted while it is away [{"mode":"yours","moves":true,"agree":5.9e-7,"log":8,"undo":true,"errs":[],"unh":[]},{"mode":"yours","moves":true,"agree":0.0000022,"log":2,"undo":false,"errs":[],"unh":[]}]
+real page, the show again, my bed waiting behind Undo {"undo offered before":true,"after":false,"mode":"show","moves":true,"agree":0.0000022,"log":8,"undo":false,"errs":[],"unh":[]}
+== lost.mjs beds,link,twice
+[slot] waited 97 s
+real page, two beds [{"twin":true,"age":113},{"mode":"yours","moves":true,"agree":6.6e-7,"log":8,"undo":true,"errs":[],"unh":[]}]
+real page, while a link runs again [{"busy":true,"still":false},{"mode":"yours","moves":true,"agree":0.0000024,"log":14,"undo":false,"errs":[],"unh":[]}]
+real page, twice, the second while it is being mended [true,{"made":3,"lost":2},{"mode":"show","moves":true,"agree":0.0000016,"log":3,"undo":false,"errs":[],"unh":[]}]
+== lost.mjs again,ten
+[slot] waited 96 s
+real page, while a link runs again [{"busy":true,"still":false},{"mode":"yours","moves":true,"agree":4.4e-7,"log":14,"undo":false,"errs":[],"unh":[]}]
+real page, the show again, my bed waiting behind Undo {"undo offered before":true,"after":false,"mode":"show","moves":true,"agree":0.0000022,"log":8,"undo":false,"errs":[],"unh":[]}
+real page, ten in a row, a second apart ["stopped at",6,"The graphics chip stopped responding. Reloading the page usually brings it back."]
+done

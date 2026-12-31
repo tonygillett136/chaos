@@ -1,0 +1,6 @@
+cycles 20000
+run metashel /i && toyx
+wait 0.6
+seq toyx/tl_hodge_opening 60 0.5
+wait 30
+shot toyx/hodge_60s

@@ -1,0 +1,4 @@
+cycles 20000
+run metashel /i && mandelx
+wait 0.6
+seq mandelx/tl_opening 22 1

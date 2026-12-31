@@ -1,0 +1,85 @@
+one fall, then every 6 s [MB, peak, packed sheets, bed layers] [[321.3,321.3,13,3],[327.3,327.3,13,3],[264.5,327.3,13,1],[264.5,327.3,13,1],[264.5,327.3,13,1]]
+six falls elsewhere, then 20 s at rest [[354.5,355.4,18,3],[289.6,355.4,18,1],[]]
+== my faults
+FAIL planted: a lost device is never rebuilt -> a lost graphics device comes back: spread 38.6
+ok   planted: the twin is never found -> the first offer lets one go that ends elsewhere: 2 "Every place we tried ends the same way. Try moving a magnet."
+FAIL planted: taps swallowed on phones (may be harmless: pointer events still come) -> a phone shows a picture: brightness 108, spread 47.8, a tap lets go: true
+file:///Volumes/SSD1/code/research/chaos/review_board/world1_r3/eng/my_faults.mjs:8
+  if (edit) await p.route(u => u.pathname.endsWith(edit[0]), async r => { const s = await r.fetch(), t = await s.text(); if (!t.includes(edit[1])) throw Error('nothing to break in ' + edit[0]); await r.fulfill({ response: s, body: t.replace(edit[1], edit[2]) }); });
+                                                                                                                                                         ^
+
+Error: nothing to break in pendulum.js
+    at file:///Volumes/SSD1/code/research/chaos/review_board/world1_r3/eng/my_faults.mjs:8:154
+    at async Promise.all (index 1)
+    at async RouteHandler._handleInternal (/Volumes/SSD1/code/research/galaxy_collisions/node_modules/playwright-core/lib/coreBundle.js:59784:27)
+    at async RouteHandler._handleImpl (/Volumes/SSD1/code/research/galaxy_collisions/node_modules/playwright-core/lib/coreBundle.js:59753:18)
+    at async RouteHandler.handle (/Volumes/SSD1/code/research/galaxy_collisions/node_modules/playwright-core/lib/coreBundle.js:59747:16)
+    at async _Page._onRoute (/Volumes/SSD1/code/research/galaxy_collisions/node_modules/playwright-core/lib/coreBundle.js:61037:27)
+
+Node.js v22.17.1
+== meets
+ok   a phone shows a picture: brightness 108, spread 47.8, a tap lets go: true
+ok   the first offer lets one go that ends elsewhere: 2,1 "Two this time, about 12 grains apart."
+ok   sound follows the motion: 0.0627 swinging, 0.0105 at rest
+ok   the sand goes on after 1991 is closed
+ok   a lost graphics device comes back: spread 40.9
+ok   a picture that cannot be drawn says so
+ok   a slow start says so: false,true,false
+ok   closing the world leaves nothing running: 0 frames asked for, 0 controls left 
+8 of 8 passed (8 expected)
+== meets --faults
+ok   planted: canvas hidden on phones -> a phone shows a picture: brightness 65, spread NaN, a tap lets go: false
+ok   planted: experiments not handed over -> the first offer lets one go that ends elsewhere: 2 "That did not work here."
+ok   planted: sound never follows the motion -> sound follows the motion: 0.0000 swinging, 0.0000 at rest
+ok   planted: 1991 closing does not wake the sand -> the sand goes on after 1991 is closed
+ok   planted: a failing picture says nothing -> a picture that cannot be drawn says so
+ok   planted: no words while starting -> a slow start says so: false,false,false
+ok   planted: closing leaves the loop running -> closing the world leaves nothing running: 36 frames asked for, 0 controls left Cannot read properties of null (reading 'lost')
+7 of 7 passed (7 expected)
+== smoke
+ok   a real press lets a bob go there: 1.601,0.800
+ok   the press ended the opening
+ok   pause stops the swing
+ok   and it goes on again
+ok   the address opens the same starts
+ok   and ends on the same magnet: 2
+ok   a link pasted over other work shows only its own patches: [[[1.601455785846764,0.8001207110131707,2]],[[1.601455785846764,0.8001207110131707]]]
+ok   pasted link: no errors 
+ok   press and link: no errors 
+ok   a resting bob leaves a magnet that pushes: from 0 to 2
+ok   and its first answer stands
+ok   pushing: no errors 
+ok   start again clears a link's bobs (2 before)
+ok   and new starts are clean
+ok   start again: no errors 
+ok   undo takes the furrow away: changed 17.74, left after undo 1.05
+ok   and leaves the earlier start
+ok   undo: no errors 
+ok   a damaged link says so
+ok   damaged link: no errors 
+ok   without WebGPU, the 1991 version opens
+ok   no WebGPU: no errors 
+ok   the opening plays and lets bobs go
+ok   opening: no errors 
+24 of 24 passed (24 expected)
+== wonder
+ok    ten scattered presses: at least 8 split 10 of 10 
+ok    and the words say which ending it was not 10
+ok    the offer stands still when it appears: under 8 px in its first 3 s 3 and 2 px
+ok    forks: no errors 
+ok    Fall in begins a fall 
+ok    it ends, much closer, where it is still rich {"x":1.0561768936721,"y":1.2398625024056469,"w":0.1}
+ok    a press while zoomed lets go 
+ok    the view goes to the landing 
+ok    no offer slides past meanwhile 
+ok    and comes back to the same place 
+ok    fall: no errors 
+11 of 11 passed (11 expected)
+== spare
+app_r2 load 3.3 {"redraws":[[1,"0 of 240","2180x1226"],[2,"43 of 197","2565x1443"],[3,"93 of 142","2565x1443"],[4,"94 of 110","2565x1443"]],"ms each, back to back":[8.55,8.56,8.68,8.73,8.9]}
+app_r3 load 3.7 {"redraws":[[1,"0 of 240","2180x1226"],[2,"0 of 240","2180x1226"],[3,"15 of 225","2180x1226"],[4,"91 of 134","2565x1443"]],"ms each, back to back":[11.85,12.04,12.37,13.07,13.29]}
+app_r3 load 3.8 {"redraws":[[1,"0 of 240","2180x1226"],[2,"60 of 172","1847x1039"],[3,"74 of 163","1847x1039"],[4,"96 of 120","1847x1039"]],"ms each, back to back":[7.85,7.91,8.44,8.61,8.71]}
+app_r2 load 2.9 {"redraws":[[1,"0 of 240","2180x1226"],[2,"0 of 240","2180x1226"],[3,"26 of 209","2565x1443"],[4,"93 of 94","2565x1443"]],"ms each, back to back":[10.25,10.27,10.37,10.72,11.14]}
+app_r2 load 2.5 {"redraws":[[1,"0 of 240","2565x1443"],[2,"0 of 239","2565x1443"],[3,"8 of 232","2565x1443"],[4,"70 of 169","2565x1443"]],"ms each, back to back":[5.7,5.71,5.78,5.79,5.79]}
+app_r3 load 4.0 {"redraws":[[1,"0 of 240","2565x1443"],[2,"0 of 240","2565x1443"],[3,"72 of 167","2565x1443"],[4,"101 of 124","2565x1443"]],"ms each, back to back":[7.98,7.99,8.02,8.03,8.03]}
+done

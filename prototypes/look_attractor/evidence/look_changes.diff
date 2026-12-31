@@ -1,0 +1,23 @@
+25c25
+< const PIG=[lch(.83,.095,84),lch(.56,.165,34),lch(.38,.105,262),lch(.63,.02,72)];PIG.forEach((c,i)=>U.set(c,i*4));
+---
+> const PIG=Q.get('pal')=='mine'?[lch(.86,.035,85),lch(.52,.125,35),lch(.36,.065,262),lch(.60,.012,70)]:Q.get('pal')=='mix'?[lch(.86,.075,86),lch(.56,.155,35),lch(.42,.10,258),lch(F('bl',.50),.02,F('bh',60))]:[lch(.83,.095,84),lch(.56,.165,34),lch(.38,.105,262),lch(.63,.02,72)];PIG.forEach((c,i)=>U.set(c,i*4));
+36c36
+< let dl=L-length(w)*.9+.4;let e=log2(.5*(dl+sqrt(dl*dl+1.2))+.3); // long wanderings: lower ground, deeper pigment
+---
+> let dl=L-length(w)*.9+.4;let e=log2(.5*(dl+sqrt(dl*dl+${F('pk',1.2)}))+.3); // long wanderings: lower ground, deeper pigment
+92c92,93
+<  return alb*(vec3f(1.,.87,.68)*4.9*sun*vv+vec3f(.56,.68,.95)*.62*ao*cav*(.55+.45*n.y)+vec3f(.9,.6,.38)*.10)+vec3f(1.,.9,.72)*gl*vv*1.6;}
+---
+>  let fo=mix(1.,1.35*exp(-dot(p.xz-vec2f(-.2,.1),p.xz-vec2f(-.2,.1))/5.),u.lamp.z);
+>  return alb*(vec3f(1.,.87,.68)*4.9*fo*sun*vv+vec3f(.56,.68,.95)*u.lamp.w*ao*cav*(.55+.45*n.y)+vec3f(.9,.6,.38)*.10)+vec3f(1.,.9,.72)*gl*vv*1.6*fo;}
+145,146c146,147
+<  const R0=2.45*z,Y=3.35*z;cam.o=[Math.sin(a)*-R0,Y,Math.cos(a)*-R0];cam.t=[.0,-.02,F('tz',.06)];cam.f=F('foc',2.25);}
+< function put(){U.set([W,Hh,0,0],16);U.set([...cam.o,cam.f],20);U.set([...cam.t,0],24);U.set([F('el',17)*Math.PI/180,(F('az',132)+2.5*Math.sin(T/21))*Math.PI/180,0,0],28);
+---
+>  const R0=2.45*z,Y=3.35*z;cam.o=[Math.sin(a)*-R0+F('cx',0),F('cy',Y),Math.cos(a)*-R0];cam.t=[F('tx',0),-.02,F('tz',.06)];cam.f=F('foc',2.25);}
+> function put(){U.set([W,Hh,0,0],16);U.set([...cam.o,cam.f],20);U.set([...cam.t,0],24);U.set([F('el',17)*Math.PI/180,(F('az',132)+2.5*Math.sin(T/21))*Math.PI/180,F('fall',0),F('amb',.62)],28);
+148c149
+<  const fo=Math.hypot(...sub(cam.t,cam.o));U.set([Math.max(fill,F('fill',0)),F('rel',1),fo,F('dof',2.2)],40);
+---
+>  const fo=Math.hypot(...sub(cam.t,cam.o));U.set([Math.min(Math.max(fill,F('fill',0)),F('cap',1)),F('rel',1),fo,F('dof',2.2)],40);

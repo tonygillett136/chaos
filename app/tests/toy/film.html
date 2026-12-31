@@ -1,0 +1,21 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Toy Universes</title>
+<style>html,body{margin:0;height:100%;background:#2b2622}canvas{display:block;width:100vw;height:100vh}</style><canvas id="c"></canvas>
+<script type="module">
+import{openDevice}from'../../src/worlds/toy/gpu.js';import{createSim}from'../../src/worlds/toy/sim.js';import{createPicture}from'../../src/worlds/toy/picture.js';import{settle,lay,swimmer}from'../../src/worlds/toy/start.js';import{OPENING}from'../../src/worlds/toy/model/excitable.js';import{STILL,SWIM}from'../../src/worlds/toy/stills.js';import{MOTION,along}from'./filmscene.js';
+const c=document.getElementById('c'),device=await openDevice(),errs=window.errs=[];device.onuncapturederror=e=>errs.push(e.error.message);
+const format=navigator.gpu.getPreferredCanvasFormat(),x=c.getContext('webgpu');x.configure({device,format});const W=304,H=171,sim=await createSim(device,{W,H}),pic=(await createPicture(device,format)).bed(sim);
+const run=(e,k)=>{sim.steps(e,k)},go=f=>{const e=device.createCommandEncoder();f(e);device.queue.submit([e.finish()])};
+function begin(o){const s=o.swim?swimmer({W,H,...o.swim}):o.waves?lay({W,H,waves:o.waves}):settle({W,H,...o});sim.put(s.field,s.ink);sim.rule(o.rule??OPENING,o.sand);for(let k=o.steps;k>0;k-=60)go(e=>run(e,Math.min(60,k)))}
+function size(){const w=Math.round(innerWidth*devicePixelRatio),h=Math.round(innerHeight*devicePixelRatio);if(c.width!==w||c.height!==h){c.width=w;c.height=h}return[w,h]}
+const paint=(e,look)=>{const s=size();pic.draw(e,sim.turn,x.getCurrentTexture().createView(),...s,look)};
+window.still=async(o={})=>{o={...(o.swim?SWIM:STILL),...o};begin(o);for(const q of o.then??[]){if(q.press)go(e=>sim.press(e,...q.press));for(let k=q.steps;k>0;k-=40)go(e=>run(e,Math.min(40,k)))}go(e=>paint(e,o.look));await device.queue.onSubmittedWorkDone();return errs};
+// The film, by its own clock: to(t) moves on to t seconds in frames of a sixtieth, exactly as it plays.
+let m=null,t=0,done=0;window.film=async(o={})=>{m={...MOTION,...o};t=done=0;begin(m);await window.to(0)};
+function frame(e,now){const want=now*m.pace;for(const s of m.strokes){const a=along(s,t),b=along(s,now);if(b>a){const P=k=>{const n=s.pts.length-1,i=Math.min(n-1,Math.floor(k*n)),f=k*n-i;return s.pts[i].map((v,j)=>v+(s.pts[i+1][j]-v)*f)};sim.press(e,...P(a),...P(b),s.w)}}
+ const k=Math.max(0,Math.ceil(want)-done);run(e,k);done+=k;t=now;paint(e,{...m.look(m.fixed??now),...m.over,part:done>want?want-Math.floor(want):1,...(window.whole?{whole:true}:{})})}
+window.to=async(T,dt=1/60)=>{let n=0;do{const now=Math.min(T,t+dt);go(e=>frame(e,now));if(++n%30===0)await device.queue.onSubmittedWorkDone()}while(t<T-1e-9);await device.queue.onSubmittedWorkDone();return errs};
+// Cost of a frame: many, one after another, as fast as the chip will go.
+window.cost=async n=>{const T=t;await device.queue.onSubmittedWorkDone();const a=performance.now();for(let i=1;i<=n;i++){go(e=>frame(e,T+i/60));if(i%10===0)await device.queue.onSubmittedWorkDone()}await device.queue.onSubmittedWorkDone();return[(performance.now()-a)/n,...size()]};
+window.over=o=>{m.over=o};window.grains=()=>pic.grains(sim.turn);window.sim=sim;window.device=device;
+const q=new URLSearchParams(location.search);if(q.has('play')){await film();const t0=performance.now(),tick=()=>{const s=(performance.now()-t0)/1000%(MOTION.long+1);if(s<t){film().then(()=>requestAnimationFrame(tick));return}go(e=>frame(e,Math.min(s,MOTION.long)));requestAnimationFrame(tick)};tick()}else if(!q.has('wait'))await still();window.ok=1;
+</script></html>

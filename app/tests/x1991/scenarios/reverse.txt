@@ -1,0 +1,22 @@
+# Layout 2 with its reversible switch on: run, stop, turn round, run back
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key f3
+wait 0.5
+key enter
+wait 1.5
+key space
+wait 0.4
+shot rev_out
+key v
+key shift+space
+wait 0.7
+key space
+wait 0.4
+shot rev_part
+key shift+space
+wait 3
+key space
+wait 0.4
+shot rev_past

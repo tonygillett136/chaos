@@ -1,0 +1,23 @@
+cycles 60000
+backend x
+run metashel /i && mandelx
+wait 8
+key alt+i
+key x
+mto 262 158
+wait 0.5
+shot mandelx/mouse_select_cursor_tracking
+mclick 262 158
+wait 8
+key alt+i
+wait 0.3
+shot mandelx/mouse_julia_from_click
+key m
+wait 6
+key x
+mclick 245 229
+wait 8
+shot mandelx/mouse_zoom1
+mclick 300 229
+wait 8
+shot mandelx/mouse_zoom2

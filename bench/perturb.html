@@ -1,0 +1,77 @@
+<!doctype html><meta charset="utf-8"><title>perturbation bench</title><script type="module">
+import { init, pipeline, storage, upload, read, run, med } from './gpu.js';
+import { fx, newton, findPeriod, orbit, sizeOf, escape } from './bigmandel.js';
+let W=2560,H=1440,BANDS=8; const R2=1e4;
+const SET=new URLSearchParams(location.search).get('set')||'AB';
+const res={checks:[],rows:[],locations:[]}; const check=(name,ok,detail)=>res.checks.push({name,ok:!!ok,detail});
+// A deep location is constructed, not quoted: refine a Misiurewicz point, step off it by `off`, find the nucleus in that disc, centre on it.
+function locate(depth) { const F=fx(Math.ceil(depth*3.33*2)+160); let M=newton(F,[F.from(-0.77568377),F.from(0.13646737)],23,2);
+  const off=10**-depth; let c=[M[0]+F.from(off),M[1]+F.from(off*.4)]; const p=findPeriod(F,c,off*.5,20000); if(p<=0) throw new Error('no nucleus '+p);
+  const n=newton(F,c,0,p); const t0=performance.now(); const o=orbit(F,n,p); const ms=performance.now()-t0; const closes=Math.hypot(o[2*p],o[2*p+1]); return { F, c:n, period:p, orbit:o, size:sizeOf(o,p), refMs:ms, closes, bits:F.P }; }
+function seahorse(){ const F=fx(260); const c=[F.from(-0.750000525),F.from(0.0006)], p=findPeriod(F,c,3e-8,40000); if(p<=0)throw new Error('seahorse '+p); const n=newton(F,c,0,p); const t0=performance.now(); const o=orbit(F,n,p); return {F,c:n,period:p,orbit:o,size:sizeOf(o,p),refMs:performance.now()-t0,closes:Math.hypot(o[2*p],o[2*p+1]),bits:F.P}; }
+const common=(L,span,max)=>{ return `
+const W=${W}u; const H=${H}u; const MAX=${max}u; const REF=${L.period}u; const R2=${R2}.;
+@group(0) @binding(0) var<storage,read_write> out: array<vec2u>;
+@group(0) @binding(1) var<storage,read> Z: array<vec2f>;
+@group(0) @binding(2) var<storage,read> T: array<vec4f>;
+@group(0) @binding(3) var<uniform> band: vec4u;
+fn cm(a:vec2f,b:vec2f)->vec2f{ return vec2f(a.x*b.x-a.y*b.y, a.x*b.y+a.y*b.x); }
+fn frac(p:vec2u)->vec2f{ return (vec2f(p)+.5-vec2f(f32(W),f32(H))*.5)/f32(H); }
+`;};
+const main=(body)=>`@compute @workgroup_size(8,8) fn main(@builtin(global_invocation_id) g:vec3u){ let px=vec2u(g.x,g.y+band.x); if(px.x>=W||px.y>=H){return;} var steps=0u; ${body} out[px.y*W+px.x]=vec2u(n,steps); }`;
+const f32lit=x=>{ const s=Math.fround(x).toExponential(9); return s+'f'; };
+// plain f32 deltas, rebasing (Zhuoran)
+const PT=(span)=>main(`let dc=frac(px)*${f32lit(span)}; var d=vec2f(0.); var m=0u; var n=0u;
+ loop{ if(n>=MAX){break;} d=cm(2.*Z[m]+d,d)+dc; m++; n++; let z=Z[m]+d; let zz=dot(z,z); if(zz>R2){break;} if(zz<dot(d,d)||m==REF){d=z;m=0u;} } steps=n;`);
+// f32 deltas, bilinear approximation table on top. T holds (A.xy,B.xy), radius in a parallel vec4 slot after it.
+const BLA=(span,levels)=>main(`let dc=frac(px)*${f32lit(span)}; var d=vec2f(0.); var m=0u; var n=0u; const NL=${levels.length}u; const OFF=array<u32,${levels.length}>(${levels.map(l=>l.off+'u').join(',')}); const CNT=array<u32,${levels.length}>(${levels.map(l=>l.n+'u').join(',')});
+ loop{ if(n>=MAX){break;} steps++; var done=false;
+  // climb: the merged radius never exceeds its first child's, so stop at the first level that fails
+  if(m>0u){ let j=m-1u; let d2=dot(d,d); let top=min(countTrailingZeros(j|0x80000000u),NL-1u); var k=0u; var best=0u;
+   loop{ if(k>top){break;} let e=j>>k; if(e>=CNT[k]||n+(1u<<k)>MAX){break;} let q=2u*(OFF[k]+e); let r=T[q+1u].x; if(d2>=r*r){break;} best=q+1u; k++; }
+   if(best>0u){ let t=T[best-1u]; d=cm(t.xy,d)+cm(t.zw,dc); let len=1u<<(k-1u); m+=len; n+=len; done=true; } }
+  if(!done){ d=cm(2.*Z[m]+d,d)+dc; m++; n++; }
+  let z=Z[m]+d; let zz=dot(z,z); if(zz>R2){break;} if(zz<dot(d,d)||m==REF){d=z;m=0u;} }`);
+// f32 mantissa + shared i32 exponent ("floatexp"): valid at any depth
+const FE=(span)=>{ const e=Math.floor(Math.log2(span)); return `
+fn nrm(m:vec2f,e:i32)->vec3f{ let a=max(abs(m.x),abs(m.y)); if(a==0.){return vec3f(0.,0.,-1e6);} let k=i32((bitcast<u32>(a)>>23u)&255u)-127; let s=bitcast<f32>(u32(127-k)<<23u); return vec3f(m*s,f32(e+k)); }
+fn p2(e:f32)->f32{ if(e< -126.){return 0.;} return bitcast<f32>(u32(i32(e)+127)<<23u); }
+`+main(`let c0=nrm(frac(px)*${f32lit(span/2**e)},${e}); var d=vec3f(0.,0.,-1e6); var m=0u; var n=0u;
+ loop{ if(n>=MAX){break;} let e2=2.*d.z; let hi=select(max(max(d.z+1.,c0.z),e2),max(c0.z,e2),m==0u); // 2Zd, d*d and dc each keep their own exponent: d*d underflows f32 long before it is negligible. At m==0 Z is exactly 0, so its term must not set the exponent
+  d=nrm(cm(Z[m],d.xy)*select(p2(d.z+1.-hi),0.,m==0u)+cm(d.xy,d.xy)*p2(e2-hi)+c0.xy*p2(c0.z-hi),i32(hi)); m++; n++;
+  let df=d.xy*p2(d.z); let z=Z[m]+df; let zz=dot(z,z); if(zz>R2){break;} if(m==REF){m=0u;}else if(zz<dot(df,df)){d=nrm(z,0);m=0u;} } steps=n;`); };
+// control: naive f32 z*z+c, no perturbation. Also the raw speed ceiling.
+const NAIVE=(span,cx,cy)=>main(`let c=vec2f(${f32lit(cx)},${f32lit(cy)})+frac(px)*${f32lit(span)}; var z=vec2f(0.); var n=0u; loop{ if(n>=MAX){break;} z=vec2f(z.x*z.x-z.y*z.y,2.*z.x*z.y)+c; n++; if(dot(z,z)>R2){break;} } steps=n;`);
+function blaTable(L,span) { const p=L.period,o=L.orbit,eps=2**-23,cmax=span*Math.hypot(W/H,1)/2; let lev=[[]]; for(let i=1;i<p;i++){ const ax=2*o[2*i],ay=2*o[2*i+1],a=Math.hypot(ax,ay); lev[0].push([ax,ay,1,0,Math.max(0,eps*a-cmax/a)]); }
+  while(lev.at(-1).length>1){ const a=lev.at(-1),b=[]; for(let i=0;i+1<a.length;i+=2){ const x=a[i],y=a[i+1],mulr=(p,q)=>[p[0]*q[0]-p[1]*q[1],p[0]*q[1]+p[1]*q[0]]; const A=mulr(y,x),t=mulr(y,[x[2],x[3]]),ax=Math.hypot(x[0],x[1]),bx=Math.hypot(x[2],x[3]); b.push([A[0],A[1],t[0]+y[2],t[1]+y[3],Math.min(x[4],Math.max(0,(y[4]-bx*cmax)/ax))]); } lev.push(b); }
+  let off=0; const levels=lev.map(l=>{const r={off,n:l.length};off+=l.length;return r;}); const T=new Float32Array(off*8); lev.flat().forEach((e,i)=>T.set([e[0],e[1],e[2],e[3],e[4],0,0,0],8*i)); return {levels,T,finite:T.every(Number.isFinite)}; }
+try {
+  const g=await init(); const types=['storage','read-only-storage','read-only-storage','uniform'];
+  async function render(name,L,body,span,max,T=new Float32Array(8),reps=3) { if(H%(BANDS*8)||W%8) throw new Error('bands must divide the height or rows are silently skipped'); const pipe=await pipeline(g,common(L,span,max)+body,types); const out=storage(g,W*H*8), Z=upload(g,new Float32Array(L.orbit)), TB=upload(g,T);
+    const jobs=[...Array(BANDS).keys()].map(i=>({pipe,bg:pipe.group([out,Z,TB,upload(g,new Uint32Array([i*H/BANDS,0,0,0]),GPUBufferUsage.UNIFORM|GPUBufferUsage.COPY_DST)]),x:W/8,y:H/BANDS/8}));
+    await run(g,jobs.slice(0,1)); const t=[],w=[]; for(let r=0;r<reps;r++){const q=await run(g,jobs);t.push(q.gpu);w.push(q.wall);} const o=await read(g,out); let it=0,st=0,mx=0; for(let i=0;i<o.length;i+=2){it+=o[i];st+=o[i+1];if(o[i]===max)mx++;}
+    out.destroy(); res.rows.push({name,depthSpan:span,period:L.period,maxIter:max,meanIter:it/(W*H),interiorPct:100*mx/(W*H),meanSteps:st/(W*H),gpuMs:med(t),gpuMin:Math.min(...t),gpuMax:Math.max(...t),wallMs:med(w),Giter_s:it/med(t)/1e6,Gsteps_s:st/med(t)/1e6}); return o; }
+  // Truth is a BigInt escape count at the same pixel. An f32 result is allowed to differ only if its count is one that
+  // the true set takes somewhere within half a pixel (5x5 probe over +-0.5 px): i.e. the error is a sub-pixel displacement.
+  function compare(o,L,span,max,N=120) { let same=0,sub=0,f64=0,vals=new Set(),r=7; const F=L.F, at=(x,y)=>escape(F,[L.c[0]+F.from(x*span),L.c[1]+F.from(y*span)],max,R2);
+    for(let k=0;k<N;k++){ r=(Math.imul(r,1664525)+1013904223)>>>0; const x=(r>>>3)%W; r=(Math.imul(r,1664525)+1013904223)>>>0; const y=(r>>>4)%H;
+      const u=(x+.5-W/2)/H, w=(y+.5-H/2)/H, t=at(u,w), v=o[2*(y*W+x)]; vals.add(t); if(cpuPT(L,u*span,w*span,max)===t)f64++;
+      if(v===t){same++;sub++;} else { let lo=t,hi=t; for(const i of [-.5,-.25,0,.25,.5])for(const j of [-.5,-.25,0,.25,.5]){const q=at(u+i/H,w+j/H);lo=Math.min(lo,q);hi=Math.max(hi,q);} if(v>=lo&&v<=hi)sub++; } }
+    return {samples:N,exact:same/N,withinHalfPixel:sub/N,cpuF64SameAlgorithmExact:f64/N,distinctTrueCounts:vals.size}; }
+  function cpuPT(L,cx,cy,max){ const Z=L.orbit,p=L.period; let dx=0,dy=0,m=0,n=0; while(n<max){ const fx_=2*Z[2*m]+dx,fy=2*Z[2*m+1]+dy,t=fx_*dx-fy*dy+cx; dy=fx_*dy+fy*dx+cy; dx=t; m++; n++; const x=Z[2*m]+dx,y=Z[2*m+1]+dy,zz=x*x+y*y; if(zz>R2)break; if(zz<dx*dx+dy*dy||m===p){dx=x;dy=y;m=0;} } return n; }
+  function ok(q){ return q.withinHalfPixel>=.97&&q.distinctTrueCounts>40&&q.cpuF64SameAlgorithmExact>=.99; }
+  for (const [tag,loc,full,w,h,bands,reps] of [['A',()=>locate(9),true,2560,1440,18,3],['B',()=>locate(14),true,2560,1440,18,3],['C',()=>locate(45),false,1280,720,90,1],['D',()=>seahorse(),true,1280,720,90,1]].filter(r=>SET.includes(r[0]))) {
+    W=w;H=h;BANDS=bands; const L=loc(), span=L.size*30, max=L.period*24; res.locations.push({tag,period:L.period,minibrotSize:L.size,span,bits:L.bits,refOrbitMsBigInt:L.refMs,closes:L.closes,W,H});
+    check(`${tag}: reference orbit closes (|Z_p| << span)`, L.closes<span*1e-3, {closes:L.closes,size:L.size});
+    if(full){ const o=await render(`${tag} perturb f32+rebase`,L,PT(span),span,max,undefined,reps); const q=compare(o,L,span,max); check(`${tag}: f32+rebase equals BigInt to within half a pixel`, ok(q),q);
+      const {levels,T,finite}=blaTable(L,span); check(`${tag}: BLA table fits f32`,finite,{entries:T.length/8}); const b=await render(`${tag} perturb f32+BLA`,L,BLA(span,levels),span,max,T,reps); const qb=compare(b,L,span,max); check(`${tag}: BLA equals BigInt to within half a pixel`, ok(qb),qb); }
+    const f=await render(`${tag} perturb floatexp+rebase`,L,FE(span),span,max,undefined,reps); const qf=compare(f,L,span,max); check(`${tag}: floatexp equals BigInt to within half a pixel`, ok(qf),qf);
+    if(tag==='A'||tag==='C'){ const nv=await render(`${tag} CONTROL ${full?'naive f32 z*z+c':'plain f32 deltas'}`,L,full?NAIVE(span,L.orbit[2],L.orbit[3]):PT(span),span,tag==='C'?L.period*2:max,undefined,1); const qn=compare(nv,L,span,max,60); check(`${tag}: control without enough range/precision is caught`, qn.withinHalfPixel<.5,qn); }
+  }
+  W=2560;H=1440;BANDS=18;
+  // raw ceiling: naive kernel on an interior point, no divergence
+  { const L={period:1,orbit:new Float64Array(4),F:null}; const o=await render('naive f32 ceiling (all interior)',L,NAIVE(1e-3,-.1,.1),1e-3,4096); check('ceiling: all pixels ran 4096 iterations',o.every((v,i)=>i%2||v===4096)); }
+  check('no uncaptured WebGPU errors', g.errors.length===0, g.errors); res.expectedChecks=2+(SET.includes('A')?6:0)+(SET.includes('B')?5:0)+(SET.includes('C')?3:0)+(SET.includes('D')?5:0);
+} catch(e){ res.fatal=String(e.stack||e); }
+globalThis.__result=res;
+</script>

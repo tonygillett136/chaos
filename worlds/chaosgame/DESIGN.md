@@ -1,0 +1,145 @@
+# The Chaos Game: groundwork
+
+**The wonder in one sentence.** A coiled shoot opens into a fern; the wind bends four small rules and the same grains become a wheel of wheels, a snowflake, a thing with no name; the wind drops, and every grain is back where it lay.
+
+[M] measured by the test named; [E] estimated; [R] reported; [I] inferred. The pictures in `evidence/` are flat test drawings; only their maker has judged them. The fern is 10 units tall.
+
+## Is the plan's wonder strong enough?
+The wind is. A fern that *piles up* is weak: 1991 did it. Two changes:
+- **Open on the coil.** Turning one map makes a tight crozier, as real ferns have in spring; it uncoils in 9 s (`opening_and_throw.png`). The fern becomes an arrival.
+- **Fall in for ever.** At two places the plant repeats each time the view shrinks to 0.15 or 0.019 of its width, turned about 30 degrees; two rounds differ by 3%, sampling noise included [M `places`]. It repeats in a slightly slanting frame, so the demo camera must lean with it to loop without a seam (`falls.png`).
+
+## The first minute
+
+| Time | What happens | Proof |
+|---|---|---|
+| 0 s | A coil of green grains, already loosening | Worst stretch 0.93, inside one fixed frame [M `winds`] |
+| 9 s | It is a fern, and stirs in light air | An hour of air: always moving, never far [M `winds`] |
+| 11 s | Wind (Snow, 18 s): it leans, curls into a wheel, then a six-armed flake | All 221 moments shrink (at most 0.915) and hold as many cells as the fern [M `winds`] |
+| 29 s | The wind drops: the fern, from the same grains | 20,000 of 20,000 to the last bit [M `winds`] |
+| 32 s | A handful from the wrong side, 2.5 turns a second, splits into handfuls set out like a fern | 57% home by turn 13 (5 s), 91% by 20 (8 s), all by 32; lands as the same fern [M `almost`] |
+| 46 s | Another wind (Wheels), the other way | [M `winds`] |
+| 55 s | The ghost hand takes the tip and bends it | [M `hold`] |
+
+Five winds as data: Curl, Snow, Wheels, Star, Horn. Greatest stretch 0.93; evenness never under 0.64 (fern 0.82); at least 85% of the fern's cells held. No wind can break it: each map is kept under 0.96, and every step between two shrinking maps shrinks (20,000 wild bends, none escaped).
+
+## The touch
+**Take hold anywhere and pull.** Of all bends that put the held grain under the hand, we take the cheapest. Of 2,000 pulls, 361 asked for a place over 2.1 times nearer or farther from the root and are not counted; **1 of the other 1,639 missed**. Middle miss 0.000002; about 1 ms a movement on a busy Mac. All eight lowest leaves move in 134 of 167 pulls; in the rest, mostly one side's. Pulling a low leaf outwards can grow the plant out of frame: the camera must ease back.
+
+**Almost the same: the opposite of the other worlds.** Two grains given the same choices close up. All 4,000 pairs met and no gap ever widened. Change one choice and they part, then meet again. Control: with choices of their own they never settle. Words: "Same choices. They forget where they began." The plan's 29 turns is 28 here for the classic fern, 22 for ours [M `almost`].
+
+**How far can one rule stretch?** Enlarge the stalk's map: at 1.13 times it first stretches something, yet pairs still meet; at **1.69** (+-0.002) forgetting ends. Between, a few grains are flung hundreds of times too far. Classic fern: 1.18 and 1.45.
+
+## Must-haves
+- **Weights live.** Raising one moves only the grains that must go, and only to it (32,222 of 400,000).
+- **Matrices, triangles, angles**, both ways to about 1e-14.
+- **Zoom and pan.** At least 69% of grains dealt land in view at every depth tried to 1e-8. In a wind, 2 of 30 thousandfold views filled slowly: limit zoom there.
+- **Colour by map**; close to, by the first choice that differs, fading as you fall.
+- **1991:** 21 presets, 28 files, its whole-number engine, 9 colourings, 2 of 3 flocks (the Autodesk logo is left out). Against 31 pictures of the original, dots agree to a pixel for 96% or more.
+
+## The doors (`doors.png`)
+The fern's four maps walk to either rule and never stop shrinking. **Triangle:** 177,147 live odd-or-even cells each match one grain, to the last bit. **Skyline:** passes through its given points to 1e-15 and equals midpoint splitting at 4,096 points; crinkle 1.699 counted, 1.703 exact.
+
+## Whose numbers
+- The classic fern's numbers are Michael Barnsley's [R]. They are in the original's GPL release, so 1991 mode may carry them under that licence [I, not legal advice].
+- **Ours opens the world**: four maps fitted to a frond we drew (`fit_fern.png`). The idea is his, and is credited.
+- The release does not say who made most presets; each carries that note.
+
+## For the graphics chip [E]
+- Each frame: multiply out 65,536 words of 8 rules (1.6 MB, 0.5 million maps), then lay 1 million grains at six table entries each: about 3 ms at the plan's 2 billion a second. The table misplaces 3.5% of sand, against 2.7% between two honest deals [M `maps`].
+- **32 bits is enough** for the whole plant (3e-7 of its height), and at depth if pieces are prepared in 64 bits (0.0001 pixel). Otherwise it fails at a millionth [M `zoom`].
+
+## What could fail
+- **Grains sliding, not falling.** In a wind a million grains glide at once. Whether that still reads as sand is unknown: try it first.
+- Star is a blot at its height, the weakest wind. Curl and Wheels resemble the opening coil, so lead with Snow or Horn.
+- One place can be reached by two bends: 12 of 250 pulls ended differently by another path, and near the foot the plant can swing 1.9 units for a small move. Undo is exact.
+- Rules that stretch have no true edge; their frame is only a sample's.
+
+## Decisions (night of 30 December, building the picture)
+- **The plant lifts off the bed.** Each map has two more rows, for height and place along the stem (`app/src/worlds/chaosgame/lift.js`). The flat plant is unchanged; the height is ours, for the lamp to throw a second plant on the sand.
+- **Stalk grains are spread evenly along the stalk.** Same line, evener sand; the game itself leaves gaps at the joints.
+- **Colour is age along the stem:** deep blue-green to verdigris to chalk-gold at the growing tip; oxblood stalks.
+- **Sand or swarm? Neither: a body made of sand.** Neighbouring grains differ in movement by a middling 2 to 3% (dealt at random, 162%), `tests/chaosgame/swarm.mjs`. Not yet watched at full speed.
+- **Grains play the game to get home.** Each flies from the hand, then leaps once for each turn of its own word, so a handful becomes copies of the plant before it is the plant. The first five are neighbours in number (from 410692) whose words begin with at least ten turns of the stem's rule: they circle the eye of the coil, close to. They are drawn as the largest grains, in clear verdigris.
+- About 2% are always being shaken off and thrown again; 60,000 lie about as spent grains, 9,000 of them the mound. The spent grains are placed by us, not by the game.
+- **Leaves trail the stem** by about 0.4 and 0.6 s; the air is a sum of waves with no common period.
+- **Shimmer** (`tests/chaosgame/film.mjs`): follow each grain by number between frames. Counting sand fractionally was tried against flicker, made no difference, and was taken out.
+
+## Decisions, steps 3 and 4 (night of 30 December)
+- **The plant gets up.** It is worked out lying flat, as before, then turned 58 degrees about the line through its root (`up_` in `shaders.js`). So the eye can sit at sand level and look up. The flat mathematics is untouched.
+- **A bank of sand rises behind it** and the plant's shadow is thrown up the bank. The bed is no longer an endless table. Lamp: 15 degrees high, from the left and in front of the plant. World 1's is as low but comes from behind; that left every leaf dark.
+- **The hand puts it where you like and it stays there**, with a short spring. After 20 quiet seconds the winds blow again, and always give the plant back.
+- **"Almost the same" is a second plant.** A handful in rust and ochre is let go from the wrong side and lands as the same plant beside the first. The patch where it first hit the sand stays. 40% of the grains become the second plant; the first is thinner by that much. We chose where the second plant stands: the game itself says only that its shape does not depend on the throw.
+- **Rules without a stem** (the 1991 list) are moved and sized to stand where the fern stands, and coloured by rule. The state keeps their own numbers.
+- **Rules under which the grains never settle are refused**, with a sentence. The 1991 program accepted them.
+- **What gives way on slower machines:** pixels, down to half each way. Never the number of grains.
+- **Less motion asked for:** the finished plant, still; pulls and throws show their result at once.
+
+## Decisions, the pass before the board (31 December)
+Where these differ from the list above, these hold.
+- **Lamp:** from the left, 15 degrees up, neither in front nor behind. The bank now rises to the right and behind (32 degrees round), so the shadows are still caught where we can see them. Thin leaf passes a little warm green light.
+- **Loose grains:** about one leaf grain in six lies off its place, always slightly astir. This is for the eye only; the places compared with the 64-bit model are the ones before it.
+- **Second coil cut short;** the hand comes at 24 seconds, the second handful at 31.
+- **The two plants never touch.** While both stand, a bend that would make them wider than the gap is drawn at a smaller size, both alike. They bend the same way, not as mirror images: they are the same plant.
+- **On a tall screen** the second plant stands close behind (see the board's first round, below).
+- **Grains right at the lens thin out.** A visitor who zoomed in and pulled leaves past the eye made the chip paint 160 to 990 million pixels a picture; one pull took 25 seconds. Now also: never more than two pictures wait for the chip, and very slow pictures count towards lowering the sharpness (they were ignored).
+- **The store is the engine's;** the styles are in `style.js` and go in and out with the world.
+
+### Three stalls the clumsy visitor found (31 December)
+Seeds 21 and 22 of `tests/chaosgame/clumsy.mjs` did not finish. Each cause was measured before it was mended.
+1. **Grains at the lens**, above.
+2. **Measuring the plant.** For a 1991 rule that stretches, `box()` followed 4,000 grains for 200 turns, 20 to 36 ms a call and several calls a picture. A rough size now takes 500 grains for 80 turns, or at most 600 steps of the exact search: within 0.33% of the plant's size where the exact answer is known. The exact path is unchanged. `heavy.mjs` watches both the chip and the processor over all the plants on offer.
+3. **The chip hung for good.** In passing from one rule to another 207,553 grains flew as far as 1.9e11. There, adding one to a number no longer changes it, so a loop over a grain's cells had no end. Grains off the map or the picture are now left out before the loop.
+
+
+### The board's first round (31 December): One grain, the hand, the pair on a phone, the light, More
+- **One grain** (`game.js`, `stage.js`). One dot, for ever: each hop is one throw of the dice and one rule, worked out in 64 bits on the processor, and each landing is written straight into the chip's list of places. Nothing is made to look right: the first landings lie off the plant and stay there. The pace is 1.25 hops a second for seven hops, then grows by .72 of itself a second. The plant lies flat on the sand while it is drawn, because the game is flat; at three grains in ten it begins to stand up, by the heights we give it. The bar shows each rule as long as its share of the throws. Its four colours are the ones on the grains.
+- **The dice are fixed numbers,** a new set for every game, so that a test can play the same game again.
+- **A pull gives way.** The finger leads for the first 1.5 of the plant's 10, less and less after that, never beyond 3.4. Each rule may turn 32 degrees (the stalk 7, since its turn adds up from joint to joint) and grow by a sixth, counted from the last good plant, so that several pulls cannot add up. Let go, it stands 1.6 s, then takes 7 s to come back. "Keep it" makes it the good plant. With less motion asked for it stays until undone.
+- **The pair on a phone.** Same strip of sand, the rust one .7 behind, .52 to the right, and drawn 1.27 times as large, by our choice: it is the same plant by the same rules. A handful thrown at the wall comes down to the floor.
+- **The light.** The room gives back a brown light, so that nothing is black, and the lamp's pool is wider.
+- **After 37 s** the bends follow each other every four seconds instead of every six.
+- **More** is a panel at the right, a slip on a phone: shapes first, as pictures in sand drawn from the 64-bit model, one a frame; then rules and weights; sand and time; yours.
+- **The 1991 windows are back.** A set opens at its own window, empty margins left off; what lies outside is not shown. A grain that falls outside takes other words, eight times at most, so a close-up is not left bare. Kept to one scale both ways, where the 1991 screen stretched each window to its own shape. The 1991 screen itself, whole-number engine and nine colourings, is a card under More.
+- **The second handful has 65,536 words of its own.** Coloured by rule, it is ashen.
+- **"One wind. Every leaf copies the whole."** stands while the stem is 22 degrees or more out of rest.
+- The stalks are evened out, and More says so.
+
+### Every "must change" of the first round (31 December)
+"Done" means a check of ours passes on it; the suite is in brackets. The reviewers judge whether it is good enough.
+
+| Reviewer | Must change | State |
+|---|---|---|
+| Passer-by 1 | A clumsy pull spoils the plant | Done: it springs back unless kept, and Undo stands at the foot [referee, hand] |
+| Passer-by 2 | On a phone the second plant floats | Done: both on one strip of sand [referee] |
+| Passer-by 3 | A throw leaves a blob in the air | Done: it comes down to the floor [referee] |
+| Explorer 1 | Add a rule, remove one, surprise me | Later, after the leaf. The sets are made and sifted in the model only; no control yet |
+| Explorer 2 | Look into the plant, and the view stays | Later: next piece of work. The view still drifts home by itself |
+| Explorer 3 | See which rule one is editing | Later, with Explorer 1 |
+| Explorer 4 | The numbers cover the plant | Done: a panel at the side, the plant moves over [referee] |
+| Explorer 5 | Stamps, and a saved picture | Later. Links only for now |
+| Art director 1 | On a phone the second plant hangs in the air | Done, as Passer-by 2 |
+| Art director 2 | The dark is black, and too much of it | Done: at most 13% very dark at eight moments, nothing at black [referee] |
+| Referee 1 | No chaos game in The Chaos Game | Done: "One grain", one roll a step [referee] |
+| Referee 2 | "Every leaf bends alike" is not so | Done: the sentence is gone [referee] |
+| Referee 3 | Wrong labels on the sets of 1991 | Done [referee] |
+| Referee 4 | The windows of 1991 are dropped | Done: each set opens at its own window; the nine colourings can be reached [referee] |
+| Referee 5 | Both plants share a pack | Done: a pack each [referee] |
+| Rival 1 | Go into a leaf | Later: next piece of work |
+| Rival 2 | The game is missing | Done in "One grain", which has to be pressed; the opening minute itself does not show it |
+| Rival 3 | Weights and Undo out of sight | Done [referee, bench] |
+| Rival 4 | The second minute repeats the first | Partly: it is never nearly still between 37 and 62 s [referee]. Pouring one of the 48 after the first minute comes later |
+| Rival 5 | The other shapes are poor relations | Partly: a chosen shape stands alone [referee]. Whether it fills the space and arrives as handsomely as the fern is not measured |
+| Engineer 1 | Fineness never climbs back | In the candidate; see below |
+| Engineer 2 | The suites notice none of 11 faults | In the candidate; see below |
+| Engineer 3 | `quiet` does not quieten | In the candidate; see below |
+| Engineer 4 | A lost chip throws an error | In the candidate; see below |
+| Engineer 5 | Choosing a plant of 1991 stops the page for up to 23 ms | Later: no frame was late; see below |
+
+### The night's mends, and one thing thrown out
+- **The page did not open** for a while on 31 December: two mistakes in the shader, both put into `app/` before they had been seen in a browser. Since then a change is made in a copy, and only a copy that has passed every suite is put in.
+- **Fineness** climbs back. The gauge is Attractors', changed in three ways: a longer wait, doubled only after a try that failed; and when the eye draws off by a quarter, the larger sizes are tried at once. Without that, a machine half as quick again went up and down five times in a minute near the plant.
+- **Skipping hidden grains**, which serves Attractors well, was measured here and thrown out: about 0.1 ms dearer at 15 of 16 moments, and 469 pixels changed.
+- **Cost, still open.** 9 ms stands for release. Measured at 2560x1440 without that skip: 7.6 to 9.4 ms at ten moments with the show's own eye, up to 12.8 with the eye at 0.6 of its distance. The lead lets the near eye follow after the second round. Next to try: light each grain once and not once for every pixel it covers.
+- **Later: choosing a plant of 1991** stops the page for up to 23 ms at 1280x720, and once 29 ms at 2560x1440, with no frame late (the engineer's figures). The dice for 65,536 words are thrown in one go. The second minute already deals them in slices, and the same can serve here.
+- **Changed limits.** One grain's plant may differ from the even one by 1.5 times what another fair game does (it was 1%, which fair games fail at 1.72 to 1.87%); a leaf with a tenth too much sand still fails it. The hand must lie within 14 pixels up to 84 pixels out (it was tested 333 out, where the plant yields on purpose).

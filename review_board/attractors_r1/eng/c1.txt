@@ -1,0 +1,62 @@
+== lost.mjs close-up,finger,running,just
+[slot] waited 584 s
+* close-up {"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[0.57,1.37],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":7660,"odd":0,"sand":0,"words":"A pinch of dust, half ochre, half green.","errs":[],"unh":[]}
+* finger down {"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[1.42,2.23],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":14867,"odd":0,"sand":0,"words":"A pinch of dust, half ochre, half green.","errs":[],"unh":[]}
+* finger set down and lifted while away [{"away":true},{"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[1.71,2.52],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[[162,true]],"pair":false,"paused":false,"grains":18810,"odd":0,"sand":0,"words":"One grain, and the line it draws.","errs":[],"unh":[]}]
+* almost the same, running [[3432,3432],{"stateSays":"dust","buttons":"Back to the dust/One number/Pause/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[[4284,true],[4284,true]],"pair":true,"paused":false,"grains":8580,"odd":0,"sand":0,"words":"They should part inside the shaded band.","errs":[],"unh":[]}]
+* almost the same, just pressed {"stateSays":"dust","buttons":"Back to the dust/One number/Pause/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[[1956,true],[1956,true]],"pair":true,"paused":false,"grains":3924,"odd":0,"sand":0,"words":"Two grains, a thousandth apart.","errs":[],"unh":[]}
+* another rule just asked for {"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[-1,0.23],"gen":11,"hold":false,"rule":350,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":47698,"odd":0,"sand":0,"words":"","errs":[],"unh":[]}
+== lost.mjs tree,two,One_number
+[slot] waited 372 s
+* tree half drawn [3.5228124999999997,{"stateSays":"tree","buttons":"One value/Back to the dust/Pause/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[0,0],"pen":[2.81,3.249],"pass":0,"threads":[],"pair":false,"paused":false,"grains":5933,"odd":0,"sand":445,"words":"","errs":[],"unh":[]}]
+* tree, stopped [2070,{"stateSays":"tree","buttons":"One value/Back to the dust/Go on/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[0,0],"pen":[2.801,2.801],"pass":0,"threads":[],"pair":false,"paused":true,"grains":0,"odd":0,"sand":0,"words":"","errs":[],"unh":[]}]
+* one value, two let go {"stateSays":"one","buttons":"The tree/Almost the same/Back to the dust/Pause/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[5,15],"pen":[2.801,2.801],"pass":0,"threads":[],"pair":false,"paused":false,"grains":6106,"odd":0,"sand":11258,"words":"Two values, a ten thousandth apart.","errs":[],"unh":[]}
+* One number pressed while away [{"away":true},{"stateSays":"tree","buttons":"Almost the same/One number/Pause/Sound/More","t":[0.55,3.66],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":43022,"odd":0,"sand":0,"words":"It is torn over both wings.","errs":[],"unh":[]},"pressed again",{"stateSays":"tree","buttons":"One value/Back to the dust/Pause/Sound/More","t":[-1,-1],"gen":11,"hold":true,"rule":28,"steps":[0,0],"pen":[2.801,2.801],"pass":0,"threads":[],"pair":false,"paused":false,"grains":353142,"odd":0,"sand":202655,"words":"One dial, turned slowly.","errs":[],"unh":[]}]
+* five, two seconds apart [[[196.2,26],[196.2,26],[196.2,26],[196.2,26],[196.2,26]],{"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[4.2,4.38],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":59110,"odd":0,"sand":0,"words":"It is torn over both wings.","errs":[],"unh":[]}]
+== lost.mjs link,rule,twice,five
+[slot] waited 288 s
+* link opened while away [{"away":true},{"stateSays":"one","buttons":"Almost the same/One number/Pause/Sound/More","t":[-1,2.06],"gen":11,"hold":false,"rule":28,"steps":[0,0],"pen":[2.801,2.801],"pass":0,"threads":[],"pair":false,"paused":false,"grains":27187,"odd":0,"sand":0,"words":"","errs":[],"unh":[]}]
+* another rule just asked for {"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[-1,0.23],"gen":11,"hold":false,"rule":350,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":47638,"odd":0,"sand":0,"words":"","errs":[],"unh":[]}
+* twice, the second while being mended {"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[0.55,1.36],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":7329,"odd":0,"sand":0,"words":"A pinch of dust, half ochre, half green.","errs":[],"unh":[]}
+* five, two seconds apart [[[196.2,26],[196.2,26],[196.2,26],[163,18],[196.2,26]],{"stateSays":"dust","buttons":"Almost the same/One number/Pause/Sound/More","t":[4.21,4.39],"gen":10,"hold":false,"rule":28,"steps":[0,0],"pen":[2.8,2.8],"pass":0,"threads":[],"pair":false,"paused":false,"grains":60200,"odd":0,"sand":0,"words":"It is torn over both wings.","errs":[],"unh":[]}]
+== hidden.mjs
+[slot] waited 521 s
+* never asked for ["no sound made","",false]
+* on {"seen":0.046969,"hidden":0.001163,"hiddenLater":0,"contextHidden":"running","jump":0.04,"again":0.035202}
+* on, then off, then hidden and shown [0.012196,"suspended",0.012196,"suspended",false]
+* off and hidden at once [0.011796,"suspended"]
+* asked for, and hidden at once {"hidden":0,"on":true,"shown":0.04662}
+* one value {"seen":0.045066,"hidden":0.000457,"again":0.045449}
+* stopped {"going":0.048182,"stopped":0.000085,"stopped, hidden and shown":0}
+== memory.mjs held
+[slot] waited 663 s
+2560x1440 graphics MB [now, peak, objects] {"open":[295.8,295.8,26],"tree":[295.8,295.8,26],"one value":[295.8,295.8,26],"dust":[295.8,295.8,26],"almost the same":[295.8,295.8,26]}
+  heap [used, arrays] [2.5,7.6]
+phone graphics MB [now, peak, objects] {"open":[269.7,269.7,26],"tree":[269.7,269.7,26],"one value":[269.7,269.7,26],"dust":[269.7,269.7,26],"almost the same":[269.7,269.7,26]}
+  heap [used, arrays] [2.6,7.6]
+== memory.mjs left
+[slot] waited 194 s
+empty page [MB, objects, listeners] [0,0,13]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,13,0,0],["sound",0,0,13,0,0],["two grains",0,0,13,0,0],["tree",0,0,13,0,0],["one value",0,0,13,0,0],["link",0,0,13,0,0],["finger down, long press waiting",0,0,13,0,0],["being mended",0,0,13,0,0],["no device",0,0,13,0,0],["reading back",0,0,13,0,0]]
+heap before, after [[1.8,7.5],[2.5,7.6]]
+errs [[],[[],null]]
+closed while opening is the host's case 0
+== memory.mjs trips
+[slot] waited 248 s
+to the chaos game and back ten times [first, second, tenth] [[[125.5,15,22],[196.2,26,21],243],[[125.5,15,22],[196.2,26,21],245],[[125.5,15,22],[196.2,26,21],244],{"made":1,"lost":0},[],""]
+heap [[2.3,7.6],[4.5,16.1]]
+errs []
+== slow.mjs first,story,undoviews,dial,enter
+[slot] waited 48 s
+* first {"first press on the dust":5.4,"second":1.9,"first press under One loop":2.2,"back at the butterfly":1.8}
+* story {"130 pinches, one a frame":{"late":"0 of 132","longest":17},"link":535,"undo all, one a frame":{"late":"0 of 131","longest":17},"undone":100,"redo all, one a frame":{"late":"0 of 132","longest":17},"redone":100,"one":0.1}
+* undoviews {"undo through 12 changes of view":{"late":"1 of 91","longest":33},"end":["lorenz",true,false]}
+* dial {"dial dragged, a new place each frame":{"late":"0 of 240","longest":17},"ms each, middle and most":[0,0.2]}
+* enter {"Enter ten times in 3 s":{"late":"0 of 180","longest":17},"slowest frames of script":[10.4,9.1,7.2,6.6,5.8,5.5,5.1,4.8,4.7,4.3]}
+== slow.mjs links,resize
+[slot] waited 6 s
+* links {"tree":[2.3,{"late":"0 of 420","longest":17},"rule shown 28, link 28","",[]],"one":[1.5,{"late":"0 of 420","longest":17},"rule shown 28, link 28","",[]],"loop":[3.9,{"late":"0 of 420","longest":17},"rule shown 350, link 350","",[]],"odd":[0.2,{"late":"0 of 420","longest":17},"rule shown 350, link 99.96","The dust has found one loop.",[]],"far":[0.2,{"late":"0 of 420","longest":17},"rule shown 28, link 28","",[]],"notNumbers":0}
+* window dragged narrower during the close-up, slowest script ms [6.2,5.5,4.5,4.4,4.3,4.1,4,3.9]
+== slow.mjs sharp
+* sharp {"before, after 7.5 slow s, then every 10 s":[[1,"1280x720"],[0.8,"1024x576"],[0.62,"794x446"],[0.62,"794x446"],[0.62,"794x446"],[0.62,"794x446"]],"gapsNow":{"late":"0 of 179","longest":17}}
+done

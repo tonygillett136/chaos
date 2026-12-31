@@ -1,0 +1,16 @@
+s 0  wet 0  river 0  biggest 0  bodies 0  still 0  deepest 0  cut 0  reachEdge 0.0625  run 0.0376  part 0.0148  water 0  sand 0
+s 2  wet 0.373  river 0.0712  biggest 0.000411  bodies 0  still 0.0354  deepest 0.00768  cut 0.000304  reachEdge 0.121  run 0.0731  part 0.0181  water 1.03e-7  sand 2.81e-9
+s 4  wet 0.507  river 0.185  biggest 0.00431  bodies 92  still 0.0842  deepest 0.00818  cut 0.000686  reachEdge 0.103  run 0.0936  part 0.0154  water 0.0000023  sand -4.18e-9
+s 6  wet 0.564  river 0.278  biggest 0.0184  bodies 81  still 0.106  deepest 0.0125  cut 0.00121  reachEdge 0.195  run 0.121  part 0.0129  water 0.00000491  sand -8.76e-9
+s 8  wet 0.588  river 0.338  biggest 0.05  bodies 32  still 0.108  deepest 0.0144  cut 0.00187  reachEdge 0.32  run 0.153  part 0.0109  water 0.00000694  sand -8.89e-10
+s 10  wet 0.603  river 0.377  biggest 0.324  bodies 10  still 0.0954  deepest 0.0178  cut 0.00268  reachEdge 0.277  run 0.154  part 0.00958  water 0.00000793  sand -1.38e-8
+s 12  wet 0.606  river 0.398  biggest 0.34  bodies 10  still 0.0746  deepest 0.0207  cut 0.00363  reachEdge 0.256  run 0.196  part 0.0076  water 0.00000801  sand -3.5e-8
+s 15  wet 0.605  river 0.413  biggest 0.361  bodies 7  still 0.0579  deepest 0.0233  cut 0.00519  reachEdge 0.245  run 0.205  part 0.00748  water 0.00000716  sand -9.23e-8
+s 18  wet 0.604  river 0.419  biggest 0.356  bodies 8  still 0.0397  deepest 0.0289  cut 0.00688  reachEdge 0.351  run 0.293  part 0.00705  water 0.00000598  sand -2.23e-7
+s 21  wet 0.594  river 0.419  biggest 0.397  bodies 4  still 0.0257  deepest 0.0317  cut 0.0088  reachEdge 0.519  run 0.382  part 0.00667  water 0.00000555  sand -2.8e-7
+s 25  wet 0.578  river 0.408  biggest 0.232  bodies 5  still 0.0142  deepest 0.0397  cut 0.0117  reachEdge 0.478  run 0.398  part 0.006  water 0.00000578  sand -3.29e-7
+s 27  wet 0.22  river 0.184  biggest 0.106  bodies 10  still 0.00126  deepest 0.0385  cut 0.0108  reachEdge 0.491  run 0.384  part 0.00663  water 0.00000575  sand -3.47e-7
+s 29  wet 0.119  river 0.102  biggest 0.058  bodies 7  still 0.00133  deepest 0.046  cut 0.00877  reachEdge 0.134  run 0.212  part 0.0145  water 0.00000589  sand -4.6e-7
+s 31  wet 0.0619  river 0.0508  biggest 0.0341  bodies 7  still 0.00121  deepest 0.0385  cut 0.00751  reachEdge 0.163  run 0.141  part 0.0139  water 0.00000591  sand -6.98e-7
+s 33  wet 0.0337  river 0.0291  biggest 0.021  bodies 5  still 0.000176  deepest 0.0316  cut 0.00705  reachEdge 0.162  run 0.148  part 0.0129  water 0.00000592  sand -9.79e-7
+s 36  wet 0.0142  river 0.012  biggest 0.00783  bodies 3  still 0.0000229  deepest 0.0222  cut 0.00689  reachEdge 0.16  run 0.142  part 0.0132  water 0.0000059  sand -0.00000138

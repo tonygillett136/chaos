@@ -1,0 +1,24 @@
+cycles 60000
+run metashel /i && gamex
+wait 1.5
+key n*15
+wait 7
+shot gamex/preset_15_brooch
+key n
+wait 7
+shot gamex/preset_16_box
+key n
+wait 7
+shot gamex/preset_17_twigs
+key n
+wait 7
+shot gamex/preset_18_wood
+key n
+wait 7
+shot gamex/preset_19_needle
+key n
+wait 7
+shot gamex/preset_20_mud
+key n
+wait 7
+shot gamex/preset_21_nautilus

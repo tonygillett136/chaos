@@ -1,0 +1,26 @@
+# Layout 6: stop, three shots of single steps, then longer runs, each stopped before the shot
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key f3*5
+wait 1
+key comma*20
+key enter
+wait 1
+key space
+wait 0.6
+shot l6_a
+key space*7
+wait 2
+shot l6_b
+key period*20
+key shift+space
+wait 2
+key space
+wait 0.4
+shot l6_c
+key shift+space
+wait 12
+key space
+wait 0.4
+shot l6_d

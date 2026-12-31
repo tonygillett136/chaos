@@ -1,0 +1,26 @@
+// Faults that a suite must notice. name: [file, what stands there, what is put instead, in words, the suite, its part].  slot.py --max 390 -- node planted.mjs [names]
+// The first eleven are the engineer's of 31 December, which no suite noticed then.
+export const FAULTS = {
+  never_softer: ['gauge.js', 'if (m > slow)', 'if (m > 1e9)', 'the picture never gives way on a slow machine', 'guard', 'fineness'],
+  throw_elsewhere: ['stage.js', 'twin = [t, x, y, S.SECOND.share', 'twin = [t, -x, y, S.SECOND.share', 'a handful falls on the other side from where you pressed', 'guard', 'handful'],
+  faster_dead: ['ui.js', 'stage.setSpeed(stage.speed * 2)', 'stage.setSpeed(stage.speed)', 'Faster does nothing', 'guard', 'controls'],
+  wheel_dead: ['world.js', 'stage.zoomBy(2 ** (', '(2 ** (', 'the wheel does nothing', 'guard', 'controls'],
+  even_dead: ['ui.js', "put('weights', { ...e, stem: r.stem });", "put('weights', r);", 'Even out does nothing', 'guard', 'controls'],
+  one_sound: ['sound.js', 'const hz = 146.8 * 2 ** (-Math.min(1.5, Math.abs(bend)) * .55)', 'const hz = 146.8', 'the note never sinks as the stem bends', 'guard', 'sound'],
+  wrong_plant: ['ui.js', 'checkRule(asRule(CAT[+v]))', 'checkRule(asRule(CAT[(+v + 1) % CAT.length]))', 'every plant of 1991 is the next one in the list', 'guard', 'sets'],
+  undo_twin: ['stage.js', 'const l = lastThrow(); twin = l ?', 'const l = lastThrow(); if (l) twin = l ?', 'Undo of a handful leaves its plant standing', 'guard', 'handful'],
+  buffers_leak: ['picture.js', 'for (const b of made) b.destroy(); seen', 'seen', 'closing frees none of its buffers', 'guard', 'closing'],
+  words_wrong: ['words.js', "landed: 'It still makes the same plant.'", "landed: 'It makes a different plant.'", 'the words after a handful say the opposite', 'guard', 'handful'],
+  link_no_throws: ['model/state.js', 'throws:[keys,...s.throws.map(', 'throws:[keys,...[].map(', 'a link forgets the handfuls', 'guard', 'links'],
+  never_sharper: ['gauge.js', 'tier--; since = grown = now;', 'since = grown = now;', 'the picture never gets its fineness back', 'guard', 'fineness'],
+  hiss: ['world.js', "sound.veil('hidden', document.hidden)", '0', 'a hidden tab goes on sounding', 'guard', 'ear'],
+  not_quiet: ['world.js', "sound.veil('quiet', !!v);", '', 'the host asks for quiet and the sound goes on', 'guard', 'ear'],
+  lost_throws: ['world.js', 'if (!gpu) return Promise.resolve();', '', 'a lost chip throws an error nobody catches', 'guard', 'lost'],
+  undo_dead: ['ui.js', "b('Undo', () => stage.undo())", "b('Undo', () => {})", 'Undo does nothing', 'guard', 'controls'],
+  link_no_window: ['model/state.js', 'window:checkWindow(s.window)', 'window:null', 'a link forgets which part of a set was shown', 'guard', 'links'],
+  wrong_count: ['ui.js', "g.n.toLocaleString('en-GB')", "(g.n + 1).toLocaleString('en-GB')", 'the hops are counted wrongly', 'guard', 'dice'],
+  die_deaf: ['ui.js', 'stage.choose(i); refresh();', 'refresh();', 'pressing a face of the dice does nothing', 'guard', 'dice'],
+  stays_soft: ['world.js', 'near = far; gauge.lighter();', 'near = far;', 'when the eye draws off the picture stays soft', 'guard', 'fineness'],
+  crumples: ['stage.js', 'const YIELD = 3.4', 'const YIELD = 99', 'a pull to the left is followed all the way out', 'hand', ''],
+  no_limit: ['stage.js', 'reach: GENTLE, ', '', 'the joints bend as far as they are pulled', 'hand', ''],
+};

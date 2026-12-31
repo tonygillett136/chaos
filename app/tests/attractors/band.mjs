@@ -1,0 +1,5 @@
+import { AT, src } from './where.mjs'; // node app/tests/attractors/band.mjs    How often two grains a thousandth apart part inside the clock's band: 600 pairs from all over the butterfly, by the 64-bit model.
+const { step, defaultRules, STEP } = await src('model/lorenz.js'); const { predict, PARTED } = await src('model/clock.js'); const { cloud } = await src('model/find.js');
+const R = defaultRules(), c = cloud(), n = c.length / 3, b = predict(1e-3); let early = 0, inside = 0, late = 0; const N = 600;
+for (let k = 0; k < N; k++) { const i = 3 * Math.floor((k * .6180339887 % 1) * n), p = Float64Array.of(c[i], c[i + 1], c[i + 2]), q = Float64Array.of(c[i] + 1e-3, c[i + 1], c[i + 2]); let t = 0; while (t < 40) { step(p, R); step(q, R); t += STEP; if (Math.hypot(p[0] - q[0], p[1] - q[1], p[2] - q[2]) > PARTED) break; } if (t < b.from) early++; else if (t > b.to) late++; else inside++; }
+console.log(`band ${b.from.toFixed(2)} to ${b.to.toFixed(2)}: inside ${(100 * inside / N).toFixed(1)}%, before ${(100 * early / N).toFixed(1)}%, after ${(100 * late / N).toFixed(1)}%`);

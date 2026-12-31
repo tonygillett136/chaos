@@ -1,0 +1,30 @@
+cycles 20000
+run metashel /i && forgex
+wait 6
+shot forgex/default
+key 1 f6
+seq forgex/tl_mountain 12 0.5
+wait 3
+key 1 f7
+seq forgex/tl_contour 12 0.5
+wait 3
+key 1 f5
+seq forgex/tl_clouds 12 0.5
+wait 3
+key 1 f4
+seq forgex/tl_planet 12 0.5
+wait 3
+key z f4
+wait 8
+shot forgex/randomized_planet
+key f1
+wait 1
+shot forgex/menu_f1
+key esc
+key f2
+wait 1
+shot forgex/menu_f2
+key esc
+key f3
+wait 1
+shot forgex/menu_f3_options

@@ -1,0 +1,7 @@
+// python3 tools/slot.py -- node app/tests/attractors/still.mjs OUT [n=4e6] "name|seconds|{look}" ...   Stills in rising order of time, one page, 2560x1440.
+import { AT, src } from './where.mjs'; import { launch } from '../ui/lib.mjs'; import fs from 'fs';
+const [out, ...a] = process.argv.slice(2); fs.mkdirSync(out, { recursive: true }); const b = await launch();
+try { const p = await b.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 2 }); p.on('pageerror', e => console.log('PE', e.message)); const n = a[0].startsWith('n=') ? a.shift().slice(2) : '4e6';
+  await p.goto(`${AT}/attractors.html?s=0&still=1&n=${n}${process.env.Q ?? ''}`); await p.waitForFunction(() => window.T?.ready || window.T?.errs.length, null, { timeout: 40000 });
+  for (const x of a) { const [name, s, look = '{}'] = x.split('|'); const r = await p.evaluate(async ([s, look]) => { const P = T.picture; if (T.errs.length) return T.errs; T.first ??= structuredClone(P.look); Object.assign(P.look, T.first, look); const k = Math.round((s * .5 - P.time) / .005); if (k > 0) await P.flow(k); const t = performance.now(); P.frame(); await T.device.queue.onSubmittedWorkDone(); await new Promise(requestAnimationFrame); return [P.time.toFixed(3), (performance.now() - t).toFixed(0) + ' ms', ...T.errs]; }, [+s, JSON.parse(look)]); console.log(name, JSON.stringify(r).slice(0, 1500)); await p.screenshot({ path: `${out}/${name}.png` }); }
+} finally { await b.close(); }

@@ -1,0 +1,9 @@
+cycles 20000
+run metashel /i && gamex
+wait 1.5
+key n*3
+wait 1
+key t f r
+seq gamex/tl_cloud_flock1_traceoff 12 0.3
+key f r
+seq gamex/tl_cloud_flock2_traceoff 12 0.3

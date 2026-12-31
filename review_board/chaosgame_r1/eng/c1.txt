@@ -1,0 +1,59 @@
+== lost.mjs show,leaf,let_go,handful
+[slot] waited 487 s
+* in the show {"mode":"show","t":[3.92,4.85],"drawn":54,"grains":347903,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":false,"level":0,"words":"Each grain finds its own way home.","errs":[],"unh":["Cannot read properties of null (reading 'device')"],"sorry":""}
+   page errors ["Cannot read properties of null (reading 'device')"]
+* a leaf held, and pulled while away [{"a":true},{"mode":"yours","t":[5.17,6.07],"drawn":54,"grains":387559,"held":false,"throws":0,"twin":false,"undo":"bend","rules":4,"paused":false,"level":0,"words":"One pull bends every leaf.","errs":[],"unh":["Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')"]
+* let go while away [{"a":true},{"mode":"yours","t":[5,5.93],"drawn":55,"grains":378837,"held":false,"throws":0,"twin":false,"undo":"bend","rules":4,"paused":false,"level":0,"words":"One pull bends every leaf.","errs":[],"unh":["Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')"]
+* a handful thrown while away [{"a":true},{"mode":"yours","t":[4.93,8.47],"drawn":211,"grains":271829,"held":false,"throws":1,"twin":true,"undo":"handful","rules":4,"paused":false,"level":0,"words":"","errs":[],"unh":["Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')"]
+== lost.mjs another,undo,stopped
+[slot] waited 411 s
+* another plant chosen, and a link, while away [{"a":true},{"mode":"yours","t":[3.43,5.98],"drawn":151,"grains":346749,"held":false,"throws":0,"twin":false,"undo":"link","rules":5,"paused":false,"level":0,"words":"","errs":[],"unh":["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"],"sorry":""},{"mode":"yours","t":[6,8.53],"drawn":151,"grains":242595,"held":false,"throws":0,"twin":false,"undo":"plant","rules":2,"paused":false,"level":0,"words":"","errs":[],"unh":["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"]
+* undo while away [{"a":true},{"mode":"yours","t":[5.42,6.95],"drawn":89,"grains":225707,"held":false,"throws":0,"twin":false,"undo":"taken over","rules":4,"paused":false,"level":0,"words":"","errs":[],"unh":["Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')"]
+* stopped {"mode":"show","t":[4.9,4.9],"drawn":90,"grains":352408,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":true,"level":0,"words":"Each grain finds its own way home.","errs":[],"unh":["Cannot read properties of null (reading 'device')"],"sorry":""}
+   page errors ["Cannot read properties of null (reading 'device')"]
+== lost.mjs twice,five
+[slot] waited 969 s
+* twice, the second while being mended [true,{"made":3,"lost":2},{"mode":"show","t":[4.07,6.57],"drawn":150,"grains":465050,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":false,"level":0,"words":"Each grain finds its own way home.","errs":["Cannot destructure property 'device' of 'object null' as it is null.","Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'scope')"],"unh":["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"]
+* twice, a tenth of a second apart [true,{"made":3,"lost":2},{"mode":"show","t":[4.15,6.65],"drawn":150,"grains":466323,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":false,"level":0,"words":"Each grain finds its own way home.","errs":[],"unh":["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"]
+* five, two seconds apart [[[125.5,15],[125.5,15],[125.5,15],[125.5,15],[125.5,15]],{"mode":"show","t":[11.9,12.8],"drawn":54,"grains":133179,"held":false,"throws":0,"twin":false,"undo":null,"rules":4,"paused":false,"level":0,"words":"","errs":[],"unh":["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"],"sorry":""}]
+   page errors ["Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')","Cannot read properties of null (reading 'device')"]
+== slow.mjs sharp
+[slot] waited 654 s
+* sharp {"before, after 9 slow s, then every 8 s":[[0,"1280x720"],[3,"640x360"],[3,"640x360"],[3,"640x360"],[3,"640x360"],[3,"640x360"]],"now":{"late":"0 of 180","longest":17,"at":[]}}
+== hidden.mjs
+[slot] waited 689 s
+* never asked for ["",false]
+* on {"seen":0.027043,"hidden":0.017721,"hidden 10 s":0.017691,"contextHidden":"running","jump":0.27,"again":0.012301}
+* on, then off, then hidden and shown ["suspended","suspended",false]
+* asked for, and hidden at once {"hidden":0.048582,"on":true}
+* stopped, hidden {"going":0.024678,"stopped":0.009389,"stopped, hidden":0.009129}
+== slow.mjs press,story,lit
+[slot] waited 1217 s
+* press {"a press on a leaf, ms":4.8,"nextFrame":2,"let go":0.3,"a handful":0.1,"under the pointer, two plants":6.7,"another plant [press, slowest frame after]":[[0.8,22.6],[0.3,11.5],[0.3,20],[0.3,3.8],[0.3,9.2],[0.5,11.7],[0.5,18.6],[0.5,9.9],[0.4,15.7],[0.6,19.1],[0.7,22.1],[0.9,21.3]]}
+* story {"300 handfuls, one a frame":{"late":"0 of 312","longest":17,"at":[]},"kept":300,"one more, ms":0.5,"letters":15330,"undo, one a frame":{"late":"0 of 132","longest":17,"at":[]},"undone":100,"open the long link, ms":2.5,"throws":301,"after":{"late":"0 of 60","longest":17,"at":[]}}
+* lit {"the fallen sand worked out again (each opening and each mending), ms":23.5}
+== memory.mjs held
+[slot] waited 884 s
+2560x1440 graphics MB [now, peak, objects] {"show":[158.7,158.7,15],"two plants":[158.7,158.7,15],"another":[158.7,158.7,15]}
+  heap [used, arrays] [2.5,0.3]
+phone graphics MB [now, peak, objects] {"show":[130.2,130.2,15],"two plants":[130.2,130.2,15],"another":[130.2,130.2,15]}
+  heap [used, arrays] [2.6,0.3]
+== memory.mjs left
+[slot] waited 1325 s
+empty page [MB, objects, listeners] [0,0,14]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,14,0,0],["sound",0,0,14,0,0],["two plants",0,0,14,0,0],["a leaf held",0,0,14,0,0],["more",0,0,14,0,0],["link",0,0,14,0,0],["being mended",0,0,14,0,0],["no device",0,0,14,0,0],["reading back",0,0,14,0,0],["copied a moment ago",0,0,14,0,0]]
+heap before, after [[2.1,0.3],[2.8,0.3]]
+errs [[],null]
+== memory.mjs trips
+[slot] waited 858 s
+to Attractors and back ten times [first, second, tenth] [[[196.2,26,21],[125.5,15,22],260],[[196.2,26,21],[125.5,15,22],264],[[196.2,26,21],[125.5,15,22],260],{"made":1,"lost":0},[],""]
+heap [[2.4,0.3],[4.3,1.2]]
+errs []
+done

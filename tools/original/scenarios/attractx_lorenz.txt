@@ -1,0 +1,45 @@
+cycles 20000
+run metashel /i && attractx
+wait 3
+key alt+i
+key x
+wait 5
+shot attractx/lorenz_view_x
+key y
+wait 5
+shot attractx/lorenz_view_y
+key z
+wait 5
+shot attractx/lorenz_view_z
+key w
+wait 5
+shot attractx/lorenz_view_w
+key x v
+wait 4
+shot attractx/lorenz_flock_large
+key v
+wait 4
+shot attractx/lorenz_flock_small
+key v t
+wait 15
+shot attractx/lorenz_flock27_ribbon_erase_off
+key f1
+wait 1
+shot attractx/menu_f1
+key esc
+key f2
+wait 1
+shot attractx/menu_f2
+key esc
+key f3
+wait 1
+shot attractx/menu_f3
+key esc
+key f4
+wait 1
+shot attractx/menu_f4
+key esc
+key f5
+wait 1
+shot attractx/menu_f5
+key esc

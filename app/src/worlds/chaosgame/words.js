@@ -1,0 +1,6 @@
+// Every sentence on the picture: twelve words or fewer, each about what has just happened. Times are the show's own clock.
+export const SHOW = [[3.6, 7.6, 'Each grain finds its own way home.'], [15.4, 19.6, 'One wind. Every leaf copies the whole.'], [24.4, 29, 'Take hold anywhere. The whole plant follows.'], [31.8, 34.8, 'Another handful, from the wrong side.'], [35.4, 40.4, 'It makes the same plant.'], [48, 57, 'Your turn. Take hold of a leaf.']];
+export const YOURS = { bent: 'One pull bends every leaf.', thrown: 'You threw it there.', landed: 'It still makes the same plant.', plucked: 'Hold it, and pull.', grain: 'One grain. Dice choose each hop.', nonsense: 'It looks like nonsense. Wait.', drawn: 'One grain has drawn all of it.', kept: 'Kept. It is yours.', moved: 'From here, then. Wait.', drawn2: 'It started elsewhere. The same plant came.' };
+/** What is said instead when the rules make no plant. */
+export const SHAPE = { bent: 'One pull bends every part.', landed: 'It still makes the same shape.', drawn2: 'It started elsewhere. The same shape came.' };
+export const HEARD = { yours: 'The show has stopped. It is yours, as it stands. Undo works.', show: 'The show starts again. Undo brings your plant back.' };

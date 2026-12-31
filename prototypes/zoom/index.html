@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>Smooth zoom prototype</title><style>body{margin:0;background:#000;overflow:hidden}canvas{width:100vw;height:100vh;display:block}#t{position:fixed;left:16px;bottom:12px;color:#aaa;font:12px ui-monospace,monospace}</style><canvas id="c"></canvas><div id="t"></div><script type="module">
+import { create, LAYERS } from './engine.js';
+// ?mode=time|capture|verify  path=b  from=-27  rate=1 (octaves a second)  secs=20  q=1.5  budget=6  W=2560 H=1440
+const Q = Object.fromEntries(new URLSearchParams(location.search)), num = (k, d) => Q[k] === undefined ? d : +Q[k];
+const PATHS = { b:[[1e-22,.4]], d:[[1e-8,.4],[1e-12,1],[1e-18,2]], f:[[1e-12,.4],[1e-18,1.3]], h:[[1e-34,.4]] };
+const W = num('W', 2560), H = num('H', 1440), q = num('q', 1.5), rate = num('rate', 1), secs = num('secs', 20), s0 = 10 ** num('from', -27), mode = Q.mode || 'time';
+const FMT = navigator.gpu.getPreferredCanvasFormat(); const cv = document.getElementById('c'); cv.width = W; cv.height = H; const res = { params: { ...Q, W, H, q, rate, secs } }; const raf = () => new Promise(requestAnimationFrame);
+try { const E = await create({ W, H, q, stages: PATHS[Q.path || 'b'], budget: num('budget', 6), slots: num('slots', 131072), format: mode === 'time' ? FMT : 'rgba8unorm', salt: num('salt', 0), deriv: num('deriv', 1) }); if (Q.naive) E.naive = true;
+  const span = k => s0 * 2 ** -k; res.path = { trace: E.ref.trace, size: E.ref.size }; res.memMB = E.bytes / 1e6; res.key = [E.KW, E.KH];
+  if (mode === 'time') { const ctx = cv.getContext('webgpu'); ctx.configure({ device: E.device, format: FMT, alphaMode:'opaque' });
+    let L = 0, last = 0, started = 0, first = 0; const F = []; const done = []; let end = false;
+    while (!end) { const now = await raf(); const c0 = performance.now(), dt = last ? now - last : 0; last = now; const rec = { t: now, dt };
+      const top = E.ready(L); if (!started && top >= 1) { started = now; res.leadInMs = performance.now() - E.mark.t0; }
+      if (started) { const lead = top - L; const v = Math.max(0, Math.min(1, lead)); rec.v = v; rec.lead = lead; L += rate * v * Math.min(dt, 100) / 1000; if (now - started > secs * 1000) end = true; }
+      if (!E.job) { const want = E.keys.size ? Math.max(...E.keys.keys()) + 1 : 0; if (want <= Math.floor(L) + LAYERS - 1) E.begin(want, span(want)); }
+      E.frame(ctx.getCurrentTexture().createView(), span(L), L, now, rec); if (E.keys.has(0) && !first) { first = 1; res.firstPictureMs = performance.now() - E.mark.t0; }
+      rec.L = L; rec.on = !!started; rec.cpu = performance.now() - c0; E.device.queue.onSubmittedWorkDone().then(() => rec.fin = performance.now()); F.push(rec); if (F.length % 15 === 0) document.getElementById('t').textContent = 'span ' + span(L).toExponential(2); }
+    await E.device.queue.onSubmittedWorkDone(); await new Promise(r => setTimeout(r, 100)); res.frames = F; res.endSpan = span(L); res.keys = E.keyLog; }
+  else if (mode === 'clock') { // identical passes, two pacings, interleaved
+    const off = E.device.createTexture({ size: [W, H], format: 'rgba8unorm', usage: 17 }).createView(); E.budget = num('budget', 6); const R = res.clock = [];
+    for (let rep = 0; rep < 3; rep++) for (const pace of ['vsync', 'flatout']) { const F = [], t1 = performance.now(); while (performance.now() - t1 < 3000) { if (!E.job) { E.keys.clear(); E.begin(0, span(0)); } const rec = {}; const st = E.job.steps || 0; E.K = num('fix', 48); E.frame(off, span(0), 0, performance.now(), rec); if (pace === 'vsync') await raf(); else await E.device.queue.onSubmittedWorkDone(); F.push(rec); }
+      await new Promise(r => setTimeout(r, 200)); const I = F.filter(f => f.did === 'iterate' && f.work > .3).map(f => f.work).sort((a, b) => a - b), C = F.map(f => f.compose).sort((a, b) => a - b); R.push({ pace, passes: I.length, passMs: I[I.length >> 1], composeMs: C[C.length >> 1] }); } }
+  else { const off = E.device.createTexture({ size: [W, H], format:'rgba8unorm', usage: 17 }); // RENDER_ATTACHMENT | COPY_SRC
+    const make = async (k, s) => { E.begin(k, s); while (!E.keys.has(k)) { E.frame(off.createView(), s, k, performance.now()); await E.device.queue.onSubmittedWorkDone(); await new Promise(r => setTimeout(r)); } };
+    const b64 = async a => { const b = new Uint8Array(a); let s = ''; for (let i = 0; i < b.length; i += 32768) s += String.fromCharCode(...b.subarray(i, i + 32768)); return btoa(s); };
+    const shot = async (name, s, L) => { E.frame(off.createView(), s, L, performance.now() + 1e6); const r = E.device.createBuffer({ size: W * H * 4, usage: 9 }), e = E.device.createCommandEncoder(); e.copyTextureToBuffer({ texture: off }, { buffer: r, bytesPerRow: W * 4 }, [W, H]); E.device.queue.submit([e.finish()]); await r.mapAsync(1); const a = r.getMappedRange().slice(0); r.destroy(); await globalThis.save(name, W, H, await b64(a)); };
+    if (mode === 'verify') { res.fields = []; for (const lg of (Q.depths || '-20,-27,-30,-33,-38,-41').split(',')) { const s = 10 ** +lg; E.keys.clear(); await make(0, s); await globalThis.save(`field_${Q.path || 'b'}_${lg}.bin`, E.KW, E.KH, await b64(await E.readOut())); if (!Q.nopic) await shot(`verify_${Q.path || 'b'}_${lg}.png`, s, 0); const k = E.keyLog.at(-1); res.fields.push({ lg, cap: k.cap, capped: k.capped, meanSteps: k.steps / (E.KW * E.KH), gpu: k.gpu }); } }
+    if (mode === 'capture') { for (const k of [0, 1, 2, 3]) await make(k, span(k)); for (const L of (Q.at || '0,0.5,0.98,1,1.02').split(',')) await shot(`cap_L${L}.png`, span(+L), +L); if (Q.truth) { for (const L of Q.truth.split(',')) { E.keys.clear(); await make(0, span(+L)); await shot(`truth_L${L}.png`, span(+L), 0); } } } }
+  res.errors = E.errors; res.mark = E.mark; E.destroy(); } catch (e) { res.fatal = String(e.stack || e); }
+globalThis.__result = res;
+</script>

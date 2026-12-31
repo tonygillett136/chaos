@@ -1,0 +1,10 @@
+import { AT, src } from './where.mjs'; // node app/tests/attractors/find-pinches.mjs > app/src/worlds/attractors/model/pinches.js    Twelve starting places for the endless cycle, found and measured, none chosen by eye.
+// Each is a place the motion itself visits; its pinch is over both wings between 1.5 and 2.6 units, and its colours are still well apart at 5.
+// mixed: when mixing has won: from then on the two colours are less than three tenths apart (1 on `apart` is wholly apart; wholly mixed reads about .1 with 60,000 grains), on cells of about 2 units.
+const { pinch, flow, measure, apart, stretch } = await src('model/dust.js'); const { step, defaultRules, STEP } = await src('model/lorenz.js');
+const R = defaultRules(), found = [], SIZE = 1.6, p = Float64Array.of(1, 1, 20), r = v => +v.toFixed(4); for (let i = 0; i < 20000; i++) step(p, R);
+for (let k = 0; k < 4000 && found.length < 12; k++) { for (let i = 0; i < 237; i++) step(p, R); const at = { x: p[0], y: p[1], z: p[2], size: SIZE }; if (found.some(f => Math.hypot(f.x - at.x, f.y - at.y, f.z - at.z) < 2.5)) continue;
+  const c = pinch(1500, at, 3); let torn = 0, t = 0; for (; t < 2.6 && !torn; t += .1) { flow(c, R, 20); const m = measure(c, null); if (m.spread > 7 && m.right > .25 && m.right < .75) torn = t + .1; } if (torn < 1.5) continue;
+  const split = stretch(at, R, torn).dir, d = pinch(60000, at, 7, split); flow(d, R, 5 / STEP); const five = apart(d); if (five < .55) continue; let mixed = 5; while (mixed < 12 && apart(d) >= .3) { flow(d, R, .25 / STEP); mixed += .25; }
+  flow(d, R, 25 / STEP); console.error(k, 'torn', torn.toFixed(1), 'apart at 5', five.toFixed(2), 'mixed', mixed, 'floor', apart(d).toFixed(2)); if (mixed < 7.5 || mixed > 11) continue; found.push({ x: r(at.x), y: r(at.y), z: r(at.z), size: SIZE, split: split.map(r), torn: r(torn), mixed }); }
+console.log(`// Made by tests/attractors/find-pinches.mjs. x, y, z, size in model units; split: the way the two colours are cut; torn, mixed: when the pinch is over both wings, and when mixing has won.\nexport const PINCHES = ${JSON.stringify(found).replace(/\},/g, '},\n ')};`);

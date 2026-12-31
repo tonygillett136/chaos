@@ -1,0 +1,81 @@
+<body style="margin:0;background:#222"><canvas id=c width=2560 height=1440 style="width:1280px;height:720px"></canvas><script type=module>
+const q=new URLSearchParams(location.search),F=(k,d)=>+(q.get(k)??d);
+const ad=await navigator.gpu.requestAdapter({powerPreference:'high-performance'});
+const dev=await ad.requestDevice({requiredFeatures:['timestamp-query','float32-filterable'].filter(f=>ad.features.has(f))});
+const errs=[];dev.addEventListener('uncapturederror',e=>errs.push(e.error.message));
+const mk=code=>{const m=dev.createShaderModule({code});m.getCompilationInfo().then(i=>i.messages.forEach(x=>x.type=='error'&&errs.push(x.lineNum+': '+x.message)));return m};
+export const lch=(L,C,h)=>{h*=Math.PI/180;const a=C*Math.cos(h),b=C*Math.sin(h);const l=(L+.3963377774*a+.2158037573*b)**3,m=(L-.1055613458*a-.0638541728*b)**3,s=(L-.0894841775*a-1.291485548*b)**3;return[4.0767416621*l-3.3077115913*m+.2309699292*s,-1.2684380046*l+2.6097574011*m-.3413193965*s,-.0041960863*l-.7034186147*m+1.707614701*s]};
+const N=2048,H=3.2;
+const MAG=[[0,1],[-.866,-.5],[.866,-.5]];
+const acc=(x,y,vx,vy)=>{let ax=-.5*x-.2*vx,ay=-.5*y-.2*vy;for(const[mx,my]of MAG){const dx=mx-x,dy=my-y,d=(dx*dx+dy*dy+.0625)**-1.5;ax+=dx*d;ay+=dy*d}return[ax,ay]};
+// trajectory (float64), RK4
+let P=[],s=[F('x0',-1.9),F('y0',1.55),0,0];for(let i=0;i<1100;i++){P.push(s[0],s[1],Math.hypot(s[2],s[3]),i);const f=u=>[u[2],u[3],...acc(...u)],a=(u,k,h)=>u.map((v,j)=>v+h*k[j]),h=.02;const k1=f(s),k2=f(a(s,k1,h/2)),k3=f(a(s,k2,h/2)),k4=f(a(s,k3,h));s=s.map((v,j)=>v+h/6*(k1[j]+2*k2[j]+2*k3[j]+k4[j]))}
+const nP=Math.floor(F('np',700));
+const pb=dev.createBuffer({size:P.length*4,usage:GPUBufferUsage.STORAGE|GPUBufferUsage.COPY_DST});dev.queue.writeBuffer(pb,0,new Float32Array(P));
+const cols=[lch(.86,.035,85),lch(.52,.125,35),lch(.36,.065,262),lch(.60,.012,70)];
+const U=new Float32Array(32);cols.forEach((c,i)=>U.set(c,i*4));U.set([F('fill',1),nP,0,F('rel',1)],16);
+U.set([P[(nP-1)*4],P[(nP-1)*4+1],F('elev',15),F('az',140)],20);U.set([F('cx',0),F('cy',2.6),F('cz',-4.3),F('foc',2.0)],24);U.set([F('tx',0),F('tz',.15),0,0],28);
+const ub=dev.createBuffer({size:128,usage:GPUBufferUsage.UNIFORM|GPUBufferUsage.COPY_DST});dev.queue.writeBuffer(ub,0,U);
+const T=()=>dev.createTexture({size:[N,N],format:'rgba16float',usage:GPUTextureUsage.STORAGE_BINDING|GPUTextureUsage.TEXTURE_BINDING});
+const A=T(),B=T();
+const UN=`struct U{c0:vec4f,c1:vec4f,c2:vec4f,c3:vec4f,p:vec4f,bob:vec4f,cam:vec4f,tgt:vec4f};@group(0)@binding(0)var<uniform>u:U;
+fn h2(p:vec2u)->vec2f{var v=p*vec2u(1664525u,1013904223u)+vec2u(1013904223u,1664525u);v.x+=v.y*1664525u;v.y+=v.x*1664525u;v^=(v>>vec2u(16u));v.x+=v.y*1664525u;v.y+=v.x*1664525u;v^=(v>>vec2u(16u));return vec2f(v)/4294967295.;}`;
+const m1=mk(UN+`@group(0)@binding(1)var o:texture_storage_2d<rgba16float,write>;@group(0)@binding(2)var<storage,read>P:array<vec4f>;
+fn ac(p:vec2f,v:vec2f)->vec2f{var a=-.5*p-.2*v;var m=array<vec2f,3>(vec2f(0,1),vec2f(-.866,-.5),vec2f(.866,-.5));for(var i=0;i<3;i++){let d=m[i]-p;let r=dot(d,d)+.0625;a+=d/(r*sqrt(r));}return a;}
+override Y0:u32=0u;
+@compute @workgroup_size(8,8)fn main(@builtin(global_invocation_id)g0:vec3u){let g=g0.xy+vec2u(0,Y0);let w=(vec2f(g)+.5)/${N}.*${2*H}-${H};var p=w;var v=vec2f(0);var L=0.;let h=.04;
+for(var i=0;i<700;i++){let k1=ac(p,v);let v2=v+.5*h*k1;let k2=ac(p+.5*h*v,v2);let v3=v+.5*h*k2;let k3=ac(p+.5*h*v2,v3);let v4=v+h*k3;let k4=ac(p+h*v3,v4);p+=h/6.*(v+2.*v2+2.*v3+v4);v+=h/6.*(k1+2.*k2+2.*k3+k4);L+=length(v)*h;}
+var c=u.c0.rgb;if(p.y<.2){c=select(u.c2.rgb,u.c1.rgb,p.x<0.);}
+// arrival: which grains have landed (spacing 16,8,4,2,1)
+let f=u.p.x;var lvl=0u;if((g.x|g.y)%2u==0u){lvl=1u;}if((g.x|g.y)%4u==0u){lvl=2u;}if((g.x|g.y)%8u==0u){lvl=3u;}if((g.x|g.y)%16u==0u){lvl=4u;}
+var ht=-.13*log2(max(L,.35)/3.);ht=max(ht,-.5);
+var d=9.;let np=u32(u.p.y);for(var i=1u;i<np;i++){let a=P[i-1u].xy;let b=P[i].xy;let e=b-a;let t=clamp(dot(w-a,e)/max(dot(e,e),1e-9),0.,1.);d=min(d,length(w-a-e*t));}
+textureStore(o,g,vec4f(c,ht));_=lvl;_=f;
+let gro=-.045*exp(-d*d/.0011)+.022*exp(-(d-.066)*(d-.066)/.0006);textureStore(o2,g,vec4f(gro,d,0,0));}
+@group(0)@binding(3)var o2:texture_storage_2d<rgba16float,write>;`);
+const G=T(),A2=T();
+const bl=mk(UN+`@group(0)@binding(1)var o:texture_storage_2d<rgba16float,write>;@group(0)@binding(2)var a:texture_2d<f32>;@group(0)@binding(3)var gr:texture_2d<f32>;
+@compute @workgroup_size(8,8)fn main(@builtin(global_invocation_id)g:vec3u){var s=0.;var w=0.;for(var y=-5;y<=5;y++){for(var x=-5;x<=5;x++){let k=exp(-f32(x*x+y*y)/9.);s+=k*textureLoad(a,clamp(vec2i(g.xy)+vec2i(x,y),vec2i(0),vec2i(${N-1})),0).a;w+=k;}}
+var cc=vec3f(0);for(var y=0;y<2;y++){for(var x=0;x<2;x++){cc+=.25*textureLoad(a,min(vec2i(g.xy)+vec2i(x,y),vec2i(${N-1})),0).rgb;}}
+textureStore(o,g.xy,vec4f(cc,s/w*u.p.w+textureLoad(gr,g.xy,0).r));}`);
+const ts=dev.createQuerySet({type:'timestamp',count:2}),tb=dev.createBuffer({size:16,usage:GPUBufferUsage.QUERY_RESOLVE|GPUBufferUsage.COPY_SRC}),tr=dev.createBuffer({size:16,usage:GPUBufferUsage.MAP_READ|GPUBufferUsage.COPY_DST});
+for(let y=0;y<N;y+=64){const pi=await dev.createComputePipelineAsync({layout:'auto',compute:{module:m1,constants:{Y0:y}}});const e=dev.createCommandEncoder(),p=e.beginComputePass();p.setPipeline(pi);p.setBindGroup(0,dev.createBindGroup({layout:pi.getBindGroupLayout(0),entries:[{binding:0,resource:{buffer:ub}},{binding:1,resource:A.createView()},{binding:2,resource:{buffer:pb}},{binding:3,resource:G.createView()}]}));p.dispatchWorkgroups(N/8,8);p.end();dev.queue.submit([e.finish()]);await dev.queue.onSubmittedWorkDone()}
+{const pi=await dev.createComputePipelineAsync({layout:'auto',compute:{module:bl}});const e=dev.createCommandEncoder(),p=e.beginComputePass();p.setPipeline(pi);p.setBindGroup(0,dev.createBindGroup({layout:pi.getBindGroupLayout(0),entries:[{binding:0,resource:{buffer:ub}},{binding:1,resource:A2.createView()},{binding:2,resource:A.createView()},{binding:3,resource:G.createView()}]}));p.dispatchWorkgroups(N/8,N/8);p.end();dev.queue.submit([e.finish()])}
+const sh=mk(UN+`@group(0)@binding(1)var t:texture_2d<f32>;@group(0)@binding(2)var s:sampler;
+fn uv(p:vec2f)->vec2f{return p/${2*H}+.5;}
+fn ht(p:vec2f)->f32{return textureSampleLevel(t,s,uv(p),0.).a;}
+fn L()->vec3f{let e=radians(u.bob.z);let a=radians(u.bob.w);return vec3f(cos(e)*cos(a),sin(e),cos(e)*sin(a));}
+const BR=.17;
+fn bobc()->vec3f{return vec3f(u.bob.x,.02+BR,u.bob.y);}
+fn sph(o:vec3f,d:vec3f,c:vec3f,r:f32)->f32{let q=o-c;let b=dot(q,d);let k=b*b-dot(q,q)+r*r;if(k<0.){return -1.;}return -b-sqrt(k);}
+fn bed(o:vec3f,d:vec3f,n:i32)->f32{if(d.y>=-.001){return -1.;}let t0=max((.03-o.y)/d.y,0.);let t1=(-.5-o.y)/d.y;var a=t0;let st=(t1-t0)/f32(n);for(var i=0;i<n;i++){let b=a+st;let p=o+d*b;if(p.y<ht(p.xz)){var lo=a;var hi=b;for(var j=0;j<6;j++){let m=.5*(lo+hi);let r=o+d*m;if(r.y<ht(r.xz)){hi=m;}else{lo=m;}}return hi;}a=b;}return t1;}
+fn hash(p:vec2f)->vec2f{return h2(vec2u(vec2i(p)+vec2i(100000)));}
+fn shade(p:vec3f,px:f32)->vec3f{let l=L();let e=.006;let hx=ht(p.xz+vec2f(e,0))-ht(p.xz-vec2f(e,0));let hz=ht(p.xz+vec2f(0,e))-ht(p.xz-vec2f(0,e));
+var n=normalize(vec3f(-hx/(2.*e),1.,-hz/(2.*e)));
+// grains, world anchored
+let G=.0055;let q=p.xz/G;var bd=9.;var id=vec2f(0);let b=floor(q);for(var y=-1;y<=1;y++){for(var x=-1;x<=1;x++){let c=b+vec2f(f32(x),f32(y));let r=c+hash(c)-q;let dd=dot(r,r);if(dd<bd){bd=dd;id=c;}}}
+let r=hash(id+vec2f(7000.,300.));let r2=hash(id+vec2f(91.,5000.));let vis=clamp(G/px*.7-.2,0.,1.);
+n=normalize(n+vec3f(r.x-.5,0.,r.y-.5)*.5*vis);
+let gc=(id+hash(id))*G;var alb=textureSampleLevel(t,s,uv(mix(p.xz,gc,vis)),0.).rgb;
+let ed=step(max(abs(p.x),abs(p.z)),${H});
+if(r2.x>u.p.x){alb=u.c3.rgb;}
+alb=mix(u.c3.rgb,alb,ed);alb*=1.+(r2.y-.5)*.28*vis;
+var sun=max(dot(n,l),0.);var vv=1.;if(sun>0.){for(var i=1;i<=20;i++){let k=f32(i)/20.;let s1=.9*k*k;let w=p+l*(s1+.004);let hh=ht(w.xz)-w.y;vv=min(vv,1.-smoothstep(-.02*s1-.001,.02*s1+.001,hh));}
+let c=bobc();let o=p-c;let bb=dot(o,l);let dd=sqrt(max(dot(o,o)-bb*bb,0.));let pen=.02+.05*max(-bb,0.);if(bb<0.){vv*=smoothstep(BR-pen,BR+pen,dd);}}
+let ao=mix(.35,1.,clamp(length(p-bobc())/BR-.9,0.,1.));
+let gl=pow(max(dot(n,normalize(l+vec3f(0,.6,-.8))),0.),60.)*step(.93,r.x)*vis;
+return alb*(vec3f(1.,.86,.66)*4.6*sun*vv+vec3f(.55,.68,.92)*.34*ao*(.6+.4*n.y))+vec3f(1.,.9,.7)*gl*vv*1.2;}
+fn env(d:vec3f)->vec3f{let l=L();let k=max(dot(d,l),0.);return mix(vec3f(.33,.30,.27),vec3f(.10,.13,.19),clamp(d.y*1.4,0.,1.))+vec3f(1.,.84,.62)*(smoothstep(.985,.993,k)*14.);}
+struct V{@builtin(position)p:vec4f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{return V(vec4f(f32(i&1u)*4.-1.,f32(i>>1u)*4.-1.,0,1));}
+fn tm(x:vec3f)->vec3f{return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),vec3f(0),vec3f(1));}
+@fragment fn fs(v:V)->@location(0)vec4f{let xy=vec2f(v.p.x-1280.,720.-v.p.y)/720.;let o=u.cam.xyz;let f=normalize(vec3f(u.tgt.x,0,u.tgt.y)-o);let r=normalize(cross(vec3f(0,1,0),f));let up=cross(f,r);let d=normalize(f*u.cam.w+r*xy.x+up*xy.y);
+var c=vec3f(0);let bs=sph(o,d,bobc(),BR);
+if(bs>0.){let p=o+d*bs;let n=normalize(p-bobc());let rd=reflect(d,n);let F=.55+.45*pow(1.-max(dot(-d,n),0.),5.);if(rd.y<-.001){let b=bed(p,rd,20);c=shade(p+rd*b,b*.004)*F;}else{c=env(rd)*F;}c*=vec3f(.93,.95,1.);}
+else{let b=bed(o,d,40);if(b>0.){c=shade(o+d*b,b/(720.*u.cam.w));let far=smoothstep(5.,14.,b);c=mix(c,vec3f(.33,.30,.27),far);}else{c=env(d);}}
+c=tm(c*.62);let g=select(1.055*pow(c,vec3f(1./2.4))-.055,12.92*c,c<vec3f(.0031308));let dz=(h2(vec2u(v.p.xy)).x-.5)/255.;return vec4f(g+dz,1);}`);
+const cx=document.getElementById('c').getContext('webgpu'),fmt=navigator.gpu.getPreferredCanvasFormat();cx.configure({device:dev,format:fmt});
+const rp=await dev.createRenderPipelineAsync({layout:'auto',vertex:{module:sh},fragment:{module:sh,targets:[{format:fmt}]}});
+const sm=dev.createSampler({magFilter:'linear',minFilter:'linear'});const bg=dev.createBindGroup({layout:rp.getBindGroupLayout(0),entries:[{binding:0,resource:{buffer:ub}},{binding:1,resource:A2.createView()},{binding:2,resource:sm}]});
+const times=[];for(let k=0;k<20;k++){const e=dev.createCommandEncoder(),p=e.beginRenderPass({colorAttachments:[{view:cx.getCurrentTexture().createView(),loadOp:'clear',storeOp:'store'}],timestampWrites:{querySet:ts,beginningOfPassWriteIndex:0,endOfPassWriteIndex:1}});p.setPipeline(rp);p.setBindGroup(0,bg);p.draw(3);p.end();e.resolveQuerySet(ts,0,2,tb,0);e.copyBufferToBuffer(tb,0,tr,0,16);dev.queue.submit([e.finish()]);await tr.mapAsync(1);const a=new BigUint64Array(tr.getMappedRange());times.push(Number(a[1]-a[0])/1e6);tr.unmap();await new Promise(requestAnimationFrame)}
+times.sort((a,b)=>a-b);window.R={ms_median:times[10],ms_max:times[19],errs,adapter:ad.info.vendor+'/'+ad.info.architecture};
+</script>

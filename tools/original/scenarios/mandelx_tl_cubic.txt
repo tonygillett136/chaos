@@ -1,0 +1,5 @@
+cycles 20000
+run metashel /i && mandelx
+wait 0.5
+key +*4
+seq mandelx/tl_heart 14 2

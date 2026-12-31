@@ -1,0 +1,19 @@
+[
+{"name": "l1_d", "layout": 1, "seed": 0, "steps": 4484},
+{"name": "l2_d", "layout": 2, "seed": 0, "steps": 16590},
+{"name": "l3_d", "layout": 3, "seed": 0, "steps": 7644},
+{"name": "l4_d", "layout": 4, "seed": 28466, "steps": 9739},
+{"name": "l5_d", "layout": 5, "seed": 0, "steps": 10517},
+{"name": "l6_d", "layout": 6, "seed": 0, "steps": 10433},
+{"name": "b7_a", "layout": 7, "seed": 28531, "steps": 63455},
+{"name": "b7_b", "layout": 7, "seed": 28531, "steps": 592990},
+{"name": "f_HIFRIC_b", "layout": 1, "file": "HIFRIC", "seed": 0, "steps": 10848},
+{"name": "f_HIFRIC2_b", "layout": 1, "file": "HIFRIC2", "seed": 0, "steps": 4158},
+{"name": "f_POLY_b", "layout": 1, "file": "POLY", "seed": 0, "steps": 5376},
+{"name": "f_REPEL_b", "layout": 1, "file": "REPEL", "seed": 0, "steps": 1721},
+{"name": "f_SCRIBBLE_b", "layout": 1, "file": "SCRIBBLE", "seed": 0, "steps": 10513},
+{"name": "f_SKEIN_b", "layout": 1, "file": "SKEIN", "seed": 0, "steps": 11189},
+{"name": "f_URN_b", "layout": 1, "file": "URN", "seed": 0, "steps": 7262},
+{"name": "bR_a", "layout": 1, "file": "REAL", "seed": 0, "steps": 66355},
+{"name": "bR_b", "layout": 1, "file": "REAL", "seed": 0, "steps": 954106}
+]

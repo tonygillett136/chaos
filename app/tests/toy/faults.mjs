@@ -1,0 +1,22 @@
+// Faults that a test must notice. name: [file, what stands there, what is put instead, in words, the suite, the part of it]. python3 tools/slot.py --max 290 -- node app/tests/toy/planted.mjs [names]
+export const FAULTS={
+ nluky:['model/rules1991.js','(within(r.l,r.u)?1:0)','(within(r.l,r.u+1)?1:0)','NLUKY counts one neighbour too many','rules'],
+ twin_same:['stage.js','?[1,0]:[0,1]}','?[0,0]:[0,0]}','the second cut is not moved at all','guard','almost'],
+ twin_deaf:['stage.js','if(twin)does(twin.bed,structuredClone(e))','','a stroke while two are compared marks only one bed','guard','almost'],
+ words_swapped:['words.js','${d.a} ${d.what} here, ${d.b} after','${d.b} ${d.what} here, ${d.a} after','the words name the wrong bed','guard','almost'],
+ brass_blind:['stage.js','L[k]=off?','L[k]=off&&k%2?','brass on half of what differs','guard','almost'],
+ no_comeback:['stage.js',"if(kind==='undo'&&yours)return comeBack();",'','after Start again, Undo does not bring the bed back','guard','back'],
+ link_forgets_turning:['model/state.js',"o.over=whole(e.over??0,'over',LIMITS.over)",'o.over=0','a link and undo forget that a rule was turned slowly','guard','back'],
+ keys_stay:['world.js','return;ui.refresh()},{signal});','return;ui.refresh()});','the key listener outlives the world','guard','closing'],
+ kept_leak:['stage.js','dispose(){forget();','dispose(){','beds kept for undo are not freed','guard','closing'],
+ finger_leak:['stage.js','free(stroke?.before);','','the bed of a stroke under way is not freed','guard','closing'],
+ never_softer:['world.js','if(m>.0215)','if(m>9)','the picture is never made smaller on a slow machine','guard','sharp'],
+ never_sharper:['world.js','level--;','','the picture never gets its sharpness back','guard','sharp'],
+ see_saw:['world.js','wait=Math.min(120,wait*2)','wait=6','the picture sees-saws between two sizes','guard','sharp'],
+ kept_after_loss:['table.js','if(k.chip&&k.epoch===epoch)','if(k.chip)','sand kept on a lost chip is used','guard','lost'],
+ all_at_once:['stage.js','if(rush)hurry(6)','if(rush)hurry(1e9)','a long story is run again in one go','guard','long'],
+ no_marks:['stage.js','marks.push([z,k]);','','no beds are set aside on the way','guard','long'],
+ jump:['table.js','T.fade=0}','T.fade=1}','the bed changes between two frames','guard','jump'],
+ sound_by_clock:['sound.js','tick(now,scrape,moving){','tick(now,scrape,moving){now=now.map((v,i)=>((performance.now()/600|0)%5)===i);','notes come from a clock, not from the waves','sound'],
+ hiss:['world.js',"sound.veil('hidden',document.hidden)",'0','a hidden tab goes on sounding','sound'],
+};

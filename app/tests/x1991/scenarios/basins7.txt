@@ -1,0 +1,27 @@
+# Layout 7, stopped partway through the passes
+cycles max
+run metashel /i && magnetx
+wait 1.5
+key f3*6
+wait 1
+shot b7_wait
+key enter
+wait 10
+key space
+wait 0.4
+shot b7_a
+key shift+space
+wait 100
+key space
+wait 0.4
+shot b7_b
+key shift+space
+wait 700
+key space
+wait 0.4
+shot b7_c
+key shift+space
+wait 500
+key space
+wait 0.4
+shot b7_d

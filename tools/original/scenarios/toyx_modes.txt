@@ -1,0 +1,33 @@
+cycles 20000
+run metashel /i && toyx
+wait 20
+key ins
+wait 5
+shot toyx/hodge_medres
+key ins
+wait 5
+shot toyx/hodge_lowres
+key del
+wait 3
+key del
+wait 3
+key del
+wait 25
+shot toyx/hodge_veryhighres
+key ins
+wait 3
+key alt+8
+wait 0.5
+seq toyx/tl_hodge_logo_seed 12 1.5
+key f1
+wait 1
+shot toyx/menu_f1
+key esc
+key f2
+wait 1
+shot toyx/menu_f2
+key esc
+key f4
+wait 1
+shot toyx/menu_f4
+key esc

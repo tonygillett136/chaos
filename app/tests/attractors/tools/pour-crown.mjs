@@ -1,0 +1,4 @@
+// node app/tests/attractors/tools/pour-crown.mjs [first last]    Works out the butterfly's own tree by the 64-bit model and writes it to src/worlds/attractors/model/crown.bin (about four minutes). With two numbers: only those columns, printed as a check.
+import { src } from '../where.mjs'; import fs from 'fs'; import { fileURLToPath } from 'url'; const { column, CROWN, squeeze } = await src('model/crown.js'); const t0 = Date.now(), all = []; let lost = 0;
+for (let c = 0; c < CROWN.cols; c++) { const q = column(c); all.push(q.n); lost += q.lost; if (c % 40 === 0) console.log(c, CROWN.rho(c).toFixed(2), ((Date.now() - t0) / 1000).toFixed(0) + ' s'); }
+const out = fileURLToPath(new URL('../../../src/worlds/attractors/model/crown.bin', import.meta.url)), b = squeeze(all); fs.writeFileSync(out, b); console.log(out, b.length, 'bytes; tops outside the drawing:', lost);

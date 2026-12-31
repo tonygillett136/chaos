@@ -1,0 +1,16 @@
+== press.mjs big
+[slot] waited 74 s
+load 3.8
+big {"size":"2560x1440","scale":1,"o":[["One number","late 0 of 480",[],"script most 2.0"],["Back to the dust","late 0 of 480",[],"script most 10.8"],["One number","late 0 of 480",[],"script most 1.2"],["Back to the dust","late 0 of 480",[],"script most 5.8"],["One number","late 0 of 480",[],"script most 1.2"],["Back to the dust","late 0 of 480",[],"script most 6.9"],["One number","late 0 of 480",[],"script most 0.8"],["Back to the dust","late 0 of 480",[],"script most 7.7"]]}
+== minute.mjs big loop,still
+[slot] waited 781 s
+load 3.6
+big loop {"size":"2560x1440","scale":1,"frames":835,"late":5,"longest":33,"lateAt":[[0.2,33.3],[0.2,33.3],[0.2,33.3],[0.3,33.2],[0.3,33.3]],"script 50/99%":[0.2,0.5],"slowestScript":[[7.2,"pinch 11",-1],[1.5,"pinch 11",-1],[0.7,"pinch 11",-1],[0.6,"pinch 11",-1]],"errs":[]}
+big still {"size":"2560x1440","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.5],"slowestScript":[[1.6,"pinch 12",-1],[1.5,"pinch 12",-1],[0.7,"pinch 12",-1],[0.6,"pinch 12",-1]],"errs":[]}
+page errors []
+== minute.mjs big treefast
+[slot] waited 816 s
+load 3.5
+big treefast {"size":"2560x1440","scale":1,"frames":834,"late":5,"longest":50,"lateAt":[[0.2,50],[0.2,33.4],[0.2,33.3],[0.3,33.3],[0.3,33.4]],"script 50/99%":[0.4,0.7],"slowestScript":[[2.4,"pinch 11",-1],[1.4,"pinch 11",-1],[0.8,"pinch 11",-1],[0.8,"pinch 11",-1]],"errs":[]}
+page errors []
+done

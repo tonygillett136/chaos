@@ -1,0 +1,28 @@
+# Layout 1 through the hidden switches: inverse linear, Physical, square friction, inside radius, charge and pull
+cycles 20000
+run metashel /i && magnetx
+wait 2
+key a
+key enter
+wait 0.6
+key space
+wait 0.4
+shot m_linear
+key e
+key shift+space
+wait 0.3
+key space
+wait 0.4
+shot m_physical_linear
+key a
+key shift+space
+wait 0.3
+key space
+wait 0.4
+shot m_physical
+key r e enter y f*3 b x shift+x*6 g*3 k*4 shift+c
+key shift+space
+wait 0.6
+key space
+wait 0.4
+shot m_square

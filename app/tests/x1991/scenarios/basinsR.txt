@@ -1,0 +1,16 @@
+# REAL.MFG: basins with the inside radius left over from Layout 1
+cycles max
+run metashel /i && magnetx
+wait 2
+load REAL
+wait 0.5
+key enter
+wait 10
+key space
+wait 0.4
+shot bR_a
+key shift+space
+wait 150
+key space
+wait 0.4
+shot bR_b

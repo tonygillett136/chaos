@@ -1,0 +1,5 @@
+import{rk,near,caught,grainAt,GR,MAG,STEP,SPEED,PASS}from'./model.mjs';console.log('pass',PASS);const out=[];let s=11;const R=()=>(s=(s*48271)%2147483647)/2147483647;
+const path=(x,y)=>{let u=[x,y,0,0],p=[],c=0;for(let i=0;i<1100;i++){u=rk(u);p.push(u);if(!c&&caught(u))c=i*STEP}return{p,c,m:near(u)}};
+for(let k=0;k<30000;k++){const a=R()*6.283,r=1.3+R()*.8,x=r*Math.cos(a),y=r*Math.sin(a);if(Math.abs(x)>1.7||y<-.4||y>1.7)continue;const g=grainAt(x,y),h=grainAt(g.x+GR,g.y);const A=path(g.x,g.y);if(A.c/SPEED<4.6||A.c/SPEED>7)continue;const B=path(h.x,h.y);if(B.m==A.m||B.c/SPEED>10)continue;
+let tp=0;for(let i=0;i<1100&&!tp;i++)if(Math.hypot(A.p[i][0]-B.p[i][0],A.p[i][1]-B.p[i][1])>.17)tp=i*STEP;let clear=9;for(const u of B.p)clear=Math.min(clear,Math.hypot(u[0]-MAG[A.m][0],u[1]-MAG[A.m][1]));if(clear<.31||tp/SPEED<3||tp/SPEED>7)continue;out.push({x:+g.x.toFixed(5),y:+g.y.toFixed(5),i:g.i,j:g.j,i2:h.i,j2:h.j,steel:A.m,brass:B.m,steelCaught:+(A.c/SPEED).toFixed(1),part:+(tp/SPEED).toFixed(1),brassCaught:+(B.c/SPEED).toFixed(1),clear:+clear.toFixed(2)})}
+out.sort((a,b)=>b.part-a.part);console.log(out.length);console.table(out.slice(0,14));

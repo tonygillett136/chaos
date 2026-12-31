@@ -1,0 +1,61 @@
+== clean | touch.mjs
+[slot] waited 469 s
+33 of 33
+== quiet_deaf,sound_kept,one_note,wide_gap,band_liar,wrong_period,wrong_wire,undo_pinch,threads_lost,pulse_off,speed_same | touch.mjs
+planted: a hidden page is not made silent
+planted: closing the world leaves its sound running
+planted: the dust sings one note whatever it does
+planted: "a thousandth apart" is .3 apart
+planted: the words about the band are wrong
+planted: the words give the wrong number of steps
+planted: the brass wire is not the rule being used
+planted: undo of a pinch of your own does nothing
+planted: after a lost device the lines drawn so far are gone
+planted: the pulse is drawn upside down
+planted: the speed dial does nothing
+[slot] waited 381 s
+33 of 33
+== quiet_deaf,sound_kept,one_note,wide_gap,band_liar,wrong_period,wrong_wire,undo_pinch,threads_lost,pulse_off,speed_same | number.mjs
+planted: a hidden page is not made silent
+planted: closing the world leaves its sound running
+planted: the dust sings one note whatever it does
+planted: "a thousandth apart" is .3 apart
+planted: the words about the band are wrong
+planted: the words give the wrong number of steps
+planted: the brass wire is not the rule being used
+planted: undo of a pinch of your own does nothing
+planted: after a lost device the lines drawn so far are gone
+planted: the pulse is drawn upside down
+planted: the speed dial does nothing
+[slot] waited 288 s
+9 of 9
+== quiet_deaf,sound_kept,one_note,wide_gap,band_liar,wrong_period,wrong_wire,undo_pinch,threads_lost,pulse_off,speed_same | page.mjs
+planted: a hidden page is not made silent
+planted: closing the world leaves its sound running
+planted: the dust sings one note whatever it does
+planted: "a thousandth apart" is .3 apart
+planted: the words about the band are wrong
+planted: the words give the wrong number of steps
+planted: the brass wire is not the rule being used
+planted: undo of a pinch of your own does nothing
+planted: after a lost device the lines drawn so far are gone
+planted: the pulse is drawn upside down
+planted: the speed dial does nothing
+[slot] waited 474 s
+6 of 6
+== quiet_deaf,sound_kept,one_note,wide_gap,band_liar,wrong_period,wrong_wire,undo_pinch,threads_lost,pulse_off,speed_same | clumsy.mjs 5
+planted: a hidden page is not made silent
+planted: closing the world leaves its sound running
+planted: the dust sings one note whatever it does
+planted: "a thousandth apart" is .3 apart
+planted: the words about the band are wrong
+planted: the words give the wrong number of steps
+planted: the brass wire is not the rule being used
+planted: undo of a pinch of your own does nothing
+planted: after a lost device the lines drawn so far are gone
+planted: the pulse is drawn upside down
+planted: the speed dial does nothing
+[slot] waited 466 s
+     waiting {"ok":false,"moved":true,"odd":0,"some":0,"mode":"map","errs":"","speed":1,"look":"one","pair":false,"at":{"go":4.1332,"t":-1,"hold":true}}
+10 of 10
+done

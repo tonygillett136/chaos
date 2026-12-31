@@ -1,0 +1,21 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Chaos Game</title><link rel="icon" href="data:,">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#4a3f36}#c{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;display:block}#sorry{position:fixed;left:3.2vw;bottom:5vh;max-width:32em;background:#e9e0cd;color:#1e1a15;padding:.7em 1em;font:500 20px/1.4 "Iowan Old Style",Charter,Georgia,serif}#sorry[hidden]{display:none}</style>
+<canvas id="c" aria-hidden="true"></canvas><div id="root"></div><div id="sorry" role="alert" hidden></div>
+<script type="module">
+// A stand-in for the engine's host. #hold: no world, only the picture, for stills. ?calm: as if less motion were asked for.
+import { openDevice } from './src/worlds/chaosgame/borrowed.js'; import { createPicture } from './src/worlds/chaosgame/picture.js'; import { world } from './src/worlds/chaosgame/world.js';
+import { FERN } from './src/worlds/chaosgame/model/presets.js'; import * as R from './src/worlds/chaosgame/model/rules.js'; import * as W from './src/worlds/chaosgame/model/winds.js'; import * as lift from './src/worlds/chaosgame/lift.js'; import * as A from './src/worlds/chaosgame/model/address.js'; import * as show from './src/worlds/chaosgame/show.js';
+const c = document.getElementById('c'), sorry = document.getElementById('sorry'), root = document.getElementById('root'), tell = m => { sorry.textContent = m; sorry.hidden = !m; };
+try {
+  let { device, timed } = await openDevice(); const base = { fern: R.tie(FERN, 1e-9), R, W, lift, A, show, world };
+  if (location.hash.startsWith('#hold')) { c.width = innerWidth * devicePixelRatio; c.height = innerHeight * devicePixelRatio; const picture = await createPicture(c, device); window.T = { ...base, device, timed, picture }; T.opening = () => { if (!T.laid) { picture.lie(show.drift(), show.GRAINS); T.laid = 1; } }; }
+  else {
+    const calm = matchMedia('(prefers-reduced-motion:reduce)').matches || new URLSearchParams(location.search).has('calm'), errs = [], T = window.T = { ...base, errs, lost: 0 }; let open = null, last = 0, tries = 0;
+    const watch = d => d.lost.then(async i => { if (d !== device || i.reason === 'destroyed' && !T.breaking) return; T.lost++; T.breaking = false; if (++tries > 4) return tell('The graphics chip stopped. Please reload the page.'); try { ({ device } = await openDevice()); watch(device); T.device = device; await open.furnish({ device, format: navigator.gpu.getPreferredCanvasFormat() }); tell(''); } catch (e) { errs.push(String(e)); tell('The graphics chip stopped. Please reload the page.'); } });
+    T.start = async () => { open = T.open = await world.open({ canvas: c, root, calm, link: location.hash.length > 1 ? location.hash : '', gpu: { device, format: navigator.gpu.getPreferredCanvasFormat(), timed }, onFail: tell }); Object.defineProperty(T, 'picture', { get: () => open?.picture, configurable: true }); Object.assign(T, { stage: open.parts.stage, store: open.parts.store, ui: open.parts.ui, sound: open.parts.sound }); T.timed = timed; last = 0; };
+    T.stop = () => { open?.dispose(); open = T.open = null; }; T.device = device; watch(device); await T.start(); T.manual = location.search.includes('manual');
+    const go = t => { if (open && !T.manual) try { open.frame(last ? (t - last) / 1000 : 0); } catch (e) { errs.push(String(e.stack)); if (errs.length > 50) return; } last = t; requestAnimationFrame(go); }; requestAnimationFrame(go);
+    addEventListener('hashchange', () => { if (location.hash.length > 1) { const r = open?.openLink(location.hash); if (r && !r.ok) tell(r.say); } });
+  }
+} catch (e) { window.bad = String(e.stack); tell(e.message); }
+</script></html>

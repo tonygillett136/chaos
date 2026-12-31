@@ -1,0 +1,17 @@
+cycles 20000
+run metashel /i && forgex
+wait 6
+key f8
+wait 0.8
+key up*3
+wait 0
+key enter
+wait 0.4
+key down*3
+key right*1
+wait 0.3
+shot forgex/render_menu_planet
+key enter
+seq forgex/tl_render_planet 7 0.5 log
+wait 5
+shot forgex/render256_planet

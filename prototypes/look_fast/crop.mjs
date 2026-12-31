@@ -1,0 +1,2 @@
+import { load } from './png.mjs'; import { png } from '../zoom/run.mjs'; import fs from 'node:fs';
+const [out, x0, y0, w, h, ...f] = process.argv.slice(2), n = v => +v; const im = f.map(load), W = n(w), H = n(h), o = Buffer.alloc(W * im.length * H * 4); im.forEach((a, j) => { for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) for (let k = 0; k < 3; k++) o[(y * W * im.length + j * W + x) * 4 + k] = a.r[(n(y0) + y) * (a.W * 3 + 1) + 1 + (n(x0) + x) * 3 + k]; }); fs.writeFileSync(out, png(W * im.length, H, o));

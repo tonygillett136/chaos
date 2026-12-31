@@ -1,0 +1,4 @@
+cycles 20000
+run metashel /i && gamex
+wait 0.6
+seq gamex/tl_opening 9 0.5 log

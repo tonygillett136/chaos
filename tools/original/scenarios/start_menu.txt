@@ -1,0 +1,9 @@
+cycles 20000
+wait 6
+shot start/menu_default
+key down
+wait 0.5
+shot start/menu_item2_magnets
+key down*4
+wait 0.5
+shot start/menu_item6_toy

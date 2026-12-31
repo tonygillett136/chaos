@@ -1,0 +1,16 @@
+# HIFRIC loaded first thing after the program starts, so what it inherits is Layout 1
+cycles 20000
+run metashel /i && magnetx
+wait 2
+load HIFRIC
+wait 1
+key enter
+wait 1.5
+key space
+wait 0.4
+shot f_HIFRIC_a
+key shift+space
+wait 8
+key space
+wait 0.4
+shot f_HIFRIC_b
