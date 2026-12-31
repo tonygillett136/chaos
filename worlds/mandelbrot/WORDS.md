@@ -1,0 +1,132 @@
+# The Mandelbrot Sets: old words and new words
+
+Old words are quoted exactly from the version being prepared on 31 December. Buttons that all worlds share are decided in `worlds/shared/WORDS.md`.
+
+Words used throughout: **zoom**, **edge**, **small copy** (always "almost", never "exact"), **iterations**, **Julia set**, **c**, **0**. Not used: nought, rule for c, pinch, hair, steps, chip's numbers.
+{click} is "click" with a mouse and "tap" on a touch screen, and {Click} is the same with a capital.
+
+## The opening (`world.js`, WORDS)
+
+| When | Old words | New words |
+|---|---|---|
+| .6 s | This black shape is the Mandelbrot set. | unchanged |
+| 9 s | Its edge never runs out. | However far you zoom in, its edge shows more detail. |
+| 32 s | The same shape again, ${n} times smaller. | This is almost the same shape again, ${n} times smaller. |
+| Second fall, 1.4 s | Its edge is just as deep. | The edge of this small copy has endless detail too. |
+| Second fall, 20.5 s | And again. | Zooming in on the copy brings up another small copy. |
+| Third fall, 24.5 s | And again, ${n} times smaller than the first. | This small copy is ${n} times smaller than the whole set. |
+| The show is over | Your turn. Press anywhere. | Your turn. {Click} anywhere to zoom in near that place. |
+| Back at the top | Press anywhere. | {Click} anywhere to zoom in near that place. |
+| At a small copy after the visitor's own press | Here it is again. | Here is another small copy of the whole shape. |
+
+## The journey (planned)
+
+| When | Old words | New words |
+|---|---|---|
+| It begins | Down into the map. | The view zooms in on one point. |
+| It comes out | This is not the shape you left. | This is the Julia set of the point where the view zoomed in. |
+| Button | Down here, up elsewhere | Zoom in to a Julia set |
+| Under More | Here the map and this point's own Julia set look more and more alike, the closer you look. | As you zoom in here, the Mandelbrot set and the Julia set of this point look more and more alike. |
+
+## Two Julia sets
+
+| When | Old words | New words |
+|---|---|---|
+| Both the same | Two rules, the same so far. | One of these two Julia sets gets a slightly different number c. (Stands for the first 4.5 s. If the values are .05 or more apart: One of these two Julia sets gets a different number c.) |
+| One changes | Now one of them changes, by a hair. | Delete: the line before it stays. |
+| in and out, the balls still there | One holds. One is dust. | One Julia set stays in one piece, and the other has broken up into dust. |
+| in and out, one ball has gone | One ball stays. One could not. | One ball stays near its set, and the other has flown away. |
+| both in | Both hold. | Both Julia sets stay in one piece. |
+| both out | Both are dust. | Both Julia sets have broken up into dust. |
+| one or both undecided | Neither is decided. | The count gives no clear answer for at least one of these two values of c. |
+| Button | Almost the same / Back | Two Julia sets / Stop comparing |
+
+## One Julia set
+
+| When | Old words | New words |
+|---|---|---|
+| Opened | Press to drop the ball. It follows the rule. | This is a Julia set. {Click} to drop a ball, and watch where the rule sends it. |
+| As close as it goes | This is as close as this chip’s numbers can show a Julia set. | This is as far as you can zoom into a Julia set here. |
+| Typed closer than that | That is closer than this chip’s numbers can show a Julia set. | You cannot zoom that far into a Julia set here. |
+
+## Replies
+
+| When | Old words | New words |
+|---|---|---|
+| Limit reached | This is as deep as this chip’s numbers can be trusted. Up goes back. | This is as far as you can zoom in here. Press Zoom out to go back. |
+| Typed deeper than that | That is deeper than this chip’s numbers can be trusted. | You cannot zoom in that far here. |
+| Link deeper than that | That link goes deeper than this chip’s numbers can be trusted. | This link leads to a place that is too deep to show here. |
+| Pressed inside the black | It is black all the way down here. Try nearer the edge. | There is only black here. Try a place nearer the edge. |
+| Centre out of range | That place is out of range. | Please type a number from −4 to 4. |
+| Width out of range | (same) | Please type a number up to 8. |
+| A press finds no way in, above the limit | (none) | No place to zoom in was found here. Try nearer the edge. |
+| Edge not found | No edge was found near it. | No edge was found near this point. |
+| Edge found | The brass ball is ${d} away, and it is on the other side. | The gold marker is now just across the edge from your point. |
+| The same, under More | (none) | The two markers are ${d} apart. For comparison, the whole Mandelbrot set is about 2.5 wide. |
+| Sound fails | This browser has no sound to give. | The sound could not start in this browser. |
+| 1991 picture without the 1991 screen | That one needs the 1991 screen, which is not open here. | This picture needs the 1991 screen, which is not available here. |
+| Saved | Kept. Press it to come back here. | Saved to the list. Press its picture to come back here. |
+| Not saved | That could not be kept. | This could not be saved. |
+| No longer there | That one is no longer kept. | This place is no longer in the list. |
+
+## The panel under More (`bench.js`)
+
+| Where | Old words | New words |
+|---|---|---|
+| Group | Pictures of 1991 | Pictures from 1991 |
+| Button | All ${n} / Fewer | Show all ${n} / Show fewer |
+| Tooltip | ${name}, on the 1991 screen | ${name} (opens on the 1991 screen) |
+| Group | This place / This Julia set | This place / This Julia set |
+| Fields | across, up | across (x), up (y) |
+| Field | width of the view | width of the view |
+| Field | steps | iterations |
+| Note, whole view | The whole set. | The picture is not magnified. |
+| Note, closer | ${n} times closer. | Magnified ${n} times. |
+| Note | ${n} steps at most. | The page tries at most ${n} iterations for each point. |
+| Group | One rule, c | One value of c |
+| Fields | c, across / c, up | c, real part / c, imaginary part |
+| Button | Place c by hand | Choose c on the picture |
+| Its tooltip | Then press the sand | Then {click} a place on the picture |
+| Button | Its Julia set | Show its Julia set |
+| Button | Find the edge | Find an edge |
+| Field | a nudge of | size of the change |
+| Button | Set beside set | Compare two Julia sets |
+| Group | Time | Speed |
+| Button | From the start | Restart |
+| Button | Step | One step |
+| Speeds | Usual speed, Half speed, Quarter speed, Twice as fast | Normal speed, Half speed, Quarter speed, Twice the normal speed |
+| Group | Yours | Save and share |
+| Buttons | Copy a link, Copied, Copy failed, Keep this | Copy link, Copied, Copying failed, Save to list |
+| Under a saved picture | Save (spoken: Save this picture) | Save picture |
+| Saved picture, spoken | Back to this place | Go back to this place |
+| Foot, on the map | Up | Zoom out |
+| Foot, while one Julia set is open | Up | Go back |
+| Foot | Pause / Go on | Pause / Play |
+
+### What becomes of 0: `fate()` and the pi count
+
+Each is a whole sentence. The old word "Nought" and the prefix "The orbit of nought:" go. The spoken text is the same sentence.
+
+| Case | Old words | New words |
+|---|---|---|
+| in, nothing more known | Nought stays: in the set. | Starting from 0, the values never run away. This c belongs to the Mandelbrot set. |
+| in, period N | Nought stays: in the set, period ${N}. | Starting from 0, the values settle into a cycle of ${N}. This c belongs to the Mandelbrot set. (N is 1: "settle on one value".) |
+| in, lands on a cycle | Nought stays: in the set. It is not periodic: it lands on a cycle of ${N} after ${M} steps. | Starting from 0, the values reach an exact cycle of ${N} after ${M} iterations. This c belongs to the Mandelbrot set. (N is 1: "reach one fixed value after ${M} iterations".) |
+| out | Nought leaves after ${M} steps. | Starting from 0, the values run away after ${M} iterations. This c is outside the Mandelbrot set. |
+| undecided | Nought not decided in 20,000 steps. | After 20,000 iterations it is still not clear whether this c belongs to the Mandelbrot set. |
+| pi, counting | Nought has taken ${n} steps, and is still here. | Starting from 0, the values have not run away after ${n} iterations. |
+| pi, done | Nought leaves after ${n} steps. ${n} × ${e} = ${p}. Nearer the pinch, this comes closer and closer to pi. | Starting from 0, the values run away after ${n} iterations. ${n} × ${e} = ${p}. If c moves straight towards −0.75, this product approaches pi. |
+
+## Hidden texts
+
+| Where | Old words | New words |
+|---|---|---|
+| 1991 screen | Esc: back | Esc or click: go back |
+| Three messages without WebGPU | (in `borrowed.js`) | See the shared list. |
+
+## Settled with the builder
+1. "Two Julia sets" is not called "Try a tiny change", because it opens a fixed comparison and does not repeat what the visitor did.
+2. The line about the ball that has flown away comes only after one ball has really gone.
+3. On the journey, what appears on the way out is the whole Julia set of the point where the view zoomed in.
+4. For a c exactly on the edge of the main body, only this is used: "Starting from 0, the values never run away. This c belongs to the Mandelbrot set."
+5. For one iteration: "1 iteration".

@@ -1103,3 +1103,62 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Rain roughened the ground in 30 of 30 runs at sliders 0, .3 and .6 and smoothed it in 30 of 30 at full (128 cells, two measures); near and far still to be told apart. Not said on the page yet.
 - The builder's test script had been running old tests; results from it before today do not count for the new copy.
 - A second agent started: chip against exact model at full roughness, and whether dimension 3 can be had.
+
+## 31 Dec 2026, 08:55: the words are wrong in all six worlds
+
+- A visitor looked at the present page: the pictures please, the text often reads as machine-written and odd ("about a quarter of the land apart"). Correct. The board had passed or missed it six times over.
+- New: design/WORDS.md. One editor rewrites every sentence in all six worlds, world 1 included; a cold reader checks them. No world goes to the board again with its old words.
+- The language checker found 1 near-certain phrase in about 850 strings, so it cannot be the gate by itself.
+
+## 31 Dec 2026, 08:58: Mandelbrot: bare ground gone on the present page in one whole opening
+
+- Bare frames: app_man1 3,132 of 6,875 (sand at 3/10 of its time); present page 0 of 6,835 (whole opening, 2560x1440, not slowed) and 0 of 7,877 (last leg, sand at 1/10); scratch copy 0 of 15,957 over the first two legs and part of the third at 3/10. That last run was cut off by its time limit before the dive and counts as failed; to be repeated in two turns.
+- Late frames: a strip costs its longest grain, about 11 ms at 4,000 turns. A limit for each sheet is in the scratch copy, not yet proven.
+- Hum on pause: the check fails on app_man1 as it should (.014 against .058). The mended copy, the seam and the film frame are still queued.
+
+## 31 Dec 2026, 08:59: every world gets "What's going on here?"
+
+- Asked for by the visitor who found the words odd. design/EXPLAIN.md. The 1991 manual (about 69,000 words) opens the magnets chapter with a plain explanation, then Things To Try, and closes with the maths; we take that shape with our own text.
+- One writer for all six; the engine makes the panel; the builders wire the "Show me" buttons.
+
+## 31 Dec 2026, 09:02: six-world suite 15 of 16 on the installed page
+
+- All six open by link, key and name; nothing grew over ten rounds; a missing or broken world leaves the others working. The failed check ("one at a time") times out on the present prepare.js too, so the mend is not the cause; a run with more time is queued.
+- Forgeries makes a sound object while open though Sound was not pressed. Not known whether anything is heard. With its builder.
+- The words: lists for Toy and Forgeries read and approved. "Why it matters" is not used anywhere; the second part of the explanation is "The story behind it". The explanation panel is built on a scratch copy, no pictures yet.
+
+## 31 Dec 2026, 09:06: words in the copies; Forgeries' new opening and views judged
+
+- New words stand in test copies of Toy, Attractors, Chaos Game and Forgeries; none installed. Attractors and Chaos Game will install repairs and words as one set, to save turns on the chip.
+- Forgeries: opening (first drops at 2.6 s) and the views (level sea, gold rivers) passed as pictures: worlds/progress/forgeries_views_0906.png (old words). To mend: drop lines running on over the sea. Reported by the passer-by on app_for1, not yet reproduced: valleys cut off along one straight line after a long hold; a square-cornered pool.
+- Forgeries' sound object was made on purpose at opening, asleep and at volume 0; removed in the copy until Sound is pressed.
+- prepare.js: check failed again, on the old and the mended file alike, even with 45 s. Suspected, not shown: preparing stops for good after late frames caused by other runs on this machine.
+- Full roughness on the processor at 32 and 64 bits agree at 256 cells for dimension 2.5 and 3.0; the chip itself still to come. Asked 3.0, measured 2.85 (six lands, 768 cells).
+
+## 31 Dec 2026, 09:07: explanations for Magnets and Attractors read and approved as drafts
+
+- worlds/pendulum/EXPLAIN.md, worlds/attractors/EXPLAIN.md, each with a table of sources marked checked or reported. The Attractors builder checked its text against the page and one sentence was corrected. The referee reads the history and maths of all six when written. No "Show me" button is built yet; the panel has not been seen yet.
+
+## 31 Dec 2026, 09:11: Chaos Game: second minute passed as strips; a changed opening caught
+
+- same.mjs caught that the opening no longer equalled app_cg2 (5.2% of pixels at 58 s on the desktop): one mark of the eye's path had moved half a second. Mended in arithmetic, the picture comparison is still to run on the mended copy.
+- Strips judged: worlds/progress/chaosgame_fern_curls_0915.png, chaosgame_tree_to_triangle_0915.png. To mend: on the phone the falling sand starts at a flat line in mid-air. Nautilus: the untidy middle to go faster.
+- Mandelbrot: new words in the copy; four untrue messages found and corrected while checking them (a cycle claimed on the edge of the main body, a line about two Julia sets when one is undecided, refused numbers, "zoom limit" where there was no way in).
+
+## 31 Dec 2026, 09:18: Attractors: letting go of a pinch hides the cloud for 1.5 s on a phone
+
+- Seen in a strip of pictures (worlds/progress/attractors_release_phone_strip_0917.png) after the figures had passed. Mend written, not run. New requirement fixed before any run: at least 60% of the followed grains stay in sight clear of the buttons; the present fault planted to prove the check.
+- Limit for jolts taken from app_att2 by the rule agreed before: .0393 desktop, .0325 phone.
+- First suites on the worded copy: told 20 of 22 (11 of 11 faults noticed), explore 24 of 27; the failures are put down to the tests by the builder; both run again.
+
+## 31 Dec 2026, 09:18: Attractors round 2 complete: engineer NOT YET
+
+- Must change: the dial can stop the page for 156 ms (rest near 316; 313.36 typed or undone), because the answer is worked out in one go; and sharpness takes longer to return after every busy spell (84 s after one, about 16 minutes after three, simulated). Both go into the present set before round 3. Holds: no late frame in 163 s at 2560x1440 (9,781 frames) and 94 s at phone size (5,640); lost device, sound, memory; skipping hidden grains changes no pixel.
+- Round 2 verdicts: passer-by PASS; art director, referee, engineer NOT YET.
+- Forgeries, first results of the engineer: picture back in all 12 lost-device cases; a tap, other sand or link asked for meanwhile is lost, and an Undo is used up without effect. With the builder.
+
+## 31 Dec 2026, 09:19: Chaos Game: triangle back to fern passed; faults that writing the explanations brought out
+
+- worlds/progress/chaosgame_triangle_to_fern_0930.png. To be confirmed live: a caption about the plant must be gone before the shape changes.
+- The builders check the explanation texts against their pages. Found that way: Mandelbrot's Restart records nothing, so Undo takes back something older; black in a dust-like Julia set is empty ground, not the set; in the Chaos Game the first jumps do fall in the triangle's holes.
+- Toy: on a phone a number sliding under the pointer took over the help text of the one in use; mended, not yet proven. All worlds now install repairs and new words as one set. "Show me" buttons follow after each world's next freeze.

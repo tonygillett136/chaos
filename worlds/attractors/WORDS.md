@@ -1,0 +1,196 @@
+# Strange Attractors: old words and new words
+
+Old words are quoted exactly from the round 3 version. Buttons that all worlds share are decided in `worlds/shared/WORDS.md`.
+
+Words used throughout: **sand** and **grain**, **path** (what one grain follows), **turn** (once round a wing), **height** (how high a turn rises), **chaotic**, **logistic map**, **tree** (the forking diagram, explained once as a bifurcation diagram). Not used: storm, tops, dial, dust, pinch, hop, strand.
+
+## The flying sand (`show.js`, LINES and `caption`)
+
+| When | Old words | New words |
+|---|---|---|
+| .12 s | A pinch of dust, half gold, half green. | This small cloud of sand is half gold and half green. |
+| 2 s | One rule moves every grain. | Every grain follows the same rule. |
+| 3 s | It is torn over both wings. | The cloud is stretched until it covers both wings. |
+| 5.2 s | Folded, and folded again. | The cloud of sand is stretched and folded, again and again. |
+| Neighbours far apart | Most grains that began side by side are far apart. | Most grains that started side by side are now far apart. |
+| Later, if no grain was followed | Hold a finger on the dust, and one grain draws its path. | Press and hold on the sand to follow a single grain. |
+| Rho 14, still moving | Every grain is winding in. | Every grain is spiralling in towards a point where it will rest. |
+| Rho 14, settled | Nearly every grain is at rest. | Nearly all the grains have come to rest. |
+| Rho 350 | The dust has found one loop. | The sand now runs along a single loop. |
+| Rho set to 28 | The butterfly again. | This is the butterfly shape again. |
+| Rho set to 14 | A lower dial. | The number rho is now 14. |
+| Rho set to 350 | A much higher dial. | The number rho is now 350. |
+
+## After the visitor does something
+
+| When | Old words | New words |
+|---|---|---|
+| Press on the sand | Your pinch, from where you touched. | A new cloud of sand starts where you pressed. |
+| The same, but moved to the shape | Your pinch, from the nearest strand. | A new cloud of sand starts on the nearest part of the shape. |
+| Press and hold | One grain, and the line it draws. | The line shows the path of one grain. |
+| Again | Another grain, from its own place. | Another grain starts from a different place. |
+| Press while two grains are compared | These two run by themselves. Turn them, or go back to the dust. | You cannot add sand while two grains are being compared. Drag to turn the view, or press Stop comparing. |
+| Sound fails | Sound could not start. | The sound could not start. |
+
+## Try a tiny change (two grains)
+
+| When | Old words | New words |
+|---|---|---|
+| Start | Two grains, almost in one place. Watch them. | Two grains start in almost exactly the same place. Watch how long they stay together. |
+| Second try | The same start, a thousand times closer. | The two grains start again, this time a thousand times closer together. |
+| Third try | And a thousand times closer again. | The two grains start again, another thousand times closer together. |
+| The forecast | They should part on the dotted stretch. | The two grains will probably separate somewhere along the dotted line. |
+| They did | Now they part, on the dotted stretch. | The two grains separated on the dotted line, as expected. |
+| They did not | They part, but not on the dotted stretch. One pair in ten does that. | The two grains separated, but not on the dotted line. That happens to about one pair in ten. |
+| After the second or third | Parted. A thousand times closer lasted ${x} times as long. | Starting a thousand times closer kept the two grains together ${x} times as long. |
+| Afterwards, a closer start is possible | Same rule, two lives. Start them closer? | Both grains follow the same rule but go different ways. Press Start them closer to try again. |
+| Afterwards, closest start | However close they start, they part. | Even when they start this close together, the two grains separate. |
+| Button | Almost the same | Try a tiny change |
+| Same button while comparing | Back to the dust | Stop comparing |
+| Button | Closer still | Start them closer |
+
+## The number rho (the tree of the butterfly)
+
+| When | Old words | New words |
+|---|---|---|
+| Button | One number | Change one number |
+| Opens; 28 to 60 | Sand marks the top of every swing. | The number rho rises from left to right. The sand marks how high the path climbs on each turn. |
+| 105 | For a moment, the storm repeats itself. | For a moment, the path repeats itself. |
+| 147.5 | Order. Only a few heights are left. | The path repeats, and only a few heights are left. |
+| 156 | Now only two. | Only two heights are left. |
+| 167 | And the storm comes back. | The path becomes chaotic again. |
+| 216 | It calms again: eight heights. | The path settles again, on eight heights. |
+| 219 | Then four. | The eight heights have become four. |
+| 231 | Then two. | The four heights have become two. |
+| 329 | The storm has calmed into one loop. | The path has settled into a single loop. |
+| The sweep is over | Turn the dial, or type a number. | Your turn. Move the slider or type a number. |
+| The diagram did not load | The tree could not be fetched. | This diagram could not be loaded. |
+| Slider, spoken name | The dial, rho / The dial r / The dial, r | The number rho / The number r / The number r |
+
+### The answer under rho (`kinds.js`)
+
+It is shown after the number, now "${v}. ". New: "At ${v}: " followed by the sentence, which then begins with a small letter.
+${times} is "one height" or "${n} different heights".
+
+| Case | Old words | New words |
+|---|---|---|
+| Being worked out | Still settling. | working out what happens. |
+| From 320 up | Nearly every grain finds one loop. | nearly every grain ends up on the same loop. |
+| near, n is 2 | Two heights, almost one. | the path repeats, with two heights that are almost the same. |
+| near, n over 2 | Next to a split: ${n} heights, in pairs almost alike. | the path repeats with ${n} heights, in pairs that are almost the same. |
+| still, rho up to 1 | Every grain sinks to one still point. | every grain sinks to the same point and stays there. |
+| still | Every grain comes to rest. | every grain comes to rest. |
+| storm, almost | Its tops nearly repeat, at ${times}. | the path almost repeats, with ${times}. |
+| storm | A storm: nothing repeated while we watched. | the path did not repeat while we watched. |
+| loop, n is 1 | One loop. Every top is as high as the last. | the path is a loop, and every turn reaches the same height. |
+| loop, n over 1 | A loop. Its tops repeat, at ${times}. | the path repeats, with ${times}. |
+| still and storm | Some grains come to rest. Others storm on. | some grains come to rest, and others kept moving without repeating while we watched. |
+| storm and loop | Its tops settle, very slowly, on ${times}. | the path settles very slowly, with ${times} in the end. |
+| still and loop | Some grains come to rest. Others find a loop. | some grains come to rest, and others end up on a loop. |
+| two loops, different counts | Two ends here: ${times}, or ${n}. | there are two possible endings, one with ${n0} heights and one with ${n1}. (For 1: "one height".) |
+| two loops, same count | Two different loops, each with ${times}. | there are two different loops, each with ${times}. |
+
+"Without repeating" in the case of still and storm means "while we watched". If that must be said: "and others kept moving without repeating while we watched."
+
+## The logistic map
+
+| When | Old words | New words |
+|---|---|---|
+| Opened from the flying sand | One dial, turned slowly. | This is the logistic map, a very simple rule that can also become chaotic. The number r rises from left to right. |
+| Opened from the tree of rho | The simplest rule that splits like this. | This is the logistic map, a much simpler rule that splits in a similar way. |
+| First split (stands 1.4 s) | One answer becomes two. | One value splits into two. |
+| Second | Then four. | Two split into four. |
+| Further | Eight, sixteen, faster and faster. | Then eight, then sixteen. |
+| 3.62 | Then no pattern holds. | From here on, the values are mostly chaotic. |
+| 3.83 | And suddenly, only three. | Suddenly only three are left. |
+| Pressed near a small copy, or the button | Almost the whole tree again, ${n} times smaller. | This small part looks almost like the whole tree, but ${n} times smaller. |
+| Pressed elsewhere, or zoomed | From ${a} to ${b}. | This view shows r from ${a} to ${b}. |
+| At the limit | That is as close as this arithmetic can go. | You cannot zoom in any further here. |
+| No copy | No copy is in sight here. Go further out first. | There is no small copy in this view. Zoom out and try again. |
+| Button | The tree inside the tree | Find a small copy |
+| Button | Further out | Zoom out |
+| Button, from the tree | One value | Follow one value |
+| Button, from one value | The tree | Show the tree |
+| Button, from the tree of rho | The simplest rule | Logistic map |
+| Button | The cobweb | Cobweb plot |
+| Same button | The pulse | Plot over time |
+| Button | Back to the dust | Back to 3D |
+
+### One value (`reading.js`, and after a press)
+
+| Case | Old words | New words |
+|---|---|---|
+| unsure | ${k} is still settling, very slowly. | At r = ${k}, the value settles too slowly to say where it ends. |
+| n is 0 | ${k}: no repeat in 64 steps. | At r = ${k}, the value does not repeat within 64 steps. |
+| n is 1 | ${k} settles on one value. | At r = ${k}, it settles on one value. |
+| n is 1, slow | ${k} settles slowly on one value. | At r = ${k}, it slowly settles on one value. |
+| n over 1, slow | ${k} settles slowly, on ${n} values. | At r = ${k}, it slowly settles into ${n} repeating values. |
+| n over 1 | ${k} comes back every ${n} steps. | At r = ${k}, the values repeat every ${n} steps. |
+| Several opened | ${n} values, side by side. One rule for all. | ${n} values start side by side and follow the same rule. (Only if they start close together. Otherwise: ${n} values follow the same rule.) |
+| Number typed | ${n} values, a ten thousandth apart. | ${n} values start only a ten thousandth apart. |
+| Number typed | One value. | There is one value. |
+| Press | ${n} values now. This one starts at ${x}. | There are now ${n} values. The latest one starts at ${x}. |
+| They separate | After ${n} steps they have parted. | After ${n} steps, the values are no longer together. |
+| They do not | Here they stay together. | Here the values stay together. |
+
+## Hénon and Yorke (stage 4)
+
+| When | Old words | New words |
+|---|---|---|
+| Hénon | Hénon's rule turns and bends the sheet: rings, islands, and chaos between. | Hénon's map turns and bends the plane at every step. It makes rings, islands, and chaotic areas between them. |
+| Torus | Yorke's rule, on a sheet whose edges are joined like a ring's. | This is Yorke's map on a torus. A point that leaves at one edge comes back at the opposite edge. |
+| Klein | Yorke's rule, where one pair of edges is joined with a twist. | This is Yorke's map on a Klein bottle. One pair of opposite edges is joined with a twist. |
+| Projective | Yorke's rule, with both pairs of edges twisted. The push of 2.5 is our choice; 1991 had none here. | This is Yorke's map on a projective plane. Both pairs of edges are joined with a twist. We chose the strength 2.5, because the 1991 program gave none. |
+| Slider name | The turn / The push | Rotation / Strength |
+| Press | Another point, from there. | Another point starts where you pressed. |
+
+## The panel under More (`bench.js`)
+
+| Where | Old words | New words |
+|---|---|---|
+| Pause | Pause / Go on | Pause / Play |
+| Group | Time | Speed |
+| Speed 1 | As it was. | Normal speed. |
+| Speed ½, ¼ | Half speed. / A quarter speed. | Half speed. / Quarter speed. |
+| Speed 2, 4 | Twice as fast. / Four times as fast. | Twice the normal speed. / Four times the normal speed. |
+| Speed, spoken value | ${speed} times | ${speed} times normal speed |
+| Group | Where to look | Choose a picture |
+| Pictures | The butterfly, Two still points, One loop | Butterfly, Coming to rest, Single loop |
+| Pictures | Its tree, The simplest rule, One value | Changing rho, Logistic map, One value |
+| Field names | rho, the push / sigma / beta | rho / sigma / beta |
+| Not a number | That is not a number. | Please type a number. |
+| Out of range | It goes from ${a} to ${b}. | Please type a number from ${a} to ${b}. |
+| Note | Near 327 about two starts in a hundred never join the loop. | When rho is near 327, about two grains in a hundred never join the loop. |
+| Group | One value | Values of r |
+| Buttons | Two, Four, Three, No pattern | 2 values, 4 values, 3 values, No pattern |
+| Note | The rule: x becomes r x (1 − x), again and again. | The rule of the logistic map: replace x with r x (1 − x), then do the same with the result, and so on. |
+| Group | How many values | How many starting values |
+| Out of range | From 1 to 80. | Please type a number from 1 to 80. |
+| Group | A point on a sheet | Other maps |
+| Buttons | Hénon; Yorke, torus; Klein bottle; Projective | Hénon; Yorke, torus; Yorke, Klein bottle; Yorke, projective |
+| Group | A grain | Single grains |
+| Buttons | Place a grain, Take them away | Follow a grain, Remove them |
+| Group | Yours | Save and share |
+| Buttons | Copy a link, Keep this, Save a picture | Copy link, Save to list, Save picture |
+| Nothing left | Nothing to undo. / Nothing to redo. | unchanged |
+| Copied | The link is copied. | Link copied. |
+| Copy refused | Copy it from the slip. | Copying did not work. You can copy the link from the box. |
+| Kept | Kept. Press its name to come back to it. | Saved to the list. Press its name to come back to it. |
+| No picture | No picture came. | The picture could not be saved. |
+| Picture | The picture is saved where your browser keeps its downloads. | The picture is in your downloads. |
+| Names of saved entries | rho ${v}, ${n} grains / Its tree, at ${v} / Tree from ${v} / r ${v} | rho ${v}, ${n} grains / Tree at rho ${v} / Logistic map from r ${v} / One value, r ${v} |
+| Entry, spoken | Back to: ${label} | Go back to: ${label} |
+| Link with unknown parts | Part of this link cannot be shown here. | Part of this link could not be opened. |
+| Link outside the tree | This tree goes from 28 to 330 only. | This diagram only covers rho from 28 to 330. |
+
+## Hidden texts
+
+| Where | Old words | New words |
+|---|---|---|
+| The picture, spoken | Dust in lamplight. Arrow keys turn it. Enter drops a new pinch. | Sand flying in the shape of the Lorenz attractor. Use the arrow keys to turn the view, and Enter to drop a new cloud of sand. |
+| No graphics support | This picture needs WebGPU, which this browser does not have. | See the shared list. |
+
+## Questions for the builder
+1. The first two splits stand for 1.4 s. The new lines are short enough, but 2 s would be kinder if the sand allows it.
+2. "Now it is mostly chaotic" stands from 3.62 to 3.74, where narrow windows exist: hence "mostly".
+3. "Butterfly" in "Back to 3D" is avoided on purpose, because the shape there may be a loop.

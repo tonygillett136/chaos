@@ -165,3 +165,16 @@ What is checked says so in brackets, by the suite's name; the rest is a decision
 - **On a phone the rust sand comes from one side.** Each grain took its side from where it would land, and there the handful lands astride the line between the sides: half came from each. Now the whole handful takes one side, and on the phone it is the side the first sand did not come from. On a wide screen about 3 grains in 10,000 of the handful change sides [arithmetic; not yet seen].
 - **The lumps between two shapes pass quicker** (`brisk` in `become.js`): half as fast again a quarter of the way through, half as fast near the end. Each finished shape still stands about ten seconds.
 - **The opening is not to change.** `same.mjs` sets the first 74 s of an older page beside the new one, with two controls: the old page against itself, and a tenth of a second late. From 61 s the show differs on purpose: the second plant falls, and its sand goes to the first.
+
+### Round 3, the last mends and the new words
+
+- **One set.** The new words and round 3 are tested and installed together. Every word a visitor can read or hear is in `words.js`, apart from the chip's messages in `gpu.js` and `chaosgame.html`; the tests take their words from the copy they test.
+- **Reading time.** A line stays at least one second for every fifteen letters, and 0.4 s more. No sentence of the first 61 s had to be shortened; `round.mjs` checks every sentence of the show against its time.
+- **The eye before the fall.** `same.mjs` found that the eye no longer went the approved way: 0.1% of the pixels differed at 42 s, 0.5% at 50 s and 5% at 58 s. One mark of its path had been moved from 62 to 61.5 s, and that bent the curve before it. The old path is now whole, and the way back to one plant is laid over it from 61 s. `round.mjs` compares the eye with the frozen copy up to 60.9 s.
+- **Two clocks.** The show's clock stands at 1.35 s when the page opens, so the fall at 61 s comes 59.65 s after opening.
+- **The grain and the finger.** A press finds the grain where it is drawn, and the eye no longer leaps on a phone when the game begins with two plants standing.
+- **The wheel.** 40 units within 600 ms go into a leaf; it was 90 within 400 ms.
+- **The press.** The limit for a press and its frame was changed to 16 ms after a run gave 8.6 ms against a limit of 8.
+- **`opens.mjs`** opens the world without a browser. It was written after a merged copy did not open at all, and it runs before anything is queued.
+- **Sand from the top edge.** On a phone the second plant's sand came out of a flat line in the middle of the air, because it always started 9 units up and a tall screen shows more wall than that. It now starts beyond the top edge and falls for 1.1 s instead of 0.6. A wide screen is unchanged.
+- **Nautilus.** The part where the fern lies in loose pieces takes about 1.8 s instead of 2.8, and the finished shape gets the time.

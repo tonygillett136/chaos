@@ -138,6 +138,21 @@ If untouched after that, the number is turned up over 20 s and the bed tears int
 - **Tests test the page they lie beside** (`app/tests/toy/page.mjs`); `PAGE=` names another copy, `FAULT=` plants one of `faults.mjs`. `planted.mjs` runs them all. `rules.mjs` holds the page's own rules against the photographs of the 1991 program.
 - **More** is a panel at the right, 340 wide, or a slip from the foot on a phone, under 45 in 100 of the height: six small pictures, numbers, starts, time, yours. The camera moves so that what it looks at stands in the middle of what is left free. Undo stands at the foot too. `panel.mjs` presses all of it.
 
+### Words (31 December)
+- Every word a visitor can read or hear is in `words.js`; the editor's list is `worlds/toy/WORDS.md`. `panel.mjs` measures that each label and sentence fits.
+- **More rules** lists the 1991 files and settings by their old names, apart from the six pictures.
+- What the page says of the five numbers was measured on the processor, a straight wave with the other numbers at the opening's values:
+
+| Number | Values | Width, cells | Speed, cells a step |
+|---|---|---|---|
+| wave width *a* | .65 / .75 / .95 | 6 / 8 / 13 | .127 / .133 / .143 |
+| threshold *b* | .02 / .06 / .10 | 10 / 8 / 5 | .157 / .133 / .110 |
+| delay *e* | .015 / .02 / .04 | 8 / 8 / 6 | .150 / .133 / .093 |
+
+  A swimmer covers 74 / 54 / 35 cells at crowding 2.5 / 3 / 3.5, and 25 / 41 / 74 / 112 / 202 at range 12 / 15 / 18 / 22 / 26. Range does nothing at crowding 0 (read in the code).
+- While one number is in use, another that slides under a resting pointer does not take over the help. On the phone it did, and `panel.mjs` failed until this was mended.
+- Hodge with its increment turned from 5 to 2 (one seed): the curls break up into irregular patches within some 40 to 200 steps, and a cell comes back to 0 about every 19 steps instead of 9.
+
 ### Round 1: what each reviewer said must change
 | Who | What | State |
 |---|---|---|

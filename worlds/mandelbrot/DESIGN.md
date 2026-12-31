@@ -145,3 +145,14 @@ Asked for by the lead, to be done once the first board's list is green:
 - Colours at a landing: red and cream always sit where the threads are, relative to the counts in view there, so that no landing is blue on blue (as the third at 820,430 was). They must not jump during the fall while that settles. (12.5 s once in twelve landings: accepted.)
 - **The brake lets go when a path has no finer sheet to come.** For some hours it did not, and the opening stopped for good in the dive at the end of its third leg (found by `whole.mjs`).
 - **Laying goes easier, down to six tenths, when there is time in hand.** Seven of eight late frames lay together, all on the dearest rows of one sheet that was not wanted yet.
+
+## Before app_man2, and after it
+**The freeze waits for:** the comparison by turns (present page against the mended copy, with a stretch where nothing is laid as the measure of outside load); the seam at the start of the last dive, three runs and its film frame; the engine's `prepare.js`; bare ground and all suites on the final copy; the new words (`design/WORDS.md`, list in `WORDS.md` here).
+
+**Not met at the freeze, and said so in the brief:** no late frame in the whole opening at 2560x1440. The Mac is in use by day. It is run once, late in the evening, on a quiet machine, after the freeze.
+
+- **The dive starts from where the landing left the view.** The way there had closed to within .56% of the view's width, and the dive began at the exact goal: one frame hopped sideways. What is left is carried over and fades.
+- **Each sheet has its own limit of leaps while the view moves**, 1.75 times what 98 in 100 of its land grains need, from 2,000 to 4,000. A strip of rows takes as long as its longest grain, however few the rows: that explains 86% of the measured time, the average grain 39%. Land drawn black too early, worst sheet, in the 64-bit model: 1.71%, before .89%; the notes promise 2%.
+- **A pause is silent** within half a second (`tests/mandelbrot/hush.mjs`). The tone had a floor.
+- **Bare ground is counted in every frame** (`tests/mandelbrot/through.mjs`), through the dive and the change to the first pool.
+- **Every word stands in `words.js`.**
