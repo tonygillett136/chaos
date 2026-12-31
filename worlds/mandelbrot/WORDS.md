@@ -11,10 +11,16 @@ Not on the page yet. These lines replace the present ones when that set is insta
 
 | Where | Present words | New words |
 |---|---|---|
-| Two Julia sets, first caption (stands for about 7 s) | The number c is changed slightly for one of these two Julia sets. | These two shapes are Julia sets. Each is made from a number, c, and one of the numbers is changed slightly. |
-| The same, values .05 or more apart | The number c is changed for one of these two Julia sets. | These two shapes are Julia sets. Each is made from a number, c, and one of the numbers is changed. |
+| The show, .6 s (stands until the zoom is well under way) | This black shape is the Mandelbrot set. | This is the Mandelbrot set. However far you zoom in, its edge never becomes smooth. |
+| The show, 9 s | However far you zoom in, its edge shows more detail. | Delete: the line before it says it. |
+| The show, 32 s | This is almost the same shape again, ${n} times smaller. | unchanged |
+| The show, second zoom, 1.4 s | The edge of this small copy has endless detail too. | Delete. |
+| The show, third zoom, 24.5 s | This small copy is ${n} times smaller than the whole set. | This copy is ${n} times smaller than the shape at the beginning. |
+| Button at the foot | Two Julia sets | Compare two shapes |
+| Two Julia sets, first caption (stands for about 7 s) | The number c is changed slightly for one of these two Julia sets. | These two Julia sets start out the same. Then one number in the rule for one of them is changed slightly. |
+| The same, values .05 or more apart | The number c is changed for one of these two Julia sets. | These two Julia sets start out the same. Then one number in the rule for one of them is changed. |
 | Labels of the two sets | −0.7370, 0.1090 | c = −0.7370, 0.1090 |
-| Two Julia sets, one ball has gone | One ball stays near its set, and the other has flown away. | unchanged |
+| Two Julia sets, one ball has gone | One ball stays near its set, and the other has flown away. | One ball stays nearby, and the other has flown away. |
 | The show, second zoom, 20.5 s | Zooming in on the copy brings up another small copy. | This small copy has small copies of its own, and here is one. |
 | Picture shown, some points still being counted; stays until the count is done | (none) | The page is still counting, and some of the black may disappear. |
 | Count stopped because it would take too long | (none) | Counting further would take too long here. About ${n}% of the picture is undecided and is shown in black. (Whole numbers. Under 1: Less than 1% of the picture is undecided and is shown in black. All of it: The whole picture is undecided and is shown in black.) |

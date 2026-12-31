@@ -1,8 +1,8 @@
-# The Chaos Game, round 4, the art director: PASS
+# The Chaos Game, round 4, the art director: PASS, except the explanation on the phone (NOT YET)
 
 The pass stands. The game on bare sand is the best thing added since the opening. I found nothing I would be ashamed to show.
 
-**This pass does not cover the new explanation panel.** The page given (`chaosgame.html`) has no "What's going on here?" button; it belongs to `index.html`. I have put a run of it in the queue and will add what I see at the foot of this report.
+**The explanation panel** was looked at later, in `index.html`; see the foot of this report. The pass holds with it on the desk. On the phone it does not yet: one thing there must change.
 
 ## My list from last time
 
@@ -55,4 +55,21 @@ Others: "A single grain jumps from place to place. Dice decide where it jumps ne
 
 ## Not checked
 
-The explanation panel (see above); the size 2560x1440; the other changes of shape; adding and removing rules; typed numbers; the 1991 screen; saving and links; a real phone; the sound. Of the builder's claims I saw only that bare sand comes before the game, that the leaf stands free, and that the button is renamed.
+The explanations of the shapes other than the fern (read, not run); the size 2560x1440; the other changes of shape; adding and removing rules; typed numbers; the 1991 screen; saving and links; a real phone; the sound. Of the builder's claims I saw only that bare sand comes before the game, that the leaf stands free, and that the button is renamed.
+
+---
+
+# Added: the explanation panel
+
+`app_cg4/index.html#chaosgame.`, 1280x720 at double density and the phone. The four "Show me" buttons of the fern, two pictures each, 3 and 10 s after the press. No page errors. `ad_8_panel.jpg`, `ad_9_panel_phone.jpg`.
+
+**On the desk the pass holds.** The plant moves over into the open part, and all four pictures show what the text beside them says. The best are the two plants side by side, teal and orange, and the fern with leaves on the left only: that one makes the rules plain at a glance.
+
+**On the phone one thing must change: "Let one grain draw the fern."** At 3 s, after five jumps, the caption lies right across the place where the grain is jumping, and Undo and the row of buttons cover the rest. One small red grain and part of a big one can be seen. Above the caption there is a wide band of empty sand. The text has just told the reader to watch these first jumps. Move the picture up into that band, or put the words there. By 10 s the caption has gone and the fern stands free.
+
+Wishes:
+
+- On the phone the caption also covers the lower part of the plant at "Your sand forms the same plant." and "This leaf is a small copy of the whole plant."
+- "A new handful of sand falls well away from the plant": on the phone the two plants overlap, orange behind teal. Move them apart or drop "well away".
+- "The leaf fills the view": it does not. On the desk it takes about 60% of the height, on the phone much less. "The leaf stands on its own, and it has leaves that you can zoom into next."
+- 3 s after pressing "Zoom into a leaf" and "Take away one of the leaf rules" the picture is mostly a cloud of sand. That is right for the change, but on the phone the cloud fills nearly the whole picture.

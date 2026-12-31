@@ -380,3 +380,85 @@ The installed copy has a cheaper floor on top of the second: the bare floor come
 
 **After the freeze: r up to 1 (found by the explorer in round 4).** From 0 to 1.000 the logistic page said "the value does not repeat within 64 steps". It dies away to 0. The new way of finding the steady round threw out a round at 0. `app_att3` had the lower part of it right, so this was a fault of the new set. Now: "the value dies away to 0", from .9 on "slowly", and at 1 itself "but very slowly". Just above 1 the resting value lies close to 0; there it is hemmed in by halves first. Test `dial.mjs`, no browser: every sentence from 0 to 4 in steps of .001 (4,001 places) and 25 places beside 1, 3 and 3.4495, against two million plain steps in 64 bits: none differs. The earlier copy fails at 1,001 of the 4,001. At 3 itself nothing is claimed and nothing is compared. Planted: the page asked a thousandth further on. Our earlier test of 400 places began at r = 2.9 and so could not see it.
 
+
+## Hénon: the way to the spiral (31 December, decided, not built in yet)
+- Ten steps one by one, 1.5 s each, the bend before the turn. After them every q-th step only, 42 pictures, two a second, 38.5 s in all. q (1 to 12) is the number of steps that moves the sand that stays the least, worked out for the Rotation set: 5 at 1.691. Between two pictures each place slides straight; that is ours, not the rule's.
+- Why: every step shown at five a second flashes more than three times a second on about 9% of the bed (small patches, a tenth of full white). Every fifth step, sliding, at two a second: 0.1% after the slow steps, 1.8% with them. `app/tests/attractors/stir.mjs`.
+- Open: at Rotation 3.4 the same measure gives 7.2%. Slower there, or a soft change.
+- The bed stays square: a round one that keeps inside the rim (radius .65) lacks 31% of the finished figure.
+- 32 against 64 bits after 220 steps, on the processor: 2,918 cells differ in whether sand lies there, 25 of them in the solid middle. No claim about single grains in the outer rim.
+- Captions: "the middle winds up into a spiral" only where the middle gets more than one whole turn ahead (true at 0.8 to 2.2, 3.1, 3.4 of 16 settings tried; not at 0.4, 2.5, 2.7, 3.8); "the edges are torn away" only where all four sides lose at least 95% (0.8 to 2.2). To be worked out in the page for the value set.
+- Built into a copy (31 December), not installed. Rotation held: 20 steps for the value under the finger; let go: it winds on from there. Hénon opens alone (stage 4), Yorke would be stage 5. The bed is drawn in full while the eye moves too: half fineness and back made a jump when the eye stopped (`app/tests/attractors/henon-rest.mjs`).
+- The eye: 10 to 20 s on a wide window, 6 to 26 s on a tall one. Starting at 6 and ending at 20 would cut strands.
+- Cost: pictures shown for a while are held (four places to a cell, two bits each), the next one is traced ahead in slices. `cost-henon.mjs` compares by turns.
+- Yorke's maps were in the 1991 program. Today: no button, and there is no 1991 mode yet. Proposed: the three maps as they already are (sand falling point by point) as three buttons in the row "Other maps". Agreed; first the three pictures are looked at in today's bed, wide and on the phone, and one that looks poor waits. The 1991 screen for this world is made by the builder of the magnets' one; here it is only wired in.
+- The show (agreed, a set of its own after this one): in every second round Hénon's whole way takes the place of the tree and the two grains.
+
+## After round 4 (31 December)
+- **Rival: PASS, referee: PASS.** For the set with Hénon or right after it: every sentence carries the condition under which it is true and goes when that ends; a "Show me" starts without the lines of the one before (the first grain of a comparison stayed in the state when the second was taken out).
+- **After Hénon, the referee's wish:** with nobody touching, the view turns about .7 degrees between two frames at 1.9 s [reported by the referee, not yet repeated here]. The check of the eye is to measure its turn as well as its place over the whole untouched show. Limits set before any measurement, for frames a sixtieth of a second apart: the view turns by at most .3 degrees from one frame to the next, and that turn differs from the one before by at most .05 degrees. A jerk of .5 degrees in a single frame, planted, must be caught.
+
+**The turn of the untouched view, measured (31 Dec, installed page, `swing.mjs`, no browser; not mended yet).** The limits above are broken, and by more than the referee saw:
+
+| | most in one frame (1/60 s) | change from frame to frame | frames over a limit |
+|---|---|---|---|
+| dust, 1280x720 | 3.62° at 1.95 s | .70° at 94.6 s | 337 |
+| tree | .37° | .009° | 117 |
+| pair | .24° | .010° | 0 |
+| dust, 390x844 | 2.14° at 2.85 s | .52° at 183 s | 327 |
+| tree | .53° | .014° | 183 |
+| pair | .48° | .017° | 92 |
+
+Cause at the opening: the eye begins straight over the pinch (79° down), facing 72° to the side so that the shadow is in the picture. It leaves by a straight mix of two places. The first place is only .37 from the sand, so nearly the whole turn, 50° in tilt and 60° sideways, falls into half a second (1.7 to 2.3 s), while the eye has hardly moved away. It is a fast sweep, not a break. Plan: blend the direction and the distance, not the two places; begin facing nearly forwards; begin sooner. The opening may not fit .3° even so. If not, that is to be reported with the number, and the limit is not to be moved quietly.
+
+**3.62° and .7° are the same motion, measured in two ways.** The referee took thirty frames a second, the line of sight only, and the greatest *change* of its step. The same measure on the run without a browser gives .705° at 1.97 s, and the referee's page gave .705° at 1.9 s (`att4ref/e.log`). `swing.mjs` takes sixty a second, counts the tilt of the picture too, and gives the turn itself. `swing.mjs page` reads the view the page draws with, frame by frame, and compares it with the run without a browser [queued].
+
+Turn is half of what is seen. Greatest movement across the picture in one frame during the first 3.6 s, sampled every fifth of a second, in hundredths of its height: pinch 3.9 (2.8 s), ground 2.6 (2.0 s) on 1280x720; 1.7 and .9 on 390x844. The two are now in `swing.mjs`, beside the turn. Before a new opening goes in: strips of old and new, 0 to 6 s, both sizes, to the lead. The limit stays .3°.
+
+## Round 4, the explorer: PASS. What follows from it
+
+Order (lead): Hénon installed, then the opening, then this set.
+
+1. **Two grains under the visitor's own rho.** "Try a tiny change" and "Compare two grains" no longer go back to 28. "Show me" in the explanation goes on using 28 and says so. A sentence is said when the thing has happened; beforehand only where the model run ahead has decided it within the forecast.
+   Model run (300 starts on the butterfly of 28, first gap .1, "apart" = more than 5 units, 40 units of time; `Lorenz` with sigma 10, beta 8/3):
+
+   | rho | part | rho | part |
+   |---|---|---|---|
+   | 14 | 2.0% | 26, 28, 50 | 100% |
+   | 20 | 24% | 99.96 | 91% |
+   | 22 | 59% | 150 | 67% |
+   | 24 | 92% | 350 | 76% |
+
+   What follows: (a) at 14 it is not always so: 2 of 100 starts end at two different points, so the sentence has to come from what this pair does, never from rho alone. (b) From about 100 up "5 units apart" is the wrong measure: on one loop of 350 two grains that stay together are for a moment 5 apart, because they run so fast. There the measure must be a part of the shape's size, and last. (c) Between about 16 and 24.5 it can go either way: no promise beforehand.
+2. **A refusal stands until it has been read** ("Please type a number from 0 to 4." was covered after 1.2 s). To be checked with a planted fault.
+3. **The note on rho 327** only near 327.
+
+## The opening without the sweep (in a copy, after Hénon; not seen as a picture yet)
+
+What changed in `tour.js`: two views are blended by direction and distance; the first faces 35° aside, not 72° (less does not fit pinch and shadow on a wide screen while the eye stays .39 from the pinch); the turn has its own even time, from 1.2 s to the butterfly; the eye draws back from 1.0 s on, over 2.4 s; it follows the pinch with .7 of its movement, less and less; to later pinches it goes three quarters of the way round, in 4.6 s, and begins only when the way has been worked out. After the pair 3 s instead of 2.3 pass before the next pinch.
+
+Runs without a browser, 1/60 s frames; installed / copy:
+
+| | 1280x720 | 390x844 |
+|---|---|---|
+| opening, degrees a frame | 3.62 / .22 | 2.14 / .22 |
+| all dust in 230 s | 3.62 / .25 | 2.14 / .25 |
+| pinch across the picture, hundredths of its height, 0 to 6 s | 3.59 / 1.89 | 1.32 / .83 |
+| ground, the same | 2.60 / .50 | 1.09 / .23 |
+| way to the tree, degrees | .37 / .37 | .53 / .53 |
+| way to the pair | .24 / .24 | .48 / .48 |
+
+The pinch is measured by the middle of its 64 grains. The earlier figures (3.9, 5.3) followed one single grain. `tour.mjs` 22 of 22, `ride.mjs` 4 of 4 at both sizes.
+
+Open: the way to the tree, and on the phone to the pair, are over .3°. They take 2.2 s; that motion is even (its change is below .02°) and was passed by the board.
+
+A trap met on the way: with the first view facing straight forwards the turn fell to .03°, because the eye never went close at all. `swing.mjs` now also asks that the show opens close.
+
+## Yorke's pictures (lead and builder agree, 31 December; after Hénon and the opening)
+
+- **Torus** (.5): button. The bed is repeated beyond its edges and fades into bare sand, with no straight cut; one sentence says that left joins right and top joins bottom. Measure the cost.
+- **Klein bottle** (2): button. Shift the frame so that the cut falls through empty sand (one pair of edges is joined mirrored) and see whether the lost piece at the right joins the shape.
+- **Projective plane** (2.5): no button yet. The same shift and other strengths, half an hour at most.
+- Phone: the eye comes nearer, as for Hénon.
+- The button "Show flying sand" leads back to the sand in the air that follows Lorenz's equations. That is another flying sand than the grains that fall on Yorke's and Hénon's beds, so the name is wrong there. A new one is asked of the editor (proposal: "Back to Lorenz").
+- How the edges are joined, from the code (`model/old1991.js`): torus, both pairs straight. Klein, left and right straight, top and bottom mirrored: the frame can be shifted sideways freely. Projective, both pairs mirrored.

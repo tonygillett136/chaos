@@ -2,6 +2,7 @@
 
 Page (frozen, will not change under you): http://127.0.0.1:8798/app_att4/attractors.html
 **The same world inside the whole page, with "What's going on here?" and the strip of worlds** (added 18:38; the page above shows neither): http://127.0.0.1:8798/app_att4/index.html#attractors.
+**Changed under you once, 19:29, by the lead:** three files (model/humps.js, model/reading.js, words.js). On the logistic page every r from 0 to 1 had a wrong sentence ("does not repeat within 64 steps"); it now says that the value dies away to 0. Found by the explorer. Now 4,001 places of the dial from 0 to 4 agree with 64 bits; 1,001 were wrong before. Nothing else is different. If you had already looked at r below 1, look again there only.
 What you saw last time: http://127.0.0.1:8798/app_att3/attractors.html
 Source: `app_att4/src/worlds/attractors/`. Intentions: `design/DESIGN.md`, `design/MUSTS.md`, `worlds/BUILD.md`.
 

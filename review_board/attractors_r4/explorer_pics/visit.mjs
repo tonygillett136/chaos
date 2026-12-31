@@ -1,0 +1,8 @@
+import{go,num,line,clip}from'./kp.mjs';
+const log=(...a)=>console.log(...a),V=p=>p.evaluate(()=>{const s=T.world.parts.bench.store.state;return JSON.stringify([s.map.look,s.map.r,s.map.view])});
+const follow=async(p,t,ms)=>{let l='';const t0=Date.now();while(Date.now()-t0<ms){const q=await line(p);if(q!==l){log('  ',t,((Date.now()-t0)/1000).toFixed(1),q);l=q}await p.w(150)}};
+const lab=p=>p.evaluate(()=>[...document.querySelectorAll('#controls input[type=text]')].filter(e=>e.offsetParent).map(e=>e.getAttribute('aria-label')).join(' | '));
+await go(async p=>{await p.w(1500);await p.btn('More');await p.w(700);log(await lab(p));const N=(await lab(p)).split(' | ').find(x=>/rho/.test(x));await num(p,N,100.5);await num(p,'sigma',30);await num(p,'beta',.2);await p.w(4500);log('odd',await line(p));
+await num(p,'sigma',10);await p.btn("Lorenz's butterfly");await p.w(500);await num(p,N,14);await p.w(5000);log('14',await line(p));await p.sh('a1_14');await p.btn('More');await p.btn('Try a tiny change');await follow(p,'twin after 14',14000);await p.sh('a1_twin');await p.btn('Start them closer');await follow(p,'closer',12000);await p.sh('a1_closer');
+await p.btn('Stop comparing');await p.w(600);await p.btn('More');await p.btn('One value');await p.w(1500);log(await lab(p));const G=(await lab(p)).split(' | ').find(x=>/\(r\)/.test(x));for(const v of[3.5644,.5,.1,.99,0,5,3.83]){log('r',v,await num(p,G,v));await p.w(1200);log('   ',await line(p));if(v===.5)await p.sh('a1_half')}
+await p.btn('Logistic map');await p.w(4500);await p.btn('More');for(let i=0;i<5;i++){await p.btn('Find a small copy');await p.w(1500);log('copy',i,await V(p),await line(p))}await p.sh('a1_copy')});

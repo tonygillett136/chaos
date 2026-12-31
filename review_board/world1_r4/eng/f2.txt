@@ -1,0 +1,17 @@
+[slot] waited 349 s
+== worlds.mjs /private/tmp/claude-501/s/596039168403/scratchpad/r7out
+FAIL keys stopped: TimeoutError: page.waitForFunction: Timeout 12000ms exceeded.
+      toy         {"MB":59,"things":19,"listeners":25,"workers":0,"sounds":0,"repeats":0,"loops":1,"elements":123,"styles":2}
+      attractors  {"MB":199,"things":33,"listeners":23,"workers":0,"sounds":0,"repeats":0,"loops":1,"elements":99,"styles":2}
+      mandelbrot  {"MB":204,"things":18,"listeners":26,"workers":0,"sounds":0,"repeats":0,"loops":1,"elements":112,"styles":2}
+      chaosgame   {"MB":130,"things":18,"listeners":24,"workers":0,"sounds":0,"repeats":0,"loops":1,"elements":336,"styles":2}
+      forgeries   {"MB":109,"things":32,"listeners":25,"workers":1,"sounds":0,"repeats":0,"loops":1,"elements":98,"styles":2}
+      pendulum    {"MB":178,"things":33,"listeners":39,"workers":0,"sounds":0,"repeats":1,"loops":2,"elements":276,"styles":2}
+FAIL phone stopped: TimeoutError: page.waitForFunction: Timeout 12000ms exceeded.
+15 of 17 passed (17 expected)
+== wonder.mjs
+FAIL  and the words say which ending it was not 0
+15 of 16 passed (16 expected)
+== clumsy.mjs
+6 of 6 passed (6 expected)
+done

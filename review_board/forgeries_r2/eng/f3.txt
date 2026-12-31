@@ -1,0 +1,25 @@
+[slot] waited 234 s
+== clumsy 
+FAIL visit 1: 71 doings {"why":"","odd":0,"shots":150,"steps":146,"depth":13,"ahead":0,"errs":["Cannot read properties of null (reading 'wipe')"],"dark":0} sand more wheel slower link undo faster more tap more wheel hold wheel hold tap pause wheel wheel Escape
+ok   visit 2: 70 doings  
+ok   visit 3, phone: 71 doings  
+ok   visit 4: 70 doings  
+ok   visit 5: 71 doings  
+ok   visit 6, phone: 70 doings  
+5 of 6 passed (6 expected)
+== whole 
+FAIL prepare builds every pipeline 21 
+ok   key 6 opens it 551 ms
+ok   it plays {"t":12.044119598593985,"step":1464,"errs":[]}
+ok   no complaint 
+3 of 4 passed (4 expected)
+== live 
+sound before it is asked for: null
+{"t":11.007,"out":0.798,"rain":0.219,"rivers":[0,0,0],"beads":[0,0]}
+{"t":20.007,"out":0.8,"rain":0.219,"rivers":[0,0,0],"beads":[0,0]}
+{"t":29.019,"out":0.8,"rain":0,"rivers":[0,0,0],"beads":[0,0]}
+{"t":36.019,"out":0.8,"rain":0,"rivers":[0,0,0],"beads":[0.073,0.06]}
+{"t":45.002,"out":0.8,"rain":0,"rivers":[0,0,0],"beads":[0,0.09]}
+the show began again with storm 7
+{"dry":{"pictures":357,"middle":16.7,"slowest5":33.4,"worst":33.5,"late":"16.8%"},"rain":{"pictures":1033,"middle":16.7,"slowest5":33.4,"worst":183.3,"late":"24.2%"},"parting":{"pictures":2166,"middle":16.7,"slowest5":33.3,"worst":50.1,"late":"10.4%"},"long":[
+done

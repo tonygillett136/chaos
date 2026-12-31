@@ -1,0 +1,11 @@
+[slot] waited 576 s
+== meets.mjs
+8 of 8 passed (8 expected)
+== smoke.mjs /private/tmp/claude-501/s/596039168403/scratchpad/r7out
+24 of 24 passed (24 expected)
+== explain.mjs 1280
+FAIL only one of the page and More is open: false,true true,true true,false
+FAIL the visit broke off: locator.click: Timeout 30000ms exceeded.
+FAIL 8 checks ran, 15 expected
+9 checks, 3 failed
+done

@@ -1,0 +1,75 @@
+[slot] waited 377 s
+== bench /private/tmp/claude-501/s/596039168403/scratchpad/for2out views,undo,link,drop1,time,room
+ok   1280x720: every control can be reached and none is cut off {"seen":20,"bad":[],"wide":true,"width":340,"tall":0.7388888888888889,"foot":["Pause","Sound","More"],"top":92}
+ok   1280x720: the slip is not too large [340,0.7388888888888889]
+ok   1280x720: it never scrolls sideways 
+ok   1280x720: Pause, Sound, More, in that order Pause,Sound,More
+ok   1280x720: the middle of the land stays in view [577,661]
+ok   1280x720: no complaint 
+ok   390x844: every control can be reached and none is cut off {"seen":20,"bad":[],"wide":true,"width":366,"tall":0.3670579087677725,"foot":["Pause","Sound","More"],"top":464.203125}
+ok   390x844: the slip is not too large [366,0.3670579087677725]
+ok   390x844: it never scrolls sideways 
+ok   390x844: Pause, Sound, More, in that order Pause,Sound,More
+ok   390x844: the middle of the land stays in view [253,404]
+ok   390x844: no complaint 
+ok   sand: the button shows it is on, alone 
+ok   mountain: the button shows it is on, alone 
+ok   map: the button shows it is on, alone 
+ok   Mountain and Map are each painted in their own colours {"mountain":-2146401145,"map":-2041198568}
+ok   while a picture is shown the land waits, bit for bit 2106318138,4712 / 2106318138,4712
+ok   back to the sand: the same picture as before still after 4.2 and 2.1 s, nothing pressed 0.0000, after a visit 0.0000, picture 1280 and 1280 wide
+ok   planet: the button shows it is on, alone 
+ok   the ball turns 11.16
+ok   Clouds is not offered in this set 
+ok   four pictures, all different 44.1
+ok   rougher sand is taken when asked for 6
+ok   Undo brings the carved land back 
+ok   four little pictures, all different 4
+ok   one field: high is land, low is sea, the tilt taken out {"flat":true,"sea":true,"hill":true}
+ok   views: no complaint 
+ok   no Undo before anything is done 
+ok   Undo stands at the foot once a hand has rained 24 pours
+ok   Undo takes the water away [6.047282332016039,1.9929786424880518]
+FAIL Redo brings it back 1.9573366373581853
+ok   other sand is other sand 
+ok   a kept land comes back bit for bit 3662765755,4755 / 3662765755,4755
+ok   and Undo leads back to the other sand 
+ok   and once more to the first 
+ok   undo: no complaint 
+     link of 833 letters
+ok   a link makes the same land, bit for bit 3350438980,5139 / 3350438980,5139
+ok   and the two drops take the same ways [[[894,[0.13055339555437104,0.9991074376038258]],[746,[0.5901497468672032,0.9990039135338699]]],[[894,[0.13055339555437104,0.9991074376038258]],[746,[0.5901497468672032,0.9990039135338699]]]]
+ok   and it is seen from the same place 
+ok   a damaged link is refused in words ["This link does not work, perhaps because part of it is missing.","This link does not work, perhaps because part of it is missing.","This link does not contain anything to open."]
+ok   link: no complaint 
+ok   while it rains the two storms cannot be compared, from the moment More opens 
+ok   one drop is left out, on the chip too {"out":[61746],"skip":61746,"moved":0,"said":"One drop of 192,000 was left out. The rivers ran in the same places.","note":true,"was":3377,"now":0}
+ok   it says what was measured One drop of 192,000 was left out. The rivers ran in the same places.
+ok   both results stay to be seen 
+ok   the share on the screen is the share the test finds screen 36, test 36.1
+ok   other rain has as many drops 
+ok   other rain moves far more {"storm":8,"moved":0.36485809682804676,"said":"Just as many drops fell, but in different places. About 36% of the rivers ran somewhere else this time."}
+ok   Undo brings the first storm back 
+ok   drop1: no complaint 
+ok   slower is slower [236,58]
+ok   Pause holds the water 
+ok   Step goes on a little and stops 8
+ok   time: no complaint 
+53 of 54 passed
+== touch 
+ok   holding rains 23 pours at 0.503,0.391
+ok   the show gives way 
+ok   it says so It rains wherever you hold.
+ok   letting go stops it 
+ok   there is water there 5.929
+ok   a tap lets one drop go {"turn":0,"x":0.3747028410434723,"y":0.3986568748950958,"size":0.0013020833333333333}
+ok   it rolls 62
+ok   a button offers the tiny change Try a tiny change
+ok   the twin runs to its end and it says what came of it Both drops followed the same river to the same place. To see two drops part, press Drop two on a ridge. | true: {"at":{"turn":0,"x":0.3747028410434723,"y":0.3986568748950958,"size":0.0013020833333333333
+ok   the slip offers the ridge Drop two on a ridge
+ok   on the ridge they part The two drops started side by side and ended up in different rivers, with a hill between them. | gap 0.467, finder 0.467
+ok   the land turns 
+ok   nothing complained 
+ok   closing leaves nothing on the page 
+14 of 14 passed (14 expected)
+done

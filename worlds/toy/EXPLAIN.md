@@ -1,14 +1,14 @@
 # Toy Universes: what's going on here?
 
-Five stories. The page shows the first with Spirals and Swimmers, and one each for Hodge, Eat, NLUKY and Tube, chosen by the kind of rule that is on, so that the Game of Life shows NLUKY's. The four have the same last paragraph of maths. Everything below the line "Not for the page" is for us.
+Five stories. The page shows the first with Spirals and Small waves (called Swimmers before), and one each for Hodge, Eat, NLUKY and Tube, chosen by the kind of rule that is on, so that the Game of Life shows NLUKY's. The four have the same last paragraph of maths. Everything below the line "Not for the page" is for us.
 
 # Story 1: spirals
 
 ## What you're looking at
 
-Think of the sand as divided into small patches. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.
+Spirals form here when a long wave is broken, because each broken end usually curls round into the sand behind it. The sand passes each wave on from one small patch to the next. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.
 
-The rule says nothing about spirals, but they appear whenever a wave is broken. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a wave therefore usually leaves you with two spirals, one for each end.
+The rule itself says nothing about spirals. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a long wave therefore usually leaves you with two spirals, one for each end. A small wave that is cut in two can grow back into two whole waves instead.
 
 ## The story behind it
 
@@ -23,10 +23,10 @@ Waves like these have since been seen in colonies of slime mould and in heart mu
 **Cut a wave.** One long wave is cut in the middle, and both of the cut ends curl up into spirals.
 [Show me]
 
-**Make the same cut slightly to one side.** The page runs two copies of the same wave at once, and in the second the cut is slightly to one side. Gold marks where the two differ, and after a while the page tells you how large the difference is.
+**Make the cut slightly to one side.** The page runs two copies of the same sand at once, and in the second the cut is slightly to one side. Gold marks where the two differ, and after a while the page tells you how large the difference is.
 [Show me]
 
-**Watch the small waves swim.** Here the number called crowding is higher. Raised sand then holds back the sand around it, and only small waves survive. Each keeps about the same size and travels on its own.
+**Watch the small waves travel.** In this version of the rule, raised sand holds back the sand around it, and only small waves survive. Each keeps about the same size and travels on its own.
 [Show me]
 
 **Cut a small wave from front to back.** One of the small waves is cut in two. If both halves survive, each grows to full size again.
@@ -39,7 +39,7 @@ There are 304 × 171 patches, and each has two numbers. The first, *u*, is how s
 d*u*/d*t* = *u*(1 − *u*)(*u* − (*v* + *b* + *gS*)/*a*)/*e* + the flow of *u* from the neighbouring patches
 d*v*/d*t* = *u* − *v*
 
-With *g* = 0 this is a model that Dwight Barkley published in 1991. Under More, *b* is called threshold, *a* wave width, *e* delay and *g* crowding. *S* is an average of *u* around the patch, and range sets how far it reaches. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.
+With *g* = 0 this is a model that Dwight Barkley published in 1991. Here *b* is a threshold, *a* sets the width of the waves, *e* is a delay, and *g* is the strength of the crowding, which holds a patch back. *S* is an average of *u* around the patch. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.
 
 A real reaction has many more substances in it, and heart muscle is more complicated still. The left edge of the sand is joined to the right edge and the top to the bottom. The heights of the dunes, the colours and the sliding of the grains are ours, and the rule never looks at them.
 
@@ -62,7 +62,7 @@ A. K. Dewdney described the machine in his *Scientific American* column in Augus
 **Watch Hodge begin.** The grid starts from random numbers, and you can watch the first blots turn into waves.
 [Show me]
 
-**Make the cells climb more slowly.** The number called Increment is what a climbing cell adds to the average of its neighbours. When it is lowered from 5 to 2, a cell takes more than twice as long to go from 0 to the top and back, and the neat spirals break up into irregular patches.
+**Make the cells climb more slowly.** Normally a climbing cell adds 5 to the average of its neighbours. Here it adds only 2, so it takes more than twice as long to go from 0 to the top and back, and the neat spirals break up into irregular patches.
 [Show me]
 
 ## The maths
@@ -88,12 +88,12 @@ The mathematicians David Griffeath and Bob Fisch studied rules of this kind in t
 **Watch the spirals form.** The cells start as a random mixture. Patches of one kind appear, and then bands of all nine kinds that curl up into spirals.
 [Show me]
 
-**Let every neighbour eat.** Normally only one neighbour, picked at random, can eat a cell at each step. When the setting called Deterministic is switched on (1), any of the eight can. The pattern then settles within a few seconds and stays very fine.
+**Let every neighbour eat.** Normally only one neighbour, picked at random, can eat a cell at each step. Here any of the eight can, and the pattern settles within a few seconds and stays very fine.
 [Show me]
 
 ## The maths
 
-The kinds are numbered from 0 to *m* − 1, where *m* is 9 at first and is called MaxEat on the page. A cell takes the next number if the neighbour it asks already has it, and after *m* − 1 the count goes back to 0. With Deterministic at 1, all eight neighbours are asked. We ran that version from two random starts. Within thirty steps every cell was being eaten at every step, so the whole pattern came back after nine steps.
+The kinds are numbered from 0 to *m* − 1, where *m* is 9 at first. A cell takes the next number if the neighbour it asks already has it, and after *m* − 1 the count goes back to 0. We also ran the version in which all eight neighbours are asked, from two random starts. Within thirty steps every cell was being eaten at every step, so the whole pattern came back after nine steps.
 
 (shared maths)
 
@@ -129,7 +129,7 @@ To read next: Dewdney's column "The Hodgepodge Machine Makes Waves", *Scientific
 
 ## What you're looking at
 
-Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. A worm stays out until three or more of its eight neighbours are out as well. That alarms it. The worm takes a few steps to react, then hides for a while and comes out again. The sand is raised where worms are out. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together.
+Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. The sand is raised where worms are out. A worm stays out until three or more of its eight neighbours are out as well, which alarms it. The worm takes a few steps to react, then hides for a while and comes out again. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together.
 
 ## The story behind it
 
@@ -140,12 +140,12 @@ Norman Margolus and Tommaso Toffoli published this rule in 1987 in their book *C
 **Watch the patches grow.** The worms start at random. Within a minute there are large patches that come out and hide together, with curled shapes along their edges.
 [Show me]
 
-**Make the worms more nervous.** The number called Alarm says how many neighbours must be out before a worm takes fright. When it is 2 in place of 3, the large patches do not form, and the pattern stays very fine.
+**Make the worms more nervous.** Normally a worm takes fright when three of its neighbours are out. Here two are enough, and then the large patches do not form and the pattern stays very fine.
 [Show me]
 
 ## The maths
 
-A worm that is out counts the neighbours that are out. If the count is at least the number called Alarm, which is 3 at first, the worm takes a few steps to hide. It stays hidden for four steps, the number called Hiding, and then comes out. An alarmed worm still counts as being out until it has hidden.
+A worm that is out counts the neighbours that are out. If the count is 3 or more, the worm takes a few steps to hide. It stays hidden for four steps and then comes out. An alarmed worm still counts as being out until it has hidden.
 
 (shared maths)
 
@@ -169,10 +169,10 @@ Each story in `explain.js` also has the field `first`. It names the thing to try
 
 | Name | Thing to try | Exact action | What must be seen |
 |---|---|---|---|
-| `spirals.cut` | Cut a wave | the opening's first start (rule `OPENING`, start 'ridges' seed 48 block 5) with its first cut at 5 s | a wave, the cut, two ends curling up |
-| `spirals.shift` | Make the same cut slightly to one side | the same start and cut, then Try a tiny change | gold patches, then the line with the share that differs |
-| `spirals.swim` | Watch the small waves swim | rule Swimmers with its own start | small waves that travel |
-| `spirals.halve` | Cut a small wave from front to back | Swimmers, with a cut from nose to tail through one of them, start 'swimmers' seed 1 block 4; at step 400 a cut from (36.5, 84.8) to (36.5, 52.8), width 4 | five small waves where there were four |
+| `spirals.cut` | Cut a wave | the opening of the show: the spirals' numbers (a 0.75, b 0.06, e 0.02, g 0), start 'long' seed 1 block 20, no steps beforehand; one cut, width 18, from (66, 60) to (66, 110), beginning at step 250 and drawn over 55 steps (about 6.3 to 7.6 s at 40 steps a second). From the builder's code for the set after app_toy3, not yet watched on the screen; app_toy3 itself still has the old start with several waves | a wave, the cut, two ends curling up |
+| `spirals.shift` | Make the cut slightly to one side | the opening's first start (rule `OPENING`, start 'ridges' seed 48 block 5, several waves) with its first cut at 5 s, then Try a tiny change. It keeps this start, although `spirals.cut` now has the one long wave | gold patches, then the line with the share that differs |
+| `spirals.swim` | Watch the small waves travel | rule Small waves (Swimmers before) with its own start | small waves that travel |
+| `spirals.halve` | Cut a small wave from front to back | Small waves, with a cut from nose to tail through one of them, start 'swimmers' seed 1 block 4; at step 400 a cut from (36.5, 84.8) to (36.5, 52.8), width 4 | five small waves where there were four |
 | `hodge.hodge` | Watch Hodge begin | rule Hodge, start Random cells (called Random (1991) before) | noise, then waves |
 | `hodge.slow` | Make the cells climb more slowly | Hodge running, then `i` from 5 to 2, cells kept | the curls stay for about a second, then break up; after some 5 seconds irregular patches with few curls |
 | `eat.eat` | Watch the spirals form | rule Eat with its own start (1991, seed 1, block 20) | patches, then large spirals within half a minute (at 40 steps a second) |
@@ -202,7 +202,7 @@ Checked: I ran it, or read it in the source named. Reported: a search result or 
 | Spirals in slime mould and heart tissue, linked to arrhythmias | same | Checked |
 | Barkley 1991 | *Physica D* 49, 61 to 70, search result | **Reported** |
 | Waves held together by crowding known before | DESIGN.md: Krischer and Mikhailov 1994, abstract read by the builder | **Reported** |
-| Both halves of a swimmer regrow | DESIGN.md; the referee found 9 of 32 random visitor cuts give two, hence "if" | Checked by others, read by me |
+| Both halves of a small wave regrow | DESIGN.md; the referee found 9 of 32 random visitor cuts give two, hence "if" | Checked by others, read by me |
 | *When Time Breaks Down*, 1987 | search result | **Reported** |
 | Hodge, Eat, NLUKY, Tube: what they do | `model/rules1991.js`, WORDS.md, manual p. 186 to 205 | Checked |
 | Eat: spirals within half a minute | own run of the page's model, three starts, 1,200 steps, pictures looked at | Checked |

@@ -1,0 +1,34 @@
+[slot] waited 456 s
+[slot] load at the start: 4.3 6.5 6.6
+load 4.3
+big opening 7551 pictures in 7557 frames (0.1% left out), 1 late, longest picture 117 ms, chip 11.5 / 95.5 ms; seconds that lack more than 2%: 93: 54/60, 117 ms, chip 8.2
+   late in second 125:57
+   chip middle by second 7.9 8.6 8.4 8.7 8.3 9.1 9.1 9.1 10.9 12 12.6 9.8 10.7 13.4 13.6 12.1 12.3 11.5 11.5 12.4 12.9 10.4 10.3 11.2 13.4 13.1 13.7 13.8 13.6 13.3 14.2 14.1 14.1 14.2 14 13.6 14 12.1 11.4 12.3 12.1 13.3 13.9 12.5 12.5 13 11.9 13.6 13.4 12.6 13.8 13.4 13.8 16 13.6 13.4 11.1 10.6 10.4 10.6 10.4 10.4 14.1 13.2 21.1 14.6 12.1 12.9 13.6 13.9 12.1 14.1 12.4 13.1 13.6 13.7 14.3 14.7 13 14.4 13.3 14.1 21.4 61.9 10.4 10.8 10.5 10.4 10.4 10.4 10.4 10.5 10 8.2 9.9 10.9 10.4 10.4 10.5 10.5 10.5 10.4 10.5 10.5 10.4 10.5 10.5 10.6 10.5 10.5 10.5 10.5 10.5 10.4 10.5 11 11 10.7 10.7 13.3 11.5 12.2 12.1 12.4 14.5 13.7
+    {"script 50/99%":[0.2,3.2],"slowest":[[7.4,2,15],[4.6,1,16],[4.2,1,16.1],[4.1,1,11.3]],"size":"2560x1440","share":0.8,"frames whose sand was not full":1,"mode":"fall","act":0,"acts":{},"light and flat [clock, act, s, light, spread, lamp]":[],"words":"","errs":[]}
+big presses 1007 pictures in 1007 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.5 / 22.8 ms
+   late in second 16:46
+   chip middle by second 11.5 13.5 12.1 14.1 13.7 12.6 13.5 13.2 13.4 13.2 12.5 13.8 12.6 12.2 12.1 12 12.1
+    {"script 50/99%":[0.2,0.7],"slowest":[[8.3,-1,0.7],[8.2,-1,0.7],[8.2,-1,0.7],[8.1,0,15.8]],"size":"2560x1440","share":0.8,"frames whose sand was not full":0,"mode":"fall","act":-1,"acts":{},"light and flat [clock, act, s, light, spread, lamp]":[],"words":"","errs":[]}
+big up 418 pictures in 418 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.2 / 19.2 ms
+   late in second 6:57
+   chip middle by second 13.4 12.2 12.1 13.6 11.9 12.4 13
+    {"script 50/99%":[0.2,0.5],"slowest":[[0.5,-1,14.6],[0.5,-1,8.5],[0.5,-1,6.7],[0.5,-1,3.8]],"size":"2560x1440","share":0.8,"frames whose sand was not full":0,"mode":"fall","act":-1,"acts":{},"light and flat [clock, act, s, light, spread, lamp]":[],"words":"","errs":[]}
+big wheel 570 pictures in 570 frames (0.0% left out), 0 late, longest picture 17 ms, chip 9.7 / 19.8 ms
+   late in second 9:29
+   chip middle by second 13 12.9 12.6 10.7 9.5 9.4 9.5 9.6 9.5 9.4
+    {"script 50/99%":[0.2,3.1],"slowest":[[3.2,-1,0.8],[3.2,-1,0.9],[3.2,-1,1.1],[3.2,-1,1.3]],"size":"2560x1440","share":0.8,"frames whose sand was not full":6,"mode":"fall","act":-1,"acts":{},"light and flat [clock, act, s, light, spread, lamp]":[],"words":"","errs":[]}
+big pair 1318 pictures in 1318 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11 / 25.3 ms
+   late in second 21:57
+   chip middle by second 9.5 10.8 8.9 8.7 11 11.1 11 11 11.1 10.9 11 11 11 11 11 11.1 11.1 11 11 11.1 8.9 10.9
+    {"script 50/99%":[0.2,0.4],"slowest":[[4.1,-1,9.4],[0.5,-1,9.4],[0.4,-1,9.4],[0.4,-1,9.4]],"size":"2560x1440","share":0.8,"frames whose sand was not full":0,"mode":"pair","act":-1,"acts":{},"light and flat [clock, act, s, light, spread, lamp]":[],"words":"One ball stays near its set, and the other has flown away.","errs":[]}
+memory [273.2,273.4,17]
+page errors []
+load 4.7
+Seahorse Valley, width 0.01, 5000 iterations {"picture stands after s":3.9,"longest job on the chip, ms":22,"late":"0 of 960","longest":17,"at":[],"said":[1.6,"Calculating the new picture, which can take several seconds."],"steps":5000,"light":[58.3,36.4],"errs":[]}
+the neck, width 0.002, 5000 iterations {"picture stands after s":6.2,"longest job on the chip, ms":18,"late":"0 of 960","longest":17,"at":[],"said":[1.9,"Calculating the new picture, which can take several seconds."],"steps":5000,"light":[8.9,1.8],"errs":[]}
+the neck, width 0.002, 50000 iterations {"picture stands after s":7.3,"longest job on the chip, ms":26,"late":"0 of 960","longest":17,"at":[],"said":[3,"Calculating the new picture, which can take several seconds."],"steps":50000,"light":[8.9,1.8],"errs":[]}
+deep, width 1e-12, 50000 iterations {"picture stands after s":3,"longest job on the chip, ms":34,"late":"0 of 960","longest":17,"at":[],"said":[2,"Calculating the new picture, which can take several seconds."],"steps":50000,"light":[62.6,38.8],"errs":[]}
+the black heart, width 0.3, 50000 iterations {"picture stands after s":6,"longest job on the chip, ms":24,"late":"0 of 960","longest":17,"at":[],"said":[2.1,"Calculating the new picture, which can take several seconds."],"steps":50000,"light":[8.9,1.8],"errs":[]}
+page errors []
+[slot] load at the end: 4.1 5.2 6.0
+done

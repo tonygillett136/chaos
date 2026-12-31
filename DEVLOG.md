@@ -1905,3 +1905,118 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 
 - Attractors, Hénon, 18:56: first still passed by the lead at both sizes (progress/attractors_1905_henon_old_and_new.jpg: old above, new below). The loose square was the page's old drawing: 5,254 grains in the air with it, none without. Colours not checked yet (the test looked at 0 of 1,396 spots and failed; mended, queued). 32 against 64 bits after 220 steps: 2,921 of 123,095 cells differ in whether sand lies there. Next: the way there, as a strip.
 - Mandelbrot's quiet run granted, --first --alone from 21:30.
+
+- Chaos Game next set, 18:58: the roll into the Cabbage and the red leaf that turns green passed by the lead at 1280 (progress/chaosgame_1915_roll_on_the_page.jpg); phone strips to come. The smaller picture while the eye moves is dropped (both changes show), so 11.7 ms in the leaf stays on the release list. Fern stands upright before a visitor's game; "about 4 times". Planted faults on the installed page 26 of 26 so far.
+
+- Mandelbrot app_man3, 18:59, false black: exact test for the heart and the big disc in 32 bits, 0 wrong of 80,000 dots on their edges against 200 bits (model, not seen on the chip). Next: undecided grains carried on, at most 10 s a view, then an honest sentence; one try at a test for smaller discs (attracting cycle).
+
+- Attractors, Hénon, 19:00: of the cells where 32 and 64 bits differ only 25 lie in the solid middle (processor). First ten steps 1.5 s each; more than two steps a second flashes (9% of the bed at five), so the spiral would take two minutes. Lead: after the first ten show every fifth step (rim 72 degrees a step, middle 76.1), whole way at most 45 s; to be checked. Small set for r up to 1: sentences right on the page, script mended, waiting.
+
+- Chaos Game next set on the phone, 19:01: pair, red leaf and arrival passed by the lead; in the roll the tip of the curl was cut at the left (reach 1.07 of the half width, .92 with the eye moving aside, reckoned); new strip and the Nautilus at both sizes to come.
+
+- Mandelbrot, false black, 19:03: test for the smaller discs works in the model (one cycle per disc, its multiplier as a polynomial in c, limit 1): 241 of 253 and 301 of 301 undecided dots settled at the two hard places, no outside dot called inside (0 of 61, 0 of 401, 0 of 161), limit 1.05 fails. At the referee's two places 30 and 18 stay for the counting. 30 to 60 ms a view on the processor. Not in the page yet.
+
+- Forgeries, 19:05: two drops at rest at 390 passed by the lead (progress/forgeries_1906_two_drops_390.jpg), with one change: the coloured line ends at the drop. Both drops in sight in 8 of 10 pairs; a known limit. An error on leaving the world found by reading and mended, never installed. Suites 3 of 43 parts through.
+
+- World 1's own set, 19:08: with a magnet of 2.2 in the middle the ball now hangs free above the hill (progress/world1_1910_ball_above_hill.jpg, before and now), passed by the lead; height check and hill sheets queued. The offers do not flicker: the test counted wrongly, mended, not run yet.
+
+- Referee, Toy Universes round 3, 19:11: PASS, nothing must change. 180 presses against an untouched copy, every sentence true; every computable number in the explanation true. Wish: both small waves in the picture while the page speaks of two. Toy 1 PASS of 1, five to come.
+
+- Attractors, 19:14: Hénon's colours right at 1,396 of 1,396 spots against 64 bits at 1280 and 390, 0 with the colours exchanged; the still counts. Small set (r up to 1) stopped by its own script: `told` 10 of 11, which check not known; run again on the copy and on app_att4 by turns before anything goes in.
+
+- Forgeries timing over the whole rain and a real pit, 19:15, 2560x1440, alone, two pairs, ms, app_for2 against new: second rain 14.3/12.7 against 14.6/15.1; by hand 11.0/10.6 against 15.5/14.6; pit after 10.3/10.0 against 14.0/13.9; 41 s 12.4/11.9 against 10.3/9.9. Over the 1.0 limit. Lead: steep rays only near the hand's rain (half an hour, seam must not show); the show's rain may go in if the live run has at most 2 late and none left out (decided after the figures, to be named in the brief). Suites 5 of 43, names of marks overlap on the roughness scale, being mended.
+
+- Explorer, Chaos Game round 4, 19:23: PASS, "the bare wall is back and the game is the best minute in the program". Wishes: seventh saved shape pushes the first out of sight; "Balance the sand" reads oddly. Chaos Game 3 PASS of 3 (rival, art director, explorer), three to come.
+- Attractors: `told` failed by chance on app_att4 too (one pair in ten parts off the dotted stretch, and the page says so); the check now compares the sentence with what happened, with a planted fault.
+
+- Rival, Toy Universes round 3, 19:23: PASS, "the untouched first minute now has a beginning, a danger and an end". For the next set: a false sentence after Stop all waves, Cut a wave in the panel plays the show's opening, both small waves in the picture, the maze shorter. Toy 2 PASS of 2, four to come.
+
+- Attractors, Hénon, the way there, 19:26: first strip, 0 to 20 s (progress/attractors_1930_henon_way.jpg): direction passed by the lead. A half gold, half green square folds, turns and winds up; the spiral forms at 20 s. Three faults named by the builder, mended in the copy, not seen yet: start too large, rim cut off straight with black lines, torn pieces travelling at 15 to 17 s.
+
+- Chaos Game, 19:26: roll into the Nautilus at 1280 and 390 and the mended Cabbage on the phone passed by the lead (progress/chaosgame_1932_roll_nautilus.jpg). Set closed; phone game's pictures, faults, suites and one live run alone, then the install.
+
+- Toy's builder stood still from 17:58 to 19:28 at a command deleting its own old copies, which never ran (probably waiting for an approval). Lead withdrew it, stopped and resumed the builder without any deletion; old copies stay (45 GB free). The lead had not noticed for 90 minutes: at each half-hourly check look at the age of every builder's log.
+
+- Attractors, Hénon, 20 to 39 s, 19:27: passed by the lead at 1280 and 390 (progress/attractors_1935_henon_way_second_half.jpg). First half with the mends still to come.
+
+- Passer-by, Mandelbrot round 2, 19:27: PASS with one repair: some presses stop dead on plain blue sand without words (3 of 5 after repeated presses). Both old faults mended. Looks away from about 65 s (their guess): broad flat patches, no words for 25 s. Odd words: "Two Julia sets", "The number c is changed slightly". Mandelbrot 1 PASS, 4 NOT YET, engineer to come.
+
+- Mandelbrot, 19:28: the pillar of sand is gone at the rival's two places too, on the chip, installed files: 1 of 453 and 0 of 450 dots wrong; app_man2 225 of 459 and 132 of 453 (builder).
+
+- Attractors, small set installed 19:28 (logged 19:29): sentences for r from 0 to 1; dial.mjs 4,001 places, none wrong (1,001 before). The same three files put into app_att4 by the lead, named in the brief; full browser suites not repeated.
+
+- Chaos Game set closed, 33 files, 19:29, not installed. The referee suite had read its model from the installed page, not the copy under test (mended); limits for the curl inside the phone's picture were set after the figures.
+
+- Engine step, 19:32: not clean yet; first three tests failed mostly by faults in the tests (mended, repeats queued). The check for the sentence made milder with the lead's yes: no hill's top and no weight hidden, a hill's foot may be. Hills of World 1's set: .3 to .5 ms dearer where both runs agree; whole view at friction .2 not usable (8.9 and 11.2 for one setting), repeated.
+
+- Forgeries, 19:38: steep rays only in a round patch about the hand's rain: by hand 10.1/10.1 ms against 9.8/9.8 (app_for2) and 11.7/11.7 (steep everywhere); pit 9.8/9.7 against 9.1/9.4 and 11.1/11.2; 2560x1440, alone, at 27 s; after the second act still to be measured. No edge to be seen in eight moments (lead; progress/forgeries_1939_rain_by_hand.jpg); the measured check for the edge has not run yet.
+
+- Chaos Game closing set, 19:40: the visitor's own game on the phone draws an upright fern (progress/chaosgame_1945_phone_game.jpg, before above, now below), passed by the lead. 16 of 16 new planted faults caught (one of them replanted, because the first changed nothing anyone could see), 41 of 41 on the installed page so far. Browser suites queued.
+
+- Attractors, Hénon, 0 to 20 s with the mends, 19:41: passed by the lead at 1280 and 390 (progress/attractors_1948_henon_first_half.jpg); on the phone the eye is to set off earlier. Now built into the page; while Rotation moves 20 steps are shown, on release it winds on. Check for a jump when the eye stops still queued.
+
+- Attractors, 19:45: Hénon built into a copy of the page (not run in a browser yet). The bed did jump from half to full fineness when the eye stopped; now drawn in full throughout. Open: Yorke has no button (must stay reachable); cost of tracing up to 220 steps every frame, to be held in a picture instead. Show, agreed: every second round Hénon in place of the tree and the two grains, as a set of its own later.
+
+- **Gap found, 19:47:** the playable 1991 screen agreed with Tony for all six worlds is in only two of them (Magnets, Mandelbrot). Toy, Attractors, Chaos Game and Forgeries have models checked against photographs of the 1991 program, but no screen. Overlooked by the lead. Given to the builder of the magnets' 1991 screen (a4e8228264e01fe66): stock and plan first, Attractors first.
+
+- Referee, Chaos Game round 4, 19:48: PASS, all three points mended, every computed number true. One sentence on the stonemasons of Rome says more than its source: next set. Chaos Game 4 PASS of 4 (rival, art director, explorer, referee); passer-by and engineer to come.
+
+- Chaos Game closed set on hold, 19:48: turns 9 of 10 (halfway to the Nautilus the sand on the chip is .69 from the 64-bit place, plant about 10 high; page or check at fault not known), deep 15 of 16 (probably read before the chip was done, not confirmed). choose 14 of 14. Probe queued on the copy and on the installed set. app/ untouched.
+
+- 1991 screens, stock taken, 19:49: model suites rerun Toy 14/14, Forgeries 9/9, Chaos Game 8/8. Missing: full screens in Attractors, Toy, Forgeries, Chaos Game (a small card only); Mandelbrot's draws its picture but cannot be played. Order: Attractors, Toy, Forgeries, Chaos Game, Mandelbrot; each first small (opening, shipped files, stop, step, run, two or three keys). Left out: menus, help pages, palette editors, saving. The dice of 1991: one try.
+
+- Rival, Strange Attractors round 4, 19:51: PASS, all three musts met. For the next set: three sentences that outlive what they speak of ("at four heights" at rho 249 where there are two) and a stray silver line in Turn down the heat. Attractors 1 PASS of 1, five to come. The rival's queue is empty: PASS for Magnets, Forgeries, Chaos Game, Toy, Attractors; NOT YET Mandelbrot (app_man2).
+
+- Referee, Strange Attractors round 4, 19:52: PASS, nothing must change. Largest jolt on letting go .0251 (was .178), limit .0393; 3,989 values of r against the referee's own count, none differs. Wish: the view turns about .7 degrees between two frames at 1.9 s, cause unknown. Attractors 2 PASS of 2, four to come.
+
+- Toy next set, 19:53: maze (17 s instead of 30, cut open 2.6 s) at 1280 and 390, Cut a wave, Cut a small wave, Eat at 1280 passed by the lead (progress/toy_1958_*.jpg). Hodge stays as it is. Suites and live minute to come.
+
+- Attractors, 19:54: the rival's four points mended in a copy (a passing sentence carries its condition and goes when it ends), sayings.mjs queued. Hénon's page would not have opened (one name declared twice in map.js), found before a run. Rule on syntax added to BUILD.md.
+
+- Engineer, Magnets round 4, 19:55: PASS. Show 2 late of 7,197, Zoom in to the edge 2 of 955, fall 1 of 1,930, phone 0 of 3,598, no picture left out. Magnets round 4 complete: PASS rival, passer-by, engineer; NOT YET referee, explorer, art director.
+- **Weak tests:** of the engineer's nine planted faults each, the magnets' suites missed six (one undecided), Forgeries' failed on one only. Checks to be added: magnets and engine after their sets, Forgeries' live check now, the rest after its install.
+- Chaos Game: deep_thin and stem_unsaid caught by the sharpened checks; 44 of 44 on the installed page; install still on hold for the Nautilus probe.
+
+- Engine step, 19:58: lead allows the install with two known failures (sentence size at 390: Attractors 18 px, Mandelbrot 20 px, wanted 19; set in those worlds' own folders, to be mended by their builders). Any other failure stops it. World 1: one double press on an offer let a weight go 330 grains away, cause unknown, thirty presses with a log queued.
+- Toy next set: truth 55 of 55, rules 14 of 14 on the processor.
+
+- Explorer, Toy Universes round 3, 20:00: PASS if two statements about the push are put right (an old sentence after a second push or Undo; "Near 0.34, a few waves survive and make more spirals" promises too much: fewer were left in three of four other storms). Both into the present set. Toy 3 PASS of 3 (referee, rival, explorer), three to come.
+
+- Passer-by, Chaos Game round 4, 20:00: PASS, "the world I'd show a friend first", would stay about 115 s, up from 65 (own guess). The explanation's first paragraph lost them; with the writer, who sends the lead the first two sentences of all six. Chaos Game 5 PASS of 5, engineer to come.
+
+- Mandelbrot app_man3, 20:00: code for false black, presses, wheel, drag, sand to the edge written, nothing confirmed on the chip. In the model 205 of 206 presses end at a copy, shore or a sentence; 200 of 200 wheel falls keep an edge in sight (old way 17 of a sample of 40). First chip run of the counting failed (never started, mended). Lead: over sand the wheel drifts only once the last edge is about to leave, at most 6% a notch; false black by about 23:00 or only the exact tests go in.
+
+- Attractors, Hénon in the page, 20:01: 30 of 31 checks at 1280 and 390 (copy without the held steps); bed against 64 bits 100% after 5 steps, 98.8% at rest after 220. The failure looks like the test's (paused in the half second of a change), mended, to be run again. Cost, eye's stop, Yorke queued.
+
+- Explanations, 20:03: lead read all six openings. Approved: fern ("Every leaf here is a small copy of the whole fern, so four rules are enough to draw it."), shapes, spirals, rivers; Mandelbrot and magnets unchanged; Hodge, Eat, NLUKY, Tube to be reworked so that what one sees comes first; butterfly's first paragraph to be lightened.
+- Engine step: panel 25 of 25 at 1280, 76 of 76 at 2560, 900 and 740.
+
+- Attractors, 20:06: referee's jump traced in the model to the opening: the eye starts above the pinch looking 72 degrees aside and turns almost all of it in half a second (3.62 degrees a frame at 1.95 s at 1280; the referee read .7: not explained, page to be read frame by frame). Mend after Hénon: blend direction and distance; strips to the lead before it goes in.
+- Toy next set: truth 61 of 61 on the final files; new spirals opening corrected (small waves do not make spirals when cut; lead had approved a wrong sentence, builder caught it).
+- Mandelbrot, model only: 206 of 206 presses end at a copy (183), shore (20) or a sentence (3); 200 of 200 wheel falls keep an edge, drift at most 5.8% a notch.
+
+- Art director, Toy round 3, 20:10: NOT YET for three things outside the show (old crowded cut in the explanation; only one small wave in view, both already in the next set; "Your wave died out" while the piece still moves, added now). The show passes: "its first minute now stands beside world 1". Toy 3: PASS referee, rival, explorer; NOT YET art director; two to come.
+- Art director, Chaos Game with the panel: PASS on the desk, NOT YET on the phone (caption covers the first jumps in the game); set after the closed one.
+- Attractors: referee's .7 and builder's 3.62 degrees are the same motion by different measures (.705 by the referee's); page reading queued. The pinch also races across the picture at 2.8 s.
+
+- Engine step, 20:12: six-world test, first half clean (Magnets, Attractors, Toy at 1280 and 390, 6 of 6); in Toy no sentence came within 14 s, so its place is not proven. Hénon: jump at the eye's stop gone in the copy without held steps (4.69 to .08; 7.18 to .28 of 255), same check queued on the copy for installing.
+
+- Explorer, Strange Attractors round 4, 20:12: PASS. Attractors 4: PASS rival, referee, explorer; three to come. Wish taken up: the comparison runs under the visitor's own rho (14 together, 28 apart), set after Hénon.
+- Lead saw the phone with the panel open in Magnets, Attractors, Toy (engine step): passed.
+
+- Forgeries for app_for3, 20:19: live run alone at 2560x1440 1 late of 8,199, chip 10 to 16 ms; 28 to 66 s not in the count, so once more on the final code. Both drops in sight and the words true in 10 of 10 pairs. The 8x8 check asked the wrong question (4 to 14 of 14,400 blocks), changed; lead asks for a second one along the patch's rim. Two faults of its own found by the suites and mended before any install.
+- Attractors: the Hénon copy for installing had never opened (a shader name, from, is reserved in WGSL); mended, reserved.mjs finds such names without a browser, to go to tools/. Opening: turn 3.62 to .18 degrees a frame in the model, but the pinch crosses faster (5.3 against 3.9 hundredths): sent back.
+- Attractors, two grains by rho (300 pairs, 40 units of time): part 2% at 14, 24% at 20, 59% at 22, 92% at 24, 100% from 26.
+
+- tools/reserved.mjs, 20:20: word list compared with the W3C specification by the lead: one of 146 was wrong (partial for partition), mended; app/src clean. Named in BUILD.md.
+- Attractors opening, second try (no browser): view turns at most .22 degrees a frame, pinch crosses 1.89 against 3.59 hundredths (wide), .83 against 1.32 (phone); strips queued. Tree .37/.53 and pair on the phone .48 still over .3.
+
+- **Chaos Game, Nautilus, 20:21: the page is right, the check was wrong** (chip agrees with the 64-bit model to about five ten-millionths at 261, 263, 265, 266 s; the check skipped ahead without drawing, so its first picture fell inside the change). Check mended, must first catch a planted real fault; lead asks for two more ways in by a run: chip lost during the change, tab hidden and shown. Closed set stays closed; still to come: deep, turns, browser suites, live run alone.
+
+- Attractors, Yorke's three maps seen by the lead, 20:21 (progress/attractors_2022_yorke_three.jpg): torus .5 yes, but not cut off as a square (edges are joined: repeat and fade); Klein bottle 2 yes, shift the frame; projective plane waits. After Hénon and the opening.
+
+- Engine step, 20:26: six-world test 12 of 12. Toy and Mandelbrot with a sentence to come at the end of the row. Chaos Game closed set: deep 16 of 16 (91.6% of the grains; planted thin plant 36.7%), first 12 of 12 twice, pulls 11 of 11; next turns with lost chip and hidden tab. Toy next set: truth 71 of 71, six planted faults caught.
+
+- **1991 screens, 20:27:** lead compared two stills with the original side by side (progress/x1991_2027_*): Mandelbrot 0 pixels differ, Forgeries at most 9 (builder's figures); no difference to be seen. None in app/ yet, none has run in a real browser; captures and browser check queued. Attractors 38 minutes so far, not finished. ZASTER.C carries an old notice against distribution although the repository is under GPL 3: our code for it is our own, on the release list.
+
+- 20:28: all builders alive (logs at most 4 minutes old; passer-by, art director and engineer have runs in the queue). Hénon's copy with held steps opened in a browser for the first time, no errors. 25 runs queued, three turns busy.

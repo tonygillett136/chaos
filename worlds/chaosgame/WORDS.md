@@ -4,6 +4,16 @@ Old words are quoted exactly from the round 3 version. Buttons that all worlds s
 
 Words used throughout: **sand**, **grain**, **jump**, **rule**, **plant** (or **shape** when the rules make no plant). Not used: hop, handful, home, wind as a rule, stamp.
 
+## After round 4 (replaces the present lines)
+
+| Where | Present words | New words |
+|---|---|---|
+| Button under More, Change the rules; acts on the whole shape | Balance the sand | Even out all the sand |
+| Note there, only for plants with a stem | The sand on the stems is spread evenly. | Delete. The explanation page says it. |
+| Saved, the seventh shape and every one after it | Saved. Press its picture at the left to come back to it. | Saved. Only your last six shapes are shown at the left. |
+| Saved, up to the sixth | Saved. Press its picture at the left to come back to it. | unchanged |
+| The show, 31.8 to 40.4 s, one line for both (for the set after the closed one) | More sand falls in a different place. / The sand still forms the same plant. | Wherever the sand starts, it forms the same plant. |
+
 ## The show (`words.js`)
 
 | When | Old words | New words |

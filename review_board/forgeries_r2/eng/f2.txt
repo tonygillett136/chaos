@@ -1,0 +1,57 @@
+[slot] waited 320 s
+== bench /private/tmp/claude-501/s/596039168403/scratchpad/for2out fields,taken,second,shore,own,quiet,calm
+ok   left alone: first one drop fewer, then as many drops elsewhere, then the ridge Your turn. Hold to make it rain, or click to let go of one drop. | The same rain falls again, but with one drop missing. | One drop of 192,000 was left out. The rivers ran in t
+ok   one drop is left out both times, and the storm is another the second time [["One drop of 192,000 was left out. The rivers ran in the same places.",0,7,[78585],2],["Just as many drops fell, but in different places. About 37% of the rivers ran somewhere els
+ok   the first moves next to nothing, the second a good part [0,0.37064918587439205]
+ok   it is still the show, with nothing to undo, and the ridge is offered {"said":[["Your turn. Hold to make it rain, or click to let go of one drop.",null,7,[],1],["The same rain falls again, but with one drop missing.",null,7,[],1],["One drop of 192,000 was 
+ok   and there two drops part ["The two drops started side by side and ended up in different rivers, with a hill between them.",true,0.46078370075129826]
+ok   second: no complaint 
+ok   a visitor who comes in the middle gets the finding, and the show stops there ["yours",7,0,"Two drops on a ridge can end up far apart. To see it, press Drop two on a ridge."]
+ok   a second drop left out is called another, not one fewer A different drop was left out this time. The rivers ran in the same places.
+ok   taken: no complaint 
+ok   no sound object before Sound is pressed []
+ok   the press makes one, and it runs [["running"],"the press took 161.0 ms"]
+ok   pressed again it sleeps ["suspended"]
+ok   quiet: no complaint 
+ok   the two numbers of this sand can be read ["4","2.00"]
+ok   another number typed: that sand, the same rain, one Undo {"seed":17,"H":0.8,"relief":0,"depth":1,"storm":7,"slider":0,"said":"The sand has changed. The same rain falls on it."}
+ok   a dimension typed: rough sand of that dimension, and the slider follows {"seed":17,"H":0.67,"relief":0.01867,"depth":2,"storm":7,"slider":6,"said":"The sand has changed. The same rain falls on it."}
+ok   what is out of range is refused in words, and the old number stands again [{"seed":17,"H":0.67,"relief":0.01867,"depth":2,"storm":7,"slider":6,"said":"Please type a number from 2 to 2.50."},["17","2.33"],{"seed":17,"H":0.67,"relief":0.01867,"depth":2,"sto
+ok   Undo brings the number back too ["17","2.00"]
+ok   fields: no complaint 
+ok   from where they enter their rivers both ways lie in deep water [0.932,0.972]
+ok   planet is a picture of the land one has 
+ok   mountain is a picture of the land one has 
+ok   map is a picture of the land one has 
+ok   sand is a picture of the land one has 
+ok   own: no complaint 
+ok   a shorter ruler finds a longer shore [1.99,2.22,2.53]
+ok   the land waits while its shore is measured, bit for bit 90579449,4674 / 90579449,4674
+ok   shore: no complaint 
+ok   a round lake a quarter wide each way measures its circle 1.5705
+ok   less motion: the eye holds still through the rain ["0.03,0.315,-0.47000000000000003","0.03,0.315,-0.47000000000000003","0.03,0.315,-0.47000000000000003","0.03,0.315,-0.47000000000000003"]
+ok   calm: no complaint 
+31 of 31 passed
+== hard 
+ok   lost and made again: the same land, bit for bit 3569140913,2145 / 3569140913,2145
+ok   and it goes on 
+2 of 2 passed (13 expected)
+== hard 
+ok   full fineness to begin with 2560
+ok   no sound before it is asked for {"state":"none","out":0,"on":false}
+ok   sound once asked for {"state":"running","out":0.7808657884597778,"on":true}
+ok   quiet: no sound at all {"state":"suspended","out":0,"on":true}
+ok   nor if it is asked for while quiet {"state":"suspended","out":0,"on":true}
+ok   and back afterwards {"state":"running","out":0.7800875902175903,"on":true}
+6 of 6 passed (13 expected)
+== away 
+ok   a tap while the device is away: the drop is let go when it is back {"seed":4,"relief":0,"depth":1,"busy":0,"chip":true,"step":4728,"found":true,"out":0,"errs":[]}
+ok   Different sand while the device is away: it comes {"seed":5,"relief":0,"depth":1,"busy":0,"chip":true,"step":329,"found":false,"out":0,"errs":[]}
+ok   a link opened while the device is away: its sand comes [{"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":526,"found":false,"out":0,"errs":[]},{"seed":5,"relief":0,"depth":1,"busy":0,"chip":true,"step":317,"found":false,"out":0,"errs":[]}]
+ok   Undo, and the device goes 0 ms later: the old sand comes back and the Undo counts once {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":859,"found":false,"out":0,"errs":[]}
+ok   Undo, and the device goes 5 ms later: the old sand comes back and the Undo counts once {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":863,"found":false,"out":0,"errs":[]}
+ok   Undo, and the device goes 40 ms later: the old sand comes back and the Undo counts once {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":882,"found":false,"out":0,"errs":[]}
+ok   Undo, and the device goes 120 ms later: the old sand comes back and the Undo counts once {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":812,"found":false,"out":0,"errs":[]}
+ok   one drop left out, and the device goes while the rain is made ready: it still comes {"seed":4,"relief":0,"depth":1,"busy":0,"chip":true,"step":3634,"found":false,"out":1,"errs":[]}
+8 of 8 passed
+done

@@ -16,6 +16,8 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Starting pattern, only under that rule | Swimmers | Four small waves |
 | Help for "range" | Further: bigger swimmers. | Higher values make the small waves larger. (The rest of that help is in the table below.) |
 | Two different counts | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the shifted one. | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the one beside it. |
+| A rule chosen over running waves, and the page works out that they would stop (Eat) | Everything stopped under this rule, so a new pattern has started. | The old pattern would soon have stopped under this rule, so a new one has started. |
+| The same, when everything really has stopped (other rules) | Everything stopped under this rule, so a new pattern has started. | unchanged |
 | Explanation page, The maths | For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. | For the small waves, *b* is 0.07 and *g* is 2.5. |
 
 ## The shows (`scenes.js`)
@@ -49,7 +51,8 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Two swimmers from one | Two now. Both halves have grown whole. | Both halves have survived, so there are two small waves instead of one. |
 | Swimmers chosen, once there is at least one small wave (before that, no line) | Small waves that swim. Cut one from nose to tail. | Swimmers are small waves that travel on their own. Try cutting one from front to back. |
 | Press: a ring starts (only if active cells still differ from the same pattern run without the press) | A pinch of sand, and a ring runs out. | You started a new wave, which spreads out as a ring. |
-| Press: nothing came of it (only if no active cell differs from the same pattern run without the press; for other cases see the next row) | It went out. Sand that has just fired must rest. | Your wave died out. Try a place where the sand is flat. |
+| Press: nothing came of it (the sand raised by the press has sunk again, no wave was passing there, and no active cell differs from the same pattern run without the press) | It went out. Sand that has just fired must rest. | Your wave died out. Try a place where the sand is flat. |
+| Pressed where a wave was passing, and the waves are the same as without the press | (none) | A wave was passing here, so your press changed nothing. Try a place where the sand is flat. |
 | After "Stop all waves", when all is still | (none) | All the waves have stopped. Press anywhere on the sand to start a new one. |
 | Push, some seconds later, the number has changed | (none) | There were ${a} spirals before the push, and now there are ${b}. (a is 1: "There was 1 spiral before the push, ..." b is 1: "... and now there is 1." b is 0 while waves still move: "... and now there are none.") |
 | Push, the same number as before | (none) | There are ${a} spirals, as many as before the push. (1: There is 1 spiral, as before the push.) |
@@ -97,7 +100,7 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 | Raising "crowding" a lot | Turned up slowly. | The pattern will change slowly. |
 | Group | (none) | Push all the sand |
 | Its number | (none) | Strength (spoken: Strength of the push, from 0.1 to 0.8) |
-| Help for the number, under Spirals with its own numbers | (none) | At 0.1, almost nothing changes. Near 0.34, a few waves survive and make more spirals. From 0.4, all waves stop. |
+| Help for the number, under Spirals with its own numbers | (none) | At 0.1, almost nothing changes. Near 0.34, a few waves may survive, and they sometimes make more spirals than before. From 0.4, all waves stop. |
 | Help for the number, under any other rule or numbers | (none) | How hard all the sand is pushed at once. |
 | Its button | (none) | Push |
 | Group | How the bed starts | Starting pattern |

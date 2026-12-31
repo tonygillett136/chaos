@@ -247,3 +247,21 @@ Another bed, or another moment, may decide differently; the page goes by what th
 8. Two remarks of the engineer's, for the editor: "Swimmers" and "small waves" are two names for one thing, and "the shifted one" could be "the one with the moved cut".
 9. Swimmers chosen by name over running waves: the rule is turned up over about 22 seconds and nothing says so. The line exists ("The pattern will change slowly.") and is said when crowding is changed by hand; it should be said here too.
 
+
+## Set 4 (31 December, in scratch; app_toy3 is the frozen set 3)
+
+Asked for by round 3 (referee, rival and explorer PASS). Everything below was measured on the processor unless it says "seen".
+
+- **Sentences go with the sand.** `replies.js` holds all replies. Whatever changes the sand clears the sentence before it; only pausing and the end of a story run again leave it. 42 actions against all standing sentences (`truth.mjs`, stale).
+- **No count in rough sand.** After a push every broken edge has two loose ends: up to 180 "spirals" were counted in beds that later held 14. No number, in the panel or in a sentence, for 400 steps after a push and 160 after a start or a change of rule. After that it may still fall by one or two when spirals really meet.
+- **"Cut a wave"** plays the show's opening: start "long", seed 1, block 20; one cut of width 18 from (66, 60) to (66, 110) at step 250. "Make the cut slightly to one side" keeps its old bed.
+- **Two halves stay in the picture** while the page speaks of two, in "Show me" and after a visitor's own cut (1280 and 390, with and without the panel).
+- **The maze act** lasts 17 s instead of 30. The maze closes a gap in 4 to 8 steps, half a second at its usual pace, so the bed slows to 1.4 steps a second round the cut. The gap stays open for 2.6 s.
+- **Eat looks ahead.** A copy runs on the processor, 4 ms a frame. If everything would stop, the new start comes within .6 s and the page says so. Said 18 times in the test, each time truly.
+- **Hodge** runs its first 96 steps at four times the pace. Seen: still a blue tangle after 4 s. Left as it is by the lead's decision.
+- **Slow changes are announced** when they take more than 3 s.
+- **"Small waves"** replaces "Swimmers" on the page; links and code keep the old name.
+- **The ring in two colours at 45 s is no fault:** five remnants of the push grew, met and joined, each in its own colour.
+- **The card pictures** dated from before the sand had one colour per rule. `thumbs.mjs` now takes each from the rule's own start; run it again whenever the look changes.
+
+For the set after: one cell by hand (paused and close, under the 1991 rules); "Stop all waves" is missing for some seconds after Undo (reported by the explorer, not yet looked at); new openings for Hodge, Eat, NLUKY and Tube; pushing only where the finger is, and pressing twice (wishes).

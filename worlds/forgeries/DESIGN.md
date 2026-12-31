@@ -323,3 +323,12 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Pause** now also stops the second rains, and holds everything the eye does by itself.
 - **When two drops have parted the words come while both can be seen.** The drop rests just inside the land's edge, for the outermost strip always lies outside the picture; its line runs on.
 - **Wish for later:** rain on the ball itself.
+
+## No pile on the chip, a patch of careful rays, and drops that rest in sight (31 December, 19:52, working copy for app_for3)
+
+- **Never more than two pictures on the chip.** The engineer found that after "Leave out one drop" at 2560x1440 the picture ran some five frames behind the hand for four seconds, though hardly a frame was late. Now a third picture is held back until one is done, and the time it stood for is added to the next. A held picture touches nothing, not even the canvas size.
+- **The gauge and the rain go by how long the chip had with a picture,** from its call or from the end of the one before, whichever is later, so that waiting is not counted twice; late frames still count as well. Over 15.5 ms the rain takes a step less, over 16.7 ms for a while the picture gets smaller, also during a rain that is down to its fewest steps.
+- **The steps of the second rain are spread by cost:** about 7.5 a picture at the start, about 5.5 in the last fifth, for more water makes each step dearer. 14 seconds as before.
+- **Careful rays only where the hand has rained.** Rays fit for walls of 2.6 in 1 cost up to 4 ms at 2560x1440 when all of them go so. They now go so only inside one round patch about the hand's rain, and no step from outside leads past its edge. Whoever rains all over the land has the whole land in the patch.
+- **A visitor's drop rests where one picture can show both,** and its line ends there. It used to run to the edge of the land, outside every picture. What is said, and the distance, speak of the two as they lie: "in different rivers" only if each lies in its river there. The search prefers a view with the ball's own width of air beside it.
+- **The lead widened the limit for the dearest moment** from .3 to 1.0 ms over app_for2 on 31 December at about 18:55, on condition that the live run has at most 2 late frames and none left out: the .3 had stood in for that before pictures were held back.

@@ -60,4 +60,13 @@ Pictures looked at: 24 at 1280x720 and 24 at phone size. This is the most beauti
 
 ## Not checked
 
-My nine planted faults (written, waiting for a turn; I will send the result), the builder's 26 still to run, clouds in old links, a chip on which the water itself is slow, a real phone, Safari, a really hidden tab, the sound by ear.
+The builder's 26 still to run, clouds in old links, a chip on which the water itself is slow, a real phone, Safari, a really hidden tab, the sound by ear.
+
+## Added 31 December, 19:55: my nine planted faults
+
+All nine in at once in a private copy; the suites `bench`, `touch`, `hard` (lost and sound), `away`, `clumsy`, `whole` and `live`.
+
+- **Caught, 1:** Redo does nothing (`bench`).
+- **Shown but not judged, 2:** the rivers are never heard, and the show begins again with the same storm. `live` prints "rivers 0, 0, 0" and "the show began again with storm 7", and fails neither.
+- **Not caught, 6:** Faster does nothing; the hand's rain falls on the other side of the land; Shift rains instead of turning; the wheel goes the wrong way; a kept land does not come back when its picture is pressed; after a lost device the drop left out falls after all.
+- **Two failures I cannot place yet:** `clumsy`, visit 1: "Cannot read properties of null (reading 'wipe')"; `whole`: "prepare builds every pipeline", 21. They may come from my faults or from the page. I have to run both on the clean set to know. From the code (inferred): `compare` in `world.js` wipes the picture without asking whether there is one, when it already knows the answer.

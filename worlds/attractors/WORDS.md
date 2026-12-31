@@ -4,6 +4,36 @@ Old words are quoted exactly from the round 3 version. Buttons that all worlds s
 
 Words used throughout: **sand** and **grain**, **path** (what one grain follows), **turn** (once round a wing), **height** (how high a turn rises), **chaotic**, **logistic map**, **tree** (the forking diagram, explained once as a bifurcation diagram). Not used: storm, tops, dial, dust, pinch, hop, strand.
 
+## After round 4 (replaces the present lines)
+
+| When | Present words | New words |
+|---|---|---|
+| "Try a tiny change": from the moment the two grains and the dotted line appear until the grains separate | Two grains start in almost exactly the same place. Watch how long they stay together. / The two grains will probably separate somewhere along the dotted line. | Two grains start almost together and will probably separate on the dotted line. |
+| "Start them closer" | (its two texts, then the forecast) | unchanged; the forecast goes the moment the grains separate |
+| The butterfly's tree, rho about 105 to 142, while the gap near 100 is in view | For a moment, the path repeats itself. | The gap in the sand is where the path repeated itself for a short time. (If the gap cannot be made out: For a short time, the path repeated itself.) |
+
+## With Yorke's buttons (after Hénon and the opening; not built yet)
+
+| Where | Present words | New words |
+|---|---|---|
+| Button that leads from a lying picture (tree, logistic map, Hénon, Yorke) to the sand in the air | Show flying sand | Back to Lorenz |
+| Yorke's torus, shown repeated beyond its edges | This is Yorke's map on a torus. A point that leaves at one edge comes back at the opposite edge. | On Yorke's torus, the left side joins the right and the top joins the bottom, so the picture repeats in every direction. |
+
+## The Hénon picture (not built yet)
+
+| When | New words |
+|---|---|
+| At the start, during the ten slow steps | At each step, the same rule bends and turns the sand. |
+| When the ten slow steps are over, once | From here on, you see only every ${nth} step. (nth in words: second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, eleventh, twelfth.) |
+| The same, when every step is still shown | No line. |
+| Later, once the spiral can be seen, if the middle winds up by more than one whole turn and nearly all the sand along all four sides goes (rotation 0.8 to 2.2 in the model) | The middle winds up into a spiral, and the edges are torn away. |
+| The same, if the middle winds up but only parts of the edges go (3.1 and 3.4 in the model) | The middle winds up into a spiral, and much of the sand further out is torn away. |
+| The same, if the middle does not wind up (0.4, 2.5, 2.7 and 3.8 in the model) | No second caption. |
+| If there is room for one caption only (with the second sentence that is true, if any) | At each step, the same rule bends and turns the sand. The middle winds up into a spiral, and the edges are torn away. |
+
+The builder tried 16 settings in the model. For the settings between them, the page works out which case is true.
+Not said: that the sand gets mixed, or anything about single grains near the edge.
+
 ## The flying sand (`show.js`, LINES and `caption`)
 
 | When | Old words | New words |

@@ -7,8 +7,8 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Think of the sand as divided into small patches. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.",
-          "The rule says nothing about spirals, but they appear whenever a wave is broken. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a wave therefore usually leaves you with two spirals, one for each end."
+          "Spirals form here when a long wave is broken, because each broken end usually curls round into the sand behind it. The sand passes each wave on from one small patch to the next. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.",
+          "The rule itself says nothing about spirals. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a long wave therefore usually leaves you with two spirals, one for each end. A small wave that is cut in two can grow back into two whole waves instead."
         ]
       },
       {
@@ -28,13 +28,13 @@ export default {
             "show": "cut"
           },
           {
-            "title": "Make the same cut slightly to one side.",
-            "text": "The page runs two copies of the same wave at once, and in the second the cut is slightly to one side. Gold marks where the two differ, and after a while the page tells you how large the difference is.",
+            "title": "Make the cut slightly to one side.",
+            "text": "The page runs two copies of the same sand at once, and in the second the cut is slightly to one side. Gold marks where the two differ, and after a while the page tells you how large the difference is.",
             "show": "shift"
           },
           {
-            "title": "Watch the small waves swim.",
-            "text": "Here the number called crowding is higher. Raised sand then holds back the sand around it, and only small waves survive. Each keeps about the same size and travels on its own.",
+            "title": "Watch the small waves travel.",
+            "text": "In this version of the rule, raised sand holds back the sand around it, and only small waves survive. Each keeps about the same size and travels on its own.",
             "show": "swim"
           },
           {
@@ -55,7 +55,7 @@ export default {
           {
             "formula": "d*v*/d*t* = *u* − *v*"
           },
-          "With *g* = 0 this is a model that Dwight Barkley published in 1991. Under More, *b* is called threshold, *a* wave width, *e* delay and *g* crowding. *S* is an average of *u* around the patch, and range sets how far it reaches. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.",
+          "With *g* = 0 this is a model that Dwight Barkley published in 1991. Here *b* is a threshold, *a* sets the width of the waves, *e* is a delay, and *g* is the strength of the crowding, which holds a patch back. *S* is an average of *u* around the patch. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.",
           "A real reaction has many more substances in it, and heart muscle is more complicated still. The left edge of the sand is joined to the right edge and the top to the bottom. The heights of the dunes, the colours and the sliding of the grains are ours, and the rule never looks at them."
         ],
         "read": [
@@ -93,7 +93,7 @@ export default {
           },
           {
             "title": "Make the cells climb more slowly.",
-            "text": "The number called Increment is what a climbing cell adds to the average of its neighbours. When it is lowered from 5 to 2, a cell takes more than twice as long to go from 0 to the top and back, and the neat spirals break up into irregular patches.",
+            "text": "Normally a climbing cell adds 5 to the average of its neighbours. Here it adds only 2, so it takes more than twice as long to go from 0 to the top and back, and the neat spirals break up into irregular patches.",
             "show": "slow"
           }
         ]
@@ -139,7 +139,7 @@ export default {
           },
           {
             "title": "Let every neighbour eat.",
-            "text": "Normally only one neighbour, picked at random, can eat a cell at each step. When the setting called Deterministic is switched on (1), any of the eight can. The pattern then settles within a few seconds and stays very fine.",
+            "text": "Normally only one neighbour, picked at random, can eat a cell at each step. Here any of the eight can, and the pattern settles within a few seconds and stays very fine.",
             "show": "every"
           }
         ]
@@ -148,7 +148,7 @@ export default {
         "head": "The maths",
         "closed": true,
         "text": [
-          "The kinds are numbered from 0 to *m* − 1, where *m* is 9 at first and is called MaxEat on the page. A cell takes the next number if the neighbour it asks already has it, and after *m* − 1 the count goes back to 0. With Deterministic at 1, all eight neighbours are asked. We ran that version from two random starts. Within thirty steps every cell was being eaten at every step, so the whole pattern came back after nine steps.",
+          "The kinds are numbered from 0 to *m* − 1, where *m* is 9 at first. A cell takes the next number if the neighbour it asks already has it, and after *m* − 1 the count goes back to 0. We also ran the version in which all eight neighbours are asked, from two random starts. Within thirty steps every cell was being eaten at every step, so the whole pattern came back after nine steps.",
           "All the cells change at the same moment, and everything is done in whole numbers. The rules are the ones from 1991, and we compared ours with pictures of the old program cell by cell. The heights and the sand are ours, and so are the colours."
         ],
         "read": [
@@ -212,7 +212,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. A worm stays out until three or more of its eight neighbours are out as well. That alarms it. The worm takes a few steps to react, then hides for a while and comes out again. The sand is raised where worms are out. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together."
+          "Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. The sand is raised where worms are out. A worm stays out until three or more of its eight neighbours are out as well, which alarms it. The worm takes a few steps to react, then hides for a while and comes out again. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together."
         ]
       },
       {
@@ -231,7 +231,7 @@ export default {
           },
           {
             "title": "Make the worms more nervous.",
-            "text": "The number called Alarm says how many neighbours must be out before a worm takes fright. When it is 2 in place of 3, the large patches do not form, and the pattern stays very fine.",
+            "text": "Normally a worm takes fright when three of its neighbours are out. Here two are enough, and then the large patches do not form and the pattern stays very fine.",
             "show": "nervous"
           }
         ]
@@ -240,7 +240,7 @@ export default {
         "head": "The maths",
         "closed": true,
         "text": [
-          "A worm that is out counts the neighbours that are out. If the count is at least the number called Alarm, which is 3 at first, the worm takes a few steps to hide. It stays hidden for four steps, the number called Hiding, and then comes out. An alarmed worm still counts as being out until it has hidden.",
+          "A worm that is out counts the neighbours that are out. If the count is 3 or more, the worm takes a few steps to hide. It stays hidden for four steps and then comes out. An alarmed worm still counts as being out until it has hidden.",
           "All the cells change at the same moment, and everything is done in whole numbers. The rules are the ones from 1991, and we compared ours with pictures of the old program cell by cell. The heights and the sand are ours, and so are the colours."
         ],
         "read": [
