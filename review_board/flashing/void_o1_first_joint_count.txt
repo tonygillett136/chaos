@@ -1,0 +1,63 @@
+[slot] waited 284 s
+copy app chaosgame, mode91.js ad1f42329f, Jan 01 2027 07:02:50, load 14.2
+OVER planted large, 4 a second light 4 joint at 0.9 s (most at once 31%), 3.5% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 7.6 ms each, 640x480 1991
+ok   planted small, 4 a second light 0 joint (most at once 14%), 1.5% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 5.9 ms each, 640x480 1991
+OVER planted dots together, 4 a second light 4 joint at 0.9 s (most at once 50%), 25% by place | red 0 joint (most 0%), 0% by place | 177 pictures in 4 s, 21.9 ms each, 640x480 1991
+OVER planted dots apart, 4 a second light 13 joint at 1.7 s (most at once 56%), 50% by place | red 0 joint (most 0%), 0% by place | 175 pictures in 4 s, 19.6 ms each, 640x480 1991
+OVER planted red, 4 a second light 0 joint (most at once 0%), 0% by place | red 4 joint (most 31%), 3.5% by place | 189 pictures in 4 s, 17.9 ms each, 640x480 1991
+page errors []
+OVER two a second planted large, 4 a second; planted dots together, 4 a second; planted dots apart, 4 a second; planted red, 4 a second
+copy app toy, mode91.js dceb8e5f71, Jan 01 2027 07:03:14, load 15.5
+lists Rule: 4, File: 8, Speed: 4
+buttons Pause | One step | Random screen | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+OVER as it opens light 3 joint at 5.3 s (most at once 88%), 0% by place | red 1 joint (most 68%), 0% by place | 299 pictures in 6 s, 14.8 ms each, 480x344 1991
+speed As fast as possible
+OVER fastest light 3 joint at 1.2 s (most at once 62%), 0% by place | red 0 joint (most 28%), 0% by place | 231 pictures in 6 s, 23.1 ms each, 480x344 1991
+OVER fastest, Rule Hodge light 3 joint at 0.6 s (most at once 50%), 0% by place | red 0 joint (most 25%), 0% by place | 150 pictures in 3 s, 16.6 ms each, 480x344 1991
+ok   fastest, Rule Eat light 1 joint at 0.1 s (most at once 42%), 0% by place | red 0 joint (most 9%), 0% by place | 152 pictures in 3 s, 16.2 ms each, 480x344 1991
+ok   fastest, Rule NLUKY light 2 joint at 0.9 s (most at once 53%), 0% by place | red 1 joint (most 28%), 0% by place | 180 pictures in 3 s, 9.8 ms each, 480x344 1991
+ok   fastest, Rule Tube light 2 joint at 0.9 s (most at once 97%), 0% by place | red 2 joint (most 96%), 0% by place | 141 pictures in 3 s, 16.6 ms each, 480x344 1991
+ok   fastest, File CORRECT light 2 joint at 1.4 s (most at once 91%), 0% by place | red 1 joint (most 85%), 0% by place | 119 pictures in 3 s, 21.9 ms each, 480x344 1991
+ok   fastest, File DETAILS light 1 joint at 0.7 s (most at once 50%), 0% by place | red 1 joint (most 39%), 0% by place | 95 pictures in 3 s, 30.4 ms each, 480x344 1991
+OVER fastest, File RUG light 4 joint at 0.9 s (most at once 45%), 0% by place | red 0 joint (most 15%), 0% by place | 141 pictures in 3 s, 18.9 ms each, 480x344 1991
+OVER fastest, File WOVEN light 4 joint at 1.2 s (most at once 100%), 0% by place | red 1 joint (most 47%), 0% by place | 167 pictures in 3 s, 14.8 ms each, 480x344 1991
+ok   fastest, File LIFE light 0 joint (most at once 7%), 0% by place | red 0 joint (most 0%), 0% by place | 180 pictures in 3 s, 12.9 ms each, 480x344 1991
+ok   fastest, File BRAIN light 0 joint (most at once 10%), 0% by place | red 0 joint (most 0%), 0% by place | 180 pictures in 3 s, 9.5 ms each, 480x344 1991
+ok   fastest, File STICKS light 0 joint (most at once 13%), 0% by place | red 0 joint (most 10%), 0% by place | 180 pictures in 3 s, 6.4 ms each, 480x344 1991
+ok   fastest, "Pause" held light 0 joint (most at once 6%), 0% by place | red 0 joint (most 3%), 0% by place | 180 pictures in 3 s, 4.1 ms each, 480x344 1991
+ok   fastest, "One step" held light 0 joint (most at once 6%), 0% by place | red 0 joint (most 3%), 0% by place | 181 pictures in 3 s, 4.6 ms each, 480x344 1991
+ok   fastest, "Random screen" held light 0 joint (most at once 9%), 0% by place | red 0 joint (most 2%), 0% by place | 180 pictures in 3 s, 4.3 ms each, 480x344 1991
+ok   fastest, "Restart" held light 0 joint (most at once 66%), 0% by place | red 0 joint (most 12%), 0% by place | 181 pictures in 3 s, 5.3 ms each, 480x344 1991
+ok   fastest, "Next colours" held light 1 joint at 1.1 s (most at once 92%), 0% by place | red 1 joint (most 45%), 0% by place | 181 pictures in 3 s, 5.1 ms each, 480x344 1991
+ok   fastest, "Random colours" held light 2 joint at 2.8 s (most at once 96%), 0% by place | red 0 joint (most 12%), 0% by place | 180 pictures in 3 s, 4.2 ms each, 480x344 1991
+OVER fastest, "Grey" held light 3 joint at 1 s (most at once 61%), 0% by place | red 0 joint (most 20%), 0% by place | 180 pictures in 3 s, 5.1 ms each, 480x344 1991
+ok   fastest, "One step forward" held light 1 joint at 0.7 s (most at once 63%), 0% by place | red 0 joint (most 32%), 0% by place | 181 pictures in 3 s, 5.5 ms each, 480x344 1991
+OVER fastest, "One step back" held light 3 joint at 1 s (most at once 48%), 0% by place | red 0 joint (most 27%), 0% by place | 180 pictures in 3 s, 5.4 ms each, 480x344 1991
+OVER fastest, "Original colours" held light 5 joint at 2.6 s (most at once 46%), 0% by place | red 0 joint (most 27%), 0% by place | 180 pictures in 3 s, 5.2 ms each, 480x344 1991
+OVER fastest, "Keep them moving" held light 5 joint at 1 s (most at once 49%), 0% by place | red 0 joint (most 23%), 0% by place | 180 pictures in 3 s, 5.3 ms each, 480x344 1991
+page errors ["Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')"]
+OVER two a second as it opens; fastest; fastest, Rule Hodge; fastest, File RUG; fastest, File WOVEN; fastest, "Grey" held; fastest, "One step back" held; fastest, "Original colours" held; fastest, "Keep them moving" held
+copy app_cg5 toy, mode91.js 62e002e386, Jan 01 2027 07:04:37, load 13.5
+lists Rule: 4, File: 8, Speed: 4
+buttons Pause | One step | Random screen | Restart
+OVER as it opens light 5 joint at 2.7 s (most at once 88%), 82.8% by place | red 1 joint (most 34%), 5.4% by place | 240 pictures in 4 s, 7.4 ms each, 480x344 1991
+speed As fast as possible
+OVER fastest light 1 joint at 0.1 s (most at once 165%), 100% by place | red 3 joint (most 61%), 94.8% by place | 206 pictures in 4 s, 7.3 ms each, 480x344 1991
+ok   fastest, Rule Hodge light 1 joint at 0 s (most at once 171%), 100% by place | red 1 joint (most 51%), 95.2% by place | 100 pictures in 2 s, 7 ms each, 480x344 1991
+OVER fastest, Rule Eat light 12 joint at 2 s (most at once 193%), 100% by place | red 2 joint (most 92%), 99.5% by place | 100 pictures in 2 s, 6.6 ms each, 480x344 1991
+OVER fastest, Rule NLUKY light 1 joint at 0 s (most at once 211%), 100% by place | red 10 joint (most 59%), 48.5% by place | 105 pictures in 2 s, 7 ms each, 480x344 1991
+OVER fastest, Rule Tube light 5 joint at 2 s (most at once 249%), 100% by place | red 7 joint (most 200%), 100% by place | 112 pictures in 2 s, 6.6 ms each, 480x344 1991
+ok   fastest, File CORRECT light 2 joint at 1 s (most at once 134%), 99.6% by place | red 2 joint (most 87%), 88.7% by place | 114 pictures in 2 s, 6.7 ms each, 480x344 1991
+OVER fastest, File DETAILS light 14 joint at 1.4 s (most at once 183%), 100% by place | red 3 joint (most 68%), 96.6% by place | 109 pictures in 2 s, 7.1 ms each, 480x344 1991
+ok   fastest, File RUG light 1 joint at 0 s (most at once 115%), 0% by place | red 1 joint (most 135%), 0% by place | 120 pictures in 2 s, 5.2 ms each, 480x344 1991
+ok   fastest, File WOVEN light 1 joint at 0 s (most at once 166%), 100% by place | red 1 joint (most 54%), 95.7% by place | 103 pictures in 2 s, 8 ms each, 480x344 1991
+ok   fastest, File LIFE light 0 joint (most at once 74%), 0.6% by place | red 0 joint (most 10%), 0% by place | 118 pictures in 2 s, 5.2 ms each, 480x344 1991
+OVER fastest, File BRAIN light 9 joint at 0.8 s (most at once 41%), 68% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 5.1 ms each, 480x344 1991
+OVER fastest, File STICKS light 3 joint at 0.5 s (most at once 57%), 25.1% by place | red 3 joint (most 27%), 17.8% by place | 114 pictures in 2 s, 5.8 ms each, 480x344 1991
+OVER fastest, "Pause" held light 3 joint at 1.2 s (most at once 30%), 14.5% by place | red 0 joint (most 18%), 9.1% by place | 121 pictures in 2 s, 6.9 ms each, 480x344 1991
+OVER fastest, "One step" held light 16 joint at 1.1 s (most at once 31%), 15.4% by place | red 0 joint (most 20%), 17.1% by place | 121 pictures in 2 s, 7.2 ms each, 480x344 1991
+ok   fastest, "Random screen" held light 0 joint (most at once 40%), 28.6% by place | red 0 joint (most 7%), 0.4% by place | 120 pictures in 2 s, 7.3 ms each, 480x344 1991
+OVER fastest, "Restart" held light 5 joint at 1.8 s (most at once 174%), 99.8% by place | red 8 joint (most 52%), 46.8% by place | 96 pictures in 2 s, 9.1 ms each, 480x344 1991
+page errors []
+OVER two a second as it opens; fastest; fastest, Rule Eat; fastest, Rule NLUKY; fastest, Rule Tube; fastest, File DETAILS; fastest, File BRAIN; fastest, File STICKS; fastest, "Pause" held; fastest, "One step" held; fastest, "Restart" held
+code 0

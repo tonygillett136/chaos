@@ -54,6 +54,7 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Help for "range" | Further: bigger swimmers. | Higher values make the small waves larger. (The rest of that help is in the table below.) |
 | Two different counts | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the shifted one. | After ${s} seconds there are ${a} ${what} with this cut and ${b} with the one beside it. |
 | A rule chosen over running waves, and the page works out that they would stop (Eat) | Everything stopped under this rule, so a new pattern has started. | The old pattern would soon have stopped under this rule, so a new one has started. |
+| The same, but only after more than 20 seconds at the pace of the bed | | The old pattern would have stopped in the end under this rule, so a new one has started. |
 | The same, when everything really has stopped (other rules) | Everything stopped under this rule, so a new pattern has started. | unchanged |
 | Explanation page, The maths | For the small waves, listed as Swimmers, *b* is 0.07 and *g* is 2.5. | For the small waves, *b* is 0.07 and *g* is 2.5. |
 
@@ -146,6 +147,7 @@ For Eat and Tube the share is taken over all cells, and the sentence says "of th
 | Button | Shuffle | New pattern |
 | Group | Time | Speed |
 | Buttons | Step, Slower, Faster | One step, Slower, Faster |
+| Under the buttons, while Faster is switched off | | This is the top speed for this rule. |
 | Group | Yours | Save and share |
 | Button | Copy link, Copied, In the address bar | Copy link, Copied, Now in the address bar |
 | Button | Back to the show | Restart the show |

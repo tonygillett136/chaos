@@ -339,3 +339,46 @@ The folder `x1991/` belongs to the builder of the 1991 screen and is left out of
 
 One planted-fault run was thrown away, because its check was failing without a fault.
 - **Tried and taken back:** letting the colours mix where two waves join, by a chance choice of the neighbour whose colour a cell takes. In the pictures from 42.5 to 46 s the line between the colours stays as hard as before. It is not cheap.
+
+## No flashing (1 January 2027)
+
+**What was wrong, counted on set 4.** Share of the places of the bed with more than two, and more than three, flashes in the worst second. A flash: light up and down again by a tenth of full brightness at the same place. Counted with `app/tests/toy/flash.mjs`, a processor copy of the sand and of the picture's light driven by the page's own stage.
+
+| Rule | speed 1 | speed 2 | speed 4 | step key held, 11 a second | 30 a second |
+|---|---|---|---|---|---|
+| Ripples | 0 / 0 | 0 / 0 | 0.5 / 0 | 0 / 0 | 0 / 0 |
+| Swimmers | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 |
+| Hodge | 1.8 / 0.1 | 22.9 / 2.9 | 100 / 100 | 3.8 / 0.2 | 99.9 / 97 |
+| Eat | 17.8 / 3.1 | 34.7 / 7.8 | 48.5 / 10.2 | 0.8 / 0 | 22.9 / 4.6 |
+| NLUKY | 4.2 / 0.6 | 20.9 / 6.2 | 99.3 / 44.2 | 1.5 / 0 | 79.2 / 17.4 |
+| Tube | 2.6 / 0.3 | 15.8 / 2.5 | 96.3 / 16.1 | 17 / 3.2 | 100 / 100 |
+| CORRECT | 3.6 / 0.3 | 31.4 / 5.6 | 100 / 99 | 18.4 / 1 | 100 / 98 |
+| DETAILS | 2.7 / 0.2 | 29.2 / 4.8 | 100 / 99.6 | 14.3 / 0.9 | 100 / 98.8 |
+| RUG | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | 0.1 / 0 |
+| WOVEN | 7.9 / 1.4 | 43 / 10.2 | 100 / 90.3 | 12.1 / 0.9 | 99.9 / 78 |
+| Eat, crisp | 8.6 / 1.2 | 36.1 / 23.8 | 99.9 / 99.2 | 15 / 1.2 | 98.6 / 87.5 |
+| Copier | 0.7 / 0 | 7.9 / 0.6 | 32.7 / 8.7 | 46.4 / 14.1 | 97.9 / 91.8 |
+| LIFE | 19.3 / 7 | 25.8 / 14 | 25.8 / 14.6 | 22.1 / 7.2 | 50.3 / 39.2 |
+| BRAIN | 17.9 / 6.5 | 22.7 / 9.6 | 31.7 / 15.4 | 12.7 / 2.1 | 45.3 / 28.6 |
+| STICKS | 1.9 / 0.5 | 6.3 / 3.5 | 7.4 / 5.8 | 0.8 / 0.2 | 11.6 / 7.3 |
+| RAINZHA | 4.9 / 0.8 | 21.6 / 5.8 | 99.3 / 42.9 | 1.4 / 0.1 | 74.4 / 18.2 |
+| FADERS | 2.8 / 0.5 | 11.3 / 1.8 | 46.1 / 11.1 | 1 / 0 | 38 / 8 |
+| SQUARES | 11.4 / 2.3 | 48.1 / 18.1 | 99.7 / 36.8 | 45.7 / 17.8 | 100 / 100 |
+| OCTAGONS | 5.8 / 0.5 | 37.1 / 7 | 98.2 / 26.2 | 35.9 / 11.3 | 100 / 100 |
+| JAZZ | 5.3 / 0.5 | 35.1 / 6.9 | 98.4 / 29.5 | 37.3 / 10.8 | 100 / 100 |
+
+Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5; a saved Hodge state while it catches up, 100 / 99.
+
+**Mend in `app/` (on set 4, 1 January 06:14:35).** At least .4 s between two generations of a whole-number rule by every way a visitor has; one change of the whole picture every .6 s; a key held down counts once; a saved state is not shown while it is run again. Typed rules were not counted before that install; afterwards hard ones were found at up to 18.8 / 2.0 there.
+
+**Why two generations to a flash is too simple a sum (measured).** At one generation a second, 5 to 14 places in 100 turn light and dark twice within a single generation (Life 5, Hodge 6, Squares 11, Copier 14). In 84 to 100 of 100 such places the sand itself goes only one way, or stays: it is the slope turning to the lamp and the shadows of neighbours passing over.
+
+**Set 5.** The sand of a whole-number rule rises and sinks at about a fifth of its former speed, so what is quick changes little; each rule has its own pace and its quickest one; numbers that nobody counted go at 2.5 a second, unless a cell needs many generations for one round (28 such rules counted, worst 0.7 in 100). All of it is in `src/worlds/toy/model/manner.js`. Limit: no more than 1 place in 100 over two in the worst second. In LIFE, BRAIN and STICKS single cells may stand steeper, or they lose their colour. Eat ends at its usual 40 a second: at 60 its bands thin out to scattered grains. Where a rule is at its top speed the panel says so beside Faster. A single step uses quicker sand, which goes on for .8 s. "Soon" means 20 seconds at the pace of the bed; what takes longer has its own sentence. The show keeps its paces and its sand (worst second 1.9 / 0.1, in the mazes).
+
+**Chip against processor copy**, flashes in 3 s, chip / copy. Set 4, Hodge at speed 4, 104 places: 11.0 / 11.6 (one place differed by 9.5). Set 5, 336 places: Hodge 2.7 / 2.9, Life 0.7 / 0.9, Eat 1.3 / 1.6.
+
+**Left out of the count:** glints, grains carried sideways, a finger's furrows, blur and softening in time, and numbers turned up and down by hand. The lamp is taken at its brightest everywhere. The window is a quarter of the bed.
+
+**Known weakness in set 5: a glider has no shape.** In LIFE and its kin, cells that touch stand as one heap. A glider set by hand on an empty bed can be seen to walk, as one small hill with a coloured top, but its five cells cannot be told apart. It was the same on set 4 (`worlds/progress/tmp_toy/glider_new.png`, `glider_old.png`).
+
+**Set 6, first item, design only.** For the rules with few live cells, heaps narrow enough that touching cells stand as separate tops. Before anything is built: one still of the glider's four shapes and one of LIFE's usual opening, both with the narrower heaps, and the flash count on them, because steeper sand brings the flashing back.

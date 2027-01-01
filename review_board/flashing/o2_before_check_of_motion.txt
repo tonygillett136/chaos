@@ -1,0 +1,42 @@
+[slot] waited 110 s
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 07:07:10, load 19.9
+ok   colours moving, original palette, drawn at full speed light 2 joint at 0.9 s (most at once 92%), 1.7% by place | red 1 joint (most 81%), 0% by place | 479 pictures in 8 s, 4.5 ms each, 640x480 1991
+do the colours move at all false
+ok   moving, ready-made palette 1, finished picture light 0 joint at 0 s (most at once 100%), 0% by place | red 0 joint (most 29%), 0% by place | 239 pictures in 4 s, 7.2 ms each, 640x480 1991
+ok   moving, ready-made palette 2, finished picture light 2 joint at 1.5 s (most at once 96%), 0% by place | red 1 joint (most 96%), 0% by place | 241 pictures in 4 s, 8.7 ms each, 640x480 1991
+ok   moving, ready-made palette 3, finished picture light 2 joint at 1.7 s (most at once 100%), 0% by place | red 2 joint (most 96%), 0% by place | 241 pictures in 4 s, 10.9 ms each, 640x480 1991
+ok   moving, ready-made palette 4, finished picture light 2 joint at 1.2 s (most at once 100%), 0.4% by place | red 2 joint (most 81%), 0% by place | 241 pictures in 4 s, 11.8 ms each, 640x480 1991
+ok   moving, ready-made palette 5, finished picture light 2 joint at 1.4 s (most at once 100%), 0% by place | red 1 joint (most 81%), 0% by place | 236 pictures in 4 s, 10.9 ms each, 640x480 1991
+ok   moving, ready-made palette 6, finished picture light 0 joint at 0 s (most at once 28%), 0% by place | red 0 joint (most 80%), 0% by place | 240 pictures in 4 s, 8.3 ms each, 640x480 1991
+ok   moving, ready-made palette 7, finished picture light 2 joint at 1.8 s (most at once 100%), 0.1% by place | red 1 joint (most 100%), 0% by place | 240 pictures in 4 s, 8.6 ms each, 640x480 1991
+ok   moving, ready-made palette 8, finished picture light 2 joint at 1.7 s (most at once 95%), 0% by place | red 2 joint (most 81%), 0% by place | 240 pictures in 4 s, 8.2 ms each, 640x480 1991
+ok   moving, ready-made palette 9, finished picture light 2 joint at 1.2 s (most at once 100%), 0.4% by place | red 2 joint (most 81%), 0% by place | 240 pictures in 4 s, 8.1 ms each, 640x480 1991
+ok   moving, ready-made palette 10, finished picture light 2 joint at 1.7 s (most at once 82%), 0% by place | red 1 joint (most 81%), 0% by place | 240 pictures in 4 s, 10 ms each, 640x480 1991
+ok   moving, ready-made palette 11, finished picture light 0 joint at 0 s (most at once 96%), 0% by place | red 0 joint (most 96%), 0% by place | 241 pictures in 4 s, 8.7 ms each, 640x480 1991
+ok   moving, ready-made palette 12, finished picture light 2 joint at 1.8 s (most at once 100%), 0.1% by place | red 1 joint (most 100%), 0% by place | 241 pictures in 4 s, 10.3 ms each, 640x480 1991
+ok   moving, ready-made palette 1, picture being drawn at the pace of 1991 light 2 joint at 3.1 s (most at once 100%), 0% by place | red 2 joint (most 81%), 0% by place | 234 pictures in 4 s, 12.7 ms each, 640x480 1991
+ok   moving, ready-made palette 2, picture being drawn at the pace of 1991 light 2 joint at 3.4 s (most at once 100%), 0.1% by place | red 2 joint (most 81%), 0.1% by place | 228 pictures in 4 s, 14.9 ms each, 640x480 1991
+ok   moving, ready-made palette 3, picture being drawn at the pace of 1991 light 2 joint at 3.5 s (most at once 100%), 0% by place | red 1 joint (most 81%), 0% by place | 238 pictures in 4 s, 11 ms each, 640x480 1991
+ok   moving, ready-made palette 4, picture being drawn at the pace of 1991 light 0 joint at 0 s (most at once 100%), 0% by place | red 0 joint (most 51%), 0% by place | 224 pictures in 4 s, 14.4 ms each, 640x480 1991
+ok   moving, ready-made palette 5, picture being drawn at the pace of 1991 light 2 joint at 3.5 s (most at once 100%), 0% by place | red 1 joint (most 100%), 0% by place | 231 pictures in 4 s, 13.1 ms each, 640x480 1991
+ok   moving, ready-made palette 6, picture being drawn at the pace of 1991 light 2 joint at 3.1 s (most at once 100%), 0% by place | red 2 joint (most 81%), 0% by place | 241 pictures in 4 s, 8.2 ms each, 640x480 1991
+ok   moving, ready-made palette 7, picture being drawn at the pace of 1991 light 2 joint at 3.3 s (most at once 100%), 0.1% by place | red 2 joint (most 81%), 0.1% by place | 240 pictures in 4 s, 8.6 ms each, 640x480 1991
+ok   moving, ready-made palette 8, picture being drawn at the pace of 1991 light 2 joint at 3.3 s (most at once 100%), 0% by place | red 1 joint (most 81%), 0% by place | 241 pictures in 4 s, 10.7 ms each, 640x480 1991
+ok   moving, ready-made palette 9, picture being drawn at the pace of 1991 light 0 joint at 0 s (most at once 100%), 0% by place | red 0 joint (most 49%), 0% by place | 241 pictures in 4 s, 10.5 ms each, 640x480 1991
+ok   moving, ready-made palette 10, picture being drawn at the pace of 1991 light 2 joint at 3.5 s (most at once 100%), 0% by place | red 1 joint (most 100%), 0% by place | 240 pictures in 4 s, 9.3 ms each, 640x480 1991
+ok   moving, ready-made palette 11, picture being drawn at the pace of 1991 light 2 joint at 3.1 s (most at once 100%), 0.3% by place | red 2 joint (most 81%), 0% by place | 240 pictures in 4 s, 11 ms each, 640x480 1991
+ok   moving, ready-made palette 12, picture being drawn at the pace of 1991 light 2 joint at 4 s (most at once 100%), 0.1% by place | red 2 joint (most 81%), 0.1% by place | 240 pictures in 4 s, 11.4 ms each, 640x480 1991
+ok   moving, random colours 1 light 2 joint at 1 s (most at once 100%), 0% by place | red 0 joint (most 6%), 0% by place | 241 pictures in 4 s, 9.7 ms each, 640x480 1991
+ok   moving, random colours 2 light 2 joint at 2.1 s (most at once 94%), 0% by place | red 1 joint (most 81%), 0% by place | 240 pictures in 4 s, 9.1 ms each, 640x480 1991
+ok   moving, random colours 3 light 2 joint at 1.6 s (most at once 82%), 0% by place | red 2 joint (most 83%), 0% by place | 241 pictures in 4 s, 9.2 ms each, 640x480 1991
+ok   moving, random colours 4 light 2 joint at 1.6 s (most at once 84%), 0% by place | red 1 joint (most 84%), 0% by place | 240 pictures in 4 s, 9.4 ms each, 640x480 1991
+ok   moving, random colours 5 light 2 joint at 0.8 s (most at once 100%), 0% by place | red 0 joint (most 81%), 0% by place | 240 pictures in 4 s, 10.2 ms each, 640x480 1991
+ok   moving, grey light 2 joint at 1.4 s (most at once 96%), 0% by place | red 0 joint (most 17%), 0% by place | 240 pictures in 4 s, 10.3 ms each, 640x480 1991
+ok   back to the original light 2 joint at 1.8 s (most at once 98%), 0% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 10.2 ms each, 640x480 1991
+ok   moving, "Next colours" held light 2 joint at 1.4 s (most at once 100%), 0% by place | red 0 joint (most 0%), 0% by place | 241 pictures in 4 s, 6.3 ms each, 640x480 1991
+ok   moving, "Random colours" held light 2 joint at 0.8 s (most at once 100%), 0.4% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 6 ms each, 640x480 1991
+ok   moving, "One step forward" held light 2 joint at 0.8 s (most at once 95%), 4.5% by place | red 0 joint (most 0%), 0% by place | 241 pictures in 4 s, 5.8 ms each, 640x480 1991
+ok   Alt Y held light 2 joint at 1.3 s (most at once 95%), 0% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 5.4 ms each, 640x480 1991
+page errors []
+OVER two a second none
+code 0

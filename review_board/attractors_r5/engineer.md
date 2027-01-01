@@ -61,6 +61,6 @@ Nothing.
 
 ## Not checked
 
-- **Flashing: NOT counted yet.** The order came when these runs were over. My counter is written and runs next; I add the result here.
+- **Flashing: NOT counted yet.** It follows for all worlds in its own sheet, `review_board/flashing/REPORT.md`, and it can still change this verdict.
 - The 1991 screen: this world has no button for it yet.
 - The seven suites left out; the cost of the dearest second, where the builder's 9.36 and 9.62 ms stand; a real phone, Safari, a slower Mac, sound by ear.

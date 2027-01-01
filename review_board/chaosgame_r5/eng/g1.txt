@@ -1,0 +1,7 @@
+[slot] waited 501 s
+[slot] load at the start: 13.6 13.6 12.7
+load 13.6
+chaosgame wound on to 60 {"from":1.54,"pictures":12299,"left":["at 11.39 s gap 17 LEFT chip -","at 11.40 s gap 17 LEFT chip -"],"late":[],"dearest":["at 11.35 s gap 17 drawn chip 47.9","at 11.37 s gap 17 drawn chip 45.8","at 179.68 s gap 17 drawn chip 30.2","at 179.66 s gap 17 drawn chip 28.3","at 179.70 s gap 17 drawn chip 25.4","at 41.95 s gap 17 drawn chip 20.2","at 41.93 s gap 17 drawn chip 19.6","at 40.33 s gap 17 drawn chip 19.2"],"showAt":265.2084666666518}
+load 14.2
+[slot] load at the end: 14.2 14.0 13.0
+done
