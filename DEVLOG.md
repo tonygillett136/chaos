@@ -3382,3 +3382,52 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 15:24: **Forgeries, look of the lamp refused by the lead:** holding down the bright places at 1/7.5 leaves 44 % of the light (the builder's 80 % was wrong, taken back by the builder), ribs 18.7 to 5.7, sand olive, gold lines gone. Instead even dimming of the whole land (ribs 11.8 at 27 % by reckoning, ordinary drag to about 40 % if the count allows), no cut-off in fast drags but a lower top speed with the view finishing its way; one trial, otherwise a slower hand at full light.
 
 - 01 Jan 15:24: Forgeries: art director independently chose even dimming too (27 % the lowest in an ordinary drag, 20 % in a fast one, light rising by 1 s and full by 2.5 to 3 s, judged from stills). Lead: single drag back soon, a series of drags keeps the lamp down till 3 s of rest, darks still 5 s apart.
+
+- 01 Jan 15:25: Round: pushed d6bf106d6faa. Disk 16 GB, load 6. Line moving: Chaos Game's lamp test, Toy Show me, Toy A/B running; Magnets' stills next. All six builders have live tickets.
+
+- 01 Jan 15:27: Chaos Game y36: lamp's page test 9/9 (dark ground moves .04 of 255, old formula 22), planted faults 5 of 6, test sharpened; opening watch void (missed its own planted fault), again. Hand counts go into the line now.
+
+- 01 Jan 15:28: Forgeries: even dimming built (40 % ordinary, 27 % fast, labels keep their light; down .4 s, up 1.9 s; speed .8 and 1.2, the view finishes its way). Series without a browser: darks at least 5.12 s apart (rule removed: 3.98, noticed). Turning reaches as app_for3, quick pinch .52 against .33, arrow 4.4 against 6.1: accepted for now. Rest in a series 4 s. 13 cases on the lit slope, stills, darks queued; the rain's pass ticket waits since 15:11.
+
+- 01 Jan 15:29: **Forgeries' rain, important doubt by the builder:** the same rain at 25 s was 10.5 to 10.9 ms in an earlier measurement (DESIGN.md), today 15 to 16 at load 18, so part of it may be waiting for other programs. The chip's own clock in the pass ticket decides; then a limit on a quiet computer. Proposals listed per pass: rays from nearer and steps spread first (not visible), light by thirds, reflection and far blur after; 88 % size last resort. Pass ticket now ahead of Forgeries' own others.
+
+- 01 Jan 15:29: **Toy, Show me of Hodge, Eat and NLUKY cleared** (engineer: 13 px at most .04, window 0, joint 1, red 0, one dark after each press; builder's twelve clean at 12:39, same sums). Tube's next.
+- 01 Jan 15:29: **Toy set 5, A and B both clean in 12 runs** (real clock, far .35: 13 px at most .27, joint 1, 1 degree .35, window 6.6; app/ has 12 on Tube). To come: proof that the strokes landed, 15 s of fast drawing without lifting, pictures of both returns; the lead chooses by the look.
+
+- 01 Jan 15:30: Toy set 5: truth suite 123/123 on the trial copy before A/B, the four old reds included (new checks came later); running on A and B. Strip of both returns at seven moments queued (worlds/progress/tmp_toy/back_A_B.png), with proof that the strokes landed; long fast drawing before it.
+
+- 01 Jan 15:31: **Mandelbrot set 3, opening flight accepted by the art director from four stills** (0, 4, 8, 12 s; best from this world so far). Builder's three runs: 13 px at most .42, window 5.4. To come: the landing at 17 s (must be seen at once as the same figure: place, tilt, size), motion.
+
+- 01 Jan 15:31: **Magnets, stills of app_w7 accepted by the lead** (two at 35 s the best of this world; weights smaller, hills clear). Condition: a line per scene, second of the first colour and of half the map, installed against new (the map comes up to 13 s later); over 50 s is mended before the freeze. Touch test 8 of 81 red: three a missing test picture, three + and - not reaching their goal in 1.15 s (cause unknown, probe), undo width, show without keys. Sand and hill tests still waiting.
+
+- 01 Jan 15:32: **Toy set 5: A chosen** (sand comes back at once; from the strips A and B can hardly be told apart). Strokes proved to land (33 and 60 entries, 588 and 605 cells held). New case: a wiped area beats in step about once a second; large areas to be counted on Tube, JAZZ, Hodge, scattered return if over .7 of a limit.
+- 01 Jan 15:32: Magnets: half the map now at 39.6 to 49.9 s in the first round (installed 32.0 to 44.4; before the change slippery 53.2, cluster 51.1, row 50.7); near look starts .2 s after the second catch, slippery has none. Builder's correction: the delay was 8.7 to 8.8 s, not up to 13.
+
+- 01 Jan 15:33: Toy: art director also for A, but refuses the wiped area beating in step ('a sheet being switched on and off'), from stills. Lead corrects the own first view: scattered return built in any case, measured against a place never wiped, then the large-wipe count.
+
+- 01 Jan 15:33: Mandelbrot: bench 25/27 after correcting the test (Escape, the ball, Undo/Redo green: it had been the test), field 24/24, legs 9/9. New: each opening of the world leaves something behind (ten openings: listeners 27 to 81, elements 470 to 2,567; no graphics memory). Cause unknown; whether shared with other worlds to be tried; mend in set 3.
+
+- 01 Jan 15:37: Magnets app_w7: show suite 224/224 with the shorter wait, 3,000 visits clean, hills 16/16, press 31/31; **fall 15/17** (still half-way through a fall: one sheet instead of two, 4.2 on average against 3); 17/17 this morning on the big set, only gpu.js differs, or the chip was busy; both copies again in one ticket. No freeze until then.
+
+- 01 Jan 15:38: **Toy, beat of a wiped area explained and mended on a copy:** all cells start in the same state (A: Tube swings .65, never wiped .05 to .07); scattering in time alone is pulled together again (.14 rising to .21); cells that come back in the state their own clock would show: .04 to .06. Price: the wipe leaves little trace. Lead: one try with a shift by place, so that a new wave stands there. **Long fast drawing on Tube .06 at 13 px, joint 1 (app/ 12)**; that run to be repeated, because its stroke check looked too early.
+
+- 01 Jan 15:39: **Toy: the plain clock stands.** The shift adds no trace (share of wiped cells differing from the never-wiped run after 15 s: A 85/66/94/78 %, clock 76/87/93/78, Tube/JAZZ/Hodge/NLUKY), so the worry of a stroke without trace was wrong, by this gauge; the stills must show it. Long fast drawing, six of seven runs: at most .31 at 13 px, joint 1. Wide wipe and stills queued.
+
+- 01 Jan 15:42: **Toy app/, engineer: dragging close in over the window limit on Tube (27.3) and JAZZ (26.7), limit 25**, 13 px 1.35 and 1.22, joint 2, real clock, one run each: moving the view stays closed on both. Clean: Tube's Show me (13 px .27, window 8.9), Hodge with the fast wheel (.25, but 7 darks in 14 s, 1.4 s apart, so not opened). Tube's Show me and watching Tube from the normal view opened; JAZZ closed.
+
+- 01 Jan 15:43: Toy set 5, darks under the wheel: 0 in 18 cases by the page's own exposure (app/: 9 or 10 in 14 s), to be confirmed on the chip. Reach as in app_toy4 (steps, arrows, drag). Drag at 150, 250, 500 px/s on the engineer's own path queued on work18; wide wipe and stills waiting; no freeze yet.
+
+- 01 Jan 15:43: **Chaos Game y36: hand from the closest view clearly over the limits** (even clock): fern 12 of 12 movements (window 82 to 100 %, 1 degree up to 46.9, joint up to 6), leaf 10 of 12, triangle 1 of 12. The show is not affected. Not installed; the world stays closed. Lead's order: nearest distance further out first, then even dimming as in Forgeries (never under 20 %), evened grains as a third try; one sheet of stills with counts to the art director and lead.
+
+- 01 Jan 15:43: **Forgeries, rain by pass (alone, load about 9): the chip itself needs 12.4 to 12.6 ms in heavy rain, limit 12; call to done 13.4, second rain at worst 15.6** (for3 15.2). Search for the ground 4.4, shading 3.4, water 2.8, last grain steps 1.2. Release 7.8 (limit 9). First mend: 4x4 grid between, equal dot by dot. Second: the second rain lasts longer (about 4 water steps a picture instead of 5.8). Grains stay sharp.
+
+- 01 Jan 15:44: Mandelbrot bench to the end on app/: 28 of 31, the three reds from Pause being hidden while the opening flight is off (test corrected, queued); three more wait for Pause by name. First time run and green: link opens at the exact place, broken link refused in words, no page errors. Leftovers per opening: from the test page only, by measurement and code; strip test on the real page pending.
+- Chaos Game y37: switches for evened grains, 60/40/27 % light, ceiling .12 for the brightest grains only; distances .35 to .8 queued.
+
+- 01 Jan 15:45: Forgeries: 4x4 grid built on a copy (rays), longer storms 20 s instead of 14 on another (rayslong, show about 12 s longer, also for the visitor's own rain); comparison dot by dot and timing queued, neither run yet.
+
+- 01 Jan 15:46: **Changing worlds leaves nothing behind, all six worlds, real strip on app/** (Mandelbrot and Chaos Game ten times, the others five: listeners, elements and graphics memory the same after each return; planted leak shown). Not covered: sound on, 1991 screen or explanation opened during the visit; comes with Mandelbrot set 3.
+
+- 01 Jan 15:46: Toy work18, truth suite: one red, 'Both halves have survived' left out once in 24 cuts of the small waves (said 15 times, never wrongly); green when repeated, cause unknown. Lead: half an hour for the cause; a missing sentence does not stop the freeze, an untrue one would; the check is not to be widened.
+
+- 01 Jan 15:48: Mandelbrot set 3, first test void: page never started (a variable name used twice; the syntax check does not see it), 300 s of a turn lost; mended on the copy, queued again. All set 3 work of today still unproven. app/ never had it. Rule in BUILD.md (last entry): open the page once first, stop after 15 s.
