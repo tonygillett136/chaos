@@ -3480,3 +3480,47 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 16:14: Chaos Game: ceiling .12 clean from the closest view (window 0 in all four, 13 px at most .04; aim 17.5), evened grains out (49 to 85 %); .14 queued with Undo, leaf entry, turning, less motion, leaf and triangle. Wall lower behind the fern at 82 s built (y43; fern .172, wall .168 to .172 before).
 
 - 01 Jan 16:15: **Mandelbrot app/, engineer's first ticket clean:** opening page alone 120 s and Show me on the map every 7 s for 60 s, all 0 (even clock, each story cut off after 7 s). Lead does not open the world yet: stories at full length, fingers, wheel and keys still to be counted; a page one may only look at invites a touch.
+
+- 01 Jan 16:17: Round: pushed acb01e3f (scan clean, ls-remote). Attractors hc: first captions ticket clean, all eight tests (told 11, words 9, away 10, left 7, rain 6, page 6, finger 20, touch 33); its last three tickets put forward with --safety, since hc is next to install. Sixteen in line.
+
+- 01 Jan 16:17: Forgeries: art director accepts the sand bending into a ball (honey and ochre, room stays dark; from stills), the dark cut there no longer needed; light to rise softly 50.6 to 58.4 s, ball sentence about 1.5 s longer. About 39 % light for ordinary drag and coming nearer welcomed.
+
+- 01 Jan 16:18: Attractors hc: dry run of the install ok but for engine/band.js (ed7050234cb9, same in Toy set 5); lead lets Attractors put it in. Waiting: sayings, real keys with six worlds, cost. Engineer counts Attractors next, after Mandelbrot's two fingers. Set 6: Henon's story and buttons, mends for Pause and slow presses, still view at panels, sentences ready without a browser; sharp sand under the hand and slower flight to come.
+
+- 01 Jan 16:19: Forgeries: worst land for the hand is fresh rain, 15 to 20 s into each storm (ranking by reckoning only; against seven real counts its values were mostly far too low). Final hand built with provisional values: light follows the speed (39 % ordinary and nearer, 20 % fast turning), top speed follows the light really there; 30 cases, darks at least 3.48 s apart. Lead: a 1 s drag at 500 px/s must keep its reach (now .76 of 1.02), rest up to 2 s.
+
+- 01 Jan 16:21: Forgeries hand: top speed 250 px/s gives the 1 s drag its full reach back (1.02, rest 2.2 s); not counted yet. If red on the land at 16 s: 200 px/s, full drag, rest 2.9 s. A new touch takes over at once during the rest.
+
+- 01 Jan 16:21: **Toy, sentences about cuts frozen: 144 cuts against the same bed without the cut, no untrue sentence** (both survived 90 of 90 right, neither 48 of 48, only one 2, grown together 1, still in one piece 3, one of them splitting at 646, long after it was said at 241). Left before the freeze: truth suite on work21, wide wipe with stills, engineer's drag and fast wheel.
+
+- 01 Jan 16:23: **Forgeries, live run through all three rains: no late picture** (8757 pictures with the 20 s storm, longest gap 18.8 ms; 7437 with 14 s, 20.8 ms; alone, load 7.4 to 9, one run each). Chip 13.1 to 13.8 in the second rain, first rain 12.8. Lead: about 14 ms accepted in rain for this set, storm back to 14 s (20 s in reserve), three runs on the final files still due. New touch during the rest: 28 of 28 without a browser; fault mended (a pinch or + during a turn doubled the turning speed).
+
+- 01 Jan 16:24: **Mandelbrot, untrue sentence in app/:** 'Here is another small copy of the whole shape' stands over places reached through the dark where the model finds no copy (presses 3, 4, 5 of five); pictures themselves right (dive 8/8, at least 94 % with the 64-bit model down to 5e-12). Mended on the copies, test reads the words now; goes in with set 3 so that the engineer's recount keeps its file.
+
+- 01 Jan 16:25: Mandelbrot, all sentences that name something in the picture gone through: three hung on no proper check and can still appear in app/ ('another small copy', 'There is only black further in' over a standing picture, 'only black/only sand' when zooming finds no edge: 25 places, 600 steps). Set 3: copies only where the model finds one, the second gone, the third worded as what the search did. Tell Tony all three if the world is cleared before set 3.
+
+- 01 Jan 16:26: Mandelbrot set 3, words: sampled cases say 'No place to zoom in was found here. Try nearer the edge.'; 'There is only black here' only after every dot of the standing picture has been looked at (the earlier 'finished count' was 2,304 places); two sentences dropped; claims.mjs with 8 checks and three planted faults queued, nothing run yet.
+
+- 01 Jan 16:27: Forgeries: the count on land at 25 s missed its land and hit the ball under the hand: 200 px/s at full light window 29.9 and 26.2 (limit 25), 300 and 500 inside. Mended in the final hand: ball turns at most .20 a second (was .32), goes on up to 2 s, so a 500 px/s drag of 1 s turns it .60 instead of .32; count queued. Land at 16 s replaces 25 s.
+
+- 01 Jan 16:31: **Toy set 5, the deciding cases clean on the trial copy:** wide wipe on Tube, JAZZ, Hodge (joint 1, window at most 2.1, 13 px .06), the engineer's drag 0 with 3,800 px moved, fast wheel 4.3 and 7.1 (app/ 31.9, 34.9). Trace of a wipe accepted by the lead from stills (trace_strip_large.png). One red: sentence on Eat after 1.1 s (limit 1), search raised to 6 ms a picture; then freeze, suite, install.
+- 01 Jan 16:31: Mandelbrot: untrue sentence proven on app/ (presses 3, 4, 5) and gone with the one-line mend (13/13, 11/11).
+- 01 Jan 16:31: **Magnets' builder hung on one grep from 15:45 to 16:34, seen late by the lead** (alive.py had said HUNG? at 16:17); stopped and resumed. Meanwhile green: fall 17/17 on both copies (the red was a busy chip), agree 21, edges 8, marks 14, mounds twelve 27.
+
+- 01 Jan 16:32: Art director accepts Toy's wiped place from stills too (sand back from the edges inwards, no scar at 15 s, new shapes); for set 6, taste: rounder ends and a wandering edge instead of an eraser's rectangle.
+
+- 01 Jan 16:32: Magnets' builder back; queued: mounds three, then the 60 by themselves (sums of 74 picture files taken, ef81ef739f11, checked around every ticket), rest of the sand and hill suites beside them. + and -: page right, test looked too early (right view at 1.61 s, test at about 1.2; second press passes 1.0 s after the first); checks now wait 1.8 s, demands unchanged; not run yet. A broken fault list entry mended (66 whole).
+
+- 01 Jan 16:33: Forgeries turning close in (older trial version, one run each): 150 px/s 11.6, 300 px/s 57.1 (kept 40 % light just under the old threshold), 500 held to 200 px/s 25.5 at 20 % and 24.8 at 27 % light (limit 25). Over only in the first 3 s, while the light falls. Way out if the land at 16 s shows it too: land picks up speed only once it is dark. Dry tests of the final hand pass.
+
+- 01 Jan 16:35: **Mandelbrot app/, two fingers by turns clean** from the opening view (even and real clock) and after 6 presses: 13 px at most .08 (before the mend 2.97), window 2.8, joint 0. Not cleared yet: 14 presses, the same way over and over (added by the lead), Julia set.
+
+- 01 Jan 16:36: **Forgeries zoom settled: .45 halvings/s both ways** (window: fast wheel 15.3, pinch close in 11.3, + held 2.4, all at 40 % light; going back 0 at 20 %); ordinary pinch rests after 1.0 s, 20 notches after 1.1 s. Two odd pictures each in wheel and pinch to be explained. Land at 16 s decides 250 or 200 px/s for turning.
+
+- 01 Jan 16:38: **Mandelbrot set 3 runs on the page, first real test 29 of 31**, both reds faults of the test (pointer over black, wrong button name). Shown: + three times and Undo brings the first picture back, Redo right, quick Undo/Redo dark at most .13 s, + held 20 s without a dark, one notch rests in .43 s without swinging back. Wheel movement not proven yet, no flashes counted. Three quick presses go 1.72 halvings, left so.
+
+- 01 Jan 16:39: **Forgeries, real fault found: close in the eye can go under the sand** (reckoned in 61 % of all turns at the nearest distance, 41 % at the usual one with a low tilt; seen in a recording as jumps of the light by up to 73 % for .3 s). Same limits in app/, not looked at there. Mended on set 4's files (eye above a soft cover, never closer than .048 on the land before the rain), not seen in the browser. All close-in counts, .45 zoom included, to be repeated; light levels may come out higher. Odd pictures of the zoom: turning points, harmless.
+
+- 01 Jan 16:40: Attractors hc: real keys 9/9, six worlds 12/12, typed numbers 28/28, sayings 10/10, tree 9/9, explore 27/27, number 9/9, jolts clean; **combos 0 of 5** ('More is not as set'), suspected the check, which presses More faster than the .3 s it has been closed for since 10:32; corrected check queued on hc and on app/ in one ticket. Then cost, then install.
+
+- 01 Jan 16:43: **Toy set 5 frozen** (stage.js d6be9138a9e2, cuts.js fe41fac2e6b2, words.js 60af1ae19793, rub.js a1e5d0d3cfa5, band.js ed7050234cb9). Drawing close in on Hodge, NLUKY, Eat, FADERS clean on the frozen files (window at most 3.3, 13 px .14). Small waves seen from 1.2 instead of .84 accepted by the lead. Running: truth suite, hand list; then page suites, typed rules, cost, install.
