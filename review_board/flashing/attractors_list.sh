@@ -7,16 +7,11 @@ go(){ out=c_$1.txt; python3 ../../tools/slot.py --first --safety --max 390 -- /b
  if [[ $c != 0 ]] || grep -qE "Uncaught|TypeError|ReferenceError|SyntaxError|UNEQUAL|NOT FOUND|no buttons of this kind" $out; then echo "STOPPED at $out, code $c, $(date +%T)"; exit 1; fi
  shasum -c c_files.txt > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Attractors or band.js"; echo "$(date +%T) $1 done, ${#L} recordings, $(grep -c "NOT RUN" $out) not run" }
 H="node hand.mjs attractors"
-# The third true-size visit of Toy's show (coordinator, 1 January, 21:00: above .7 three runs): alone, real clock, seconds 180 to 305, so the small waves of the second and the third round
-MAX=390 SAFE=--safety ./alone.sh toy_show180 "AFTER=180 GIVEUP=170 node show.mjs toy 125"; python3 near.py g_read_toy_show180.txt
-# Watching for minutes (coordinator, 1 January, 21:00): 100 s of the page from the press on the card in the show, no hand; one ticket each, as 24 s of the page took 54 s of real time on a busy chip
-( go toy_long_Hodge "export FINE=1 BIG=1 READY=6 SECS=102 CHANGE='{\"long Hodge\":[[1,\"More\"],[2,\"Hodge\"]]}'; node hand.mjs toy" ); python3 near.py c_read_toy_long_Hodge.txt
-( go toy_long_Eat "export FINE=1 BIG=1 READY=6 SECS=102 CHANGE='{\"long Eat\":[[1,\"More\"],[2,\"Eat\"]]}'; node hand.mjs toy" ); python3 near.py c_read_toy_long_Eat.txt
-( go toy_long_NLUKY "export FINE=1 BIG=1 READY=6 SECS=102 CHANGE='{\"long NLUKY\":[[1,\"More\"],[2,\"NLUKY\"]]}'; node hand.mjs toy" ); python3 near.py c_read_toy_long_NLUKY.txt
-( go toy_long_Tube "export FINE=1 BIG=1 READY=6 SECS=102 CHANGE='{\"long Tube\":[[1,\"More\"],[2,\"Tube\"]]}'; node hand.mjs toy" ); python3 near.py c_read_toy_long_Tube.txt
-# Ripples with the eye still, 100 s from another start (coordinator, 1 January, 21:00)
-( go toy_long_Spirals "export FINE=1 BIG=1 READY=20 SECS=102 CHANGE='{\"long Spirals\":[[1,\"More\"],[2,\"Spirals\"]]}'; node hand.mjs toy" ); python3 near.py c_read_toy_long_Spirals.txt
 # Toy on app/: every way in which sand is laid again (coordinator, 1 January, 19:40). The first laying after loading is in show.mjs from the first picture on, and read 0 in seconds 0 to 12
+# The card pressed while the show stands closest, .62 (coordinator, 1 January, 22:35): part 2 (small waves) and part 1 (maze)
+( go toy_close1 "export FINE=1 BIG=1 READY=4 SECS=42; AT=2:3 CHANGE='{\"close small Tube\":[[1,\"More\"],[2,\"Tube\"]],\"close small Hodge\":[[1,\"More\"],[2,\"Hodge\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close1.txt
+( go toy_close2 "export FINE=1 BIG=1 READY=4 SECS=42; AT=2:3 CHANGE='{\"close small Eat\":[[1,\"More\"],[2,\"Eat\"]],\"close small NLUKY\":[[1,\"More\"],[2,\"NLUKY\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close2.txt
+( go toy_close3 "export FINE=1 BIG=1 READY=4 SECS=42; AT=1:3.6 CHANGE='{\"close maze Tube\":[[1,\"More\"],[2,\"Tube\"]]}' node hand.mjs toy; AT=2:3 CHANGE='{\"close small Spirals\":[[1,\"More\"],[2,\"Spirals\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close3.txt
 # "Try the Game of Life" in NLUKY: cut off in big_showme1 when its 390 s were up (1 January, 20:08)
 ( go toy_life "export FINE=1 BIG=1 READY=5 SECS=18 CHOICES=ask FROM=9; PATTERN=NLUKY node hand.mjs toy; PATTERN=Tube node hand.mjs toy" ); python3 near.py c_read_toy_life.txt
 ( go toy_starts "export FINE=1 BIG=1 READY=8; SECS=22 STARTS=1 node hand.mjs toy 'restart every 7 s,away and back'; SECS=12 STARTS=1 node hand.mjs toy 'restart quick'" ); python3 near.py c_read_toy_starts.txt

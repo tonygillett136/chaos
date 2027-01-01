@@ -13,7 +13,8 @@ Not on the page yet. These lines replace the present ones when that set is insta
 |---|---|---|
 | The show, .6 s (stands until the zoom is well under way) | This black shape is the Mandelbrot set. | This is the Mandelbrot set. However far you zoom in, its edge never becomes smooth. |
 | The show, 9 s | However far you zoom in, its edge shows more detail. | Delete: the line before it says it. |
-| The show, 32 s | This is almost the same shape again, ${n} times smaller. | unchanged |
+| The show, close to one spot on the edge, while the view moves towards the hole (decided by the lead) | (none) | This is one spot on its edge, seen very close up. The hole ahead is a tiny copy of the whole shape. |
+| The show, 3 s after the view has come to rest on the copy | This is almost the same shape again, ${n} times smaller. | The copy is ${n} times smaller than the whole shape. |
 | The show, second zoom, 1.4 s | The edge of this small copy has endless detail too. | Delete. |
 | The show, third zoom, 24.5 s | This small copy is ${n} times smaller than the whole set. | This copy is ${n} times smaller than the shape at the beginning. |
 | Button at the foot | Two Julia sets | Compare two shapes (on narrow screens, if the row is too wide: Compare two; spoken in full) |
@@ -52,7 +53,7 @@ The next set shows undecided places in black. These lines replace the two about 
 |---|---|---|
 | .6 s | This black shape is the Mandelbrot set. | unchanged |
 | 9 s | Its edge never runs out. | However far you zoom in, its edge shows more detail. |
-| 32 s | The same shape again, ${n} times smaller. | This is almost the same shape again, ${n} times smaller. |
+| 32 s | The same shape again, ${n} times smaller. | Replaced, see the table at the top: The copy is ${n} times smaller than the whole shape. |
 | Second fall, 1.4 s | Its edge is just as deep. | The edge of this small copy has endless detail too. |
 | Second fall, 20.5 s | And again. | Zooming in on the copy brings up another small copy. |
 | Third fall, 24.5 s | And again, ${n} times smaller than the first. | This small copy is ${n} times smaller than the whole set. |
@@ -94,6 +95,7 @@ The next set shows undecided places in black. These lines replace the two about 
 
 | When | Old words | New words |
 |---|---|---|
+| A press has to wait for its picture, at once | (none) | Drawing the next picture. |
 | A new picture takes longer than 1.5 s (typed place, link, more iterations) | (none) | Calculating the new picture, which can take several seconds. |
 | Limit reached | This is as deep as this chip’s numbers can be trusted. Up goes back. | This is as far as you can zoom in here. Press Zoom out to go back. |
 | Typed deeper than that | That is deeper than this chip’s numbers can be trusted. | You cannot zoom in that far here. |

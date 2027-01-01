@@ -238,3 +238,5 @@ In `review_board/flashing/hand.mjs`: `CHANGE='{"name":[[1,"More"],[2,"Hodge"],[1
 - **Nothing held, nothing counted** (same day): every count logs the drawing size for its whole length, and seconds are named by the show's own clock, not from the first recorded picture.
 
 **A whole notch must arrive.** At density 2 the browser driver delivers half of each wheel notch (Toy's reading, 1 Jan: -100 sent, -50 received; at density 1 the full -100). Log the deltaY the page receives; a count with half notches is a slow zoom and is named so; the whole notch is a case of its own.
+
+**The hand in the middle of the show** (1 January, 22:45). A visitor may zoom in, press a card or move the view at any second of the show, and then stands close to whatever the show is just doing, or takes over its view. Count the nearest view, and the press of each card, in the liveliest and in the closest part of the show, not only at the start. (Chaos Game: 84 in the window where 25 is allowed, found only because the throw was counted from close by.)

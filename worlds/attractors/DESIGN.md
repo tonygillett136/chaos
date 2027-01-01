@@ -653,3 +653,9 @@ What the sentence counts: neighbours are two grains .01 model units apart when t
 Pinch 5 at true size on the copy before: 1.72 % at 13 px, seconds 4 to 6; reckoned with this mend .17. A visitor's sand poured at the spot of pinch 4, before the mend: .85.
 
 **For the next set (art director):** break up the regular rows of grains, so that edges at 31 and 38 s look like loose sand and not like a brush; at about 5 s the trail shows as evenly spaced steps in the gold arm and the green bowl, with every length: more steps in between, or uneven ones.
+
+**Counted at true size, copy `p17`, even clock, seconds 0 to 62, one run each (1 January, 22:38), most at 13 px:** pinch 1 .10, 2 .37, 3 .29, 4 .17, 5 .69 %; window at most 8.0 %, 1 degree 0, joint at most 1, red 0. Pinch 5 and 2 have their highest at second 56, as the sand is let go.
+
+**Changes by a visitor, same copy, from before the press.** Over: butterfly's tree to simpler tree 2.31 % and window 34 %, seconds 13 and 14 (the eye flies close past the spinning sand, and the trail was short there); six rules in six seconds 1.22 % at 13 px. All others inside, highest: the butterfly's tree .96.
+
+**Mended in the next copy:** the trail is long too over the butterfly's tree and as long as Lorenz's sand is in the air; sand that is let go flies on at .1, not .2. Reckoned with the long trail, tree to tree: .23 %, window 2.1 %.

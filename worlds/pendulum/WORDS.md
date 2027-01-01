@@ -47,13 +47,13 @@ The button "Try a tiny change" keeps its name, which it shares with other worlds
 | When | Old words | New words |
 |---|---|---|
 | The weight swings | Where will it stop? | Which magnet will the weight stop at? |
-| A second start | Again. Almost. | The weight starts again from almost the same place. |
+| A second start | Again. Almost. | A second weight starts from almost the same place. |
 | The map appears | Let go here, and this colour is where it stops. | The colours form a map. Each one shows which magnet a weight stops at if it starts there. |
 | The middle | Three colours meet here. | All three colours meet at this point. |
 | The next start | One grain to the side. | This weight starts one grain of sand to the side. |
 | Invitation | Your turn. | Your turn. {Click} anywhere to let a weight go. |
 | Less friction | Less friction. Finer pattern. | With less friction, the pattern becomes finer. |
-| `four` | A fourth hill. / Again. Almost. | There is a fourth magnet. / The weight starts again from almost the same place. |
+| `four` | A fourth hill. / Again. Almost. | There is a fourth magnet. / A second weight starts from almost the same place. |
 | `unequal` | One hill pulls harder. / Almost the same place. | One magnet pulls harder than the others. / This weight starts in almost the same place. |
 | `two` | Two hills, nearly even. / One grain along. | There are two magnets, almost equally strong. / This weight starts one grain to the side. |
 | `pusher` | The middle one pushes. / One grain away. | The magnet in the middle pushes the weight away. / This weight starts one grain to the side. |
