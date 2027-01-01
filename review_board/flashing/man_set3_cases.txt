@@ -5,3 +5,5 @@ Mandelbrot, set 3: what my count must hold (1 January). Everything anew; the vie
 - Julia set at opening size and JDEEP=3: fingers, wheel, drag, slow pace
 - show, panels, Show me of both texts, Undo and Redo; keys after a button was pressed
 - ./calm.sh mandelbrot
+
+1 January, 19:25 (its builder, picture.js 6cec80ead638): the wrong single picture of app/ is mended in set 3 by one condition. Count again on set 3 with odd.mjs: BUSY=1 SLOW=1 'notches' (10 in 12 s on app/, pointer 984,408, view .00455; its builder could not repeat it: 0 in 12 s) three times, and BUSY=1 'pinch fast' (14 on app/).

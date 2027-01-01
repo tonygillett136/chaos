@@ -227,3 +227,5 @@ RULES at this size:
 THE FORECAST (forecast.mjs, no chip, from your 1280 recordings): "over" means mend. "Near" or "under" clears nothing, because it can be too low: Toy's show was forecast at window 0 and 13 px under .1, and by true size it reads 8.2 and .69.
 
 NOT TRIED: recordings longer than 105 s by true size. Look at the memory on your first long one.
+
+- 1 Jan 19:37: **Openings first.** Every world counts seconds 0 to 15 of its show at true size before the rest: falling fine sand close to the eye can be clean at 1280 and far over at 2560x1440 (Chaos Game 99 %).

@@ -613,3 +613,19 @@ Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to
 **`henon.mjs` changed after a result, for the brief.** It stopped at 12 of 14: it opened More, chose Hénon and pressed Escape within .1 s, and since 10:32 More takes no second press within .3 s. Tried on three copies: before the gate Escape works at once; with the gate, with and without the band, only after a pause. The test now waits .4 s and asks that Escape has shut More.
 
 **Every round of the show flies into another of five pinches** (k 0 to 4; the first returns at about 470 s). A count of 150 s from the start holds the whole flight of only the first. Flash counts of the untouched show therefore have to go through all five.
+
+## Slower sand against the flashing (1 January, evening; being counted, not in app/ yet)
+
+**Cause.** In the spread sand green bands and dark gaps follow each other past the same places. At the old pace (.2 model units a second) that was 6.2 to 6.8 changes a second in the first and fourth pinch; three flashes are six. 13 px patches at 1280: .98 % and 1.18 to 1.45 %. Going in less far changed nothing: the worst second comes before the eye is down.
+
+**Decision.** From the moment it is spread out the sand moves at .13, and after the close look, when the colours are mixed through, at .2 again. All five pinches at 1280, even clock, one run each: at most .37 % at 13 px, window at most 3.3 %, 1 degree 0, red 0. The close look keeps its length (7.3 s). First act 54.4 s (was 40.3). Two sentences come earlier (4.5 and 5.7 of the sand's own time) so that no long stretch is without one.
+
+**Tests changed for it, for the brief:** first act at most 56 s (48), one pinch to the next at most 60 s (50), `ride.mjs` follows 150 s (100).
+
+**Tests changed because of the trail, for the brief:** `henon-rest.mjs` compares pictures six apart as well, for the trail spreads a planted jump, and measures again if the page had to draw coarser. `rim.mjs` gives its four pages one clock; before, they differed by their trails. `ways.mjs` waits .4 s before Escape, like `henon.mjs`.
+
+**The step to a coarser picture on a slow machine** (gauge.js), forced over Hénon's bed at rest: 7.29 of 255 from one picture to the next at the first step, light of the whole 2.4 % up, sharpness 22.1 to 12.8. Seen as a step, mainly softer. Set 6 blends it over half a second.
+
+**Clear sand under the hand: given up for set 6.** Without trail every hand case is over at 60 and 45 degrees a second (window 27 to 91 %). Reckoned with the lamp at 30 %: still over in two of three worst cases. The trail stays under the hand.
+
+**Art director, for the next set:** the eye begins to drift in at 18 to 20 s, slowly, so that the near view grows out of it, and the first act gets about 5 s shorter. In the close look turn the eye a little to the right and up: the coloured heart sits too high at the right edge, and the middle is an empty gap. Both need their own count.

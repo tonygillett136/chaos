@@ -6,7 +6,7 @@ go(){ out=f_$1.txt; python3 ../../tools/slot.py --first --safety --max 390 -- /b
  shasum -c f_files.txt > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Toy" }
 H="node hand.mjs toy"
 # first, alone and on the real clock: seconds 84 to 204 of the show on one page, so that the two small waves after the cut (.69 % at second 94 by true size) come twice, in the first round and in the second (coordinator, 1 January, 19:15)
-MAX=300 ./alone.sh toy_show94 "AFTER=84 GIVEUP=150 node show.mjs toy 120"
+MAX=300 SAFE=--safety ./alone.sh toy_show94 "AFTER=84 GIVEUP=150 node show.mjs toy 120"
 go big_watch "[[ -f FINE_ON ]] && export FINE=1 || export FINE=0; export BIG=1 REAL=1 READY=6 SPEEDS=1 SECS=20; for q in Hodge Eat NLUKY Tube; do PATTERN=\$q $H 'no hand'; done; unset SPEEDS; READY=10 SECS=14 ONEWAY=1 FAR=1 $H"
 go big_showme1 "[[ -f FINE_ON ]] && export FINE=1 || export FINE=0; export BIG=1 REAL=1 READY=5 SECS=18 CHOICES=ask FROM=8; for q in Hodge Eat NLUKY; do PATTERN=\$q $H; done"
 go big_showme2 "[[ -f FINE_ON ]] && export FINE=1 || export FINE=0; export BIG=1 REAL=1 READY=5 SECS=18 CHOICES=ask FROM=8; PATTERN=Tube $H; $H"
