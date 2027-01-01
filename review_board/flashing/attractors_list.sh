@@ -7,10 +7,11 @@ go(){ out=c_$1.txt; python3 ../../tools/slot.py --first --safety --max 390 -- /b
  if [[ $c != 0 ]] || grep -qE "Uncaught|TypeError|ReferenceError|SyntaxError|UNEQUAL|NOT FOUND|no buttons of this kind" $out; then echo "STOPPED at $out, code $c, $(date +%T)"; exit 1; fi
  shasum -c c_files.txt > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Attractors or band.js"; echo "$(date +%T) $1 done, ${#L} recordings, $(grep -c "NOT RUN" $out) not run" }
 H="node hand.mjs attractors"
-# before Attractors: Mandelbrot's map with a slow hand to and fro, at the busy place (rule in BUILD.md, 17:33); its output in c_man_slow.txt
-go man_busy "export BUSY=1 SPREAD=8 SECS=16 REAL=1 READY=10 FAR=2; node hand.mjs mandelbrot 'pinch fast,inwards fast,outwards fast'"
-go man_slow "export SLOW=1 BUSY=1 FAR=1 SECS=12; READY=6 node hand.mjs mandelbrot 'plus and minus,notches,fingers'; REAL=1 READY=10 node hand.mjs mandelbrot 'slow click'"
-go att_show "COPY=app EVEN=1 GIVEUP=300 node show.mjs attractors 120"
+# Toy first: slow turns close in on Ripples, at Tony's screen. They are NOT open to Tony (coordinator, 1 January, 18:35); this ticket decides, and it runs only if the four tickets before it stayed under .7 of every limit
+near=$(for f in f_read_big_open.txt f_read_big_watch.txt f_read_big_showme1.txt f_read_big_showme2.txt; do [[ -s $f ]] && python3 near.py $f || echo "NOT READ $f"; done)
+if [[ -z $near ]]; then go toy_big_near "BIG=1 REAL=1 READY=10 SLOW=1 SECS=12 FAR=.35,.3 node hand.mjs toy 'arrows,plus,notches,fingers'"; python3 near.py c_read_toy_big_near.txt; else echo "STOPPED before toy_big_near: $near"; fi
+go att_show1 "COPY=app AFTER=95 GIVEUP=200 node show.mjs attractors 150"
+go att_show2 "COPY=app FASTTO=16 GIVEUP=200 node show.mjs attractors 150"
 go att_panels "node more.mjs slow attractors"
 go att_asks "SECS=16 ASKS=1 $H; REAL=1 READY=19 ASKS=1 SECS=16 $H 'presses'"
 go att_hand "export SECS=20; $H 'drag,pinch fast,arrow held,arrows by turns'; REAL=1 READY=19 $H 'arrow held'"

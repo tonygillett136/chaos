@@ -493,3 +493,18 @@ Since the mend against flashing of this morning (12:39) the top speed for the ha
 - Coming nearer and going back have a top speed of their own (NEARER .4; turning keeps CLEAN .16). Whether .4 is clean is being counted, at three distances.
 - The eye goes round its aim instead of straight across: a long to and fro no longer creeps nearer.
 - Still so, on purpose: a fast drag turns less far than the hand goes.
+
+## Set 4: the light under the hand, and the evening gold (1 January 2027, 18:24; candidate, not installed)
+
+- **Colour frozen.** In low light the lit sand turns to ochre gold at the same luminance: tint (1.23, .935, .64), one strength for every grain, pale ones too. It sets in between 23 % and 15.5 % of the light. Rain and water are not warm and keep their colour. An earlier version gave each grain its own share; neighbours drifted apart into pink and olive patches. Accepted by the lead and the art director from page stills (bright view hue 77.2, saturation .057; darker view at 20 % hue 75.3). No more tuning.
+- **Lamp on the land.** While the hand moves the land, the light falls to 15.5 to 40 %, by how bright the view is. It stays down while the land really moves (STILL .03): before, a steady drag at 25 to 40 px/s let it fall and rise about every 3 s. After the hand lets go it begins to rise when the land has less than half a second to run. This last part is not counted yet; if it is red, the old way stays and it goes to set 5.
+- **Ball.** 45 % while the hand turns it, same fall and return. 55 % gave 21.4 % in one of two runs at 150 px/s, above the 17.5 we aim for. The show's own ball is untouched.
+
+### To be counted on the frozen files
+
+1. The whole hand list: three distances and the nearest and widest view the code allows, rough sand, 20 px/s, slow to and fro (arrows, + and −, one notch, two fingers, drag; arrows and drag also on the real clock). Each case logs how far it moved.
+2. Anything above 17.5 % of a window three times, the worst on the real clock; the ball from its worst side, set and logged by the script.
+3. The worst hand cases with "less motion".
+4. The untouched show over both rounds that differ (the second begins at about 142 s with another storm), with the seconds counted named.
+5. 2560x1440 at density 2, real clock: the show, the worst land case and the worst ball case, each counted twice, over the whole picture and over the liveliest quarter at the raster of the 1280 counts. The quarter comes from review_board/flashing/flash_lib.mjs, not from a counter of our own.
+6. Page check: Pause twice, "Show me", Close, Sound, More; after each a key must still move the picture.

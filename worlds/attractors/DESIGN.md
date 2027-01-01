@@ -609,3 +609,7 @@ Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to
 **Cost of the band.** The first three runs were red in one of three measures (last second of the closing look .34 ms dearer, limit .3). Rule fixed before measuring again: six more runs, half in the other order, all nine count. Middles: tree .02, last second .05, dearest second .06 ms dearer.
 
 **Set 6, decided with the art director:** no trail and no strokes. Sand and eye go slower first; then, if needed, less difference between neighbouring grains of the broad band, at most half. The gold bow, its loose grains and the band's edge keep their full contrast. Hues stay. If it loses what makes it special, pictures go to the lead instead of forcing it under the limit.
+
+**`henon.mjs` changed after a result, for the brief.** It stopped at 12 of 14: it opened More, chose Hénon and pressed Escape within .1 s, and since 10:32 More takes no second press within .3 s. Tried on three copies: before the gate Escape works at once; with the gate, with and without the band, only after a pause. The test now waits .4 s and asks that Escape has shut More.
+
+**Every round of the show flies into another of five pinches** (k 0 to 4; the first returns at about 470 s). A count of 150 s from the start holds the whole flight of only the first. Flash counts of the untouched show therefore have to go through all five.

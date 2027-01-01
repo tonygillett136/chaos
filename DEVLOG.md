@@ -3655,3 +3655,61 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 18:00: **Mandelbrot app/ map ticket clean in 8 cases** (wheel fast and middle, + and − by turns, up arrow held; opening view and .0045 wide; window at most 4.9, 13 px .37, 1 degree 0, red 0; b_read_man_map.txt). NOT cleared yet: two fingers at the busy place and the slow pace with clicks still to come. Comfort fault: up arrow held, dark about once a second, also at the widest view; for set 3. Buttons to leave alone under More as they stand on the page: WHIRL, ESSES, 'Show its Julia set', 'Compare two Julia sets' (simplest: all small pictures).
 
 - 01 Jan 18:01: Round: builders and engineer working; queue and load checked; pushed after a scan.
+
+- 01 Jan 18:01: **Forgeries: bright view at 16 s turned by hand now window 4.5 (150 px/s) and 5.6 (300), 13 px .33, 1 degree 0, red 0 (before 59 to 77);** close in at turn 0.00 all 0. Ticket cut at 395 s before the last cases, queue again. Ball at 55 % accepted by the lead from the page still. Bright view colour NOT accepted: gold lost (khaki), pinkish patches near; back towards p16_red_155 with a small turn to ochre. Builder had missed the end of its ticket by 15 minutes, woken.
+
+- 01 Jan 18:02: Mandelbrot set 3, held keys mended by reading (world.js 1d864010989c, not run): no dark at the widest view, one dark for a held Up in a Julia set, held Undo and Space one press, darks 5.2 s apart when flying out past several places (lead: must not look stuck under the wheel; log the standstill). holds.mjs, 13 checks, three planted faults.
+
+- 01 Jan 18:03: Forgeries colour: cause was each grain's own share of gold; now one strength for all; 'next' (reckoned, colour_three.png) accepted by the lead, page still to confirm, art director to answer. Released counts of the land on the newest gold follow; ball count waiting.
+
+- 01 Jan 18:03: Art director: yes to 'next' and to the ball at 55 %; if the page still shows no patches, no pale specks, cool water and rain, and the darker view at 20 % is not orange, lead and builder may settle it without them.
+
+- 01 Jan 18:04: Attractors app/, untouched show, third 150 s count (real clock): window 8.7, 13 px .96, 1 degree .35, red 0. Inside, no margin; all from the start, peak near second 20; engineer to count from the second round. Set 6 must reach .7. henon suite still open.
+
+- 01 Jan 18:05: Mandelbrot set 3: the wait is out; one dark leads onto one unbroken way to the widest view, hand's turns in the dark are collected (wheel, −), held key adds none; holds.mjs 19 checks, two more planted faults; length of that dark still to be measured. Not run yet.
+
+- 01 Jan 18:05: **Attractors' show: only the first of five flights was ever counted in full** (rounds begin at 0, 99, 196, 286, 375 s, repeat at 470 s). Builder counts from 95 and 285 s, engineer told. Show stays closed. Rule in BUILD.md; question to all worlds, Toy first because its show is open to Tony.
+
+- 01 Jan 18:06: Forgeries candidate, land at 16 s on the real clock: bright view 300 px/s window 9.9, 13 px .56, rest 0; close in at turn 0.00, 150 px/s all 0. Ball at 55 % (six cases) on the chip.
+
+- 01 Jan 18:07: Attractors: red henon was the test (Escape within .08 s of opening More is ignored since the gate of 10:32, with or without the band); install stays; test waits .4 s and now asks that More is shut; 31 checks plus seven tickets to run. Second test changed after a red today, for the brief. Set 6: fast drag over at 90 degrees/s (13 px 1.12, 1 degree 1.56), .91/.87 at 60, goal .7, so slower still.
+
+- 01 Jan 18:07: Forgeries' ball at 55 %: all limits kept (window 3.3 to 21.4, 30.4 before), but 21.4 at 150 px/s is over the goal of 17.5; redrawn 13.4 at 45 %. Lead: 45 %, and count from the side that gave 21.4 (same speed gave 7.3 from another).
+
+- 01 Jan 18:07: **Toy's show repeats exactly after 101.1 s** (app/; set 5 91.6 s), no chance in it; builder ran two rounds of each on the processor and compared every picture; engineer's 120.3 s of 12:46 cover one whole round clean (window 0, 13 px .02, sums are today's). Show stays open to Tony; 215 s on the real clock queued as a further check.
+
+- 01 Jan 18:07: Toy set 5 (new freeze): truth suite 143/143; slow drag to and fro on Ripples, 100, 130, 180 px/s, three starting moments, real clock: 1 degree 0, window 0, 13 px at most .04 (old freeze 1.39 / 14.2 / 1.49). Rest of the list running.
+
+- 01 Jan 18:09: Chaos Game, slow to and fro on y51: ordinary motion clean (window at most 11.1); with less motion, arrows close in over: 1 degree 1.91 %, window 22 (the pulled leaf's place jumps). Mended in y54 (largest step .12 instead of .66; steady 34/34, seven planted faults caught; dry only). **Show repeats only after 192 s, three rounds; tree, triangle and Nautilus never counted;** 245 s count on y54 queued. Freeze candidate now y54.
+
+- 01 Jan 18:09: Toy app/, slow to and fro from .6 and .35, real clock, one run each: all eight under the limits; + and − from .35 close (13 px .68, window 9.0), two more runs queued; wheel .14, fingers .10, arrows .04 at most. Engineer to confirm before the lead opens.
+
+- 01 Jan 18:10: Mandelbrot set 3, whole opening round (83 s, three recordings, one on the real clock): joint 0, 1 degree 0, 13 px .42, window 5.4, covers every flight. Two of four darks too long (2.1 and 4.9 s, limit 1.5): next flight's ground was worked out in the dark; to be laid during the rest after landing (lead: in small parts, never in the flight's end). Repeat on both clocks.
+
+- 01 Jan 18:12: Nearest and widest views were missing from several hand lists (Toy .30, Magnets .0001, Chaos Game 1.6); added, rule in BUILD.md. Toy app/: slow to and fro stays closed until .30 is counted.
+
+- 01 Jan 18:17: **Mandelbrot app/, two fingers at the busy place (.0045): inside every limit (13 px .08, rest 0), but a real fault: by turns 14 wrong single pictures in 16 s** (1/60 s, black holes partly filled with pale sand, about 4 % of the picture). Cause unknown, builder has the pictures. Map stays closed; last ticket: slow pace with clicks, same place.
+
+- 01 Jan 18:17: Chaos Game, throws close in: control y51 stayed clean, so the run proves nothing; the fault needs a single grain started and ended just before (eye still nearer); repeat in that order, y51 must go over. y52's throw too thin; y55 thins only within .7 (half at .6, 5 of 6 at .45). Going close in during the opening storm: window 24.5 on y52; y55 thins there too. Freeze candidate y55, arrows and whole show on y54 first.
+
+- 01 Jan 18:19: Attractors set 6 (clear sand under the hand, no trail or band), even clock, fast drag decides: top speed 60 deg/s window 9.9, 13 px .91, 1 degree .87 (inside the limits, over the .7 goal); 90: 1.12 / 1.56 over; 120: 1.72 / 1.91 over. Other 8 cases at most .02, not believed until the control (400 deg/s) is seen to count. Next: 45 deg/s, slow to and fro, heating slider, pictures of each case. Close eye, real clock, less motion still uncounted.
+
+- 01 Jan 18:20: Chaos Game: far-wall corner even in y53 (.0028 to .0029, was .0070) in the show and in a visitor's game. y52's strength takes the throw away almost wholly (strip sheet53.png); rejected by the builder. y55 keeps about half at .6; same strip to follow.
+
+- 01 Jan 18:21: Attractors app/: henon 31/31, chip 14/14; **henon-rest red, three checks**: two planted brightness jumps no longer noticed (1.14 and .72, must reach 1.5; trail suspected, not shown), and one real value: at double pixel density one picture differs from the last by 7.41 of 255 (limit 1.5; single density .07), unexplained. Same suite on three copies (before trail, trail, band) in one ticket; six other tickets wait. Suite had not been run before the 12:00 trail install.
+
+- 01 Jan 18:21: **Gap: every flash count so far ran at 1280x720, density 1; the showpiece screen has density 2.** Rule in BUILD.md; engineer counts Toy's open parts on app/ at 2560x1440, density 2, right after Mandelbrot's slow ticket.
+
+- 01 Jan 18:21: Magnets: 13 of 60 scenes counted, all clean (unequal, two, pusher round three: window 6.6, 13 px .54, joint 0); 16 tickets left, about 23:15. Double-density ticket goes before them, so the rest can change size if the figures differ.
+
+- 01 Jan 18:22: Engineer: Toy open parts at 2560x1440 density 2 in four tickets, real clock; page caps itself at about 3.7 million pixels (four times the earlier counts); counter's patches are shares of the view (read in code). Slow turns close in on Ripples stay closed until counted at .30 and density 2.
+
+- 01 Jan 18:23: **Patch sizes:** the counter's 13 px, 1 degree and 10 degree window are fixed shares of the picture; a full window at 2560x1440 points covers about twice the angle of 1280x720 at the same distance, so small flashes are averaged away there. At density 2 everything is counted twice: whole picture, and the liveliest quarter at the old raster. Magnets' builder writes it, engineer checks with a planted flash. Nothing counts as cleared for that screen before. Magnets' 60 paused at 13 clean.
+
+- 01 Jan 18:23: **Forgeries: gold accepted from the page still and frozen** (hue 77.2, shade 56.0; pale specks lower left 1.0 % to 0; dark view hue 75.3, rain cool). Ball at 45 % and last four land cases next.
+
+- 01 Jan 18:25: Quarter count: engineer writes one version (double raster, quarter limits slide over the whole picture, stricter than a fixed quarter), Magnets' builder checks it with ten planted flashes worked out beforehand. flash_lib.mjs unchanged so far.
+
+- 01 Jan 18:26: Toy app/, Ripples slow to and fro, density 1: + and − from .35 three runs 13 px .68/.31/.41, window at most 10.2; from the nearest view .30 one run each: window at most 11.8, 13 px at most .52, 1 degree 0. Without a hand .02 / 0, so it comes from the view's small movement. All under the limits; stays closed until density 2 with the quarter count.
+
+- 01 Jan 18:26: Toy show on app/, real clock, 215 s (two whole rounds): joint 1, 1 degree 0, window 0, 13 px .02, red 0; round two repeats round one 101 s later. Set 5 on the new freeze: show 100 s the same; watching five patterns 0; Ripples drag 100/130/180 px/s from 1 and .35, 18 runs, 13 px at most .04; truth 143/143; Eat's sentence 10/10. Density 2 still to come for all of it.

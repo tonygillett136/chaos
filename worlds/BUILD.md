@@ -184,3 +184,11 @@ For a small flash mend in app/ the order may be: before the install every test w
 - 1 Jan 17:34: **A hand case must show that it did something.** Every case logs how far the picture moved (or the view before and after); if nothing moved, it counts as not run, not as clean. And the list starts from what the page itself asks for (clicking, in Mandelbrot), not from a general list. Found in Mandelbrot: side arrows do nothing there, two clean counts were empty, and clicking was missing.
 
 - 1 Jan 17:38: **Keys after a button.** Every world's page list has a check: click a button (Pause twice), then a key that moves the picture; the same after 'Show me' and Close. A focused button keeps only Enter and Space for itself. Found in Mandelbrot, where every key was dropped while a button had the focus.
+
+- 1 Jan 18:05: **A show is counted over every round that differs.** Each world writes down how long one round is, what changes from round to round (place, seed, scene), and when it repeats; every different flight and scene is counted at least once from beginning to end, the closest one three times. 'The show is clean' names the seconds counted. Found in Attractors: five rounds fly to five places over 470 s, and only 150 s had been counted.
+
+- 1 Jan 18:12: **Hand counts reach the ends.** The distances of a hand list include the nearest and the widest view the code allows (Toy .30, Magnets .0001 wide, Chaos Game .35 and 1.6), not only the usual ones; the log shows they were reached.
+
+- 1 Jan 18:21: **Double density.** The showpiece screen is 5120x2880 at 2 device pixels per point (looks like 2560x1440). Every world's list has, on the frozen files, the show and the worst hand case once at 2560x1440 with deviceScaleFactor 2, real clock; the log gives the real canvas size. Found 1 Jan: all flash counts so far ran at 1280x720, density 1.
+
+- 1 Jan 18:23: **Two counts at 2560x1440:** the whole picture, and the liveliest quarter (1280x720 points) at the raster of the 1280 counts. Same limits for both.

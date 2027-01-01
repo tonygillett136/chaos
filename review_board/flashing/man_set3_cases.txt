@@ -1,0 +1,7 @@
+Mandelbrot, set 3: what my count must hold (1 January). Everything anew; the view goes up to 3.2 halvings a second instead of .125, and moves on after the last lift: at least 3 s more.
+- map at opening view, .11, .0045 in Seahorse Valley (BUSY=1), .00043: two fingers by turns and 8 times the same way, wheel fast and middle, + and -; fast ones on the real clock
+- SLOW=1 at the same places: + and -, notches, fingers, click, click and up by turns; the drag (new in set 3: SLOW and SPEEDS drags must be let in for mandelbrot)
+- 'three clicks and up held' (SLOW=1), 20 s: darks at least 5 s apart
+- Julia set at opening size and JDEEP=3: fingers, wheel, drag, slow pace
+- show, panels, Show me of both texts, Undo and Redo; keys after a button was pressed
+- ./calm.sh mandelbrot
