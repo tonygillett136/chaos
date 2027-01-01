@@ -1,0 +1,79 @@
+[slot] waited 463 s
+pattern Hodge asked for | rule now {"name":"hodge","n":31,"i":5}
+pattern Hodge asked for | rule now {"name":"hodge","n":31,"i":5}
+10 buttons in the panel: 0 Magnets | 1 Toy Universes | 2 Attractors | 3 Mandelbrot | 4 Chaos Game | 5 Forgeries | 6 Close | 7 Show me | 8 Show me | 9 Show me
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 10.1
+pattern Hodge asked for | rule now {"name":"hodge","n":31,"i":5}
+    pressed "Show me"
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 13.1 ms a picture
+    moved: view sent 459 px, far 1.10 to 1.99
+    drawn far at each second 1.66 2.00 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 | 1097 pictures, nearest 1.100 farthest 2.018
+    the hand sent the view 459 px in 21 s, DRAWN far 1.10 to 1.99
+200148_toy_ask_8_Show_me.gz | 1083 differ from the one before | 1084 pictures | of them not drawn 0 | real time 21.2 s for 18 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+pattern Hodge asked for | rule now {"name":"hodge","n":31,"i":5}
+    pressed "Show me"
+    canvas drawn 2560x1440 from 0.1 s | page 2560x1440 at density 2 | counting 13.9 ms a picture
+    moved: view sent 461 px, far 1.10 to 1.99
+    drawn far at each second 1.65 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 | 1093 pictures, nearest 1.100 farthest 2.018
+    the hand sent the view 461 px in 25 s, DRAWN far 1.10 to 1.99
+200148_toy_ask_9_Show_me.gz | 1082 differ from the one before | 1083 pictures | of them not drawn 0 | real time 24.8 s for 18 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 173
+page errors [] | served engine/text.js b777570c700d, engine/host.js 9088c5ea3772, engine/ui/num.js 55d03cfdd4ce, engine/gpu/keep.js df20ffe9af3b, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/prepare.js 5d182a5cc272, engine/explain.js 71028b8d2677, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/picture.js 99d68485c314, toy/sim.js da7bcba2e1e9, toy/ui.js 15a5c9fe6557, toy/stage.js 6b677bd94700, toy/words.js be5476b86f61, toy/sound.js 0ed92bff9532, toy/style.js 527062f750d4, toy/replies.js b952959fb2b5, toy/acts.js db053714ee73, toy/gpu.js b17b8a46b1dc, toy/scene.js 29219a747ee9, toy/borrowed.js 4bfbefec777d, toy/model/excitable.js 5f4e187f4d43, toy/store.js a270505949b9, toy/bench.js eb583476bee9, toy/model/bed.js 8e64677c1daa, toy/model/state.js 91c72e7c04ed, toy/model/measure.js a104f61c6bf0, toy/model/rules.js fdfe3e33e426, toy/model/rules1991.js 788a83e47358, toy/model/places.js 1b7941c36b1b, toy/table.js ceed54882fd2, toy/model/begin.js 7ca425482af4, toy/scenes.js 3addea8e1081, toy/model/dice.js 812610e6a74a, toy/model/door.js 906a50485b3f, engine/store.js 7851e362477e, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/bed/grains.js d0d3e3cf1d8f, engine/ui/films.js 5b05aab748e1, engine/bed/bed.js a92cb3b4e8e9, engine/show/bus.js cf91632e312c, engine/gpu/tiers.js 00c576c96fae, engine/gpu/finish.js 8bdb3f2b77df, engine/gpu/timing.js bcf455a43441, engine/show/hand.js 562e199c3652, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/common.js cbc73f470737, engine/colour.js d50e428193d4, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/finish.js ebf0b5f5fee2, engine/show/camera.js 3e09c49eb788, engine/show/travel.js f9a7011e6fbd, engine/ui/plot.js a6517fd90a3e, engine/ui/field.js 66cba8c44422, engine/band.js ed7050234cb9, engine/blur.js 125160e55780, toy/explain.js dd8ef9bde4c8
+pattern Eat asked for | rule now {"name":"eat","m":9,"every":0}
+pattern Eat asked for | rule now {"name":"eat","m":9,"every":0}
+10 buttons in the panel: 0 Magnets | 1 Toy Universes | 2 Attractors | 3 Mandelbrot | 4 Chaos Game | 5 Forgeries | 6 Close | 7 Show me | 8 Show me | 9 Show me
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 7.7
+pattern Eat asked for | rule now {"name":"eat","m":9,"every":0}
+    pressed "Show me"
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 12.8 ms a picture
+    moved: view sent 0 px, far 1.10 to 2.26
+    drawn far at each second 1.90 2.26 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 | 1100 pictures, nearest 1.100 farthest 2.257
+    the hand sent the view 0 px in 25 s, DRAWN far 1.10 to 2.26
+200353_toy_ask_8_Show_me.gz | 1085 differ from the one before | 1086 pictures | of them not drawn 0 | real time 24.7 s for 18 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+pattern Eat asked for | rule now {"name":"eat","m":9,"every":0}
+    pressed "Show me"
+    canvas drawn 2560x1440 from 0.1 s | page 2560x1440 at density 2 | counting 13.2 ms a picture
+    moved: view sent 0 px, far 1.10 to 2.26
+    drawn far at each second 1.90 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 | 1096 pictures, nearest 1.100 farthest 2.257
+    the hand sent the view 0 px in 23 s, DRAWN far 1.10 to 2.26
+200353_toy_ask_9_Show_me.gz | 1085 differ from the one before | 1086 pictures | of them not drawn 0 | real time 23.4 s for 18 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 173
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/gpu/keep.js df20ffe9af3b, engine/worlds.js 67ca948f4a55, engine/explain.js 71028b8d2677, engine/prepare.js 5d182a5cc272, engine/ui/num.js 55d03cfdd4ce, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/sound.js 0ed92bff9532, toy/picture.js 99d68485c314, toy/stage.js 6b677bd94700, toy/ui.js 15a5c9fe6557, toy/words.js be5476b86f61, toy/style.js 527062f750d4, toy/replies.js b952959fb2b5, toy/acts.js db053714ee73, toy/borrowed.js 4bfbefec777d, toy/gpu.js b17b8a46b1dc, toy/model/excitable.js 5f4e187f4d43, toy/scene.js 29219a747ee9, toy/store.js a270505949b9, toy/model/state.js 91c72e7c04ed, toy/model/measure.js a104f61c6bf0, toy/model/bed.js 8e64677c1daa, toy/model/rules.js fdfe3e33e426, toy/model/rules1991.js 788a83e47358, toy/table.js ceed54882fd2, toy/scenes.js 3addea8e1081, toy/model/places.js 1b7941c36b1b, toy/model/begin.js 7ca425482af4, toy/bench.js eb583476bee9, engine/store.js 7851e362477e, toy/model/dice.js 812610e6a74a, toy/model/door.js 906a50485b3f, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/bed/bed.js a92cb3b4e8e9, engine/show/bus.js cf91632e312c, engine/gpu/tiers.js 00c576c96fae, engine/gpu/timing.js bcf455a43441, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/colour.js d50e428193d4, engine/show/camera.js 3e09c49eb788, engine/wgsl/common.js cbc73f470737, engine/show/travel.js f9a7011e6fbd, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/field.js 66cba8c44422, engine/ui/plot.js a6517fd90a3e, engine/band.js ed7050234cb9, engine/blur.js 125160e55780, toy/explain.js dd8ef9bde4c8
+pattern NLUKY asked for | rule now {"name":"nluky","n":7,"l":2,"u":3,"k":2,"y":2}
+pattern NLUKY asked for | rule now {"name":"nluky","n":7,"l":2,"u":3,"k":2,"y":2}
+10 buttons in the panel: 0 Magnets | 1 Toy Universes | 2 Attractors | 3 Mandelbrot | 4 Chaos Game | 5 Forgeries | 6 Close | 7 Show me | 8 Show me | 9 Show me
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 8.8
+pattern NLUKY asked for | rule now {"name":"nluky","n":7,"l":2,"u":3,"k":2,"y":2}
+    pressed "Show me"
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 14.3 ms a picture
+    moved: view sent 1047 px, far 0.62 to 1.36
+    drawn far at each second 1.15 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 0.62 | 1093 pictures, nearest 0.620 farthest 1.364
+    the hand sent the view 1047 px in 33 s, DRAWN far 0.62 to 1.36
+200601_toy_ask_8_Show_me.gz | 1082 differ from the one before | 1083 pictures | of them not drawn 0 | real time 32.9 s for 18 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+pattern NLUKY asked for | rule now {"name":"nluky","n":7,"l":2,"u":3,"k":2,"y":2}
+    pressed "Show me"
+    canvas drawn 2560x1440 from 0.1 s | page 2560x1440 at density 2 | counting 14.4 ms a picture
+    moved: view sent 671 px, far 1.10 to 1.36
+    drawn far at each second 1.15 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 1.10 | 1092 pictures, nearest 1.100 farthest 1.364
+    the hand sent the view 671 px in 31 s, DRAWN far 1.10 to 1.36
+[slot] stopped after 390 s
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at gather (/Volumes/SSD1/code/research/chaos/review_board/flashing/fine.mjs:6:275)
+    at async file:///Volumes/SSD1/code/research/chaos/review_board/flashing/hand.mjs:66:53 {
+  log: []
+}
+
+Node.js v22.17.1
+code 124

@@ -530,3 +530,12 @@ Since the mend against flashing of this morning (12:39) the top speed for the ha
 - Glints of running water in the dark gorge: the art director likes them; the lead wants them softened or gone on the ball if they twinkle. They are counted at the full size with the ball turning, the black ground read apart from the sand.
 - On the even clock the page is held at its finest step in every count, also at 1280 wide: a busy chip made it draw fewer dots there too. Even-clock counts before 1 January, 19:25 logged the size at their start only, or not at all.
 - Wish for a later set (both): a little more deep blue in the lower half of the sea, in full light too.
+
+
+### The ball turns by its own size (1 January 2027, evening; candidate, not counted yet)
+
+By true size (2560x1440, light .35) the ball was far over while turned by hand: window 58.0 % at 148 points a second, 86.5 % at 298; limit 25. Ridges and their shadows pass several times a second. Less light was not the mend: slower was (the coordinator and the art director).
+
+Measured dry: the old top speed was .20 in angle a second on every page, and `TURNS` never touched the ball. The rule now: a stroke turns the ball by .56 of points / the ball's radius in points (the share it had at 720), and the surface goes at most 55 points a second at the middle of the ball, never over .20 in angle. That gives .20, .13 and .10 a second at 720, 1080 and 1440. The end of a turn runs out softly. After a fast stroke the ball goes on for about 2.1 s, as before about 2.0. What a stroke asks for beyond 2 s of turning is dropped, as before. On a narrow phone page a slow stroke turns the ball about .6 as far as before.
+
+Same evening, after the coordinator's word on the feel: the ball had a dead way (1.2 % of the page, about 31 points at 2560 wide, thrown away) and ran on for about 2 s after the hand had stopped. Now it turns from the third point on, counted from the press, and is at most .35 s of turning behind a hand; dry, it comes to rest .43 s after a fast stroke at 1440 and .53 s at 720. The price: a fast stroke turns the ball less far than before (1 s of stroke: .13 at 1440, .27 at 720). Arrow keys keep their whole step. Pages up to 720 high or wide keep at least the old turn per point, until phones have been counted by themselves. Not yet seen in a page.

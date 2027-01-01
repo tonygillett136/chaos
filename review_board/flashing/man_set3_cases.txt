@@ -7,3 +7,4 @@ Mandelbrot, set 3: what my count must hold (1 January). Everything anew; the vie
 - ./calm.sh mandelbrot
 
 1 January, 19:25 (its builder, picture.js 6cec80ead638): the wrong single picture of app/ is mended in set 3 by one condition. Count again on set 3 with odd.mjs: BUSY=1 SLOW=1 'notches' (10 in 12 s on app/, pointer 984,408, view .00455; its builder could not repeat it: 0 in 12 s) three times, and BUSY=1 'pinch fast' (14 on app/).
+19:50: notches repeated on app/ by its builder (30 of 30 are the late sheet of 2553 steps). Set 3 shows none with slow notches even with the OLD condition, so a clean notch count there proves little: the weight lies on 'pinch fast' at BUSY=1, after the builder's own test for late sheets.

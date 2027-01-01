@@ -229,3 +229,8 @@ THE FORECAST (forecast.mjs, no chip, from your 1280 recordings): "over" means me
 NOT TRIED: recordings longer than 105 s by true size. Look at the memory on your first long one.
 
 - 1 Jan 19:37: **Openings first.** Every world counts seconds 0 to 15 of its show at true size before the rest: falling fine sand close to the eye can be clean at 1280 and far over at 2560x1440 (Chaos Game 99 %).
+
+- **Changes count too (1 Jan, 20:10).** A recording that starts seconds after a change of pattern, scene, picture or plant says nothing about the change. Every world's true-size list holds: from before the press to 10 s after, for each change a visitor can make, and changes in quick succession.
+
+**Changes are recorded from before the press** (coordinator, 1 January, 20:10). My cases used to wait 3 to 9 seconds after a change of pattern, picture, scene or view before the count began, so the first seconds after it were in no count. A list now also needs: from the show as it opens, by way of More, to each picture; from picture to picture in one page; back to the show; and quick changes, one every 2 seconds. Each from about a second before the first press to 10 seconds after the last.
+In `review_board/flashing/hand.mjs`: `CHANGE='{"name":[[1,"More"],[2,"Hodge"],[12,"Eat"]]}' SECS=23 READY=6 BIG=1 FINE=1 node hand.mjs toy`. The number is the second of the recording, the words are those on the button, its spoken name, or a line of a menu. It works for every world. The log says when each press came; a button that is not there gives NOT FOUND and the case is void.
