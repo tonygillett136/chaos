@@ -17,8 +17,10 @@ const SENTENCES = ['Points follow the Lorenz equations.', 'Each point jumps to a
   'Each column shows where one value of the logistic map ends up.', 'One number changes step by step, from left to right.', 'The line goes up to the curve and across to the diagonal, again and again.'];
 
 // Seconds a turn took on the emulated PC of the captures (20,000 DOSBox cycles). Only a guide: every PC of 1991 had its own speed.
+// Lorenz waits 20 ms more at each step, as if the program's own key for Slower (the comma) had been pressed twice: any faster, and its moving points flash.
+const SLOWED = 0.02;
 export function pace(g) {
-  const t = [g.flock3.n * 0.0012, g.flock2.n * 0.00006, g.flock2.n * 0.00004, g.flock2.n * 0.00004, 0.0002, 0.03, 0.03][display(g)];
+  const t = [g.flock3.n * 0.0012 + SLOWED, g.flock2.n * 0.00006, g.flock2.n * 0.00004, g.flock2.n * 0.00004, 0.0002, 0.03, 0.03][display(g)];
   return t + g.delay / 1000;
 }
 const LETTERS = 'dntwvxyzabcoulsf';
@@ -42,7 +44,8 @@ const spec = {
     ['F', 'Add a point at the arrow. Click or tap the picture first to move the arrow. In the logistic displays: start again from a random number', [['F', 'f']]], ['S', 'Lorenz: show or hide the trails of the aeroplanes', [['S', 's']]],
     ['Comma, full stop', 'Slower, faster', [['Slower', ','], ['Faster', '.']]], ['Alt I', 'The line of text at the bottom', [['Alt I', 'alt+i']]]],
   faults: FAULTS,
-  about: ['We ran the original program in an emulator, pressed the same keys in both, and compared 62 pictures of the whole screen. In 56 of them every dot is the same.',
+  about: ['Lorenz starts more slowly here than in the original program, because its moving points would otherwise flash. It runs as if you had pressed the program\'s Slower key, the comma, twice.',
+    'We ran the original program in an emulator, pressed the same keys in both, and compared 62 pictures of the whole screen. In 56 of them every dot is the same.',
     'The other six belong to the logistic map after its hump was moved. We think the original rounds its numbers there in a way that we could not find out. In the restless parts this gives other dots after some steps, on the large screen in three pictures and in the small copies in the other three.'],
   click: (g, x, y) => g.place(x, y),
   spot: (x, y) => x < 4 || x > 76 ? null : y >= 4 && y <= 27 ? 'F1' : y >= 32 && y <= 55 ? 'F2' : y >= 60 && y <= 83 ? 'F3' : y >= 148 && y <= 190 ? 'Alt+X' : null,

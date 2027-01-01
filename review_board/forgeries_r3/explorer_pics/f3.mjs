@@ -1,0 +1,6 @@
+import{go}from'./ks.mjs';import{watch,st}from'./lib7.mjs';
+const f=async(p,n,v)=>{const x=p.locator('input.fg-number').nth(n==='seed'?0:1);await x.scrollIntoViewIfNeeded();await x.click();await x.fill(String(v));await x.press('Enter');await p.w(400);return x.inputValue()};
+const scale=p=>p.evaluate(()=>[...document.querySelectorAll('.fg-scale i')].filter(e=>!e.hidden).map(e=>e.textContent+'@'+e.style.left).join(', '));const rn=async p=>(await p.notes()).split(' / ').find(q=>/dry sand|asked for/.test(q));
+await go(async p=>{await p.w(1500);await p.open_(true);await p.b('faster');await p.b('faster');await p.idle(30000);await p.w(900);console.log('open',await scale(p),await rn(p));const r0=p.locator('.fg-scale').first();await r0.scrollIntoViewIfNeeded();await p.sh('f3_open');
+for(const v of[2.03,2.2,2.5]){const b=await f(p,'wanted',v);await p.idle(20000);await p.w(1000);console.log(v,'box',b,await scale(p),'|',await rn(p));await r0.scrollIntoViewIfNeeded();await p.sh('f3_'+v)}
+await f(p,'wanted',2);await p.idle(20000);await p.w(600);const a=await st(p);for(let i=1;i<5;i++){await p.b('hill');await watch(p,'f5_'+i,i===1?20500:18600,[2300,3600,18000]);const m=(await p.notes()).split(' / ').filter(q=>/hill was|ivers/.test(q)).join(' || ');console.log(i,m,'| as before the first press',await st(p)===a,(await st(p)).slice(90,170))}});

@@ -1,0 +1,15 @@
+[slot] waited 46 s
+files all 27 files of the 1991 screens together 927c6dcd9c, newest of Jan 01 2027 08:54:18
+copy app forgeries, mode91.js 686171037c, Jan 01 2027 09:25:33, load 18.5
+ok   As fast as possible, F4, then R held light 2 joint at 2.5 s (most at once 83%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 15%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 357 pictures in 8 s, 12.7 ms each, 361x480 1991
+ok   As fast as possible, F5, then R held light 2 joint at 7.6 s (most at once 83%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 15%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 339 pictures in 8 s, 13.8 ms each, 361x480 1991
+ok   As fast as possible, F6, then R held light 2 joint at 1.5 s (most at once 83%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 15%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 335 pictures in 8 s, 14 ms each, 320x200 1991
+ok   As fast as possible, F7, then R held light 2 joint at 1 s (most at once 83%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 15%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 385 pictures in 8 s, 11.2 ms each, 361x480 1991
+ok   Ten times faster, F4, then R held light 2 joint at 1 s (most at once 86%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 11%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 481 pictures in 8 s, 11.4 ms each, 320x200 1991
+ok   Ten times faster, F5, then R held light 2 joint at 2.3 s (most at once 86%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 11%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 478 pictures in 8 s, 11.2 ms each, 361x480 1991
+ok   Ten times faster, F6, then R held light 2 joint at 1.2 s (most at once 86%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 11%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 481 pictures in 8 s, 10.5 ms each, 361x480 1991
+ok   Ten times faster, F7, then R held light 2 joint at 1.4 s (most at once 86%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 12%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 478 pictures in 8 s, 9.7 ms each, 320x200 1991
+files served to this page, sha1 attractors/colours91.js cfc25ce7291c, attractors/shell91.js 29ca31f500de, attractors/sine91.js e158123990c0, attractors/slower91.js 57716dbb09bd, forgeries/faults91.js 5dbc6422b83e, forgeries/fill.js 7d6dda74e862, forgeries/forge91s.js e49ecf4f7d3b, forgeries/mode91.js 686171037c92
+page errors []
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) none
+code 0

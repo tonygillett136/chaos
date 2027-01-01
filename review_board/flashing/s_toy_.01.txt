@@ -1,0 +1,6 @@
+094335_show_toy.gz 4906 pictures; black below 0.01 
+second | light 13 px: patch % joint | light 40 px | RED 13 px: patch % joint, light of the brighter state there: middle, most | RED 40 px | mean light of the picture, least to most | pictures
+  64 | 0.00 0 | 0.00 0 | 1.33 0 0.0054 0.0103 | 0.17 0 0.0024 | 0.0009 0.0272 | 30
+  65 | 0.00 0 | 0.00 0 | 1.79 1 0.0056 0.0423 | 0.35 1 0.0113 | 0.0033 0.0728 | 34
+  66 | 0.00 0 | 0.00 0 | 0.73 0 0.0133 0.4450 | 0.17 0 0.0097 | 0.0686 0.0779 | 33
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 1.79 at, joint 65 at, joint 1 | red 40 px 0.35 at, joint 65 at, joint 1  (patch %, second, most joint)

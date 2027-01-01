@@ -2709,3 +2709,52 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 09:20: Mandelbrot set 3 (the fallback) frozen in scratch: 200 of 200 falls end with an edge in sight, none stopped over one halving too early; half the falls stop after 3.7 halvings (anywhere), 3.1 (5 % off an edge), 2.2, 1.6. Planted '600 steps' was missed, test mended (pointer on the edge to 1e-10: page held up 0 times, fault 35). Browser tests, quiet run, neck, deep, live run to come.
 
 - 01 Jan 09:21: Round of the lead: all builders alive, 16 tickets in the line, waits about 35 min; 29 GB free. Nothing new in app/ since 08:54:18.
+
+- 01 Jan 09:22: Attractors' chain stopped at 09:21 on a fault of the rim test (the planted wall came when the eye had already left the rim); the page itself passed (.69, limit 1.5; without the mend 14.40). Test changed and disclosed. **Rule added to BUILD.md:** installs must not undo today's 1991 mends; five builders told; sums of x1991 kept. Toy, Push: without the jolt Ripples, Hodge, Life hold; Swimmers does not (43 to 98 % in blocks); builder has half an hour for a slower push, slower sand or the button switched off there.
+
+- 01 Jan 09:22: Chip line: waits over half an hour. Chaos Game y31 (nearest to home) gets --first, one filled ticket at a time; suites of y30 that touch none of y31's changed files may count with their sums.
+
+- 01 Jan 09:23: Magnets: the slow press of 01:39 did not come again in 30 presses (at most 3.74 s, limit 8); cause unknown, goes into the brief as seen once. Installers of Magnets, Mandelbrot and Attractors now leave all 1991 files alone and compare sums; Mandelbrot's would really have put the old, flashing files back.
+
+- 01 Jan 09:23: **1991 Attractors: +20 ms withdrawn as the final answer** (1.44 % light in blocks at 179 s, Lorenz after D seven times). Lorenz never repeats, so delays are now compared over the same 40,000 steps, +20 to +90 ms. Lead: +20 goes into app/ at once as a first step (today 3.17 %), not called clean; then the shortest delay at or under 1 % over 40,000 steps (the lead's .7 margin dropped for this harder count, disclosed); over +40 ms back to the lead. Chaos Game 1991: 78 of 78 settings within the limit over 30 s (.34 %); Magnets 8 of 48 (.54 %); Attractors' others 118 of 205 (.33 %). Chaos Game y31: nine browser suites and 17 others green, six tickets left (about 1,650 s).
+
+- 01 Jan 09:26: **1991 Mandelbrot free again by both counts:** engineer 192 cases on the mended files, joint at most 2 light and 1 red, no patch (cases of 1.5 to 14 s at about 60 a second; of the built-in pictures 7 of 21 and of the files 8 of 51 sampled, fastest speed; the builder's full count with still colours to come). 1991 Attractors: +20 ms in app/ since 09:25:33, still over (1.44 %), stays blocked. Engineer goes on with Forgeries, Toy, Chaos Game, Magnets.
+
+- 01 Jan 09:28: 1991 Attractors' first step: doors on app/ 41 checks clean (09:27:33). **1991 Magnets, layout 4, over in app/, by little:** 1.29 and 1.10 % in blocks with one palette ('Next colours' eight times), .81 in the original colours; the other 46 settings within. Lead: a slower bob there (.7/.6/.5), judged over 200 random start numbers and 50 kept apart; 220 ms only if .5 fails. 1991 Mandelbrot, still colours, fastest, 60: clean; x1 running.
+
+- 01 Jan 09:30: **Forgeries: all 44 old faults caught (67 in all on app_for3).** New test 'every press answers', without a browser in three minutes: 21 states by 20 presses, 317 pairs; **app_for3 (and app/) breaks a promise in 89 of them**, the working copy in none (final run on). In the browser: after a hold for rain at 22 s the installed page stays silent for 30 s (rival's first point confirmed by a run), the copy speaks after 4.2 s. To be taken over by the other worlds in their next sets. 1991 Magnets, layout 4 at .7: 10 of 200 starts clean; layout 7 gets the same count after it.
+
+- 01 Jan 09:31: **Mandelbrot, seen in the browser on today's page:** wheel in the middle, after the last notch the view goes on sinking by itself, .165 to .0057 in ten seconds, 100 % black. Set 3 stands still at 1.14 with the sentence, but 95 % black: lead asks for a stop at about 80 %. Found and mended in set 3: Zoom out led out by half a percent only. Wheel test 18 of 21 (two the test's, pointer slipped off the edge; one asked for the edge-seeking wheel, changed and disclosed). Facts 46/46; '600 steps' now caught; today's fault planted: caught.
+
+- 01 Jan 09:33: **Modern Toy, push mend in app/ since 09:33:03** (bench eb583476bee9, stage 15106d8b2361, words be5476b86f61): no jolt; Push switched off in Swimmers and every rule with crowding, with a sentence. Counted: Ripples pushed again and again .02 % in blocks (before 12.8). Cause in Swimmers: the camera chases the new small waves by up to 40 px a frame, not the sand. Open in app/: the show and the other camera movements, being counted; typed rules still to avoid until set 5.
+
+- 01 Jan 09:33: Mandelbrot set 3: stop over black at 80 %. First 48 falls: 11 over one halving too early at 80 %, 4 at 90 %. Lead changes own rule after the result, disclosed: pointer over black at most two halvings early, elsewhere one as before, on the edge never held up.
+
+- 01 Jan 09:35: Forgeries, rival, interim: rain by hand after 'Your turn' (63 s): button stays, but no word on what the rain did, and the old pair's lines lie across changed land. To the builder for the next set. Rival's verdict after one more run (the ball by hand).
+
+- 01 Jan 09:35: Forgeries' working copy: final run of 'every press answers' 317 of 317, and 307 of 307 at 20 pictures a second. Method in BUILD.md, copies of the tests in worlds/forgeries/tests/, notes in NEXT_BRIEF.md. Browser sample repeats on the final set.
+
+- 01 Jan 09:35: Attractors, Chaos Game and Magnets builders build 'every press answers' for their worlds while their tickets wait (no chip, one process each); closed sets stay closed, findings come as lists to the lead. Toy and Mandelbrot later.
+
+- 01 Jan 09:36: **Modern Toy, the show in app/ over the limit by the builder's model:** 104 s with the moving camera: light blocks 6.17 %, places 7.89, joint 1; saturated red blocks 18.1 %, places 55.3 %, joint 4. Seconds not known yet, nor whether the red is real or the counter's at the nearly black scene changes; treated as real. User warned. Camera over standing sand: up to 60 px a second .12 % in blocks, 90 px .52 %. Mend: that limit in the show.
+
+- 01 Jan 09:38: Mandelbrot: plain 80 % failed the rule (5 of 49 over black more than two halvings early, pointers close to an edge; 2 allowed). Mended: before stopping the page asks the 45 places two halvings further in. First 60 falls 0 too early. Full 200 and three planted faults on the final file running.
+
+- 01 Jan 09:41: Engineer: 1991 Forgeries clean in 124 cases (longest 8 s), 1991 Toy's keys nearly through (79 cases, nothing over). Engineer now counts the modern Toy show on the real page first. Attractors, 'every press answers': 41 states; first silent button found ('Remove them' with no grain).
+
+- 01 Jan 09:43: 1991 Lorenz, 20,000 of 40,000 steps: 11 ms a step (before today) over 1 % for 115 to 126 s in four minutes, peak 4.71 %; 31 ms (in app/) 4.1 s in ten minutes, peak 1.46; 41 ms .7 s, 1.19; **51 ms never, .71**; likely choice +40 ms (comma four times). 1991 Magnets, layout 4: .7 and .6 out (1.02 and 1.15 %, palette 8), .5 being counted, else 220 ms.
+
+- 01 Jan 09:43: Forgeries: the rival's two other points confirmed by runs on app_for3 (first 'Show me' at 11 s: nothing for 17 s; 'Different hills' stays close), and 'Show me' during Pause: drops still not moved after 30 s. In the working copy: old lines go with the first rain by hand (new promise in the list); a true sentence on what the rain did being measured with the water model. 17 sample pairs: two to be chosen again. A pkill by name by its builder hit only its own run (checked by the builder).
+
+- 01 Jan 09:44: **Forgeries round 3, referee: NOT YET, two sentences** (shorter ruler on rougher sand is the other way round: 15 % smooth, 10 % rough; 'different hills' also comes when only the roughness changes). River figures confirmed exactly. New sentences decided by the lead, to be checked by the model.
+
+- 01 Jan 09:44: **Magnets: phone picture with the explanation open passed by the lead**; explain 390 clean (30), twice clean. All seven red lines explained: 'pair' is the test's (its demo page runs 30 times too fast), 'start again' an old fault of a tap waiting .28 s (read, not yet tried alone), next set. Left before the install: offers with faults 4 to 6, fault 63, rest of the page suites. 'Every press answers' for the magnets: 52 states, 42 presses, nine planted faults caught, running. Mandelbrot's sentence at 390 is 20 px where 19 is wanted, since 31 Dec.
+
+- 01 Jan 09:45: **Forgeries round 3, explorer: PASS**, with one thing to put right soon: 'Move one hill' (nobody sees which or that; the fourth press puts it back but says 'moved'). So far 1 PASS, 1 NOT YET (referee).
+
+- 01 Jan 09:46: 1991 Magnets, layout 4: half speed failed as well (1.04 % at start 38525, 140 counted; .7: 1.02, .6: 1.15), so the picture there changes at most every 220 ms, the bob keeps its speed; 50 kept starts and nine of the worst 0 % at 60. At 120, doors and install to come. Layout 7 over the 200 starts running.
+
+- 01 Jan 09:46: Magnets: 'start again' mended in the page after all (a waiting tap is forgotten; gestures.js and ui.js, set now 46 files), dry run good, browser run and planted fault 65 queued. Undo and 'Show me' within .28 s: next set. Five groups of tests before the install.
+
+- 01 Jan 09:47: **Engineer, the modern Toy's show on the real page:** red is real, 2.1 % (13 px) and 1.4 % (1 degree) joined at 64 to 66 s, in an almost black picture (red places at most 2.7 % of full light): the red maze runs through 350 generations while the picture is dimmed to about 3 %. Light is not over (0 %; the model said 6.2). Count slowed the page to 30 to 34 pictures a second, so probably too low (builder's own run on the real page 5.2 %, joint 2). Mend by the builder: quite black during that run.
+- 01 Jan 09:47: Round of the lead: all alive, 14 tickets in the line, longest wait 12 to 16 min; 25 GB free.

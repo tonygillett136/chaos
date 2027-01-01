@@ -16,7 +16,7 @@ export const FAULTS = [
     text: 'The file holds a list of points, but it was saved by an older version of the program, and this version cannot read them. It uses its usual points instead.' },
   { id: 'dots', name: 'LOGZOOM shows fewer dots than it should', near: g => g.loaded === 'LOGZOOM',
     text: 'The file asks for 50 dots in each column. The program reads the number, forgets it, and draws no more than 20.' },
-  { id: 'eraser', name: 'Fading trails rub out other lines', near: g => g.dimension !== 1 && !!g.tracetype && !!g.ribbonfull,
+  { id: 'eraser', name: 'Fading trails rub out other lines', near: g => g.dimension !== 1 && !!g.tracetype,      // named from the start, not only when the trails are full, or the text below would jump a second after opening
     text: 'The end of each trail is erased by drawing over it in black. Any other line that crosses that place loses a piece as well.' },
   { id: 'back', name: 'Lost points come back at the wrong height',
     text: 'If a point of the Lorenz display flies too far away, the program puts it back at a random place. For the height, it uses the middle of the wrong axis.' },

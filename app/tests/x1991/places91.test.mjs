@@ -3,6 +3,7 @@
 //   light: from light to dark and back, by a tenth of full brightness or more;
 //   red: to or from a colour with R/(R+G+B) of 0.8 or more (linear values), by more than 0.2 in the CIE 1976 u'v' diagram, and back. Black has no place in that diagram; we give it that of white.
 //   Both are counted twice: at every place by itself, and in the mean colour of blocks of 8 by 8 places, because the eye mixes neighbouring dots (found 1 Jan: places that kept to the limit, each at its own time, and blocks that did not).
+// A patch counts when its places flash in the same second: places that flash at other times do not add to it, so a longer run does not make it larger by itself.
 // Our limit is stricter than theirs: no joined patch of more than one hundredth of the picture in which every place flashes three times or more in a second.
 // node tests/x1991/places91.test.mjs        a choice, within two minutes
 // ALL=chaos|magnets|attractors|mandelbrot|toy|forgeries node ...   every display, shape, layout, file and palette at every speed;  HZ=120: pictures in a second;  LIST=1: every line;  TSV=file: figures
@@ -30,11 +31,12 @@ function number(css) {
   look.forEach((o, k) => { const d = Math.hypot(me.u - o.u, me.v - o.v), q = (me.red || o.red) && d > 0.2 ? 1 : 0; far2[id << BIT | k] = far2[k << BIT | id] = d; pairs[id << BIT | k] = pairs[k << BIT | id] = q; }); return id;
 }
 class Count {                                                   // one palette on one picture
-  constructor(N) { this.N = N; this.first = true; this.last = new Uint16Array(N); this.ext = new Uint16Array(N); this.way = new Int8Array(N); this.rnow = new Uint16Array(N); this.rwas = new Uint16Array(N); this.at = [0, 1].map(() => new Float32Array(5 * N).fill(-1e9)); this.n = [0, 1].map(() => new Uint8Array(N)); this.over = [0, 1].map(() => new Uint8Array(N)); }
-  turn(k, p, ms) { const q = 5 * p + this.n[k][p]; this.n[k][p] = (this.n[k][p] + 1) % 5; if (ms - this.at[k][q] < 1000) this.over[k][p] = 1; this.at[k][q] = ms; }      // the sixth turn within a second is the third flash
-  show(fb, was, map, moved, ms) {
-    const { N, last, ext, way, rnow, rwas } = this;
-    for (let p = 0; p < N; p++) {
+  constructor(N) { this.N = N; this.first = true; this.last = new Uint16Array(N); this.ext = new Uint16Array(N); this.way = new Int8Array(N); this.rnow = new Uint16Array(N); this.rwas = new Uint16Array(N); this.at = [0, 1].map(() => new Float32Array(5 * N).fill(-1e9)); this.n = [0, 1].map(() => new Uint8Array(N)); this.over = [0, 1].map(() => new Uint8Array(N)); this.hit = [0, 1].map(() => new Float64Array(N).fill(-1e9)); this.news = [[], []]; this.most = [0, 0]; this.when = [0, 0]; this.hit5 = [0, 1].map(() => new Float64Array(this.hit[0].length).fill(-1e9)); this.news5 = [[], []]; this.most5 = [0, 0]; }
+  turn(k, p, ms) { const q = 5 * p + this.n[k][p]; if (ms - this.at[k][5 * p + (this.n[k][p] + 1) % 5] < SEC) { this.hit5[k][p] = ms; this.news5[k].push(p); } this.n[k][p] = (this.n[k][p] + 1) % 5; if (ms - this.at[k][q] < SEC) { this.over[k][p] = 1; this.hit[k][p] = ms; this.news[k].push(p); } this.at[k][q] = ms; }      // the sixth turn within a second is the third flash
+  // list: the places that have changed since the last picture, where they are known; otherwise every place is looked at
+  show(fb, was, map, moved, ms, list) {
+    const { N, last, ext, way, rnow, rwas } = this, some = list && !moved && !this.first, end = some ? list.length : N;
+    for (let z = 0; z < end; z++) { const p = some ? list[z] : z;
       if (!moved && fb[p] === was[p] && !this.first) continue; const c = map[fb[p]]; if (this.first) { last[p] = ext[p] = rnow[p] = rwas[p] = c; continue; } if (c === last[p]) continue; last[p] = c;
       const d = look[c].Y - look[ext[p]].Y; if (way[p] * d > 0) ext[p] = c; else if (Math.abs(d) >= 0.1) { way[p] = d > 0 ? 1 : -1; ext[p] = c; this.turn(0, p, ms); }
       if (pairs[c << BIT | rnow[p]]) { rwas[p] = rnow[p]; rnow[p] = c; this.turn(1, p, ms); } else if (rwas[p] !== rnow[p] && far2[c << BIT | rwas[p]] > far2[rnow[p] << BIT | rwas[p]]) rnow[p] = c; else if (rwas[p] === rnow[p]) rwas[p] = rnow[p] = c;
@@ -45,11 +47,11 @@ class Count {                                                   // one palette o
 // The mean colour of each block of SIDE by SIDE places. How many places of a block have each colour number is kept up to date, so a picture in which little changes costs little.
 const SIDE = +process.env.BLOCK || 8, uv = (r, g, b) => { const X = 0.4124 * r + 0.3576 * g + 0.1805 * b, Y = 0.2126 * r + 0.7152 * g + 0.0722 * b, Z = 0.0193 * r + 0.1192 * g + 0.9505 * b, D = X + 15 * Y + 3 * Z; return D > 1e-4 ? [4 * X / D, 9 * Y / D] : [0.19784, 0.46834]; };
 class Blocks {
-  constructor(N, W) { const H = N / W; this.w = Math.ceil(W / SIDE); const n = this.n = this.w * Math.ceil(H / SIDE); this.of = new Uint16Array(N); this.area = new Float64Array(n); for (let p = 0; p < N; p++) this.area[this.of[p] = (p / W / SIDE | 0) * this.w + (p % W / SIDE | 0)]++; this.was = null; this.has = new Int32Array(16 * n); this.ext = new Float64Array(n); this.way = new Int8Array(n); this.now = Array(n).fill(null); this.before = Array(n).fill(null); this.at = [0, 1].map(() => Array.from({ length: n }, () => [])); this.over = [0, 1].map(() => new Uint8Array(n)); this.touched = new Uint8Array(n); }
-  turn(k, i, ms) { const t = this.at[k][i]; t.push(ms); if (t.length > 6) t.shift(); if (t.length === 6 && ms - t[0] < 1000) this.over[k][i] = 1; }
-  show(fb, map, moved, ms) {
+  constructor(N, W) { const H = N / W; this.w = Math.ceil(W / SIDE); const n = this.n = this.w * Math.ceil(H / SIDE); this.of = new Uint16Array(N); this.area = new Float64Array(n); for (let p = 0; p < N; p++) this.area[this.of[p] = (p / W / SIDE | 0) * this.w + (p % W / SIDE | 0)]++; this.was = null; this.has = new Int32Array(16 * n); this.ext = new Float64Array(n); this.way = new Int8Array(n); this.now = Array(n).fill(null); this.before = Array(n).fill(null); this.at = [0, 1].map(() => Array.from({ length: n }, () => [])); this.over = [0, 1].map(() => new Uint8Array(n)); this.hit = [0, 1].map(() => new Float64Array(n).fill(-1e9)); this.news = [[], []]; this.most = [0, 0]; this.when = [0, 0]; this.hit5 = [0, 1].map(() => new Float64Array(this.hit[0].length).fill(-1e9)); this.news5 = [[], []]; this.most5 = [0, 0]; this.touched = new Uint8Array(n); }
+  turn(k, i, ms) { const t = this.at[k][i]; t.push(ms); if (t.length > 6) t.shift(); if (t.length >= 5 && ms - t.at(-5) < SEC) { this.hit5[k][i] = ms; this.news5[k].push(i); } if (t.length === 6 && ms - t[0] < SEC) { this.over[k][i] = 1; this.hit[k][i] = ms; this.news[k].push(i); } }
+  show(fb, map, moved, ms, list) {
     const { of, has, touched, n } = this, first = !this.was; if (first) { this.was = new Uint8Array(fb.length); for (let p = 0; p < fb.length; p++) { if (fb[p] > 15) throw Error('more than 16 colour numbers'); has[16 * of[p] + (this.was[p] = fb[p])]++; } }
-    else { const was = this.was; for (let p = 0; p < fb.length; p++) if (fb[p] !== was[p]) { const o = 16 * of[p]; has[o + was[p]]--; has[o + (was[p] = fb[p])]++; touched[of[p]] = 1; } }
+    else { const was = this.was, end = list ? list.length : fb.length; for (let z = 0; z < end; z++) { const p = list ? list[z] : z; if (fb[p] !== was[p]) { const o = 16 * of[p]; has[o + was[p]]--; has[o + (was[p] = fb[p])]++; touched[of[p]] = 1; } } }
     const C = map.map(c => look[c].rgb);
     for (let i = 0; i < n; i++) {
       if (!first && !moved && !touched[i]) continue; touched[i] = 0; let r = 0, g = 0, b = 0; for (let c = 0; c < C.length; c++) { const q = has[16 * i + c]; if (q) { r += q * C[c][0]; g += q * C[c][1]; b += q * C[c][2]; } } const a = this.area[i]; r /= a; g /= a; b /= a;
@@ -60,7 +62,17 @@ class Blocks {
     }
   }
 }
+const SEC = 1000.01;      // a second, its last moment included
 function patch(over, W) { const N = over.length, H = N / W; let big = 0; const seen = new Uint8Array(N); for (let p = 0; p < N; p++) if (over[p] && !seen[p]) { const s = [p]; seen[p] = 1; let c = 0; while (s.length) { const q = s.pop(), x = q % W, y = q / W | 0; c++; for (let b = Math.max(0, y - 1); b <= Math.min(H - 1, y + 1); b++) for (let a = Math.max(0, x - 1); a <= Math.min(W - 1, x + 1); a++) { const r = b * W + a; if (over[r] && !seen[r]) { seen[r] = 1; s.push(r); } } } big = Math.max(big, c); } return big; }
+
+// The largest patch of places whose third flash came within the last second. Asked at every picture, for the peak can be short. A patch grows only where a place has just been added, so only those patches are measured.
+let round = 0;
+function together(c, W, ms) {
+  const mark = c.mark ??= new Uint32Array(c.hit[0].length), end = mark.length;
+  for (const [hit, news, most, when] of [[c.hit, c.news, c.most, c.when], [c.hit5, c.news5, c.most5, null]]) for (const k of [0, 1]) if (news[k].length) {
+    const o = hit[k]; round++; for (const p of news[k]) if (mark[p] !== round) { const s = [p]; mark[p] = round; let n = 0; while (s.length) { const q = s.pop(), x = q % W; n++; for (let y = q - W; y <= q + W; y += W) if (y >= 0 && y < end) for (let d = x ? -1 : 0; d < 2 && x + d < W; d++) { const a = y + d; if (mark[a] !== round && ms - o[a] < SEC) { mark[a] = round; s.push(a); } } } if (n > most[k]) { most[k] = n; if (when) when[k] = ms; } } news[k].length = 0;
+  }
+}
 
 // ----- one setting: the page's loop, with one count for each palette -----
 // m: { program, make, own(g) the picture's colours, each(g), turn(g), wide }.  how: { keys, file, palettes: 'own' | 'all' | 'moving' }
@@ -82,14 +94,16 @@ function setting(name, m, speed, { keys = [], file = false, palettes = 'own', ho
     if (!g.idle) { let n = 0; for (b += speed / HZ; b >= m.each(g) && n++ < most;) { b -= m.each(g); m.turn(g); } if (n >= most) b = 0; }
     for (const [k, t] of once) if (f === Math.round(t * HZ)) { if (k.startsWith('Alt+')) { for (const v of list) { v.c.key(k); v.s ??= s.twin(); v.s.soon(clock); } } else { s.key(k, clock); for (const v of list) v.s?.key(k, clock); g.key(k); if (g.stopped) g.turn(); } }
     const wait = s.holds(speed, clock) && !OFF; if (!wait) pictures++; const own = wait && !list.some(v => v.s) ? base : m.own(g);
-    const fb = see(g); for (const v of list) {
+    const fb = see(g); let news = null; if (!wait) { news = []; for (let p = 0; p < N; p++) if (fb[p] !== was[p]) news.push(p); }
+    for (const v of list) {
       if (v.s) { if (own !== base) v.c.begin(own); if (v.held && !(f % EVERY)) { v.c.key(v.held[f / EVERY % v.held.length]); v.s.soon(clock); } v.s.mixed = MIXED && !v.c.counted; if (BOTH && v.c.spin) v.s.both(clock); if (v.s.holds(speed, clock) && !OFF) continue; } else if (wait) continue;
       let css = own; if (v.c) { if (own !== base && !v.s) v.c.begin(own); if (v.held && !v.s && !(f % EVERY)) v.c.key(v.held[f / EVERY % v.held.length]); const turns = (f + 1) / HZ * (speed || 30) / m.each(g); if (v.shown.at(v.c, turns - v.due >= 8, clock, m.may && (() => m.may(g)))) v.due = turns; css = v.shown.now; if (OFF) css = v.c.css; }
-      const moved = css !== v.css; if (moved) { v.css = css; v.map = css.map(number); } v.count.show(fb, was, v.map, moved || !!v.s, clock); v.blocks.show(fb, v.map, moved, clock);
+      const moved = css !== v.css; if (moved) { v.css = css; v.map = css.map(number); } v.count.show(fb, was, v.map, moved || !!v.s, clock, news); v.blocks.show(fb, v.map, moved, clock, v.s ? null : news);
     }
+    for (const v of list) { together(v.count, m.wide || 640, clock); together(v.blocks, v.blocks.w, clock); }
     base = own; if (!wait) was.set(fb);
   }
-  const rows = []; for (const v of list) for (const k of [0, 1, 2, 3]) { const o = k < 2 ? v.count.over[k] : v.blocks.over[k - 2], N = o.length, all = o.reduce((a, x) => a + x, 0), big = all ? patch(o, k < 2 ? m.wide || 640 : v.blocks.w) : 0, kind = (k & 1 ? 'red' : 'light') + (k < 2 ? '' : ' in blocks'), title = `${name}, speed x${speed}, ${v.title}`; rows.push({ kind, title: v.title, all: all / N, big: big / N }); if (big / N > worst[kind][0]) worst[kind] = [big / N, title]; if (process.env.TSV) appendFileSync(process.env.TSV, [m.program, name, speed, HZ, v.title, kind, (100 * big / N).toFixed(3), (100 * all / N).toFixed(3), slow ? 'slowed' : 'smooth', g.steps ?? ''].join('\t') + '\n'); }
+  const rows = []; for (const v of list) for (const k of [0, 1, 2, 3]) { const o = k < 2 ? v.count.over[k] : v.blocks.over[k - 2], N = o.length, all = o.reduce((a, x) => a + x, 0), big = k < 2 ? v.count.most[k] : v.blocks.most[k - 2], kind = (k & 1 ? 'red' : 'light') + (k < 2 ? '' : ' in blocks'), title = `${name}, speed x${speed}, ${v.title}`; const src = k < 2 ? v.count : v.blocks, near = src.most5[k & 1] / N, when = src.when[k & 1] ? (src.when[k & 1] - t0) / 1000 : 0; rows.push({ near, when, kind, title: v.title, all: all / N, big: big / N }); if (big / N > worst[kind][0]) worst[kind] = [big / N, title]; if (process.env.TSV) appendFileSync(process.env.TSV, [m.program, name, speed, HZ, v.title, kind, (100 * big / N).toFixed(3), (100 * all / N).toFixed(3), slow ? 'slowed' : 'smooth', g.steps ?? '', (100 * near).toFixed(3), when.toFixed(2)].join('\t') + '\n'); }
   const wrong = rows.filter(r => r.big > 0.01), pc = x => (100 * x).toFixed(2) + '%', top = k => rows.filter(r => r.kind === k).reduce((a, r) => r.big > a.big ? r : a), l = top('light'), r = top('red'), lb = top('light in blocks'), rb = top('red in blocks'); ran++; if (wrong.length) bad++;
   if (wrong.length || !ALL || process.env.LIST) console.log(`${wrong.length ? 'FAIL' : 'ok  '} ${name}, speed x${speed}: largest patch light ${pc(l.big)} (${l.title}), red ${pc(r.big)} (${r.title}), in blocks light ${pc(lb.big)} (${lb.title}), red ${pc(rb.big)} (${rb.title}); ${list.length} palettes, ${pictures} pictures in ${secs} s${slow ? ', slowed' : ''}`);
   return rows;
@@ -113,6 +127,7 @@ if (!ALL) {
   for (const v of [1, 10]) { setting('chaos Manyleg', chaos(5), v, { palettes: 'all' }); setting('chaos Sierpinski', chaos(2), v); setting('magnets layout 3', magnets(3), v, { keys: ['Enter'], palettes: 'all' }); setting('attractors, Lorenz', attract(0), v, { palettes: 'all' }); }
   for (const d of [2, 3]) { setting(`attractors display ${d + 1}`, attract(d), 1, { palettes: 'all' }); setting(`attractors display ${d + 1}, Trails pressed`, attract(d), 1, { keys: ['t'] }); }
   setting('mandelbrot', mandel, 1, { palettes: 'moving', secs: 6 });      // held colour keys among them: at 4 s the fault of 1 Jan did not show
+  for (const k of [[], ['.', '.']]) setting(`attractors display 8${k.length ? ', Faster pressed twice' : ''}`, attract(7), 1, { keys: k, secs: 15 });      // Lorenz again, as the others leave it: the quick one on 1 Jan
   setting('mandelbrot, zoom in held', mandel, 60, { hold: ['Insert'], from: 3.5, palettes: 'moving', secs: 6 });      // PLANT=both shows here, in the blocks
   setting('toy hodge', toy('hodge'), 10); setting('toy nluky', toy('nluky'), 10);
 } else for (const v of (process.env.SPEED ? [+process.env.SPEED] : SPEEDS)) {
@@ -137,4 +152,4 @@ if (!ALL) {
 for (const hz of [60, 120]) { const s = new Slower91('all'); let t = 1e5, n = 7, most = 0; const at = [], dice = () => (n = n * 16807 % 2147483647) / 2147483647, keys = ['Insert', 'Delete', 'ArrowLeft', 'r', 'W', ' ', 'Alt+A']; s.begin(t); s.holds(1, t);
   for (let f = 0; f < 600 * hz; f++) { t += 1000 / hz; if (dice() < 0.3) { const k = keys[dice() * 7 | 0]; k === 'Alt+A' ? s.soon(t) : s.key(k, t); } if (dice() < 0.02) s.begin(t); if (BOTH) s.both(t); if (!s.holds([0, 1, 10, 60][dice() * 4 | 0], t)) at.push(t); } for (let i = 0, j = 0; i < at.length; i++) { while (at[i] - at[j] >= 1000) j++; most = Math.max(most, i - j + 1); }
   const good = most <= 5; ran++; if (!good) bad++; console.log(`${good ? 'ok  ' : 'FAIL'} moving colours, ten minutes of random keys at ${hz}: at most ${most} pictures in a second`); }
-if (!ALL && ran !== 20) { bad++; console.log('FAIL wrong count'); } for (const k in worst) console.log(`largest patch, ${k}: ${(100 * worst[k][0]).toFixed(2)}% (${worst[k][1]})`); console.log(`${ran} checks, ${bad} failed`); process.exit(bad ? 1 : 0);
+if (!ALL && ran !== 22) { bad++; console.log('FAIL wrong count'); } for (const k in worst) console.log(`largest patch, ${k}: ${(100 * worst[k][0]).toFixed(2)}% (${worst[k][1]})`); console.log(`${ran} checks, ${bad} failed`); process.exit(bad ? 1 : 0);
