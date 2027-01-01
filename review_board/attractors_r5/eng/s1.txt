@@ -1,3 +1,99 @@
-[slot] waited 424 s
-zsh:1: = not found
+[slot] waited 377 s
+suite typed
+     testing app_att5
+ok   desktop: 60 typed at 48 of the sweep dial 60, box 60
+ok   desktop: 100.5 typed at 52 of the sweep dial 100.5, box 100.5
+ok   desktop: 147.2 typed at 57 of the sweep dial 147.2, box 147.2
+ok   desktop: 229.79 typed at 61 of the sweep dial 229.79, box 229.79
+ok   desktop: 313 typed at 66 of the sweep dial 313, box 313
+ok   desktop: 200 typed at 71 of the sweep dial 200, box 200
+ok   desktop: 45 typed at 75 of the sweep dial 45, box 45
+ok   desktop: Escape leaves the dial where the press stopped it dial 54.38, box 54.38
+ok   desktop: at rest, a press and 229.6 over the last the box read 229.6
+ok   desktop: at rest, a press and 99.53 over 229.6 the box read 99.53
+ok   desktop: at rest, a press and 330 over 99.53 the box read 330
+ok   desktop: at rest, a press and 45 over 330 the box read 45
+ok   desktop: 28 with another sigma is obeyed and told 11: At 28: the path did not repeat while we watched.
+ok   desktop: no errors 
+ok   phone: 60 typed at 48 of the sweep dial 60, box 60
+ok   phone: 100.5 typed at 52 of the sweep dial 100.5, box 100.5
+ok   phone: 147.2 typed at 57 of the sweep dial 147.2, box 147.2
+ok   phone: 229.79 typed at 62 of the sweep dial 229.79, box 229.79
+ok   phone: 313 typed at 66 of the sweep dial 313, box 313
+ok   phone: 200 typed at 71 of the sweep dial 200, box 200
+ok   phone: 45 typed at 75 of the sweep dial 45, box 45
+ok   phone: Escape leaves the dial where the press stopped it dial 54.82, box 54.82
+ok   phone: at rest, a press and 229.6 over the last the box read 229.6
+ok   phone: at rest, a press and 99.53 over 229.6 the box read 99.53
+ok   phone: at rest, a press and 330 over 99.53 the box read 330
+ok   phone: at rest, a press and 45 over 330 the box read 45
+ok   phone: 28 with another sigma is obeyed and told 11: At 28: the path did not repeat while we watched.
+ok   phone: no errors 
+28 of 28
+suite touch
+     testing app_att5
+ok   a drag to the right turns it 32 degrees
+ok   and it turns on after the hand has gone 52 more
+ok   a drag is not a press 
+ok   a press drops a pinch of your own A new cloud of sand starts where you pressed.
+ok   where the finger was 639,300
+ok   a long press lets one grain go, drawing its line The line shows the path of one grain.
+ok   the arrow keys turn it 
+ok   Enter drops the next pinch 
+ok   two grains leave together The two grains have now separated. The dotted line shows where this was likely to happen.
+ok   and the dust comes back 
+ok   sound is off until asked, on, and off again true,running then false,suspended
+ok   no errors 
+ok   pause stops the dust 0.267
+ok   one step moves it once 0.0148
+ok   and it goes on 
+ok   another rule: the dust falls, and the next pinch obeys it 
+ok   undo brings the butterfly back 
+ok   and redo the loop 
+ok   one number: a dial that comes back every four steps 9 steps
+ok   a link opens the same thing elsewhere 
+ok   a broken link is refused in the words all worlds share This link does not work, perhaps because part of it is missing.
+ok   Escape shuts the slip 
+ok   a press on the sand lets another value go from there 24, then 25; the newest at 0.643
+ok   the tree 
+ok   a press on the tree goes closer there 3.3907 to 3.6307
+ok   and back to the dust 
+ok   no errors on the bench 
+ok   a finger turns it on a phone -54
+ok   buttons are thumb-sized and inside the screen {"shown":5,"small":0,"out":0,"scroll":false,"last":"Pause,Sound,More","stray":0,"which":""}
+ok   so are those of the bench: each can be brought into the slip, which takes at most 45 in 100 of the height and never moves sideways {"shown":29,"small":0,"out":11,"scroll":false,"last":"Pause,Sound,More","stray":0,"which":"","bad":[],"high":0.44999629739336494,"wide":0}
+ok   and with one number's dial as well {"shown":9,"small":0,"out":0,"scroll":false,"last":"Pause,Sound,More","stray":0,"which":""}
+ok   asked for less motion, the eye stays still 
+ok   put away, it leaves nothing on the page 
+33 of 33
+suite explore
+     testing app_att5
+ok   100.5 typed: the dust in the air obeys it at once, and none of it falls [100.5,-1]
+ok   and it is told what becomes of it there: three heights At 100.5: the path repeats, and its turns reach three different heights.
+ok   the chip's dust keeps to it {"odd":0,"max":132.93783569335938}
+ok   five fine steps by the arrow keys, and one undo for the walk 100.55 then 100.5
+ok   a number out of reach is refused in words Please type a number from 0 to 400.
+ok   a link to 100.5 opens 100.5 100.5
+ok   3.8318741 typed: three steps At r = 3.8318741, the values repeat every three steps.
+ok   three presses, three small trees, each inside the last 3.05e-2,5.52e-4,9.98e-6
+ok   and it says how much smaller, once its sand lies there 9.5 s: This small part looks almost like the whole tree, but 120,210 times smaller.
+ok   at that depth the sand is still the 64-bit rule's, cell by cell 98.5% of it, over 15 places
+ok   planted: the same nine cells out is told apart 18.2%
+ok   further out again 
+ok   eighty values, let go side by side, end all over the place 0.0079 then 0.88
+ok   a press adds one There are now two values. The latest one starts at 0.290.
+ok   two placed grains are in the state, and draw Another grain starts from a different place.
+ok   a link carries them 
+ok   the undo key takes the last one away 1
+ok   a find can be kept and come back to 
+ok   a picture can be saved strange-attractors.png, 1.0 MB, after 6836 ms
+ok   no errors 
+ok   two fingers spread go closer in the tree 1.200 to 0.122
+ok   and closed go further out 0.730
+ok   and one finger is still one finger 1.5e-1
+ok   the six small pictures are there 320,320,320,320,320,320
+ok   and a press on one goes there crown
+ok   a link to what cannot be shown says so This diagram only covers heating from 28 to 330. | Part of this link could not be opened.
+ok   it is said once that a grain can be placed, some time after the first press 52 s
+27 of 27
 done

@@ -1,0 +1,4 @@
+import{go,three,drag}from'./kj.mjs';import{J,leaf,mk,game}from'./lib6.mjs';
+await go(async p=>{const log=mk(p);await p.w(2500);const f0=JSON.parse(await three(p)).kept;
+for(const[n,dx,dy]of[['left',-420,40],['right',430,60],['up',-60,-300],['down',60,260]]){const L=await leaf(p,.33,.4);await drag(p,...L,dx,dy);await p.w(900);await p.sh('e1_'+n+'_0');log(n,'pulled from',L.map(Math.round).join(),JSON.parse(await three(p)).shown,await p.words());await p.btn('Watch one grain');await game(p,log,'e1_'+n,[500,1500,2800,4500,7500]);if(n==='left'||n==='down'){await p.mouse.click(180,160);await game(p,log,'e1_'+n+'_press',[500,1500,3000,6000])}
+await p.btn('Stop');await p.w(800);log(n,'after Stop',await three(p),await p.words());let k=0;for(;k<6&&JSON.parse(await three(p)).kept!==f0;k++){await p.btn('Undo');await p.w(400)}await p.w(1500);log('undos',k,JSON.parse(await three(p)).shown,JSON.parse(await three(p)).loose);}});

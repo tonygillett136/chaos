@@ -2440,3 +2440,34 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 04:35: **Chaos Game, a real fault, older than the new eye:** a plant bent by a visitor is cut off at the edges on the phone: while getting up 2.1 to 5.4 s (13 to 53% outside), standing bent back 3 to 7% for 7 to 12 of 12 s; wide milder. `sides` only looked at the show's own fern. Scratch copy y29 frames bent plants whole (at most 1 to 2% at the edge for .2 s), the show and the 1991 shapes untouched; one step costs 5 ms (2 today). Stills to the lead.
 
 - 01 Jan 04:41: Magnets: crater check 13/13 with the map hidden (3, 6, 12 magnets; three frictions), today's ground and the first wrong mend both caught. Toy: seven leftovers of set 4 found by reading the tests (one false red line, two checks that could not fail any more, two dead planted faults); 123 faults now.
+
+- 01 Jan 04:43: Mandelbrot: the diagnosis and the hung neck visit had opened app/ and not the tested copy (port left out); tests now refuse any other page. Figures of the installed page, alone: finest sheet missing in 1 frame (new copy 152, so made worse by this set), 1 late at 82.3 s on both, and before the rise not quite black (17, then 35 in a corner). Same run on the right page queued; both mends being prepared. Forgeries: live runs 1 and 2 gave 3 and 1; the third decides. Toy: acts part two 18/18.
+
+- 01 Jan 04:45: Attractors' 1991 screen: installed 04:21:44 (49 files), installed page clean: 83 and 29 checks, Mandelbrot's 1991 screen opens too. The 62 pictures of the old program under app/tests/x1991/attractors/captures stay out of the public repo (*.png ignored; checked: none tracked).
+
+- 01 Jan 04:45: Magnets: crater sheet (friction 0 and .2, desk and phone, before and after) passed by the lead. The set is closed: the picture of the two greys, map shown and magnet moved, four starts at .01, planted faults of the truth check, then the final copy. Mandelbrot: mend for the hold written (the rise's sand laid during the slow end of the third dive), not yet run.
+
+- 01 Jan 04:47: Chaos Game y29 (scratch): bent plants framed whole, 15/15 in `sides` with three planted causes caught; dearest step 1.5 ms (was 5; 2.5 in one of four); show, fern's game and 1991 shapes identical; "Press More…" moved to 111 s. Stills wait for the chip. Magnets: the lead's pass for the phone half of the crater sheet withdrawn: the sand is softer in both "after" pictures (picture builder's measurement); pictures by turns and timing alone decide.
+
+- 01 Jan 04:49: 1991 screens: rights passage for the Magnets files agreed (lead read it against SourceReadMe.txt and Pendulum_Magnets/FILES.C). Key list: Magnets on a phone spoke of keys a phone has not got, now 41 buttons; missing lines added in four screens; checks without a browser 175, 83, 37, 29. Magnets' part goes in before World 1's set, the rest with the other worlds' next sets. Colour cycling and palettes are wanted, after Forgeries' screen; a list first.
+
+- 01 Jan 04:51: 1991 screens, decided: colour cycling and palettes for five programs (Forgeries had none), off until asked for and never three flashes a second anywhere in the picture (seizures), tested with every palette; the page says openly that it runs slower than the old program. Mandelbrot C, D, I, W and Attractors F, S as well; E (zoom frame) left out. After Forgeries' screen; the builder reckons about 2 h 20 min plus waiting.
+
+- 01 Jan 04:54: **Forgeries: the three live runs keep the rule** (3, 1, 1 late and left out of 11,712, 10,481, 10,482, one unchanged copy, load 7.7 at most). Four of five open faults caught (same_show only after its test compared with every storm), deaf_rain next. Lead: all suites and the faults of new or changed checks before the install, the other faults after it while the board looks.
+
+- 01 Jan 04:55: Chaos Game: new framing of bent plants passed by the lead on stills and strips (phone -45 and -28, wide -28); foot of the stem had stood outside for 1.9 s, mended, 17/17. y29 waits for the remaining reports on app_cg5. "You are the dice" (start on a leaf, 6 or 10 presses) is to be built after it, film first.
+
+- 01 Jan 04:59: **Chaos Game round 5: referee NOT YET**, one sentence older than the round: "The grain starts again from where you pressed." is false near the edges (150 px off; 11 of 81 presses more than 60 px, 21 with a spiral). Into y29: make it true if the grain can start there, else another sentence. All other sentences true over their whole range. Magnets: the softer sand follows the drawn size (page draws fewer pixels under load), not the mend; timing alone by turns still to come.
+
+- 01 Jan 05:04: **Mandelbrot, cause of the 152 shown:** the faster stretch of the third dive (run on the right page and the page's own picture.js in a model give the same 152 in the same seven places; without it 1). Mend: at most 1.25 times from 4 to 11 s. The hold counted (17 at 647 pixels before it; black .70 s in all): the rise's sand is now laid while the dive still moves. Model kept as a test (layers.mjs). Quiet run with both mends running, then neck and deep place alone, wheel, undo, install.
+- Attractors round 5, engineer so far: lost chip 16 of 16, memory and hidden tab clean, nothing that must change; one figure of the wide opening (.74 degrees a picture against .28) being measured again.
+
+- 01 Jan 05:06: Magnets: old and new ground .02 ms apart at most, alone by turns, both sizes, map hidden and shown; crater mend passed by the lead and the picture builder for the phone too. Browser suites on the final copy start.
+
+- 01 Jan 05:07: Forgeries: the catches of pile, deaf_gauge and deaf_rain withdrawn by the builder (the clean page failed "pile busy" 3 of 5 beside others; repeated alone). Opening: up to four pictures may wait until 30 are finished (not half a second, as told before); left so. 11 tickets before the install, 46 old faults after it.
+
+- 01 Jan 05:08: Toy set 5: browser chain over: guard 25, seen 23, bench 21, chip 13, clumsy 8, sound 8, acts 2 to 5 18, 16, 15, 29, all passed; claims, acts 1 and joint repeated now, then the live run alone, then only the browser faults of new or changed checks before the install.
+
+- 01 Jan 05:09: **Chaos Game round 5: explorer PASS**, can be left alone until the whole. Into y29: after 24 saved shapes the oldest vanishes without a word though the page says one can see them all; the column of pictures jumps to its end once. So far rival and explorer PASS, referee NOT YET (one sentence); passer-by, art director, engineer open.
+
+- 01 Jan 05:12: Magnets' 1991 screen: rights passage, 41 phone buttons and missing lines in app/ since 05:07:47 (33 browser checks before, 175 against the original after). World 1's final copy built on app/ of 05:06 with them; suites queued. Toy: 12 browser faults before the install, 40 after (39 of them last caught on set 3).

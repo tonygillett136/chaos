@@ -109,3 +109,6 @@ A check of layout first asserts that the thing it measures is there: exactly the
 **A chain stops at, or at least reports, its first red line (added 1 Jan, 01:37).** Three failures stood unread in running chains tonight. Each ticket that ends with a code other than 0 wakes its builder at once; the builder tells the lead in the same hour.
 
 - A new or changed test gets a short trial beside the others before it is given a turn alone, and every test gives up by itself after 20 s if what it waits for does not begin (1 January: one new test used up 395 s alone and measured nothing).
+
+**Is it the page you mean? (Mandelbrot, 1 Jan.)** `lib.mjs` opens port 8798, which is `app/`, when `PORT` is not set, and a test on the wrong page looks like a result. So before the browser starts: stop unless `process.env.PORT` is your copy's port, and
+`for (const f of FILES) if (await (await fetch(BASE + f)).text() !== fs.readFileSync(COPY + f, 'utf8')) { console.log('WRONG PAGE:', f); process.exit(3); }` with the files you changed; try it once with the wrong port.

@@ -4,6 +4,11 @@
 // Released by them under the GNU GPL version 3, github.com/rudyrucker/chaos, and used here under the same licence.
 // Taken from Pendulum_Magnets/: MAIN.C (layouts, bob and magnet icons), MAGNETS.PAL, SYSTEM72.FNT (letters; this
 // font came with MetaWINDOW, which the 1991 program was built on), and the .MFG files shipped with the program.
+//
+// On the rights: SourceReadMe.txt in that repository, by Rudy Rucker (1998 and 2017), says that Autodesk transferred its rights in the product to
+// James Gleick when it went out of print, in about 1992, that Gleick agreed to a free release under a GNU licence, and that the code is released under
+// the GNU General Public License, version 3. Some of the old files still begin with Autodesk's notice of 1990; the release came after it.
+// SourceReadMe.txt does not mention SYSTEM72.FNT, the file with the letter shapes.
 
 // MAGNETS.PAL, 6 bits a channel, shown as (v<<2)|(v>>4)
 export const PALETTE = ['#000000', '#0000aa', '#00aa00', '#00aaaa', '#aa0000', '#aa00aa', '#aa5500', '#aaaaaa',

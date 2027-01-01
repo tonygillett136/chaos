@@ -4,6 +4,10 @@
 // John Walker, released by them under the GNU GPL version 3 (github.com/rudyrucker/chaos); this is used under the same licence.
 // Source files followed: Pendulum_Magnets/MAIN.C and KEYBOARD.C (what each key and button does). The page around it is new.
 //
+// On the rights: SourceReadMe.txt in that repository, by Rudy Rucker (1998 and 2017), says that Autodesk transferred its rights in the product to
+// James Gleick when it went out of print, in about 1992, that Gleick agreed to a free release under a GNU licence, and that the code is released under
+// the GNU General Public License, version 3. Some of the old files still begin with Autodesk's notice of 1990; the release came after it.
+//
 // createMode91({ root, onClose }) -> { open(layout), close(), dispose(), engine }.  layout: 1 to 7, or a file name.
 // While open, the element carries data-mode91-open, so the main page knows to leave the keyboard alone.
 import { click } from '../../../engine/text.js';
@@ -41,6 +45,7 @@ const CSS = `
 .x91 details{border-top:1px solid var(--rule)}.x91 summary{min-height:44px;padding:10px 16px;cursor:pointer}
 .x91-body{padding:0 16px 12px}.x91 dl{margin:0}.x91 dt{margin-top:10px;font-weight:700}.x91 dd{margin:0}
 .x91 a{color:inherit}.x91 table{border-collapse:collapse;width:100%}.x91 td{padding:3px 0;vertical-align:top;border-top:1px solid var(--rule)}.x91 td:first-child{padding-right:12px;white-space:nowrap;font-weight:700}
+.x91 td button{border:1px solid var(--rule);margin:2px 4px 2px 0}.x91 .x91-touch td{display:block;padding:6px 0 0;white-space:normal}.x91 .x91-touch td+td{padding:0 0 6px;border:0}
 .x91-view{flex:none}
 /* On a phone the picture stays at the top while everything below it scrolls. */
 @media(max-width:700px){.x91-in{flex-flow:column nowrap;justify-content:flex-start;align-items:center;padding:0 8px 8px;gap:10px}.x91-main{display:contents}.x91-side{flex:none;width:100%;max-width:none}
@@ -52,13 +57,16 @@ const h = (tag, props = {}, ...kids) => {
   e.append(...kids.flat(3).filter(x => x != null)); return e;
 };
 
+// [the keys, what they do, and for a touch screen the buttons that press them]. A row without buttons is about something the page already has a button for.
+const pair = k => [[k, k.toLowerCase()], ['Shift ' + k, k]];
 const KEYLIST = [
-  ['Enter', 'Let go of the bob or a magnet, or push the bob with the club'], ['Arrows', 'Move the club. O changes the size of the move'],
-  ['Space', 'Stop, then one step at a time. Shift Space runs again'], ['V', 'Reverse the bob'], ['R', 'Restart'], ['S', 'Hold the bob in place'],
-  ['F3', 'Next layout'], ['0 to 9', 'A ring of that many magnets'], ['C, X, K', 'Less charge, capture size or magnet size, or more with Shift'], ['B, G, F', 'Less Pull, Freq or friction, or more with Shift'],
-  ['D', 'Smaller ring, or larger with Shift'], ['+ and \u2212', 'Make magnets attract or repel'], ['H, I', 'Random places, random charges'], ['Insert, Delete', 'Add a magnet at the club, remove the magnet you are holding'],
-  ['J', 'Basins on or off'], ['T, L', 'Change the kind and the length of the trace'], ['A, E, Y, U', 'Force, method, friction law, reversible'], ['N', 'Keep this layout until you close the page'],
-  ['Comma, full stop', 'Slower, faster'], ['Alt R, Alt V', 'Clear the screen, sound'], ['Z, Ctrl Z', 'Basins: how long to wait, and colour by time']];
+  ['Enter', 'Let go of the bob or a magnet, or push the bob with the club'], ['Arrows, Home, End, Page Up, Page Down', 'Move the club, straight or slanting. O changes the size of the move'],
+  ['Space', 'Stop, then one step at a time. Shift Space runs again'], ['V', 'Reverse the bob'], ['R', 'Restart'], ['S', 'Hold the bob in place', [['S', 's']]],
+  ['F3', 'Next layout', [['F3', 'F3']]], ['0 to 9', 'A ring of that many magnets', [...'0123456789'].map(k => [k, k])], ['C, X, K', 'Less charge, capture size or magnet size, or more with Shift', ['C', 'X', 'K'].flatMap(pair)], ['B, G, F', 'Less Pull, Freq or friction, or more with Shift', ['B', 'G', 'F'].flatMap(pair)],
+  ['D', 'Smaller ring, or larger with Shift', pair('D')], ['+ and \u2212', 'Make magnets attract or repel', [['+', '+'], ['\u2212', '-']]], ['H, I', 'Random places, random charges', [['H', 'h'], ['I', 'i']]], ['Insert, Delete', 'Add a magnet at the club, remove the magnet you are holding'],
+  ['J', 'Basins on or off'], ['T, L', 'Change the kind and the length of the trace', [...pair('T'), ...pair('L')]], ['A, E, Y, U', 'Force, method, friction law, reversible'], ['N', 'Keep this layout until you close the page', [['N', 'n']]],
+  ['Comma, full stop', 'Slower, faster', [['Slower', ','], ['Faster', '.']]], ['Alt R', 'Clear the screen', [['Alt R', 'Alt+R']]], ['Alt V', 'Sound'], ['Z, Ctrl Z', 'Basins: how long to wait, and colour by time', [...pair('Z'), ['Ctrl Z', 'Ctrl+Z']]],
+  ['Esc, Alt X', 'Close this screen']];
 
 export function createMode91({ root, onClose = null, seed = null } = {}) {
   const el = h('section', { className: 'x91', hidden: true, 'aria-label': 'Magnets and Pendulum, 1991 version' });
@@ -94,8 +102,9 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
     h('label', {}, 'Starting number', clockBox),
     h('p', { className: 'soft' }, 'In 1991 the clock of the PC decided where the magnets of layouts 4 and 7 went. The same starting number always gives the same places.'),
     btn('Add a magnet at the club', () => press('Insert')), btn('Remove the magnet you are holding', () => press('Delete'))));
-  const keys = h('details', {}, h('summary', {}, 'Keys'), h('div', { className: 'x91-body' }, h('p', { className: 'soft' }, `${click() === 'tap' ? 'Tap' : 'Click'} the picture first, and then these keys work.`),
-    h('table', {}, h('tbody', {}, KEYLIST.map(([a, b]) => h('tr', {}, h('td', {}, a), h('td', {}, b)))))));
+  const touch = click() === 'tap', rows = KEYLIST.filter(k => !touch || k[2]), cell = ([names, , buttons]) => touch ? buttons.map(([t, k]) => btn(t, () => press(k))) : names;
+  const keys = h('details', {}, h('summary', {}, touch ? 'The keys of 1991, as buttons' : 'Keys'), h('div', { className: 'x91-body' }, h('p', { className: 'soft' }, touch ? 'These buttons do what the keys did.' : 'Click the picture first, and then these keys work.'),
+    h('table', { className: touch ? 'x91-touch' : '' }, h('tbody', {}, rows.map(k => h('tr', {}, h('td', {}, cell(k)), h('td', {}, k[1])))))));
   const faults = h('details', {}, h('summary', {}, `Faults of the 1991 program that we kept (${FAULTS.length})`), h('div', { className: 'x91-body' }, h('dl', {}, FAULTS.map(f => [h('dt', {}, f.name), h('dd', {}, f.text)]))));
   const about = h('details', {}, h('summary', {}, 'How close is this to the original?'), h('div', { className: 'x91-body' },
     h('p', {}, 'In every run that we stopped and compared, the picture was the same as in the 1991 program. One of them was a finished basin map, which takes almost four million steps.'),

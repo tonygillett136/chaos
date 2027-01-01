@@ -6,6 +6,11 @@
 // Source files followed: Pendulum_Magnets/BALLMOVE.C (motion), MAIN.C (loop, layouts, basins, icons), KEYBOARD.C (keys),
 // FILES.C (loading), NEWMAGS.C (the grey column). Function names are kept so the two can be read side by side.
 //
+// On the rights: SourceReadMe.txt in that repository, by Rudy Rucker (1998 and 2017), says that Autodesk transferred its rights in the product to
+// James Gleick when it went out of print, in about 1992, that Gleick agreed to a free release under a GNU licence, and that the code is released under
+// the GNU General Public License, version 3. Some of the old files still begin with Autodesk's notice of 1990; the release came after it.
+// Of the files followed here, FILES.C is the one that begins with that notice.
+//
 // Where C hides a width, the shipped MAGNETX.EXE was disassembled: abs() and distance() take 16-bit numbers.
 import { LAYOUTS, FILES, BALL, MAGNET, GREEN, RED, LIGHTGRAY, LIGHTBLUE, BLACK, WHITE } from './data91.js';
 import { drawPanel, drawText, button, RSS } from './panel91.js';
