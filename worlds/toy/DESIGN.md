@@ -464,3 +464,17 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 - **"Closed again" was said too early.** It was judged after 60 generations, and some cuts come apart later. Now it waits for 240. The sentence is new: "The wave is still in one piece. Drag all the way across it." Of 144 cuts, one still came apart later, at 646.
 
 **The small waves are seen from 1.2 instead of .84**, so that they stay in the picture longer. They are smaller there. Stills: `small_waves_pair.png`.
+
+### A hand that goes slowly to and fro (1 January, evening)
+
+**What was red.** On the files frozen in the afternoon, left and right arrow by turns every half second in Ripples gave a 1 degree patch of 1.04 % (limit 1) in one of four runs, .69 to .87 in the others. With a drag at 100 px a second and a turn every half second it was 1.39. The light of the waves was held only from 220 px a second. That speed had been found with movement in one direction. When the hand turns back, one edge of a wave passes the same place again and again, and waves then flash as early as fine stripes do.
+
+**Dropped pictures were not the cause.** The red seconds had all their 60 pictures, and the even-clock recording hardly changed when every third picture was left out.
+
+**The mend** (`TURNED` in `stage.js`). For 1.2 s after every turn of the eye, sideways or in and out, the waves are held from 70 px a second on, whole at 130, as the fine patterns always are. Steady movement keeps its light. In the trial a drag at 60, 100, 130, 180 and 240 px a second and the arrows gave 0 in everything but one .02.
+
+**Set 4 was clean there for another reason.** It has no held light. Its picture never slides faster than 60 px a second and goes dark for longer ways: 8 times in 12 s with the arrows by turns.
+
+**Test and faults.** `ONLY=turns` in `truth.mjs`, 3 checks; `turn_open` and `turn_always`, both noticed.
+
+**A test that was wrong.** "And a cut" in `seen.mjs` counted raised cells in a whole square. On a press while the bed is paused, all sand comes to rest at once (set 4 does the same), so cells outside the stroke rose as well. It now counts the swept cells alone, and every one must be flat at once.

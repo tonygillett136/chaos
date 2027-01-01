@@ -6,7 +6,7 @@ go(){ out=d_$1.txt; python3 ../../tools/slot.py --first --safety --max 390 -- /b
  L=(); for g in $(grep -ohE '^[0-9]{6}_[^ ]+' $out | sed 's/\.gz$//' | sort -u); do for d in hand/ more/ ""; do [[ -f $R/eng_flash/$d$g.gz ]] && L+=($d$g.gz); done; done
  (( ${#L} )) && { for g in $L; do echo "$g $(node series.mjs $g | tail -2 | tr '\n' ' ')"; done; node darks.mjs $L; node odd.mjs $L; [[ $1 == *(wipe|strokes|draw)* ]] && node landed.mjs $L } > d_read_$1.txt 2>&1
  if [[ $c != 0 ]] || grep -qE "Uncaught|TypeError|ReferenceError|SyntaxError|UNEQUAL|NOT FOUND|no buttons of this kind" $out; then echo "STOPPED at $out, code $c, $(date +%T)"; exit 1; fi
- shasum -c d_files.txt > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Toy or band.js"; echo "$(date +%T) $1 done, ${#L} recordings" }
+ shasum -c d_files.txt > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Toy or band.js"; echo "$(date +%T) $1 done, ${#L} recordings, $(grep -c "NOT RUN" $out) not run" }
 H="node hand.mjs toy"
 if [[ $1 == 1 ]]; then
 go toy5_reds "export REAL=1 READY=10 SPEEDS=1 FAR=.35; for q in Tube JAZZ; do PATTERN=\$q SECS=14 $H 'pan 250'; PATTERN=\$q ALSO='wheel fast' SECS=12 $H 'wheel fast'; done"

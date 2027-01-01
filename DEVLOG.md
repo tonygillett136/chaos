@@ -3621,3 +3621,37 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 17:34: Engineer: two Mandelbrot counts with side arrows were empty (the keys do nothing there), withdrawn; clicking, the first thing that page asks for, was never counted. Extra ticket after the map: slow + −, notches, fingers, clicks every .5 s, click and up arrow by turns (the last two on the real clock). Map not cleared before it. Rule in BUILD.md: a case must log that the picture moved.
 
 - 01 Jan 17:35: Round: all seven working, 20 measurements waiting for the chip, load 20, 12 GB free. Chaos Game's two y50 tickets running. Pushed after a scan.
+
+- 01 Jan 17:35: Magnets 7 of 60 clean (two, pusher, slippery: window 5.2, 13 px .35, red 0). Engineer checked for empty cases: none in Toy (each clean hand case moved the picture, by its log; + and − by turns only about 10 %); Attractors' list had some on the flying sand, corrected before it ran, and new cloud, single grain, Enter, up and down arrows added. hand.mjs now writes moved / NOT RUN.
+
+- 01 Jan 17:37: Mandelbrot deep busy place void (Seahorse Valley opens .018 wide, one + did nothing); mended, queued after the map ticket. Possible page fault: after 'Show me' and Close the + key does nothing (focus on the text's button?), seen once; builder checks app/ and set 3.
+
+- 01 Jan 17:37: Cause read by the lead (not run): mandelbrot/world.js:183 drops every key while any button has focus; only this world has it. Builder mends it in set 3 with a page check.
+
+- 01 Jan 17:37: Forgeries, found through the new slow rule: in a steady slow drag (25 to 40 px/s) the land's light fell and came back about every 3 s while still moving (lamp took the caught-up land for rest). Mended in the candidate: one fall in 8 s in five slow cases, without a browser. Ball dims from 5 px/s up; land from about 25 px/s. Slow cases queued for land (incl. 20, 30, 40 px/s) and ball, both clocks. The released counts run on two versions, so they guide only; the frozen files get the whole list.
+
+- 01 Jan 17:37: **Chaos Game: darker wall behind a visitor's plant is out** (hard diagonal edge in all four stills, little gain; builder and art director agree, the fallback). Same darkening is used by the dusk of the show: far wall kept a fixed colour; mended, stills 70 to 106 s and a single-grain game to come before the freeze.
+
+- 01 Jan 17:39: **Chaos Game y50: real fault found, freeze waits.** Close in, a handful thrown eight times a second: window 34 %, red 58 % (limit 25); single grain on and off 1 degree .87 %, window 13; from the opening view 0. Sand flies past the eye, one grain fills a patch. app/ presumably the same; world closed there. y52: fewer flying grains the nearer they are (about one in ten at the nearest), landed sand and show untouched; not on a page yet. Lead: also with less motion, and a strip of one throw beside y51.
+
+- 01 Jan 17:41: **Toy app/: arrow keys open again for Tony from the opening distance** (left and right by turns every .5 s, real clock, three starting moments, load 8 to 11: 1 degree 0, window 0, 13 px 0, joint 1, red 0, 720 pictures of 720; log appkeys.log read by the lead, sums = served). Frozen set 5 same ticket: 1 degree .69 .69 .87, window to 11.6; trial 0 in all. Frozen set 5, drag to and fro: 100 px/s RED (1 degree 1.39, 13 px 1.49), 60 and 240 clean. Set 5 gets the trial's mend and a new freeze. Less motion on frozen files: at most .17 / 4.3 / .14.
+
+- 01 Jan 17:43: Toy: trial holds at all five drag speeds (frozen 100 px/s 1.39 / 14.2 / 1.49, trial 0 everywhere) and with a keyboard's own repeat. app/ is clean because of its slow slide (at most 60 px/s) and its darks, no held light: 8 darks in 12 s with arrows by turns, closest 1.5 s, inside the flash limits but over our later rule; told Tony. touch 23/23 on repeat; seen 'and a cut': test wrong (paused press lays all sand to rest, as in app/), now counts swept cells only, to be named in the brief. Real-clock drags at 1 and .35 and five other patterns running on the new copy, then freeze.
+
+- 01 Jan 17:52: **Mandelbrot set 3, sharp landings:** nine recordings (three a flight, one of them on the real clock): joint 0, 1 degree 0, window at most 5.4, 13 px .42, red 0 (count.txt read by the lead). Landing test 24/27, same three reds: sharpness on the way .55 to .78 of landed at 1280 wide (limit .7 taken from stills at 1920); test moved to 1920, limit unchanged, open until run and until the planted blur fails there. Look accepted by the lead from sheet and crops; art director to answer.
+
+- 01 Jan 17:53: Art director: yes to all three Mandelbrot landings; the turn to crisp must be gradual, not one step at the stop. Wish for a later set: landed figure slightly higher or smaller, the buttons cover its lowest tip.
+
+- 01 Jan 17:53: Attractors after the install: henon suite stopped (13 checks passed, then a button missing, 17 never ran); suspected: test presses Escape within .3 s of opening More and the hold rule ignores it; builder compares three copies (before the gate, with it, with gate and band), takes the install back if it is the band. Clumsy hands 10/10. Show on the real clock 150 s: window 8.9, 1 degree .17, 13 px .95 of 1 (tight), red 0. Set 6 at 60 degrees/s: to be believed only once faster speeds show the count picks something up.
+
+- 01 Jan 17:54: **Toy app/: slow to and fro open for Tony from the opening distance** (+ and −, one notch, two notches, two fingers 40 and 80 px, turning every .5 s, real clock, one run each, load 6 to 8: all 0, appslow.log read by the lead; distance stayed .85 to 1). Not counted close in. **Toy set 5 frozen anew** with the mend (only stage.js changed among page files); truth suite, slow drags three times, everything open to Tony, then hand lists, page suites, rules, cost. No install before the lead's word.
+
+- 01 Jan 17:54: Engineer objects, accepted: zoom cannot be opened 'from the opening distance only'. Slow to and fro with wheel, fingers, + and − closed again for Tony until counted on app/ from .6 and .35 (ticket ordered, --first --safety); zooming one way at a time and arrows from the opening distance stay open.
+
+- 01 Jan 17:58: Chaos Game: curved edge on the far wall also seen in y50's own single grain game from far (real fault, would have been in the set); gone in y51 except a faint rest in the top left corner (.0070 against .0030); y53 = y52 + that corner, to be frozen if counts (slow, throws close in, less motion) and stills are good.
+
+- 01 Jan 17:58: Magnets 10 of 60 clean (pushpull, thick round two, four round three: window 2.8, 13 px .29, red 0). 22 minutes a recording, 17 left, about midnight.
+
+- 01 Jan 18:00: **Mandelbrot app/ map ticket clean in 8 cases** (wheel fast and middle, + and − by turns, up arrow held; opening view and .0045 wide; window at most 4.9, 13 px .37, 1 degree 0, red 0; b_read_man_map.txt). NOT cleared yet: two fingers at the busy place and the slow pace with clicks still to come. Comfort fault: up arrow held, dark about once a second, also at the widest view; for set 3. Buttons to leave alone under More as they stand on the page: WHIRL, ESSES, 'Show its Julia set', 'Compare two Julia sets' (simplest: all small pictures).
+
+- 01 Jan 18:01: Round: builders and engineer working; queue and load checked; pushed after a scan.

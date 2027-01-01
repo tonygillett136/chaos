@@ -100,4 +100,4 @@ All in `app/`. The count is `tests/x1991/places91.test.mjs`; its first lines say
 | `src/worlds/forgeries/x1991/forge91s.js` | e49ecf4f7d3b |
 | `tests/x1991/places91.test.mjs` | cbddb11433d2 |
 
-Doors on `app/` (into the world, its 1991 screen, play, close, back): Magnets 45 checks, Mandelbrot 51, Toy 39 and Forgeries 31, 0 failed, 1 January 12:52 to 12:54. Attractors 41 checks, 0 failed, 11:13, before a shared file of the modern pages changed at 12:04; the run after it belongs to its builder, as does the Chaos Game's.
+Doors on `app/` (into the world, its 1991 screen, play, close, back): Magnets 45 checks, Mandelbrot 51, Toy 39 and Forgeries 31, 0 failed, 1 January 12:52 to 12:54. Attractors 41 checks, 0 failed, 11:13; its builder reports the same again at 17:43, after his install at 17:29. The Chaos Game's run after the shared file of the modern pages changed at 12:04 belongs to its builder; no result has reached us.
