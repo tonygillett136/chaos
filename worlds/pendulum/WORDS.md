@@ -153,8 +153,8 @@ ${colour} is the name of the magnet: gold, red, blue and so on.
 | By time | Pale is quick. Dark is slow. | Pale places stop sooner. Dark places take longer. |
 | Working | The map is on its way. / The map is clearing. / Paused. The map will change when you go on. | The map is being drawn. / The map is being cleared. / The map will change when you press Play. |
 | Little friction | With this little friction, the map can only guess at single grains. | With so little friction, the colour of a single grain may be wrong. |
-| Grey | Speckled grey: still moving when we stopped. | In the speckled grey places, the weight was still moving when we stopped watching. |
-| Grey, if any | Any speckled grey was still moving when we stopped. | Speckled grey places, if there are any, were still moving when we stopped watching. |
+| Grey | Speckled grey: still moving when we stopped. | In the grey places, the weight was still moving when we stopped watching. |
+| Grey, if any | Any speckled grey was still moving when we stopped. | In any grey places, the weight was still moving when we stopped watching. |
 | Deepest | The map stops here. A weight can still be placed finer. | The map cannot be magnified any further. You can still type a more exact starting point. |
 | Deep | At this scale the step size matters. Halve it and compare. | At this magnification, small errors in the calculation can show. Press Use smaller time steps and compare. |
 | Button | Fall in (spoken: Fall into the edge) | Zoom in to the edge |

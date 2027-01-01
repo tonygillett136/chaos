@@ -335,5 +335,7 @@ Checks changed after a failure in set 5: the small-wave bed "by name" is now mad
 
 Of the 123 planted faults, 71 need no browser; all 71 were caught on the files of set 5. Of the 52 that do, 12 have a check, a fault or a line of the page that is new or changed since set 4 and are planted before the install: `halves_early`, `stale_words`, `too_long`, `foot_covers`, `slip_early`, `act_late`, `act_stopped`, `act_same`, `act_far`, `act_maze`, `strip_over`, `show_deaf`. The other 40 follow after it. One of those, `act_link`, was last caught on the files of set 4 (1 January, 00:34). The other 39 were last caught on 31 December on the files of set 3 or a copy shortly before it. For 6 of these the line of the page changed between set 3 and set 4, so they go first: `words_swapped`, `all_at_once`, `act_view`, `paused_blind`, `paused_flat`, `rule_jump`.
 
+The folder `x1991/` belongs to the builder of the 1991 screen and is left out of my installs from set 5 on: that screen flashes too fast and is being mended in `app/` by its own install. The `mode91.js` offered earlier for set 6 (sum 32301211af6a) is withdrawn.
+
 One planted-fault run was thrown away, because its check was failing without a fault.
 - **Tried and taken back:** letting the colours mix where two waves join, by a chance choice of the neighbour whose colour a cell takes. In the pictures from 42.5 to 46 s the line between the colours stays as hard as before. It is not cheap.

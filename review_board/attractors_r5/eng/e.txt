@@ -1,0 +1,16 @@
+[slot] waited 371 s
+load 7.7
+app_att4 desk {"most, degrees a sixtieth":[[2.13,16.7,0.3],[2.13,16.7,0.31],[2.11,16.6,0.31]],"frames":420,"frames over 21 ms":0}
+app_att4 desk {"most, degrees a sixtieth":[[2.13,16.7,0.3],[2.13,16.6,0.31],[2.11,16.7,0.31]],"frames":419,"frames over 21 ms":0}
+app_att4 phone {"most, degrees a sixtieth":[[1.93,16.8,0.88],[1.92,16.6,0.89],[1.91,16.7,0.91]],"frames":419,"frames over 21 ms":0}
+app_att4 phone {"most, degrees a sixtieth":[[1.93,16.6,0.88],[1.92,16.7,0.89],[1.91,16.7,0.91]],"frames":419,"frames over 21 ms":0}
+app_att5 desk {"most, degrees a sixtieth":[[0.27,16.6,1.66],[0.27,16.7,1.64],[0.27,16.7,1.63]],"frames":419,"frames over 21 ms":0}
+app_att5 desk {"most, degrees a sixtieth":[[0.27,16.7,1.66],[0.27,16.6,1.64],[0.27,16.7,1.63]],"frames":419,"frames over 21 ms":0}
+app_att5 phone {"most, degrees a sixtieth":[[0.27,16.6,1.66],[0.27,16.7,1.64],[0.27,16.6,1.63]],"frames":419,"frames over 21 ms":0}
+app_att5 phone {"most, degrees a sixtieth":[[0.27,16.7,1.66],[0.27,16.7,1.64],[0.27,16.6,1.63]],"frames":419,"frames over 21 ms":0}
+load 10.0
+app_att4 press to download, ms [85,75,62]
+app_att5 press to download, ms [88,74,63]
+app_att4 press to download, ms [88,74,67]
+app_att5 press to download, ms [101,61,66]
+done

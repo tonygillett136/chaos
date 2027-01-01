@@ -1,0 +1,48 @@
+[slot] waited 537 s
+suite beside
+     testing app_att5
+ok   1280: the tree without the page beside it  0 px outside
+ok   1280: three buttons for the butterfly Show me: Compare two grains. Show me: Turn down the heat. Show me: Raise the heat slowly.
+ok   1280: two  0 px outside
+ok   1280: two, one Undo 
+ok   1280: cool  0 px outside
+ok   1280: cool, one Undo 
+ok   1280: sweep  0 px outside
+ok   1280: sweep, one Undo 
+ok   1280: the other text is offered 
+ok   1280: three buttons for the tree Show me: Follow one population. Show me: Follow 24 populations. Show me: Find a small copy of the picture.
+ok   1280: four  0 px outside
+ok   1280: four, one Undo 
+ok   1280: many  0 px outside
+ok   1280: many, one Undo 
+ok   1280: copy  0 px outside
+ok   1280: copy, one Undo 
+ok   1280: only one of the page and More is open true,false false,true
+ok   1280: no errors 
+ok   390: the tree without the page beside it  0 px outside
+ok   390: three buttons for the butterfly Show me: Compare two grains. Show me: Turn down the heat. Show me: Raise the heat slowly.
+ok   390: two  0 px outside
+ok   390: two, one Undo 
+ok   390: cool  0 px outside
+ok   390: cool, one Undo 
+ok   390: sweep  0 px outside
+ok   390: sweep, one Undo 
+ok   390: the other text is offered 
+ok   390: three buttons for the tree Show me: Follow one population. Show me: Follow 24 populations. Show me: Find a small copy of the picture.
+ok   390: four  0 px outside
+ok   390: four, one Undo 
+ok   390: many  0 px outside
+ok   390: many, one Undo 
+ok   390: copy  0 px outside
+ok   390: copy, one Undo 
+ok   390: Pause in the head of the page 
+ok   390: no errors 
+36 of 36
+suite after
+     testing app_att5
+ok   two grains after "Coming to rest" parted after 4.62, should be 4.62; flew under rho none but 28
+ok   two grains after "Single loop" parted after 3.60, should be 3.60; flew under rho none but 28
+ok   the dial goes by itself after the slider was used rho 77.7, six seconds later 144.1; the box 77.71, 144.07
+ok   no errors 
+4 of 4
+done

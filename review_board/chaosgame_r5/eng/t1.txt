@@ -1,0 +1,4 @@
+[slot] waited 581 s
+[slot] load at the start: 9.0 8.3 8.7
+ 5:42  up 51 days,  7:47, 32 users, load averages: 9.04 8.26 8.69
+load 9.0

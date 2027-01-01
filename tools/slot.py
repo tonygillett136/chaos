@@ -2,7 +2,8 @@
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
 --first goes ahead of the queue for two of the three turns: only for the world the lead has named (31 Dec); with --alone it takes the turns as they fall free, and nobody of the ordinary queue starts meanwhile.
 --alone waits until nobody else has a turn (for timings), and prints the load of the whole computer before and after: other programs still run. Killed after --max seconds (default 300) so that nobody holds a turn for ever.
-Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them."""
+Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them.
+--first --safety goes to the head of that line: only to mend something that can hurt a visitor (1 Jan: a flashing screen), and only when the lead says so."""
 import fcntl,os,signal,subprocess,sys,time
 D=os.path.join(os.environ.get('SLOTS','/tmp/chaos_slots'));os.makedirs(D,exist_ok=True)
 a=sys.argv[1:]
@@ -27,7 +28,7 @@ def older(me):
         except OSError:pass
     return False
 # a lock alone lets anybody in, not whoever came first (31 Dec: one waited 80 minutes while others passed); --first has a line of its own
-me=f'{t0:017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
+me=f'{"0" if "--safety" in o else ""}{t0:017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
 while older(me):time.sleep(.05 if first else .3)
 while not first:
     gate=take('gate',fcntl.LOCK_EX,True)            # one at the door at a time, so whoever waits to be alone gets a turn

@@ -123,3 +123,9 @@ Not on the page yet. The same words in all six worlds.
 | Picture (Mandelbrot) | None | Choose a picture |
 | File (Mandelbrot, Forgeries, Attractors, Chaos Game, Toy Universes) | None | Choose a 1991 file |
 | Full screen (Forgeries) | None | All four pictures (with the label "Show" in place of "Full screen") |
+
+Toy Universes, in the line under the picture that always shows, after for example "Hodge: Number 31, Increment 5.", wherever the page limits the speed because of flashing:
+
+| Place | Present words | New words |
+|---|---|---|
+| Line under the picture | (none) | The speed is limited here to avoid rapid flashing. |

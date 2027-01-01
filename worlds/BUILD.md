@@ -112,3 +112,4 @@ A check of layout first asserts that the thing it measures is there: exactly the
 
 **Is it the page you mean? (Mandelbrot, 1 Jan.)** `lib.mjs` opens port 8798, which is `app/`, when `PORT` is not set, and a test on the wrong page looks like a result. So before the browser starts: stop unless `process.env.PORT` is your copy's port, and
 `for (const f of FILES) if (await (await fetch(BASE + f)).text() !== fs.readFileSync(COPY + f, 'utf8')) { console.log('WRONG PAGE:', f); process.exit(3); }` with the files you changed; try it once with the wrong port.
+- **Flashing (1 Jan 2027):** no screen, modern or 1991, flashes more than twice a second over any larger part of the picture, at any speed or key a visitor has, in the show or on its own. A flash is light to dark and back at the same place by a tenth of full brightness or more. Counted on what is drawn; the too-fast version planted must be caught.

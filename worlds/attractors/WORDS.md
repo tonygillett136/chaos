@@ -57,7 +57,7 @@ On the picture, "rho" is not used. It stands only in the labels and in The maths
 | The same, when every step is still shown | No line. |
 | Later, once the spiral can be seen, if the middle winds up by more than one whole turn and nearly all the sand along all four sides goes (rotation 0.8 to 2.2 in the model) | The middle winds up into a spiral, and the edges are torn away. |
 | The same, if the middle winds up and at least half of the outer sand goes, but not nearly all of it along all four sides | The middle winds up into a spiral, and much of the sand further out is torn away. |
-| The same, if the middle winds up but less than half of the outer sand goes (rotation about 3.2 to 3.7, by the builder's count) | The middle winds into a spiral, and the sand further out stretches into thin streaks. |
+| The same, if the middle winds up but less than half of the outer sand goes (rotation 3.22 to 3.74, by the builder's count) | The middle winds into a spiral, and much of the sand around it stretches into streaks. |
 | The same, if the middle does not wind up (0.4, 2.5, 2.7 and 3.8 in the model) | No second caption. |
 
 The builder tried 16 settings in the model. For the settings between them, the page works out which case is true.
