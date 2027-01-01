@@ -32,6 +32,10 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | The same, both at one magnet | (two single sentences) | Both weights stopped at the ${a} magnet. |
 | The same, one at a magnet and one at none | (two single sentences) | One weight stopped at the ${a} magnet, and the other did not stop at any magnet. |
 | The same, neither at a magnet | (two single sentences) | Neither of the two weights stopped at a magnet. |
+| The same, one at a magnet, the other watched to the limit | (two single sentences) | One weight stopped at the ${a} magnet, and the other was still moving when we stopped watching. |
+| The same, one stopped at no magnet, the other watched to the limit | (two single sentences) | One weight stopped, but not at a magnet, and the other was still moving when we stopped watching. |
+| The same, both watched to the limit | (two single sentences) | Both weights were still moving when we stopped watching. |
+| The same, if one of the two sentences says "again" or "This time" | (two single sentences) | unchanged: two sentences |
 | Explanation page, title in "Things to try" | Zoom in to the edge. | Zoom in where colours meet. |
 
 Measured by the builder at 390 px, where the row holds 366 px: "Zoom in where colours meet" and "Hide map" take 336 px together. At 360 px the row holds just 336 px, so neither may grow. "Try a tiny change" and "Start slightly to one side" take 355 px.

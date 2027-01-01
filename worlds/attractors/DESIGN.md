@@ -374,7 +374,7 @@ The installed copy has a cheaper floor on top of the second: the bare floor come
 
 **Small faults we know of.** At twice the size: a column of rough grain edges where the softening of the lens begins, and pale slivers in gaps between soft grains. Dark dots along the lower green edge of the tree. On the phone "More" covers the drawing.
 
-**For the release list.** The dive, 10.4 to 10.6 ms at its dearest (engineer) against a budget of 9, and the tree's extra millisecond. Both stand on this Mac.
+**For the release list.** The dive, 10.4 to 10.6 ms at its dearest (engineer) against a budget of 9, and the tree's extra millisecond. Both stand on this Mac. A frame counts for 50 ms at most, so below 20 frames a second the page's time runs slower than the visitor's: `app/src/engine/host.js` line 42, `dt = Math.min(.05, ...)`, which holds for every world, and again at the start of `frame(dt)` in this world's `show.js`. Seen with stills taken during the run on the phone view: 2.88 s by the clock for 2.30 s of the page. Without stills the two agree.
 
 **Next set.** The sharpness gauge on a machine that is always too slow tries the full size about once a minute. In a separate copy each failed try doubles the wait, up to eight minutes: late pictures fall from 2.0 to .4 in a hundred on made-up machines. The price: after many busy minutes the full size may take up to eight to come back.
 
@@ -519,3 +519,21 @@ The dearest second of the tree costs 9.39 ms on app_att3 and 9.67 on app_att4 (t
 **For the brief of app_att5, open:** the stripes' test that leaves out the falling cloud's own shadow has not given a figure yet. Shown so far: at 2560 the page as served reads the same as a page with no shadow of the lying sand (0.00 apart at all ten looks), and no stripe can be seen in the pictures at 1280 and 2560.
 
 **Hénon** is in app/ since 31 Dec, 22:51. The 1991 screen of this world comes after app_att5, as a set of its own.
+
+## Hénon's story (after app_att5 and the 1991 screen)
+
+The writer drafts it: key `henon`, two "Show me", each one Undo. `henon.stir`: from the square, Rotation 1.691. `henon.third`: the writer proposed 2.667, but there the bed ends empty (0.1% of the square left, 4.9% at step 40; flashing on 3.6%). Proposed instead 2.5: 45% left, flashing on 2.0%, every third step. To be looked at as a picture first. The text must also be true when the visitor has set another Rotation.
+
+## The stripes' check: method changed after the old one had failed (31 Dec, 23:15, agreed with the lead). For the brief
+
+The old check judged everything on the ground beyond the rim, and failed with the mend: the largest of ten looks was 5.6 at 2560 and 12.3 at 1280, limit 1.5 (17.9 and 22.3 without the mend). A page on which the lying sand casts no shadow gives the same 5.6 and 12.3; with the falling cloud's shadow taken out too, 2.5 and 6.2 remain, the ground's own.
+
+The new check judges what the lying sand's shadow *adds* to the same page without it. The limit is still 1.5, at both sizes.
+
+| | 2560 | 1280 |
+|---|---|---|
+| With the mend | 0.00 | 0.00 |
+| Without the mend | 17.2 | 20.9 |
+| Without the mend, with the planted wall | 21.5 | 16.1 |
+
+Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to be run in its new form. **Caution:** this check sees only that shadow. Level stripes of any other origin need an eye.
