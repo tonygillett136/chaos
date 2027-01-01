@@ -261,3 +261,28 @@ Not now: the whole outline at the start, other colours.
 - It is asked at the first notch and then all the while the view moves, at most 2 ms a frame. After a stop, further notches at the same place only repeat the sentence.
 - Checks: `stops.mjs` (200 falls and one exactly on the edge to 1e-22, no browser), `standstill.mjs`, `wheel.mjs`.
 - Panels: one `makeHold` for all that moves when a panel opens, `makeGate` for the presses on More (.3 s). Every passage through the dark (`dipTo`, `land`) asks `passage` in world.js: at most one begins in a second, and only the last wish waits. Check: `flash.mjs`.
+
+## Zooming by hand: what was tried for set 3, and a third way for set 4 (1 January 2027)
+Counted at true size (2560x1440, density 2, even clock, one run each): fullest window / 13 px / 1 degree, in %. Limits 25 / 1 (standing) / 1.
+
+| hand | notch in | slow in | slow out | two fingers to and fro |
+|---|---|---|---|---|
+| joined pictures, .3 s, top speed 3.2 halvings a second | 0 / 0 / 0 | 1.7 / .14 / 0 | 6.9 / .69 / .17 | 8.3 / .81 / .69 |
+| no joining, same speed | 6.8 / .42 / 0 | 100 / 251 / 42 | 100 / 111 / 43 | 100 / 149 / 78 |
+| dissolve, up to one halving in .8 s | 4.3 / .35 / 0 | 3.1 / .14 / 0 | 30.9 / 2.47 / .35 | 0 / 0 / 0 |
+
+Reckoned from the sharp recordings, not counted: without joining even .1 halvings a second is over outwards (1 degree 1.22). Blurring the ground by speed passes outwards only with the picture's edge smeared over about a seventh of the screen.
+**Set 3 keeps the joined hand** (lead): one shape that grows, sharp at the pointer. Top speed now 2.8, sharp again .2 s after the zoom rests; to be counted on the frozen files. The dissolve is given up for this set: the big shape stands, doubles and is replaced, and depth is lost. Its red outwards, in the first two seconds, was mended in the trial but never counted again.
+
+### Set 4, to be reckoned first, and only once set 3 is frozen: the grain stands still on the glass
+The lead's idea: while the eye zooms, every grain keeps its place, size and own light on the screen and takes only its colour and the slope's shade from the land under it, without joining. The shape grows through it. At rest the grain on the glass is exchanged for the true one over about half a second.
+
+**Does the drawing allow it? Yes, by reading the shader; nothing is built.** A grain is found on a grid of the sheet (`grain` in wgsl.js), and its colour is read from the sheet at that grid place. The grid could lie in the view instead, and the colour be read through `on`, which already leads from a place of the view to one of the sheet. That wants one more number for the exchange and no new pass. The walls (`stone`) have grains in the round and would need the same.
+
+**What must change with it:** each grain of the land takes its colour from a neighbour, a few from far off. Read as it is, a grain on the glass would change colour every time another grain of land passes under it, and so flicker again. It needs the smooth colour of the place, with a die of its own that stays with the glass.
+
+**My doubt, inferred and not tested:** I do not think the moving grains are most of the flicker. At 1 degree (40 px) single grains are averaged away, and there 42 to 78 % of the limit area flashes without joining. That must be ridges, ripples and borders going by, and the lead's way leaves them moving. Every edge passes once only where edges are few; the ripples are many.
+
+**So the cheap test comes first:** record the same slow zoom without joining three times, with grains only (flat ground), with relief only (no grains), and with both. If relief alone is over the limits, the grain on the glass cannot be enough by itself, and the relief would have to sink while the eye moves and rise again at rest. If it is clean, build the trial. Then look for the risk the lead named: a picture seen through a sandy pane.
+
+**The art director's idea for the same test:** land and light move on sharply, without joining, and only the grains grow paler against each other the faster the eye goes, until the sand has an even colour; at rest they come back. The recording with relief only, above, is the end point of this idea, so it answers both: if relief alone is over the limits, neither way is enough by itself. Their judgement of the dissolve, from stills: a double exposure in the middle, a standing picture in between, "a slide show".

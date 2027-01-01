@@ -4144,3 +4144,43 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 23:13: Magnets, why 2.39 and .83 from the same start: the fourth press sends the eye another way (round to the left with three weights, almost straight up with four); 497 against 137 squares flash at the peak, so not a matter of the threshold. Inferred by the builder: the sideways movement adds to the weight's own flicker. Aim for a mend now: .5 or less as counted and under .7 with a 10 % smaller change of light. Lead: the weight first; the eye without going round is to be calculated, built only if the weight's mend is not enough.
 
 - 01 Jan 23:15: Magnets: the sideways path cannot be the only cause (four presses, start B: no sideways movement, 1.89). The eye that only draws back, calculated on four cases: land faster (139 points a second for 106 to 120), rest later, magnets smaller: **kept in reserve, not built.** A run of start A with three weights on the other run's path is queued as the direct test.
+
+- 01 Jan 23:18: Forgeries show_four: art director says yes to the light (.70) and the path of the eye, from stills; the flat grey-brown is gone (land .47 to .54 in lightness). The sentence about the sea leaves before the sea is seen: to become two. Next show_five (rest of the bend, sea, whole ball) and the count.
+
+- 01 Jan 23:20: **Forgeries, show 0 to 86 s clean at true size** (231333, one run, builder's count; engineer to confirm): at most 15.1 / .68, red 0, the bend included (24.0 / 2.12 before). **Ball with its final ends: five hand cases at most 6.8 / .31, red 0.** Sentence split: 'The same sand is bent into a ball.' then 'A sea is added.' Lead looked at show_four's stills: yes to the light. Next: pushing stroke, turning and press, rest of the bend, show 82 to 161 s.
+
+- 01 Jan 23:21: Engineer: Forgeries' two recordings confirmed (.68 / 15.1 show, .31 / 6.8 ball; the bend itself .08 / 0), but from two different copies: to be joined, frozen and counted again, second 45 twice more. Toy app/: Tube pressed in the maze at three moments .37, 1.16, .62: **Tube stays closed**; Hodge, Eat, NLUKY from the maze next.
+
+- 01 Jan 23:22: Forgeries' ball under the hand settled for this set (art director, log and stills of the long stroke: soft end at .90, pull back at once, hand leads the sway). Set 5: light to follow the ball, not the hand.
+
+- 01 Jan 23:23: Forgeries: copies joined; the ball count (.31 / 6.8) is void for the joined files, made without the show's soft light still on when a hand takes over; to be counted again. Show 0 to 86 s ran on today's files except one split sentence.
+
+- 01 Jan 23:24: **Magnets: the cause of the flicker is the light on the ball itself.** Same press from close up, one thing changed each time: flat dark ball 0, no ball 0; no shadow 1.29, no string 1.31, softer shadow 1.50, calmer metal (lamp spot a third, mirrored sand softer) 1.27, unchanged 1.08 (1.60 earlier, so spread of .5). Trial: mirrored sand, pale window and wide glow darker at 65, 50 and 35 %, sharp spot and rim kept; mildest one that reaches .5 wins, still to the art director.
+
+- 01 Jan 23:25: Magnets, three quick presses, start A: as it is 2.39 and 1.60; same weights with the eye on the rising path of the other run .87; flat dark ball .60. So both matter; the metal alone cannot reach .5 there. Lead: single weight keeps the aim .5; rows are judged by the project's own goal, worst of three runs .7 or less and under 1 with the 10 % smaller change; the rising path is calculated now. The sharp lamp spot may stay (.98 without it).
+
+- 01 Jan 23:26: Magnets, rising path calculated for 2, 3 and 4 weights, starts A and B: no sideways movement, land 99 to 104 points a second (106 to 120 today), rest at most .4 s later, magnets at the end 76 to 91 % of their size (76 to 91 today; 82 for 91 in the worst case), a weight partly outside as today. To be counted with the chosen metal, four runs. Not checked: other windows, phone.
+
+- 01 Jan 23:31: **Mandelbrot, films of both hands seen by the lead (stills at 8 a second): the joined hand of today goes into set 3**, subject to the art director. In the dissolve the shape stands, shows double and is replaced; depth is lost. Idea for set 4: grain stands still on the glass while the shape grows through it, exchanged for the true grain at the end.
+
+- 01 Jan 23:31: **Decided: Mandelbrot set 3 keeps the joined hand; the dissolve is dropped** (art director and lead, each for themself, from stills). Art director's idea for set 4: land and light stay sharp, only the grains fade into an even colour with speed; stands beside the lead's (grain still on the glass).
+
+- 01 Jan 23:34: Forgeries, ball on the joined files (232941), builder and engineer: five turning cases at most 7.8 / .37, red 0. Open: whether the show's soft light was on at the take-over (53.3 s into the show); pressing next.
+
+- 01 Jan 23:35: **Chaos Game y73, going close in and out at eight moments, true size, one run each: at most 8.5 / .42, red .04** (second 0 is 6.6 / .10, not 0 / 0 as reported earlier). One void case showed red .81 while the page drew coarser: repeated on y74. 'told' 35 of 35, 'luck' green; 'sight' red on the phone through the gentler eye, taken out for bent plants, runs again. Then throw close in, full list, live run.
+
+- 01 Jan 23:35: Forgeries show_five: art director says yes to the bend, the sea, the rising light and the whole ball (stills a second apart); the sentence about the two drops reaching the sea moves a few seconds earlier, when both mouths are in view (page 84 to 91).
+
+- 01 Jan 23:36: Lead on show_five: yes; wish that the finished ball stands about 4 s longer in full light before the land returns, if the count of 82 to 161 s has not begun.
+
+- 01 Jan 23:36: **Toy app/: Hodge, Eat and NLUKY pressed at .62 in the maze at most 2.1 / .15; open at any moment of the show.** Tube stays closed (1.16). Told Tony.
+
+- 01 Jan 23:37: Forgeries candidate: finished ball stands 4 s longer (about 8 s in full light); sentence about the two drops right after 'A sea is added.'; 27 of 27 caption checks; back to the land by a dip to black of about .9 s. Count of 82 to 161 s follows on this.
+
+- 01 Jan 23:39: **Attractors p18: all five pinches (.10, .21, .31, .12, .27; window at most 5.4) and every change pressed in the opening inside the limits at true size**, red 0; six rules in six seconds .06 (1.22 on p17). Highest .73, 'More' in the opening, .08 to .69 in the other recordings of the same seconds: stands, goes in the brief. Left: poured sand, hand in the middle of the show with the drags, p19 repeats and the real clock, browser list.
+
+- 01 Jan 23:40: Chaos Game y74: red .81 is a true figure for the coarse step 1280x720 (two fingers in the curl at 38 s); counted again at both sizes. The mend for the rolled fern had held visitors who took over at 16 to 20 s at a distance for good: found by 'steady', mended, 46 of 46. New suite 'close' with eight planted faults.
+
+- 01 Jan 23:40: Magnets: darker reflections are not enough (65 %: 1.06, 50 %: 1.02, 35 %: 1.04; mirrored sand alone 1.45; unchanged 1.39, 1.08, 1.60). Next: window, glow, mirrored sand and room drawn towards one brightness, three strengths, with a sheet of stills; spot and rim stay.
+
+- 01 Jan 23:43: **Attractors: the .73 was not chance.** By the show's clock, 'More' pressed at 7.3 to 7.7 s gives .64 to .73, before and after that at most .21; 7.7 to 8.2 s has no recording, so the worst may be higher. Found by the engineer's doubt; the lead had accepted it too early. Now pressed by the show's clock at 7.4, 7.65, 7.9, 8.15 ('More') and 8.7, 9.1, 9.5 ('Change one number'). Over 1: the picture steps aside more slowly.

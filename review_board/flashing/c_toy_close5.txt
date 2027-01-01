@@ -1,0 +1,33 @@
+[slot] waited 684 s
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 12.4
+    the show at part, second, distance: show 1 3.60 0.642
+    pressed: More at 1.1 s (then show nluky far 0.63) | NLUKY at 2.1 s (then yours nluky far 0.62)
+    the page received: pauses 287, the hand is 0.0 s behind its own times at the end
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 14.4 ms a picture
+    moved: view sent 21 px, far 0.61 to 1.15
+    drawn far at each second 0.64 0.63 0.62 0.62 0.61 0.62 0.65 0.70 0.74 0.79 0.85 0.92 1.00 1.07 1.15 1.15 1.15 1.15 1.15 1.15 1.15 1.15 1.15 1.15 1.15 | 1454 pictures, nearest 0.606 farthest 1.149
+    the hand sent the view 21 px in 50 s, DRAWN far 0.61 to 1.15
+233120_toy_close_maze_NLUKY.gz | 1441 differ from the one before | 1442 pictures | of them not drawn 0 | real time 49.9 s for 24 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the show at part, second, distance: show 1 3.60 0.642
+    pressed: More at 1.0 s (then show nluky far 0.63) | Hodge at 2.0 s (then yours hodge far 0.62)
+    the page received: pauses 284, the hand is 0.0 s behind its own times at the end
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 14.2 ms a picture
+    moved: view sent 21 px, far 0.61 to 1.70
+    drawn far at each second 0.64 0.63 0.62 0.62 0.61 0.63 0.66 0.70 0.75 0.80 0.85 0.94 1.03 1.10 1.19 1.28 1.37 1.48 1.59 1.70 1.70 1.70 1.70 1.70 1.70 | 1457 pictures, nearest 0.612 farthest 1.699
+    the hand sent the view 21 px in 43 s, DRAWN far 0.61 to 1.70
+233120_toy_close_maze_Hodge.gz | 1444 differ from the one before | 1445 pictures | of them not drawn 0 | real time 43.1 s for 24 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the show at part, second, distance: show 1 3.60 0.642
+    pressed: More at 1.1 s (then show nluky far 0.63) | Eat at 2.1 s (then yours eat far 0.62)
+    the page received: pauses 285, the hand is 0.0 s behind its own times at the end
+    canvas drawn 2560x1440 from 0.2 s | page 2560x1440 at density 2 | counting 13.5 ms a picture
+    moved: view sent 1045 px, far 0.53 to 1.90
+    drawn far at each second 0.64 0.63 0.62 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 1.90 | 1460 pictures, nearest 0.526 farthest 1.900
+    the hand sent the view 1045 px in 42 s, DRAWN far 0.53 to 1.90
+233120_toy_close_maze_Eat.gz | 1444 differ from the one before | 1445 pictures | of them not drawn 0 | real time 42.3 s for 24 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 172
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/keep.js df20ffe9af3b, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/explain.js 71028b8d2677, engine/prepare.js 5d182a5cc272, engine/ui/num.js 55d03cfdd4ce, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/ui.js 15a5c9fe6557, toy/picture.js 99d68485c314, toy/stage.js 6b677bd94700, toy/sound.js 0ed92bff9532, toy/replies.js b952959fb2b5, toy/style.js 527062f750d4, toy/words.js be5476b86f61, toy/gpu.js b17b8a46b1dc, toy/acts.js db053714ee73, toy/borrowed.js 4bfbefec777d, toy/scene.js 29219a747ee9, toy/model/excitable.js 5f4e187f4d43, toy/bench.js eb583476bee9, toy/store.js a270505949b9, toy/model/state.js 91c72e7c04ed, toy/model/bed.js 8e64677c1daa, toy/model/rules.js fdfe3e33e426, toy/model/rules1991.js 788a83e47358, toy/model/measure.js a104f61c6bf0, toy/model/places.js 1b7941c36b1b, toy/scenes.js 3addea8e1081, toy/table.js ceed54882fd2, toy/model/begin.js 7ca425482af4, toy/model/dice.js 812610e6a74a, engine/store.js 7851e362477e, toy/model/door.js 906a50485b3f, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/films.js 5b05aab748e1, engine/ui/draft.js a131a6a07f06, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/show/bus.js cf91632e312c, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/tiers.js 00c576c96fae, engine/gpu/timing.js bcf455a43441, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/show/travel.js f9a7011e6fbd, engine/wgsl/common.js cbc73f470737, engine/show/camera.js 3e09c49eb788, engine/wgsl/scene.js 6c8c09308962, engine/colour.js d50e428193d4, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/plot.js a6517fd90a3e, engine/wgsl/smooth.js 3f24ea6abdc5, engine/ui/field.js 66cba8c44422, engine/band.js ed7050234cb9, engine/blur.js 125160e55780
+code 0
