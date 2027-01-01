@@ -3879,3 +3879,57 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 20:12: Lead looked at y64's twelve stills: yellow line gone, step back unchanged, good. Changes were missing from the true-size lists of Toy set 5 (all), Mandelbrot (all but flight to flight), Chaos Game (plants, Restart), Magnets (four cases); all written now, none run. Mandelbrot: quick Undo/Redo goes dark about once a second, mend to be taken into set 3 if small.
 
 - 01 Jan 20:12: Toy app/: arrows in Ripples closed again too (leaving the show is itself a change). Only the show by itself is open. Engineer: three tickets for changes queued after Show me in Tube and Ripples.
+
+- 01 Jan 20:13: **Forgeries show, candidate, seconds 0 to 105 at true size, no hand (one run, load 9.6 to 18): 0 to 14 clean (window 12.2); OVER at 29 s (25.2), 35 to 46 s (70.5, 1 degree 2.43), 58 to 60 s (57.8).** Red 0, joint at most 1; whole picture 12.3. Reckoned: half as long again 15.5/18.1/12.7, twice 6.9/4.3/.3. Lead: about 1.7 times as long at full light in 33 to 49 and 56 to 63 (shortest up to 2 that reaches .7 of the limits), second 29 mildest light eased over 2 s, same timing at every page size; film to art director. Seconds 105 to 142 not counted.
+
+- 01 Jan 20:13: Mandelbrot set 3: no dark begins while one is under way nor before a second of full light; the last wish counts (reckoned 6 darks instead of 10 in ten seconds of presses every .7 s). Not run in a browser. world.js 6915500c81be, picture.js 6cec80ead638. Lead: a waiting press must be answered at once by button or sentence.
+
+- 01 Jan 20:14: Engineer recounted Forgeries' show: same figures. Suspected, not proven: sand grains near a dot wide flicker as the view moves. Lead: test that first (grain's light and shade off at 35 to 46 s and on the ball); if so, calm the grain by its size on the screen and its speed, then only as much extra length and as low a ball speed as is still needed.
+
+- 01 Jan 20:14: **Chaos Game y64, show's first 92 s at true size: inside every limit** (window y61 to y64: 0 to 37 s 99.3 to 0; 38 to 41 s 20.0 to 20.0; 47 to 54 s 33.2 to 12.3; 70 to 72 s 26.0 to 13.2; 91 to 92 s 56.1 to 16.8; red, joint 0; one run). Triangle's red throw clean, single and eight a second (red at most .02). But the fill light makes the plants look flat: builder turns y64 down. y65: fill from below, differs from grain to grain, half on the stems, ceiling .23 earlier; queued.
+
+- 01 Jan 20:15: Lead agrees on y64's pairs: depth gone. If y65 is still flatter than today: no third light, but slower curling (1.3, 1.5, 2 times by forecast) with the full depth.
+
+- 01 Jan 20:15: **Attractors frozen copy, pinch 1 at true size: OVER** (13 px 4.11, 1 degree 4.34, window 22.6, joint 1, red 0; seconds 15 to 16 and 26 to 30; one run; at 1280 it had read .37). Nothing installed. Reckoned: trail .3 s 2.78/2.6; sand .10 1.52/.52; both .71/0; .08 and .3 s .17/0. Lead: after the other four pinches, sand eased down from 14 s, trail .3 if art director accepts, eye off at 15 s, act up to 60 s, same mend for poured sand.
+
+- 01 Jan 20:15: Mandelbrot set 3: a press that waits is answered at once (button or place stays gold with its bead, else the sentence 'Drawing the next picture.'); check with planted fault queued, not run in a browser.
+
+- 01 Jan 20:16: Engineer recounted Attractors' pinch 1 and opening: same figures; also over at 13 px in seconds 20, 23, 25. Advice: sand .08 with trail .3 first (.17 reckoned), since .10 with it reads .71 and other starts may read higher.
+
+- 01 Jan 20:16: **Correction, Chaos Game y64: NOT inside every limit.** The eye nearly stands at 40, 41 and 48 s (8 to 30 px/s), so 13 px counts: 1.45, 1.23, 1.29 (limit 1). Forecast for slower curling without fill (window): 46 to 50 s 1.5 times 13.4; 52 to 56 s 1.3 times 14.8; 70 to 73 s 13.9 as now; 87 to 92 s 1.5 times 18.2, 2 times 8.3. Forecast to be repeated with both figures.
+
+- 01 Jan 20:17: Chaos Game now reports one table per second with both figures and the eye's speed. New stretch: 37 to 44 s; forecast without fill light: ceiling .20 and 1.3 times as long 7.8 / .60, the only one meeting both goals so far.
+
+- 01 Jan 20:20: Chaos Game forecast with both figures: no ceiling down to .18 is enough at today's pace; ceiling .20 and 1.5 times from 37 to 56 s gives at most 7.6 / .50; big fern 1.8 times. y66 built so, no fill light, show about 15 s longer, dry 46/46 and 6/6. Lead: y66 takes y65's place in the line if that has not started.
+
+- 01 Jan 20:20: **Toy app/, Tube's Show me 'Make the worms more nervous': window 25.2 (limit 25), a little over a second after the press, one run, by the engineer as told by the builder.** Closed already; stays closed. Set 5's sand changes height about five times more slowly per step there; its count is added, all twelve Show me from before the press.
+
+- 01 Jan 20:21: **Magnets app_w8 at true size, seconds 33 to 71, one run each (13 px / window / 1 degree): eye as now 1.31/12.5/.69; 1.2 times as far .60/8.7/.17; 1.4 .48/5.2/.17;** joint, red 0. Art director and lead: half-width string yes, 1.2 yes, dark band on the ball no (looks like a screw's slot), 1.4 too empty. Next: today's ball with the new string at 1.2 and 1.3, seconds 25 to 83 and 0 to 15.
+
+- 01 Jan 20:21: **Toy set 5 candidate, Ripples at .30, arrows left and right by turns, .5 s each: OVER** (window 70.7, 13 px 38.75, joint 2, seconds 0 and 1 only; one run). Same ticket under: + and - slowly 17.2/.35, one notch 0, two fingers 1. **Tube mend works** (swept sand sinks over a third of a second): start 0 window 29.3 to 12.8, 13 px 2.39 to .27, 1 degree 1.91 to .17, joint 2 to 1; start 5 17.9 to 13.7, .83 to .19, .87 to .17, 2 to 1. Lead: for the arrows let the view gather speed and cap it by nearness before holding the light.
+
+- 01 Jan 20:23: Magnets: today's ball with the new string queued at 1.2 and 1.3 (25 to 83 s), opening 0 to 15, phone still, six magnets still. String's drawn width over all 60 scenes by code: 1.3 to 4.8 points at 2560 (today 2.6 to 9.5), .65 to 2.4 at 1280, .4 to 1.9 on a 390 phone: smallest width there if the still shows it too faint.
+
+- 01 Jan 20:23: Toy work25: arrows, + and -, wheel set off at once at 60 px/s, gather speed over .35 s, top 1500 px/s at .6 and farther down to 750 at the nearest; light switched on by the movement asked for. Builder's correction: speed was already in screen pixels; what grows close in is the grain (about 12 px at .30). One count without the held light. Pages 6/6, 3/3. Queued.
+
+- 01 Jan 20:24: Forgeries ball with the grain evened out: 84.2 / 15.12 against 86.5 / 15.66: **grain ruled out for the ball**; ridges' light and shadow sides most likely (by elimination). Lead: count the new top speed (.10 rad/s) with the ball's own rad/s beside each figure (the old 148 and 298 points a second were about .15 and .20 rad/s, not half and full); then lift the ridges' shadow sides while turning; never below .10. Show's even-grain recording running.
+
+- 01 Jan 20:26: Attractors draft mend p17: opening as now to 12 s, sand eased to .09 by 14.4 s, trail .3 s, eye off at 14.4 s, act 55 s, poured sand the same pace. Reckoned for pinch 1: 13 px .14, 1 degree 0, window 0 (with today's trail .87/.17/7.8). Art director to see trail .16 beside .3, 14 to 42 s. Four other pinches still to come. Found: 'Two grains start almost together' sometimes replaced before it can be read (next set).
+
+- 01 Jan 20:26: **Forgeries show with the grain evened out (true size):** 29 s clean (was 25.2); 35 to 39 s 16 to 22 (41 to 59); 40 to 46 s 26 to 59, 1 degree 2.08 (31 to 71): grain is part of it only; grain kept. Built: 1.7 times as long at full light, light .85 round 29 s; reckoned 16.0 and at most 6.9; show about 18 s longer. **Ball: its own sway (up to .15 rad/s) was added to the hand**; now dies down when held or turned. Top speed .167 rad/s at 1440, a fast 1 s stroke turns .20 rad (not .13), rests in .5 s; reckoned window about 5. All queued.
+
+- 01 Jan 20:27: **Toy app/, first ticket of changes at true size clean:** show, More, then Hodge, Eat, NLUKY, Tube, Ripples in one page, from before the first press, 53 s: window 4.2, 13 px .10, 1 degree 0, joint 1, red 0 (one run, one order). Not opened yet: back to the show, quick changes and each pattern as first choice come next. Engineer recounted Forgeries' even-grain recording: 58.9 / 2.08, same as the builder.
+
+- 01 Jan 20:27: Running: Chaos Game y66 (30 to 112 s), Attractors pinch 4, Mandelbrot claims. Mandelbrot has no true-size count yet: lead asked for its .15 opening as an own --safety ticket before the rest of its line.
+
+- 01 Jan 20:28: **Chaos Game y64, single changes at true size clean** (triangle, dragon, leaf, surprise plant, throw, Restart, from before the press to 12 s after, 104 s, one run): window 0, 13 px .10, 1 degree 0, joint 1, red 0. Mandelbrot's .15 opening in the line since 20:27. Forgeries' ball, dry: sway gone .5 s after a press, back over 4 s.
+
+- 01 Jan 20:31: Attractors pinches at true size on p16 (13 px): 1 4.11, **2 1.62 (over, seconds 5 to 7, in the opening)**, 4 .96; red 0. Reckoned with sand .09 and trail .3: .14, .10, .08; trail .24: .52, .12, .33; today's trail does not reach it for 2 and 4, so the trail is the main mend. 3, 5 and poured sand in the line; film to the art director next.
+
+- 01 Jan 20:34: **Magnets app_w8, today's ball and thin string, true size: the show's opening is OVER** (seconds 8 to 16: 13 px 1.06 to 2.55, window to 24.8, 1 degree to 1.22) **and the scene with six magnets** (window 30.6, 13 px 3.41 after 27 s); joint, red 0; one run each. Cause: the passing ball, bright window against dark top; balls about twice as large to the eye as in the unequal scene.
+
+- 01 Jan 20:34: Lead on Magnets: one rule for a weight's greatest size in points, all scenes and the opening; beside it forecast slower time (.85, .7; path and land unchanged) and a less bright window, so that the opening keeps its nearness; stills and 10 s of film first. Phone still fine for lead.
+
+- 01 Jan 20:35: Attractors: shortest trail reckoned under .5 in pinches 1, 2, 4 is .27 s with sand .09 (.33, .10, .15); .24 stays at .52. Plan .27/.09 unless 3 or 5 need more. Films of .16, .24, .3 for the art director in the line.
+
+- 01 Jan 20:38: **Chaos Game y66 by true size, show from 30 s, 97 s of recording: curling clean** (window at most 12.8, 13 px .77); **big fern over** (31.8 / 3.07, seconds 73 and 74), because the way into the leaf had run ahead; mended in y67, not counted. Art director: light later and throw yes; opening not yet (.54 to .41 in lightness, muddy); curling drags from 5 to 11 s of the film and in a third curl. Lead agrees: give light back in the opening where the count reads 0, warmer wall, cut the third curl and 3 s of rest.

@@ -629,3 +629,15 @@ Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to
 **Clear sand under the hand: given up for set 6.** Without trail every hand case is over at 60 and 45 degrees a second (window 27 to 91 %). Reckoned with the lamp at 30 %: still over in two of three worst cases. The trail stays under the hand.
 
 **Art director, for the next set:** the eye begins to drift in at 18 to 20 s, slowly, so that the near view grows out of it, and the first act gets about 5 s shorter. In the close look turn the eye a little to the right and up: the coloured heart sits too high at the right edge, and the middle is an empty gap. Both need their own count.
+
+**Built on 1 January, 20:00, in a copy:** both wishes above, the turn in the close look at half. The art director agrees with both, keeps the half turn for all five pinches, and lets the act stay 54 s. Judged from stills, not in motion.
+
+**True size changes the verdict (1 January, 20:12).** That copy's first pinch at 2560x1440, even clock: 4.11 % at 13 px, 4.34 % over 1 degree, fullest window 22.6 %, joint 0, red 0. Over the limit at seconds 15 and 16, while the eye stands, and at 26 to 30, while it goes in. At 1280 the slower sand had read .37 %. Not installed.
+
+**Reckoned from that recording** (the trail is an exponential mean in linear light, so another trail or slower sand can be worked out; unchanged it gives back 4.11, 4.34 and 22.6), 13 px / 1 degree / window: trail .3 s 2.78 / 2.6 / 16.8; sand at .10 1.52 / .52 / 13.7; both .71 / 0 / 6.4; sand at .08 .73 / 0 / 6.6; sand at .08 and trail .3 s .17 / 0 / 2.6. A reckoning chooses, it clears nothing.
+
+**Art director, for the next set:** the eye sets off at 15 s instead of 19 and still arrives at 32; the near gold bow breaks into regular rows of beads at 36 s, looser and uneven grains there.
+
+**Draft mend (1 January, 20:30, copy, not frozen, not counted).** The sand eases from .13 to .09 between sand times 4.1 and 4.4 (about 12 to 14.4 s) and keeps that pace; no quicker end any more. Trail .3 s, if the art director accepts it. The eye sets off at 14.4 s and arrives at 32 to 34 s, one round of the sand (.78) earlier than before, so the near view has the same shapes. Every pinch is let go at sand time 8.1: by then 72 % or more of neighbours a hundredth apart are over 5 units apart (4,000 pairs each), and the colours are .33 to .38 apart, a little less mixed than the .3 the search asked for. First act 55 s. Reckoned for pinch 1: .14 % at 13 px. With today's trail neither .09 (.87) nor .08 (.77) is enough.
+
+**For the next set:** "Two grains start almost together ..." is now and then replaced after 3.4 to 4.6 s, before it can be read (`alone.mjs`, one run in six on the copy before this one too).
