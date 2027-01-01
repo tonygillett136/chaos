@@ -3431,3 +3431,52 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 15:46: Toy work18, truth suite: one red, 'Both halves have survived' left out once in 24 cuts of the small waves (said 15 times, never wrongly); green when repeated, cause unknown. Lead: half an hour for the cause; a missing sentence does not stop the freeze, an untrue one would; the check is not to be widened.
 
 - 01 Jan 15:48: Mandelbrot set 3, first test void: page never started (a variable name used twice; the syntax check does not see it), 300 s of a turn lost; mended on the copy, queued again. All set 3 work of today still unproven. app/ never had it. Rule in BUILD.md (last entry): open the page once first, stop after 15 s.
+
+- 01 Jan 15:51: Round: pushed 2d826621 (scan clean, checked with ls-remote). Eight world builders and engineer alive or waiting with tickets; fifteen in line, three running (Mandelbrot black/through, Chaos Game half-way, Forgeries dusk count). Toy app/, engineer's log: + and - by turns, arrows by turns, far .35 and 1, real clock: all 0, no darks (report to come).
+
+- 01 Jan 15:53: Mandelbrot app/, last groups: long 13/13, starve 13/14, black 2/6, through stopped; suspected to wait for the opening flight (switched off), not proven, same tests queued on the page before the install. Builder had missed stands and hush on app/, dive and first (never in the list): queued. World stays closed.
+
+- 01 Jan 15:54: **Chaos Game y36, hand also red from the opening view and half way** (fern 9 and 10 of 12, leaf 9 of 12; window up to 100 %, 1 degree 38.5, joint 6). Drag at 250 px/s has room from the opening view (4.3 %), 800 px/s not (95.8 %); distance alone would have to go past .8 from .5. Compared now: ceiling for the brightest grains, 40 % light, evened grains, and (lead) the view following at most about 300 px/s and finishing its way.
+
+- 01 Jan 15:57: Chaos Game: slower following built on a copy (view 300 px/s, leaf 150, zoom .7 halvings/s at 720 high), reach 31/31 as in the frozen copy, picture there .32 to .95 s after ordinary drags, 1.2 to 1.8 s after a 2000 px/s sweep. Counts queued, alone and with ceiling/evened grains. To add: the same limits with less motion switched on.
+
+- 01 Jan 15:57: **Forgeries set 4, two reds, nothing installed.** Dusk under the hand, close in, lit slope: hold - at 40 % window 59.5 (limit 25), quick pinch at 27 % 59.2 and 1 degree 4.86, drag 500 at 27 % 34.0, drag 300 31.1; drag 500 at 20 % passes (13.9). Joint and red 0. Lead: zoom slower and dusk together, turning at 20 % or slower; ceiling for the brightest grains to be borrowed from Chaos Game if it holds there. **4x4 grid cuts about 3 px off a crest**, refused as it is; new rule: no further from a slow reference than today's picture, no crest lost, also in motion; under .7 ms gain it is dropped for the longer storm.
+
+- 01 Jan 15:58: **Chaos Game: slower following plus a ceiling (.12) for the brightest grains: fern from the closest view window 0 / 0 / 0 / 7.1 % (before 82 to 100), 13 px at most .31, joint 0**; at 40 % light all 0. One run each, even clock, short pause, so a hint until the clean ticket. Open: following alone, ceiling .16, leaf entry and Undo, real clock. Figures passed to Forgeries. Less motion now has the same limits (y39, not counted).
+
+- 01 Jan 15:59: Forgeries: zoom at .30 halvings/s keeps the ordinary pinch's reach (rest 1.5 s) but not a fast wheel's (x.465 instead of x.255); lead accepts that if only .30 holds, + stops 1.5 s after the key. Ceiling reckoned on recordings (13 px averages): .2 and .16 do not reach the limit (pinch 51 and 43, hold - 46 and 29); .12 to be reckoned, then one still in dusk for art director and lead.
+
+- 01 Jan 16:00: Chaos Game, hints: following with ceiling .16 and evened grains still red from the closest view (drag 41 %, wheel 84 %), .12 holds (7.1 % at most; opening view 0). Entering a leaf slowed to .75 halvings/s (4 to 5 s instead of 3), Undo the same way, less motion enters by a cut. Clean tickets on y41; twelve stills (today, .16, .12) to art director and lead: does sand under .12 still look like sand?
+
+- 01 Jan 16:01: Forgeries: ceiling .12 reckoned under the limits in all cases (40 % light: pinch 24.5, drag 23.4, barely), but refused by the lead from the still C1_ceiling.png: ridge dull and olive at 40 %, at 27 % no brighter than plain 20 %. Stays with slower zoom and dusk of 27 or 20 %.
+
+- 01 Jan 16:01: **Toy set 5: dragging at 150, 250, 500 px/s, far .35, real clock, Tube, JAZZ, Hodge: nine runs, all 0, joint 1** (app/ 27.3 and 26.7 %); Hodge under the wheel 0 darks. Engineer, app/: fast wheel from .35 also over (Tube 31.9, JAZZ 34.9, limit 25). Sentences: 'That did not cut the wave' perhaps once untrue, suspected from today's framing change; mend: judge once, keep the verdict. It stops the freeze. Whole suite on A 130/130, B 135/135.
+
+- 01 Jan 16:02: Forgeries: art director accepts plain 20 % as the floor for fast turning and zooming (from a worked-out still), ordinary drag 27 % or brighter, light full again by 2.5 to 3 s; also against the ceiling. Conflict with the dusk that waits 4 s through a series: builder tries a quick return after a single movement, series stays down (one distance under 5 s, not under 3 s, allowed at its start).
+
+- 01 Jan 16:04: Forgeries dusk, new rule (no browser): after a single movement full light 1.9 s after the land stands, 1.9 to 2.8 s after the hand (at .30 zoom 3.4 to 3.8); 30 cases, two darks at least 3.12 s apart, 14 cases with exactly one under 5 s, never two in a row; check fails when the rule is taken out. Correction of the lead: after a single movement the light rose at once before, too; the 4 s applied only within a series. Found on the way: second dark after 1.98 s at 20 %, mended on the copy. Smooth following of the speed still to build.
+
+- 01 Jan 16:06: Toy, sentences: 'That did not cut the wave' was said too early (.75 s after the stroke; the wave fell in two at 80 and for good at 477 generations); now judged at 240 generations and worded for the moment ('The wave is still in one piece.'). Second fault, new in set 5 and mended: 'grown together again' said after one half had died during the wait for the eye (4 of 4 planted). 144 cuts against the same bed without the cut running. app/ still has the early sentence.
+
+- 01 Jan 16:07: **Forgeries: 4x4 grid dropped (saves nothing: 11.9 against 11.6 ms).** At load 5.5 to 6.6: first rain 11.6 (limit 12 kept), release 6.9, second rain 14.7 at worst, with the 20 s storm 14.0. Lead: live runs decide; up to about 14 accepted for this set if late pictures keep the rule. **Turning at the usual distance on rainy land (25 s) worse than close in**: drag 300 and 500 at 27 % window 70.5 and 71.7; reckoned 20 % and 200 px/s 16.5. To be counted so; worst land of the whole show to be looked for.
+
+- 01 Jan 16:08: CORRECTION, Toy: the too early 'did not cut' is not in app/ (for the same cut app/ says at 498 that both halves survived, and nothing for its neighbour); it came with set 5. The line above ('app/ still has the early sentence') is wrong. New words: 'The wave is still in one piece. Drag all the way across it.' 144 cuts running.
+
+- 01 Jan 16:10: **Chaos Game dusk decided (art director and lead, from stills): deep dusk with colour put back** into grains the lamp holds down (fern grey-green at 82 to 85 s in both versions); six other stills of the show accepted. Same colour repair to go into the ceiling of .12 before its stills; faint steps in the dark wall to be checked on the page.
+- 01 Jan 16:10: Mandelbrot app/: stands 7/8 (trembling grains .21 % against .1) and hush 4/8 (space bar hum) the same before the install; both in set 3. Open: through, dive, panel at four sizes.
+
+- 01 Jan 16:11: **Toy app/: + and - by turns and the arrow keys cleared in Ripples** (engineer, both clocks, far 1 and .35: all 0, no darks; served files = disk). End of the engineer's short list for Toy: clean Show me on five patterns, Ripples with fingers, keys, arrows; over the limit Tube and JAZZ with drag (27.3, 26.7) and fast wheel from .35 (31.9, 34.9), fast drawing. Mandelbrot's show is being counted. Mandelbrot landing stills are in (close/st_T5t).
+
+- 01 Jan 16:11: **Mandelbrot landing at 17 s accepted by the lead from stills: same figure, same place, tilt and size as the first picture, in new land** (s0.png and s4.png in close/st_T5t). Art director still to answer; motion and count of the last 5 s to come.
+
+- 01 Jan 16:11: Art director accepts the Mandelbrot landing too, unchanged; asks for a still at 14.5 s (colour must go over gradually from spirals to blue). Motion, soft start and phone not seen.
+
+- 01 Jan 16:12: Mandelbrot set 3: landed picture stands alone 3 s, then 'This is almost the same shape again, 640 million times smaller.' (first view over last: 637,969,556) for 5.5 s, in all three flights; accepted speed built into the page; a press on the map flies 1.2 halvings in sight (reckoned 8 s). Three runs queued: flashes, coming to rest, words, colour at 12, 13.3, 14.5 s.
+
+- 01 Jan 16:13: **Chaos Game, clean comparison (y41, fern, even clock):** following alone out (window 37 to 80 % close in, 32 to 45 from the opening view); with ceiling .16 all under 25 but 22.2 (slow drag) and 19.8 (wheel) close in, goal 17.5; .12 on the chip, then .14 if .12 has room. Colour repair (y42), middle strength, accepted by the lead on worked-out stills; page stills to come.
+
+- 01 Jan 16:13: **Forgeries zoom, close in, lit slope: coming nearer passes at .30 halvings/s and 40 % light (window 4.0)**; going back not yet (.30: 43.6 at 40 %, 20.0 at 27 %, goal 17.5). Hole found: a second movement within 5 s got half the light but full speed; top speed is to follow the light really there. Queued: .45 for nearer, darker or slower for back, turning 200 px/s at 20 %, rainy land at 25 s.
+
+- 01 Jan 16:14: Chaos Game: ceiling .12 clean from the closest view (window 0 in all four, 13 px at most .04; aim 17.5), evened grains out (49 to 85 %); .14 queued with Undo, leaf entry, turning, less motion, leaf and triangle. Wall lower behind the fern at 82 s built (y43; fern .172, wall .168 to .172 before).
+
+- 01 Jan 16:15: **Mandelbrot app/, engineer's first ticket clean:** opening page alone 120 s and Show me on the map every 7 s for 60 s, all 0 (even clock, each story cut off after 7 s). Lead does not open the world yet: stories at full length, fingers, wheel and keys still to be counted; a page one may only look at invites a touch.

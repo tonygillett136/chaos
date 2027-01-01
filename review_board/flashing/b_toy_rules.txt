@@ -1,0 +1,90 @@
+[slot] waited 251 s
+pattern Tube asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":0}
+toy load 13.6
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.32 0.30 0.30 0.81 0.86 2.19 0.86 0.80 0.30 0.89 0.95 2.17 | 735 pictures, nearest 0.300 farthest 2.200
+    the hand sent the view 0 px in 12 s, DRAWN far 0.30 to 2.20
+155450_toy_wheel_fast_far0.6.gz | 725 differ from the one before | 726 pictures | of them not drawn 0 | real time 12.4 s, hand 1.03 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.57 0.56 0.55 0.55 0.55 0.55 0.56 0.56 0.56 0.56 0.55 0.55 | 728 pictures, nearest 0.540 farthest 0.601
+    the hand sent the view 257 px in 12 s, DRAWN far 0.54 to 0.60
+155450_toy_pinch_fast_far0.6.gz | 724 differ from the one before | 725 pictures | of them not drawn 0 | real time 12.2 s, hand 1.02 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 | 726 pictures, nearest 0.601 farthest 0.601
+    the hand sent the view 3282 px in 12 s, DRAWN far 0.60 to 0.60
+155450_toy_pan_250_far0.6.gz | 724 differ from the one before | 725 pictures | of them not drawn 0 | real time 12.2 s, hand 1.02 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 | 731 pictures, nearest 0.601 farthest 0.601
+    the hand sent the view 12890 px in 12 s, DRAWN far 0.60 to 0.60
+155450_toy_pan_1000_far0.6.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 12.1 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.32 0.30 0.30 0.80 0.87 2.20 0.84 0.77 0.30 0.97 1.06 2.20 | 728 pictures, nearest 0.300 farthest 2.200
+    the hand sent the view 0 px in 12 s, DRAWN far 0.30 to 2.20
+155450_toy_wheel_fast_far0.35.gz | 721 differ from the one before | 722 pictures | of them not drawn 0 | real time 12.0 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.35 0.36 0.37 0.39 0.40 0.41 0.42 0.42 0.43 0.44 0.45 0.46 | 747 pictures, nearest 0.333 farthest 0.464
+    the hand sent the view 377 px in 12 s, DRAWN far 0.33 to 0.46
+155450_toy_pinch_fast_far0.35.gz | 724 differ from the one before | 725 pictures | of them not drawn 0 | real time 12.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 | 724 pictures, nearest 0.351 farthest 0.351
+    the hand sent the view 3311 px in 14 s, DRAWN far 0.35 to 0.35
+155450_toy_pan_250_far0.35.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 13.7 s, hand 1.14 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 | 730 pictures, nearest 0.351 farthest 0.351
+    the hand sent the view 12834 px in 12 s, DRAWN far 0.35 to 0.35
+155450_toy_pan_1000_far0.35.gz | 724 differ from the one before | 725 pictures | of them not drawn 0 | real time 12.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 171
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/gpu/keep.js df20ffe9af3b, engine/prepare.js 5d182a5cc272, engine/worlds.js 67ca948f4a55, engine/gpu/gpu.js 625f30acf68a, engine/ui/num.js 55d03cfdd4ce, engine/explain.js 71028b8d2677, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/picture.js 99d68485c314, toy/ui.js 15a5c9fe6557, toy/replies.js b952959fb2b5, toy/sound.js 0ed92bff9532, toy/style.js 527062f750d4, toy/words.js be5476b86f61, toy/acts.js db053714ee73, toy/stage.js 6b677bd94700, toy/gpu.js b17b8a46b1dc, toy/model/excitable.js 5f4e187f4d43, toy/borrowed.js 4bfbefec777d, toy/scene.js 29219a747ee9, toy/bench.js eb583476bee9, toy/scenes.js 3addea8e1081, toy/model/rules.js fdfe3e33e426, toy/model/begin.js 7ca425482af4, toy/store.js a270505949b9, toy/model/state.js 91c72e7c04ed, toy/model/measure.js a104f61c6bf0, toy/model/rules1991.js 788a83e47358, toy/model/bed.js 8e64677c1daa, toy/model/places.js 1b7941c36b1b, toy/table.js ceed54882fd2, toy/model/dice.js 812610e6a74a, toy/model/door.js 906a50485b3f, engine/store.js 7851e362477e, engine/show/clip.js b5ac339a7858, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/jobs.js c1fd4f40b928, engine/show/hand.js 562e199c3652, engine/show/bus.js cf91632e312c, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/timing.js bcf455a43441, engine/gpu/tiers.js 00c576c96fae, engine/ui/row.js 68ead39c047e, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/view.js ecec831d8eb2, engine/show/camera.js 3e09c49eb788, engine/colour.js d50e428193d4, engine/wgsl/scene.js 6c8c09308962, engine/show/travel.js f9a7011e6fbd, engine/wgsl/common.js cbc73f470737, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/field.js 66cba8c44422, engine/ui/plot.js a6517fd90a3e, engine/blur.js 125160e55780
+pattern JAZZ asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":1}
+toy load 8.1
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.32 0.30 0.30 0.80 0.86 2.20 0.88 0.82 0.30 0.85 0.92 2.20 | 732 pictures, nearest 0.300 farthest 2.200
+    the hand sent the view 0 px in 12 s, DRAWN far 0.30 to 2.20
+155752_toy_wheel_fast_far0.6.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 12.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.57 0.56 0.56 0.55 0.55 0.55 0.55 0.55 0.55 0.55 0.55 0.55 | 752 pictures, nearest 0.541 farthest 0.601
+    the hand sent the view 276 px in 12 s, DRAWN far 0.54 to 0.60
+155752_toy_pinch_fast_far0.6.gz | 725 differ from the one before | 726 pictures | of them not drawn 0 | real time 12.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 | 725 pictures, nearest 0.601 farthest 0.601
+    the hand sent the view 3323 px in 12 s, DRAWN far 0.60 to 0.60
+155752_toy_pan_250_far0.6.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 12.4 s, hand 1.03 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.601 asked for 0.6
+    drawn far at each second 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 0.60 | 730 pictures, nearest 0.601 farthest 0.601
+    the hand sent the view 12889 px in 13 s, DRAWN far 0.60 to 0.60
+155752_toy_pan_1000_far0.6.gz | 720 differ from the one before | 721 pictures | of them not drawn 0 | real time 13.1 s, hand 1.09 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.32 0.30 0.31 0.83 2.20 2.15 0.84 0.30 0.31 1.07 2.20 2.15 | 729 pictures, nearest 0.300 farthest 2.200
+    the hand sent the view 0 px in 12 s, DRAWN far 0.30 to 2.20
+155752_toy_wheel_fast_far0.35.gz | 725 differ from the one before | 726 pictures | of them not drawn 0 | real time 12.4 s, hand 1.04 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.35 0.36 0.37 0.39 0.40 0.41 0.42 0.43 0.43 0.44 0.45 0.45 | 733 pictures, nearest 0.333 farthest 0.460
+    the hand sent the view 383 px in 13 s, DRAWN far 0.33 to 0.46
+155752_toy_pinch_fast_far0.35.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 12.8 s, hand 1.07 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.349 asked for 0.35
+    drawn far at each second 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 | 733 pictures, nearest 0.349 farthest 0.349
+    the hand sent the view 3372 px in 13 s, DRAWN far 0.35 to 0.35
+155752_toy_pan_250_far0.35.gz | 726 differ from the one before | 727 pictures | of them not drawn 0 | real time 12.5 s, hand 1.04 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.349 asked for 0.35
+    drawn far at each second 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 0.35 | 727 pictures, nearest 0.349 farthest 0.349
+    the hand sent the view 12906 px in 13 s, DRAWN far 0.35 to 0.35
+155752_toy_pan_1000_far0.35.gz | 723 differ from the one before | 724 pictures | of them not drawn 0 | real time 13.0 s, hand 1.09 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 171
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/gpu/keep.js df20ffe9af3b, engine/prepare.js 5d182a5cc272, engine/explain.js 71028b8d2677, engine/ui/num.js 55d03cfdd4ce, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/picture.js 99d68485c314, toy/ui.js 15a5c9fe6557, toy/sound.js 0ed92bff9532, toy/words.js be5476b86f61, toy/replies.js b952959fb2b5, toy/style.js 527062f750d4, toy/acts.js db053714ee73, toy/stage.js 6b677bd94700, toy/gpu.js b17b8a46b1dc, toy/model/excitable.js 5f4e187f4d43, toy/borrowed.js 4bfbefec777d, toy/bench.js eb583476bee9, toy/scenes.js 3addea8e1081, toy/scene.js 29219a747ee9, toy/model/rules.js fdfe3e33e426, toy/model/begin.js 7ca425482af4, toy/store.js a270505949b9, toy/model/measure.js a104f61c6bf0, toy/model/state.js 91c72e7c04ed, toy/model/rules1991.js 788a83e47358, toy/model/bed.js 8e64677c1daa, toy/model/places.js 1b7941c36b1b, toy/table.js ceed54882fd2, engine/store.js 7851e362477e, toy/model/dice.js 812610e6a74a, toy/model/door.js 906a50485b3f, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/show/bus.js cf91632e312c, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/tiers.js 00c576c96fae, engine/gpu/finish.js 8bdb3f2b77df, engine/gpu/timing.js bcf455a43441, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/show/camera.js 3e09c49eb788, engine/show/travel.js f9a7011e6fbd, engine/colour.js d50e428193d4, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/common.js cbc73f470737, engine/wgsl/finish.js ebf0b5f5fee2, engine/wgsl/smooth.js 3f24ea6abdc5, engine/ui/field.js 66cba8c44422, engine/ui/plot.js a6517fd90a3e, engine/blur.js 125160e55780
+code 0

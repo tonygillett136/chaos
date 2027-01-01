@@ -1,0 +1,6 @@
+161107_show_mandelbrot.gz fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint) 
+hand/161317_mandelbrot_Show_me_every_7000_ms.gz fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint) 
+161107_show_mandelbrot | brightest mean 0.237 | 0 darks in 120 s 
+hand/161317_mandelbrot_Show_me_every_7000_ms | brightest mean 0.213 | 1 darks in 60 s | begin at 0.3 (not back)
+   0 odd | 0 by the whole picture | largest patch 0 | 7229 pictures | 161107_show_mandelbrot 
+   0 odd | 0 by the whole picture | largest patch 0 | 3603 pictures | hand/161317_mandelbrot_Show_me_every_7000_ms 
