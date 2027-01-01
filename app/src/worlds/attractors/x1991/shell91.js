@@ -123,7 +123,7 @@ export function createShell91({ root, onClose = null, spec }) {
     return shown.now;
   }
   function paint(now) {
-    slower.mixed = !!paints && !paints.counted; if (slower.holds(speed, now)) return;
+    slower.mixed = !!paints && !paints.counted; if (paints?.spin) slower.both(now); if (slower.holds(speed, now)) return;
     const [w, q] = g.size || spec.size; if (w !== W || q !== H) { W = w; H = q; cut(); fit(); }
     const p = tints(now);
     if (p !== colours) { colours = p; p.forEach((c, i) => { pal[i] = 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16); }); }

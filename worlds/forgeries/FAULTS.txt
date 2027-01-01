@@ -35,5 +35,13 @@ proof_unasked | caught | app_for3 01 Jan 2027 08:14 | FAIL a line about the two 
 clouds_price | caught | app_for3 01 Jan 2027 08:14 | FAIL mountain is a picture of the land one has
 early_sound | caught | app_for3 01 Jan 2027 08:14 | FAIL no sound object before Sound is pressed ["suspended"]
 away_tap | caught | app_for3 01 Jan 2027 08:15 | FAIL a tap while the device is away: the drop is let go when it is back {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":4847,"found":true,"
+away_line | caught | app_for3 01 Jan 2027 08:45 | FAIL Different sand while the device is away: it comes {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":4206,"found":false,"out":0,"errs":[]
+words_covered | caught | app_for3 01 Jan 2027 08:45 | FAIL 390 by 844: nothing covers anything, nothing leaves the page {"tried":128,"wrong":40,"first":[["words on buttons",{"tag":false,"twin":true,"undo"
+words_beside | caught | app_for3 01 Jan 2027 08:45 | FAIL 390 by 844: nothing covers anything, nothing leaves the page {"tried":128,"wrong":64,"first":[["words on buttons",{"tag":false,"twin":false,"undo
+needles | caught | app_for3 01 Jan 2027 08:45 | FAIL no needles of sand at any moment after the rain [[4500,0,0.66],[4580,0,0.64],[4700,0,1.46],[4850,65,7.62],[5300,106,20.64],[5400,77,35.8],[5900,7
+any_number | caught | app_for3 01 Jan 2027 08:45 | FAIL what is out of range is refused in words, and the old number stands again [{"seed":17,"H":0.5,"relief":0.03,"depth":3,"storm":7,"slider":10,"said
+link_rain | caught | app_for3 01 Jan 2027 08:46 | FAIL a link makes the same land, bit for bit 374389336,5109 / 2033374575,5109
+link_eye | caught | app_for3 01 Jan 2027 08:47 | FAIL and it is seen from the same place
+link_side | caught | app_for3 01 Jan 2027 08:47 | FAIL and the two drops take the same ways [[[898,[0.13028711363467008,0.9988972515785239]],[751,[0.5901199999196316,0.9989741665862982]]],[[898,[0.130
 
-30 faults run on this copy; last result caught: 30; not: none
+38 faults run on this copy; last result caught: 38; not: none

@@ -1,0 +1,27 @@
+[slot] waited 4 s
+files all 27 files of the 1991 screens together a6b899a6e6, newest of Jan 01 2027 08:16:11
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 08:43:31, load 28.6
+files the 1991 files come from my copy before_mend/, kept at 08:31
+speed As fast as possible
+ok   order: Restart, then Shift Enter held for 10 s light 1 joint at 0.1 s (most at once 97%), 4.9% by place, groups 0.3%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 0 joint (most 2%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 590 pictures in 10 s, 7.5 ms each, 640x480 1991 | Third pass > Third pass
+   the button for the colours says, before and after Keep them moving > Keep them moving
+ok   order: Restart, Enter five times, then Shift Enter held for 10 s light 2 joint at 1.8 s (most at once 99%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 2%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 578 pictures in 10 s, 7.8 ms each, 640x480 1991 | Third pass > Third pass
+   the button for the colours says, before and after Keep them moving > Keep them moving
+OVER order: Restart, Alt Y once, then Shift Enter held for 10 s light 3 joint at 0.8 s (most at once 98%), 17% by place, groups 15.1%, patch 14.5% at 0.6 s, joint of groups 3, within 100 ms: blocks 3 groups 3 | red 1 joint (most 92%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 596 pictures in 10 s, 6.5 ms each, 640x480 1991 | Third pass > Last pass
+   the button for the colours says, before and after Move them the other way > Move them the other way
+!! order: Restart, Enter five times, Alt Y once, then Shift Enter held for 10 s page.evaluate: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --disable-field-trial-config --disable-background
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) order: Restart, Alt Y once, then Shift Enter held for 10 s
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at say91 (/Volumes/SSD1/code/research/chaos/review_board/flashing/old.mjs:24:206)
+    at /Volumes/SSD1/code/research/chaos/review_board/flashing/old.mjs:26:288 {
+  log: []
+}
+
+Node.js v22.17.1

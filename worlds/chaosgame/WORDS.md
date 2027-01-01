@@ -136,9 +136,16 @@ Words used throughout: **sand**, **grain**, **jump**, **rule**, **plant** (or **
 | Starts and ends the chaos game | Start game / End game | Watch one grain / Stop |
 | The game starts | Dice choose the rule for each jump. | Dice decide where it jumps next. |
 | Another shape forms | The same sand now follows different rules. | The same sand now forms a different shape. |
-| Game with another shape | A single grain again, this time for a different shape. | Now a single grain draws a different shape. (decided by the lead, 1 January 2027, in the editor's place) |
+| Game with another shape | A single grain again, this time with different rules. | A single grain again, this time for a different shape. |
 | After the page has played the game | Press Start game to let a single grain draw this fern. | Press More to choose another shape. |
 | Some jumps later | Each jump is random, but together they will draw the plant. | Each jump is random. Keep watching. |
 | Into the next leaf | 35 times smaller than the whole plant | This leaf is 35 times smaller than the whole plant. |
 | Into the next part | 35 times smaller than the whole shape | This part is 35 times smaller than the whole shape. |
-| A press where there is no part | There is no part here to zoom into. | You cannot zoom in here. (decided by the lead, 1 January 2027, in the editor's place) |
+| A press where there is no part | (nothing) | There is no part here to zoom into. |
+
+## Two sentences decided by the lead (1 January 2027), in the editor's place
+
+| Where | Before | Now |
+|---|---|---|
+| Game with another shape | A single grain again, this time for a different shape. | Now a single grain draws a different shape. |
+| A press where there is no part | There is no part here to zoom into. | You cannot zoom in here. |

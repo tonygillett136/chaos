@@ -1,0 +1,56 @@
+[slot] waited 367 s
+files all 27 files of the 1991 screens together a6b899a6e6, newest of Jan 01 2027 08:16:11
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 08:40:22, load 8.4
+files the 1991 files come from my copy before_mend/, kept at 08:31
+speed A fast PC of 1991
+!! Restart, colours as the button sets them page.evaluate: ReferenceError: nap is not defined
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:1:27)
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anony
+ok   next picture, colours as the button sets them light 0 joint (most at once 11%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 842 pictures in 14 s, 9.2 ms each, 640x480 1991 | First pass > Third pass
+ok   next picture, colours as the button sets them light 0 joint (most at once 28%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 840 pictures in 14 s, 9.6 ms each, 640x480 1991 | First pass > Last pass
+!! Restart, colours at their fastest page.evaluate: ReferenceError: nap is not defined
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:1:27)
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anony
+ok   next picture, colours at their fastest light 0 joint (most at once 11%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 841 pictures in 14 s, 10.1 ms each, 640x480 1991 | First pass > Third pass
+ok   next picture, colours at their fastest light 0 joint (most at once 28%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 841 pictures in 14 s, 9.5 ms each, 640x480 1991 | First pass > Last pass
+   the button for the colours says Keep them moving > Keep them moving
+speed Ten times faster
+!! Restart, colours as the button sets them page.evaluate: ReferenceError: nap is not defined
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:1:27)
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anony
+ok   next picture, colours as the button sets them light 0 joint (most at once 18%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 361 pictures in 6 s, 9.8 ms each, 640x480 1991 | Second pass > Last pass
+ok   next picture, colours as the button sets them light 0 joint at 0 s (most at once 98%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 361 pictures in 6 s, 9 ms each, 640x480 1991 | Second pass > The picture is finished
+!! Restart, colours at their fastest page.evaluate: ReferenceError: nap is not defined
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:1:27)
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anony
+ok   next picture, colours at their fastest light 0 joint (most at once 18%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 361 pictures in 6 s, 10 ms each, 640x480 1991 | Second pass > Last pass
+ok   next picture, colours at their fastest light 0 joint at 0 s (most at once 98%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 361 pictures in 6 s, 9.9 ms each, 640x480 1991 | Second pass > The picture is finished
+   the button for the colours says Keep them moving > Keep them moving
+speed As fast as possible
+!! Restart, colours as the button sets them page.evaluate: ReferenceError: nap is not defined
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:1:27)
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anony
+ok   next picture, colours as the button sets them light 1 joint at 0.1 s (most at once 96%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 0 joint (most 1%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 297 pictures in 5 s, 9.9 ms each, 640x480 1991 | Last pass > The picture is finished
+ok   next picture, colours as the button sets them light 1 joint at 0.1 s (most at once 99%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 0 joint (most 1%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 298 pictures in 5 s, 11.2 ms each, 640x480 1991 | Last pass > The picture is finished
+!! Restart, colours at their fastest page.evaluate: ReferenceError: nap is not defined
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anonymous>:1:27)
+    at eval (eval at <anonymous> (eval at evaluate (:311:30)), <anony
+ok   next picture, colours at their fastest light 0 joint at 0.2 s (most at once 50%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 292 pictures in 5 s, 11.3 ms each, 640x480 1991 | Last pass > The picture is finished
+ok   next picture, colours at their fastest light 1 joint at 0.1 s (most at once 99%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 0 joint (most 1%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 295 pictures in 5 s, 11.4 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Keep them moving > Keep them moving
+page errors []
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) none
+files all 27 files of the 1991 screens together a6b899a6e6, newest of Jan 01 2027 08:16:11
+copy app attractors, mode91.js 42b1e63e7a, Jan 01 2027 08:42:08, load 12.9
+files the 1991 files come from my copy before_mend/, kept at 08:31
+ok   opened, the first 4 s light 0 joint (most at once 4%), 0.7% by place, groups 0.2%, patch 0.1% at 3.6 s, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 237 pictures in 4 s, 9 ms each, 640x480 1991
+speed A fast PC of 1991
+ok   left alone, the next 4 s light 0 joint (most at once 4%), 0.8% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 241 pictures in 4 s, 8.4 ms each, 640x480 1991
+ok   left alone, the next 20 s light 0 joint (most at once 4%), 1.3% by place, groups 0.1%, patch 0.1% at 6 s, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 1201 pictures in 20 s, 8.9 ms each, 640x480 1991
+ok   left alone, the next 30 s light 0 joint (most at once 3%), 1.5% by place, groups 0.4%, patch 0.1% at 27.1 s, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 1797 pictures in 30 s, 8.1 ms each, 640x480 1991
+ok   Restart, the first 4 s, 1 light 0 joint (most at once 4%), 0.7% by place, groups 0.2%, patch 0.1% at 3.6 s, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 0%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 241 pictures in 4 s, 7.4 ms each, 640x480 1991
+ok   Restart, the first 4 s, 2 light 0 joint (most at once 4%), 0.7% by place, groups 0.2%, patch 0.1% at 3.6 s, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 1%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 241 pictures in 4 s, 7.5 ms each, 640x480 1991
+ok   Restart, the first 4 s, 3 light 0 joint (most at once 4%), 0.7% by place, groups 0.2%, patch 0.1% at 3.6 s, joint of groups 0, within 100 ms: blocks 0 groups 0 | red 0 joint (most 1%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 241 pictures in 4 s, 7.6 ms each, 640x480 1991
+page errors []
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) none
+code 0

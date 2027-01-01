@@ -10,6 +10,8 @@ export class Slower91 {
   soon(now) { if (now - this.before < SOON) this.hurry = now + SOON; this.before = this.pressed; this.pressed = now; }      // one press can clear a picture and draw it again, which is a whole flash
   key(k, now) { if (MOVES.has(k)) return; this.soon(now); if (!this.counted?.includes(k)) this.set(); }
   set() { this.other = true; }
+  // While the colours move by themselves, and for a second after: each place kept to the limit, but the mean colour of neighbouring places did not.
+  both(now) { this.hurry = Math.max(this.hurry, now + SOON); }
   twin() { return Object.assign(new Slower91(), this); }
   slow(speed) { return this.counted !== 'all' && (!this.counted || this.other || this.mixed || !speed || speed > 1); }
   // True while the picture on the screen has to stay. Faster screens get 60 pictures a second at most (FRAME, in ms): at 120, some places flashed that do not at 60. Otherwise the page shows the new one.

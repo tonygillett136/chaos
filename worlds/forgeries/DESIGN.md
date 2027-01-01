@@ -357,3 +357,10 @@ This replaces three points above: the settling rule for the drying film (dropped
 - `away_rain` slipped through: the device went a fixed 300 ms after the press. It now goes while the valleys fill.
 - `bench undo` looked one picture too early; it allows half a second.
 - 08:16: the two lines that open the 1991 screen went into `world.js` in `app/`, on the lead's order. `app_for3` does not have them.
+
+### After raining by hand the ridge is offered (1 January, 08:30; working copy only, not yet run in a browser)
+
+- **Fault, reported by the rival in `app_for3`, confirmed by reading the code:** who holds once before the ridge has been shown, and then only watches, gets "It rains wherever you hold." for 3 s and after that no line and no "Drop two on a ridge". The show has ended for good at the first touch; the button came only with a drop of one's own or an answer on the land.
+- **Mend:** once the rain is over and nothing lies on the land, the button is there. About 4 s after letting go, or when the rain is over, the line that names it stands for 7 s. The button looks for a ridge near where the hand last rained.
+- **Kept on purpose:** the show does not start again by itself after a touch, or it would take the visitor's land away.
+- **To do with the next set:** run `ft3/watches.mjs`; give the planted fault `no_offer` the new text of that line in `world.js`; add a fault for the missing line.
