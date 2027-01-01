@@ -4024,3 +4024,33 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 21:28: **Chaos Game y69 by true size, 0 to 187 s, one run: inside every limit, big fern included** (fern under 16.3 / .5; 156 to 158 s 16.3 / 1.06 while the eye moves at 87 px/s and more; joint, 1 degree 0, red .02). Art director: opening yes at a quarter less colour; fern not yet, 36 to 45 % of the picture nearly black from 88 to 97 s: lift only the wall's dark side, under 15 %.
 
 - 01 Jan 21:30: Chaos Game y70: wall comes back within 2 s of the last grain while the lamp stays low (mend for the near-black at the fern); dry 11 of 11 and 46 of 46; 76 to 247 s and all changes queued; y69's count kept for 0 to 76 s, where nothing changed.
+
+- 01 Jan 21:34: **Mandelbrot: joining over .05 s rejected** (builder's correction and lead's look at the stills: fine detail in flight .54 to .48 of the landed picture against 1.06 to .94 without; grains drawn into streaks at the lower right; the figure the lead had chosen on was wrong). Now light .85 and flight 1 about 1.5 times as long (10.4 / .46 reckoned), slightly darker corners if they save time. Count of the joined mix runs on as a check of the reckoning.
+
+- 01 Jan 21:34: Magnets app_w10, presses at the edge by true size (all received): first 34.9 / 2.99 (88.7 / 20.37 before) over, second 6.3 / .27, third 11.8 / .66, row of five 15.8 / 1.47 over. Cause: land near the front edge at 143 points a second, the limit watched only the middle. Lead: follow at .7 of today's speed, limit on the fastest land anywhere, weight out at most .8 s (row 2.5 s).
+
+- 01 Jan 21:37: **Mandelbrot: reckoning confirmed by a true-size count** of the rejected joined mix, flights 1 and 2: 6.9 / .41 against 6.8 / .37 reckoned, 1 degree, joint, red 0. New mix built without joining: light .85, flight 1 at .10 halvings a second (reckoned 10.1 / .46), flight 2 .115 (7.6 / .44), quicker for the first 3 s. Two tickets in the line, then stills, flight 3, then a visitor's zooms with and without joining.
+
+- 01 Jan 21:38: Forgeries' show, new draft, 0 to 75 s by true size (one run, 213151): window 16.7, 1 degree and red 0; **second 30 over while the eye brakes (13 px 1.33)**; 41, 42, 51, 52 clear now (second 45 .60 the most after 31). Mend: light to .70 from 25 to 31.2 s of the show, estimated about .7; recount 0 to 50 s queued.
+
+- 01 Jan 21:39: Toy app/, Hodge watched 100 s from the card in the show, true size: 13 px .02, window 0, red 0 (212714). Eat, NLUKY, Tube wait. Forgeries: light on the flight to the ridge .63 (estimated .35 at second 30), look to be judged by the art director.
+
+- 01 Jan 21:39: **Toy, Ripples simply watched close in is over at true size** (work25, no hand, two starts each): at .30 81.8 / 24.27, at .36 45.7 / 7.14, as a bright wave crosses; joint, 1 degree, red 0. app/ not counted there (zoom closed). Trials: grains that slide less under the wave, less light by distance, slower wave. Correction: all 35 notches arrived in the slow zoom; at density 2 each seems to count half (to be read in the page). Slow zoom on work26 clean from three starts (0 / .02). Stroke 100 % flat after .5 s on JAZZ and Tube (pair to be retaken). Changes: first five cases clean. Truth 152 of 152.
+
+- 01 Jan 21:45: **Chaos Game y70: look settled, art director and lead agree on every point** (opening, later light, curling, throw, fern: nearly black 3 to 5 % instead of 36 to 45). Show 76 to 172 s by true size, one run: fern clean in both rounds, highest 16.3 / 1.06 at 156 to 158 s with the eye moving at 87 px/s; red, joint, 1 degree 0. Left before the freeze: end of the show to 247 s, changes with Restart, fern once more, 156 to 158 s on the real clock.
+
+- 01 Jan 21:47: Toy app/, Eat watched 100 s, true size, one run: 13 px .02, window 0, 1 degree 0, joint 1, red 0. NLUKY and Tube wait. Engineer deleted 109 of his own older small-size Toy recordings and 40 stills for space: those counts can no longer be recounted from files.
+
+- 01 Jan 21:48: **Chaos Game: whole show inside every limit at true size**, 0 to 246 s, one run in parts (0 to 76 s on y69, the rest on y70; 164 to 246 s at most 3.1 / .19, red 0). Highest stays 16.3 / 1.06 at 156 to 158 s, eye moving. imports 0 faults in 6 pages; shadow.py two harmless names, same in app/. Referee's wish about the veil of sand not worked on (to be said in the brief). Open: changes with Restart, throw, real clock, notches, live run.
+
+- 01 Jan 21:51: Toy work26, true size, two starts each: zoom out from the nearest view at most 14.1 / .31, stopping halfway 0 / .02; with the slow zoom in, all asked zoom cases under .7, **pending the notch reading** (at density 2 the hand may have been half as strong as named). Changes on work25: nine cases, highest 5.7 / .52 among the last four; to be repeated on the final files. Ripples watched close in stays over, four trials wait.
+
+- 01 Jan 21:52: Art director, from stills: **Magnets' slower swing accepted** ('heavy and calm'; ball at its smallest acceptable size; first throw .6 and later .7 must not look different in weight). Forgeries' drops run downhill now; open: eye slows twice (65 and 72.5 s), light falls only from 67 s, first sentence says two drops while one is in view.
+
+- 01 Jan 21:52: **Mandelbrot flight 1 inside every goal at true size, without joining** (one run, seconds 0 to 40, world.js de2d517db309): 14.9 / .48, 1 degree, joint, red 0 (56.1 / 8.66 before). Reckoned 10.1 / .46: the forecast is too kind without joining. 24.3 s long, about 17 before. Kept as it is.
+
+- 01 Jan 21:53: Mandelbrot flight 1 drags from 3 to 11 s of its 24 (sheet of 13 small pictures, builder and lead agree). It is to begin half a halving further in, about 19 s, same pace; new count from second 0, caption times checked.
+
+- 01 Jan 21:55: **Mandelbrot flight 2 inside every goal at true size** (one run): 7.5 / .46, 1 degree, joint, red 0; 20.5 s. Shorter flight 1 (half a halving further in) in the line. **Wheel: at density 2 the page receives half of each notch sent through the browser driver** (Toy's reading); counts that hand the event to the page directly (Mandelbrot) are not touched.
+
+- 01 Jan 21:56: **Magnets: opening stands**, three true-size runs at .85 (13 px, limit 1), no climb; worst allowed .9. app_w11: the follow limited to 100 points a second for the fastest land anywhere (141 was measured where it failed); weight out at most .75 s, row 2.43 s, by calculation. Lead allows two exceptions (press in the first second, press from close up) only if their true-size counts stay under .7.
