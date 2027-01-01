@@ -6,7 +6,10 @@ go(){ out=$1; python3 ../../tools/slot.py --first --safety --max 390 -- /bin/zsh
  n=${${out#a_}%.txt}; L=(); for g in $(grep -ohE '^[0-9]{6}_[^ ]+\.gz' $out | sort -u); do L+=(hand/$g); done
  { echo "$(date +%T) $out done"; zsh /private/tmp/claude-501/s/596039168403/scratchpad/eng_sum.sh hand/ a_$n; zsh /private/tmp/claude-501/s/596039168403/scratchpad/eng_stand.sh $L; node darks.mjs $L; node odd.mjs $L; } > a_read_$n.txt 2>&1; echo "$(date +%T) $out done and read" }
 case $1 in
+tube) # first: does Tube (and JAZZ) flash by itself close in, and does today's drawing do it?
+ go a_toygaps_tube.txt "SECS=20 PATTERN=Tube FAR=.35,.6 node hand.mjs toy 'drag fast'; SECS=20 PATTERN=JAZZ FAR=.35 node hand.mjs toy 'drag fast'; SPEEDS=1 PATTERN=JAZZ SECS=14 FAR=.6 node hand.mjs toy 'no hand'";;
 fingers) go a_toygaps_fingers.txt "SECS=20 FAR=1,.6,.35 node hand.mjs toy pinch"; go a_toygaps_fingers_real.txt "REAL=1 READY=19 SECS=20 FAR=1,.35 node hand.mjs toy pinch";;
+turnsreal) go a_toygaps_turns_real.txt "REAL=1 READY=19 SECS=20 FAR=1,.35 node hand.mjs toy turns";;
 turns) go a_toygaps_turns.txt "SECS=20 FAR=1,.6,.35 node hand.mjs toy turns"; go a_toygaps_turns_real.txt "REAL=1 READY=19 SECS=20 FAR=1,.35 node hand.mjs toy turns";;
 rules) go a_toygaps_Tube.txt "SPEEDS=1 PATTERN=Tube SECS=14 FAR=1,.6,.35 node hand.mjs toy 'pan 150,pan 250,pan 1000,wheel'"; go a_toygaps_JAZZ.txt "SPEEDS=1 PATTERN=JAZZ SECS=14 FAR=1,.6,.35 node hand.mjs toy 'pan 150,pan 250,pan 1000,wheel'"
  go a_toygaps_rules_fast.txt "SECS=20 PATTERN=Tube FAR=1,.35 node hand.mjs toy 'wheel fast,pinch fast'; SECS=20 PATTERN=JAZZ FAR=1,.35 node hand.mjs toy 'wheel fast,pinch fast'"

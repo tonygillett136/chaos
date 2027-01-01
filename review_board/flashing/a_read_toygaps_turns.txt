@@ -1,0 +1,25 @@
+14:53:25 a_toygaps_turns.txt done
+a_toygaps_turns 145021_toy_arrows_by_turns_far0.35 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_turns 145021_toy_arrows_by_turns_far0.6 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_turns 145021_toy_arrows_by_turns_far1 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_turns 145021_toy_plus_and_minus_by_turns_far0.35 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_turns 145021_toy_plus_and_minus_by_turns_far0.6 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_turns 145021_toy_plus_and_minus_by_turns_far1 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+ 0.00 % joint 0 | over in: none         | hand/145021_toy_arrows_by_turns_far0.35.gz 
+ 0.00 % joint 0 | over in: none         | hand/145021_toy_arrows_by_turns_far0.6.gz 
+ 0.00 % joint 0 | over in: none         | hand/145021_toy_arrows_by_turns_far1.gz 
+ 0.00 % joint 0 | over in: none         | hand/145021_toy_plus_and_minus_by_turns_far0.35.gz 
+ 0.00 % joint 0 | over in: none         | hand/145021_toy_plus_and_minus_by_turns_far0.6.gz 
+ 0.00 % joint 0 | over in: none         | hand/145021_toy_plus_and_minus_by_turns_far1.gz 
+hand/145021_toy_arrows_by_turns_far0.35 | brightest mean 0.118 | 0 darks in 20 s 
+hand/145021_toy_arrows_by_turns_far0.6 | brightest mean 0.098 | 0 darks in 20 s 
+hand/145021_toy_arrows_by_turns_far1 | brightest mean 0.090 | 0 darks in 20 s 
+hand/145021_toy_plus_and_minus_by_turns_far0.35 | brightest mean 0.120 | 0 darks in 20 s 
+hand/145021_toy_plus_and_minus_by_turns_far0.6 | brightest mean 0.100 | 0 darks in 20 s 
+hand/145021_toy_plus_and_minus_by_turns_far1 | brightest mean 0.108 | 0 darks in 20 s 
+   0 odd | 0 by the whole picture | largest patch 0 | 1206 pictures | hand/145021_toy_arrows_by_turns_far0.35 
+   0 odd | 0 by the whole picture | largest patch 0 | 1207 pictures | hand/145021_toy_arrows_by_turns_far0.6 
+   0 odd | 0 by the whole picture | largest patch 0 | 1207 pictures | hand/145021_toy_arrows_by_turns_far1 
+   0 odd | 0 by the whole picture | largest patch 0 | 1207 pictures | hand/145021_toy_plus_and_minus_by_turns_far0.35 
+   0 odd | 0 by the whole picture | largest patch 0 | 1206 pictures | hand/145021_toy_plus_and_minus_by_turns_far0.6 
+   0 odd | 0 by the whole picture | largest patch 0 | 1202 pictures | hand/145021_toy_plus_and_minus_by_turns_far1 

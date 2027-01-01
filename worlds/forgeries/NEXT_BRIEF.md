@@ -52,3 +52,7 @@ The next set passes all 3,007 of its own list, these included; on the real page 
 
 **The hand in the next set (1 January, 14:31).** At ordinary pace a drag should turn the land as far as in `app_for3`. Unhindered, a hand at 150 px/s moves the picture at 262 px/s and one at 500 px/s at 876 px/s (the places that move most, 1280 wide); CLEAN allows 58. First try: when a hand turns the land faster than is clean, the lamp burns low within a quarter of a second, and the top speed rises to 1.2 half heights a second. Worked out without a browser: 150 px/s turns as far as before, 500 px/s seven tenths. Not counted yet.
 Also taken over: the mend that keeps the steps of wheel, keys and fingers (`LEAD`, `NEARER`), and a page test for how far each of them reaches, beside `app_for3`.
+
+**Changed by the lead (1 January, 14:44): no further mend to `app/`.** The second mend for the darks, the movement the hand lost, the hand with the lamp, the ball and the 248 faults all go in with this set, in one install. Until then `app/` keeps the files of 12:39, with the picture going dark 7 or 8 times after "Drop two on a ridge" and an almost dead wheel; the world stays closed.
+Found while counting: at .4 for coming nearer the fullest window was 64 % (limit 25), and turning by hand at .16 was 34.7 % once the view really moved in every picture.
+Order: lamp trial, the ball's second count, the speed without the lamp as a fallback; then the files are frozen: whole list, flash counts at three distances, cost, live runs, one install, one count by the engineer, `app_for4`.

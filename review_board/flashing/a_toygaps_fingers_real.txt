@@ -1,0 +1,25 @@
+[slot] waited 225 s
+toy load 19.3
+    distance: far 1.001 asked for 1
+    drawn far at each second 1.00 0.93 0.89 0.85 0.81 0.78 0.76 0.74 0.72 0.70 0.69 0.68 0.67 0.66 0.65 0.64 0.64 0.63 0.63 0.62 0.62 | 1213 pictures, nearest 0.605 farthest 1.001
+    the hand sent the view 374 px in 20 s, DRAWN far 0.61 to 1.00
+144122_toy_pinch_fast_far1.gz | 1202 differ from the one before | 1203 pictures | of them not drawn 0 | real time 20.1 s, hand 1.00 times as fast as told, in the page's own time
+    REAL clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.8
+    distance: far 0.999 asked for 1
+    drawn far at each second 1.00 0.91 0.45 0.46 0.44 0.47 0.43 0.47 0.45 0.41 0.41 0.45 0.47 0.44 0.48 0.43 0.47 0.45 0.46 0.45 0.45 | 1211 pictures, nearest 0.374 farthest 0.999
+    the hand sent the view 270 px in 20 s, DRAWN far 0.38 to 1.00
+144122_toy_pinch_middle_far1.gz | 1198 differ from the one before | 1203 pictures | of them not drawn 0 | real time 20.1 s, hand 1.00 times as fast as told, in the page's own time
+    REAL clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.8
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.34 0.36 0.37 0.38 0.39 0.41 0.42 0.43 0.44 0.45 0.46 0.46 0.47 0.48 0.48 0.49 0.49 0.49 0.49 0.50 | 1193 pictures, nearest 0.333 farthest 0.506
+    the hand sent the view 577 px in 20 s, DRAWN far 0.33 to 0.51
+144122_toy_pinch_fast_far0.35.gz | 1170 differ from the one before | 1171 pictures | of them not drawn 0 | real time 20.1 s, hand 1.01 times as fast as told, in the page's own time
+    REAL clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 50.0
+    distance: far 0.351 asked for 0.35
+    drawn far at each second 0.35 0.32 0.34 0.57 0.54 0.58 0.54 0.58 0.53 0.59 0.54 0.56 0.68 0.67 0.56 0.54 0.72 0.65 0.66 0.70 0.63 | 1101 pictures, nearest 0.317 farthest 0.738
+    the hand sent the view 207 px in 20 s, DRAWN far 0.32 to 0.74
+144122_toy_pinch_middle_far0.35.gz | 1076 differ from the one before | 1078 pictures | of them not drawn 0 | real time 20.1 s, hand 1.01 times as fast as told, in the page's own time
+    REAL clock | ms from picture to picture: middle 16.7 , one in ten over 33.3 , most 50.0
+served files that differ from the disk: none of 171
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/ui/num.js 55d03cfdd4ce, engine/prepare.js 5d182a5cc272, engine/gpu/keep.js df20ffe9af3b, engine/explain.js 71028b8d2677, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/words.js be5476b86f61, toy/replies.js b952959fb2b5, toy/style.js 527062f750d4, toy/acts.js db053714ee73, toy/picture.js 99d68485c314, toy/sound.js 0ed92bff9532, toy/ui.js 15a5c9fe6557, toy/stage.js 6b677bd94700, toy/gpu.js b17b8a46b1dc, toy/model/excitable.js 5f4e187f4d43, toy/scenes.js 3addea8e1081, toy/borrowed.js 4bfbefec777d, toy/model/begin.js 7ca425482af4, toy/model/rules.js fdfe3e33e426, toy/store.js a270505949b9, toy/model/state.js 91c72e7c04ed, toy/bench.js eb583476bee9, toy/model/measure.js a104f61c6bf0, toy/model/places.js 1b7941c36b1b, toy/model/rules1991.js 788a83e47358, toy/scene.js 29219a747ee9, toy/model/bed.js 8e64677c1daa, toy/table.js ceed54882fd2, engine/store.js 7851e362477e, toy/model/dice.js 812610e6a74a, toy/model/door.js 906a50485b3f, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/draft.js a131a6a07f06, engine/ui/words.js 068f4f25f7f2, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/show/bus.js cf91632e312c, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/timing.js bcf455a43441, engine/gpu/tiers.js 00c576c96fae, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/gpu/finish.js 8bdb3f2b77df, engine/show/travel.js f9a7011e6fbd, engine/colour.js d50e428193d4, engine/show/camera.js 3e09c49eb788, engine/wgsl/common.js cbc73f470737, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/smooth.js 3f24ea6abdc5, engine/ui/field.js 66cba8c44422, engine/ui/plot.js a6517fd90a3e, engine/wgsl/finish.js ebf0b5f5fee2, engine/blur.js 125160e55780
+code 0

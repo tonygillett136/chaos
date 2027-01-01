@@ -1,0 +1,25 @@
+14:37:08 a_toygaps_fingers.txt done
+a_toygaps_fingers 143353_toy_pinch_fast_far0.35 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_fingers 143353_toy_pinch_fast_far0.6 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_fingers 143353_toy_pinch_fast_far1 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 0
+a_toygaps_fingers 143353_toy_pinch_middle_far0.35 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 1
+a_toygaps_fingers 143353_toy_pinch_middle_far0.6 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 1
+a_toygaps_fingers 143353_toy_pinch_middle_far1 window 0.0 red 0.0 | 1 deg 0 at 0 | 13px 0 at 0 | red 13 0 | joint 1
+ 0.00 % joint 0 | over in: none         | hand/143353_toy_pinch_fast_far0.35.gz 
+ 0.00 % joint 0 | over in: none         | hand/143353_toy_pinch_fast_far0.6.gz 
+ 0.00 % joint 0 | over in: none         | hand/143353_toy_pinch_fast_far1.gz 
+ 0.00 % joint 1 | over in: none         | hand/143353_toy_pinch_middle_far0.35.gz 
+ 0.00 % joint 1 | over in: none         | hand/143353_toy_pinch_middle_far0.6.gz 
+ 0.00 % joint 1 | over in: none         | hand/143353_toy_pinch_middle_far1.gz 
+hand/143353_toy_pinch_fast_far0.35 | brightest mean 0.125 | 0 darks in 20 s 
+hand/143353_toy_pinch_fast_far0.6 | brightest mean 0.104 | 0 darks in 20 s 
+hand/143353_toy_pinch_fast_far1 | brightest mean 0.108 | 0 darks in 20 s 
+hand/143353_toy_pinch_middle_far0.35 | brightest mean 0.135 | 9 darks in 20 s | begin at 2.2 4.4 6.6 8.8 10.9 13.0 15.2 17.3 19.6 (not back) | closest 2.1 s
+hand/143353_toy_pinch_middle_far0.6 | brightest mean 0.115 | 9 darks in 20 s | begin at 1.1 3.4 5.6 7.9 10.2 12.6 14.8 17.1 19.4 (not back) | closest 2.2 s
+hand/143353_toy_pinch_middle_far1 | brightest mean 0.105 | 9 darks in 20 s | begin at 1.1 3.3 5.7 8.0 10.3 12.7 14.9 17.3 19.6 (not back) | closest 2.2 s
+   0 odd | 0 by the whole picture | largest patch 0 | 1204 pictures | hand/143353_toy_pinch_fast_far0.35 
+   0 odd | 0 by the whole picture | largest patch 0 | 1205 pictures | hand/143353_toy_pinch_fast_far0.6 
+   0 odd | 0 by the whole picture | largest patch 0 | 1205 pictures | hand/143353_toy_pinch_fast_far1 
+   0 odd | 0 by the whole picture | largest patch 0 | 1204 pictures | hand/143353_toy_pinch_middle_far0.35 
+   0 odd | 0 by the whole picture | largest patch 0 | 1204 pictures | hand/143353_toy_pinch_middle_far0.6 
+   0 odd | 0 by the whole picture | largest patch 0 | 1208 pictures | hand/143353_toy_pinch_middle_far1 

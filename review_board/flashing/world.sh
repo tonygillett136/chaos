@@ -19,7 +19,7 @@ mandelbrotnear) # the pointer on the thread's tip: whole set, 6 and 14 presses o
  for n in 0 6 14; do i=0; for c in 'wheel' 'pinch' 'plus held,minus held' 'arrow held,turns'; do i=$((i+1)); go first a_mandelbrot_near${n}_$i.txt "SECS=20 FAR=$n node hand.mjs mandelbrot '$c'"; done; done
  go first a_mandelbrot_near_real.txt "REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'pinch fast'; REAL=1 READY=19 SECS=20 FAR=14 node hand.mjs mandelbrot 'pinch fast'"; go first a_mandelbrot_near_real2.txt "REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'plus held,minus held'";;
 pendulum) show pendulum; go first a_pendulum_more.txt "node more.mjs slow pendulum; EVERY=72 node more.mjs slow pendulum; EVERY=120 node more.mjs slow pendulum"; hand pendulum; slow pendulum; near pendulum 3.4; near pendulum .3; near pendulum .003;;
-chaosgame) hand chaosgame; slow chaosgame; near chaosgame 3; near chaosgame 6;;
+chaosgame) show chaosgame; more chaosgame; hand chaosgame; slow chaosgame; near chaosgame 3; near chaosgame 6;;
 attractors) show attractors; more attractors;;
 attractorsall) show attractors; more attractors; hand attractors; slow attractors; for n in 0 2 5; do go first a_attractors_tree$n.txt "SECS=20 FAR=$n node hand.mjs attractors 'wheel,drag fast,pinch'"; done;;
 forgeries) show forgeries 170; go first a_forgeries_more.txt "node more.mjs slow forgeries; EVERY=72 node more.mjs slow forgeries; node more.mjs held forgeries"; hand forgeries; slow forgeries; go first a_forgeries_showme.txt "./press.sh showme forgeries; ./press.sh showlong forgeries"; near forgeries 3; near forgeries 6;;
