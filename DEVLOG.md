@@ -4054,3 +4054,25 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 21:55: **Mandelbrot flight 2 inside every goal at true size** (one run): 7.5 / .46, 1 degree, joint, red 0; 20.5 s. Shorter flight 1 (half a halving further in) in the line. **Wheel: at density 2 the page receives half of each notch sent through the browser driver** (Toy's reading); counts that hand the event to the page directly (Mandelbrot) are not touched.
 
 - 01 Jan 21:56: **Magnets: opening stands**, three true-size runs at .85 (13 px, limit 1), no climb; worst allowed .9. app_w11: the follow limited to 100 points a second for the fastest land anywhere (141 was measured where it failed); weight out at most .75 s, row 2.43 s, by calculation. Lead allows two exceptions (press in the first second, press from close up) only if their true-size counts stay under .7.
+
+- 01 Jan 21:59: Pushed 73cf91e; status page for Tony rewritten.
+
+- 01 Jan 21:59: **Toy, Ripples watched at .30: four trials, none near the limit** (now 81.8 / 24.3; slide x.25 93.9 / 29.9; no slide 95.3 / 31.9; light x.7 72.6 / 20.8; wave pace x.6 43.6 / 8.8). Sliding is not the cause. Lead's time box: softer shading between beads on the wave gets one ticket, beside a count at .45 and .55; else the nearest view of Ripples alone moves out to where it is clean. Tube drawing 4th start 15.1 / .23 clean. Builder's guess 12 to 20 tickets to the freeze, then the whole list.
+
+- 01 Jan 22:01: **Forgeries' show, seconds 0 to 50, inside every goal at true size** (builder and engineer, one run): 15.3 / .66, 1 degree, joint, red 0; second 30 now .29 (1.33 before). From second 53 on the show has changed since; 0 to 82 s queued. Look of the darker flight with the art director.
+
+- 01 Jan 22:02: **Forgeries' ball: the end at 1.318 is not good enough on the right** (sheet of 13 angles: a mirrored 'fish tail' stands whole at 1.25 to 2.05; left end acceptable). Lead: one try, stills only, with the sea over the mirror line on the ball; holds only if the gold river, the coast's look and every sentence stay true; else the end at 1.0 on the right with a rest position farther left. Ball counts taken out of the line until then.
+
+- 01 Jan 22:02: Chaos Game y70, 156 to 157 s alone on the real clock: 16.0 / 1.02 (even clock 16.3 / 1.06), joint, 1 degree, red 0. Passes the window; 13 px is a hair over the standing limit and passes only because the eye moves at 60 px/s or more from 155.9 s. To be named in the brief. After 12.7 s the drawing size stepped down twice (load 12.8), so the third round's fern has no second valid run; cause open.
+
+- 01 Jan 22:03: **Forgeries' ball decided: whole turn ends at 1.0 to either side** (.9 if stills at .9, 1.0, 1.1, -1.0 still show the mirrored tail), on the art director's word; the sea over the line is dropped for this set and goes to set 5 with a far half of its own. Darker flight to the ridge approved from stills.
+
+- 01 Jan 22:04: Magnets, correction by the builder: on app_w9 ten planted faults slipped through, not three, before the run was stopped. Three passed every check with the fault in (a touch in the demo's fall brings back; a touch ends it early; no faster than the picture can lay): possibly real gaps. The rest outdated, refiled or not planted. Whole list again on app_w11; none goes into the freeze unexplained.
+
+- 01 Jan 22:05: Toy app/, NLUKY watched 100 s, true size, one run: 0 everywhere. Tube is the last of the four. Magnets' three uncaught faults: one real gap (no faster than the picture can lay), one probable (a touch ends it early), one open; to be settled before the freeze.
+
+- 01 Jan 22:08: **Magnets app_w11: a press near the edge is clean at true size**, first .52 / 14.6 (20.37 / 88.7 in the first count), second .39 / 5.6, third .02 / 0. **Row of five still over**: 1.33 with the eye moving, 1.58 with it at rest; now it is the five weights crossing, not the land. Lead: fewer weights at once in a large window, the oldest goes softly to its true stopping place; number from counts of three and four presses, then six in quick succession.
+
+- 01 Jan 22:18: Magnets app_w11, three drags to the edge, true size: 12.7 / .62, 1 degree 0, joint 1, red 0, clean. Press in the opening's first second: run void (no weight seen after the press; looked too soon, or a press that early does nothing); again with a fuller log. app_w12 holds the rule for too many weights, number open.
+
+- 01 Jan 22:20: **Toy app/: Hodge, Eat, NLUKY and Tube opened to Tony** for watching and for changing between them by the picture cards (engineer's advice; Tube 100 s .06 / 1.9, joint 1, red 0). Not covered: longer than 100 s, the real clock. Everything else stays closed; way back to the show is a reload.

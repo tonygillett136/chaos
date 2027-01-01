@@ -467,3 +467,16 @@ The first step is what `deep_thin` calls a fault. If it is built, the check must
 - **The light does not wait for speed.** A visitor's own plant is held at .14 whether anything moves or not. The dusk follows the grain game (from 2 % of its grains, within 3 s), never the hand.
 - **With "less motion" the picture stands at least .7 s.** There the way into a leaf is a cut, so a held `i` cut 30 leaves deep in 5 s, half the window turning over (counted, 1 January). The limit sits where the picture is shown, not at each key, for `g`, `0` and `z` cut too. The first change is seen at once, the next after .7 s at the earliest, and then the latest state.
 - **The empty glass at the opening with "less motion".** Inferred from the code: the installed page calls itself ready before its first picture, which is the dearest on a new chip and, with less motion, has the whole fern in it at once. The next set finishes that picture before it says ready.
+
+## From dawn to the big fern (1 January, evening; drafts y62 to y70, not installed as this is written)
+
+All figures at 2560x1440, double density. Window: fullest third by third of the screen, limit 25 %. 13 px: limit 1 % while the eye stands.
+
+- **The show begins before sunrise.** By full light the falling sand flickered (window 99 in the first seven seconds). The lamp starts at .72 and is up between 7.5 and 9.5 s of the show; a forecast from the recording put .8 over the limit at 5 to 6 s. The first dawn was refused as grey and muddy: so ground and wall are rust then, as light as by day (`PIGMENTS.ember`), and turn brown evenly. A stronger colour was tried and refused as an orange filter.
+- **What decides is the ceiling of the light, not the strength of the lamp.** Flicker is sand passing before something brighter or darker than itself. A warm fill light in the shadows was tried twice; it made the picture flat and is out.
+- **Time instead of light.** Where the plants curl the show's clock goes at two thirds, and only while they travel; where they rest it goes as before. The third curl is out, for it repeated the first. The stretch is 25 s, against 33 in the draft before.
+- **The way into the leaf of the big fern** follows the same slower clock. In one draft it did not, ran ahead of the show and went over (31.8 and 3.07). The lamp comes back only when the eye is past the leaf, and the wall, which is darkened while the grain draws, comes back as soon as the fern stands: without that up to 45 % of the picture was nearly black.
+- **Sand thrown from close by:** the eye steps back once, over 3.2 s, and stays. Any hand on the picture ends it. Thrown grains whose way leads below the floor spring up again; held at the floor they had drawn a bright yellow line.
+- **Counted on y70, seconds 76 to 246 of the show, and on y69 from 0 to 76** (the two are the same there): nothing over a limit. The narrowest moment is the triangle toppling at 156 s of the page: window 16.3, 13 px 1.06 with the eye setting off in that second; 16.0 and 1.02 alone on the real clock.
+
+**For the next set:** a softer edge to the shadow of the toppling triangle, or an eye that sets off .3 s earlier.

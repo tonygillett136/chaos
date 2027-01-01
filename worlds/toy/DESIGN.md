@@ -493,6 +493,6 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **Without the held light it does not work.** With the new speeds and the light switched off, arrows by turns came to 88.2 % and a held arrow to 100 %.
 
-**A count that misled.** The slow zoom looked clean in a probe and red in the count. The page was slow in the count and skipped about half of the notches, so the zoom was slower there, and slower was worse. The log now gives the number of notches really sent.
+**A count that misled.** The slow zoom looked clean in a probe and red in the count. Both gave the same number of notches, but on a screen of density 2 the count's notch reaches the page as half a notch (`deltaY` -50, not -100, read in the page). So the zoom was slower in the count, and slower was worse. The log now gives the number of notches really sent, and `NOTCH` chooses whole or half ones.
 
 **Checks:** `ONLY=near` in `truth.mjs`, 6. Faults `near_wide`, `quick_start`, `swift_late`, `sink_none`, `press_hard`, all five noticed.
