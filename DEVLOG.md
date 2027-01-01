@@ -3161,3 +3161,55 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 13:36: **Toy, drawing: the engineer's .95 was close in** (far .40, real clock; four runs close in .48 to .95), far off .02; the normal view, Tube and JAZZ were never counted, which should have been said at the clearing at 13:13. Drawing stays closed. Lead: the .5 s flat sand goes into app/ alone, builder's count at far 1/.6/.35 plus Tube and JAZZ, then the engineer's, then it opens.
 
 - 01 Jan 13:39: **Magnets, 0 to 150 s clean on the final files** (sim.js f82f226c74f0, lines.js 6446a26294ac): patch .54 (second 8), 1 degree 0, window 5.4, joint 0. Ten small odd spots, at most .19 %: thin string or needle passing over the sand (five looked at). Slow hands on a copy with the hold (older show.js): six cases 0, joint at most 2. Left before the install: worst seconds three times, 140 to 800 s, page tests.
+
+- 01 Jan 13:42: Pushed 6399fdc. **Mandelbrot's wrong picture proven on the real page, and gone in the mended copy:** page test on today's app/ red, one picture at turns that fits neither neighbour (fast fingers 3, middle 8, wheel 2); on the mend none, over three rounds with fingers and one with the wheel (9/9, 6/6, 6/6). Flash figures of the same runs and a last wheel/keys part (stopped on a missing folder) still to come; not installed.
+
+- 01 Jan 13:44: **Mandelbrot, first mend not enough:** odd pictures gone (7 recordings) and middle fingers clean (.02, window 0), but fast fingers still over: window 28.6, 28.6, 24.3 (limit 25), patch 2.51/2.66/1.56. The view itself swings five times a second with the fingers and hard shadow edges sweep to and fro; the odd pictures were only part of the 2.97. Second mend written: at most two turns a second. Lead's terms: a single turn answers at once, only rapid to and fro waits, no run-on; if the window stays above 20, hold the light instead.
+
+- 01 Jan 13:46: Magnets: last circles now at half speed instead of .65: at .65 second 8 is .54/.54/.58 (third on the real clock), but the unequal magnets gave .83 (limit 1, goal .7). A weight is quite still about 80 s after letting go (one start timed), 44 in the installed show; catches, endings, printed times unchanged. Model 25/25, show 214/214, moved weights 20/20. Whole show being counted again in five tickets.
+
+- 01 Jan 13:46: Mandelbrot, second mend to the lead's terms (world.js c19f74617bbc, copy): a single turn answers at once, rapid to and fro waits for .5 s since the view's last turn, rest within .5 s; Julia sets too (never counted by turns before). Page test written, must fail on today's page. Counts at three depths queued.
+
+- 01 Jan 13:47: **Attractors, band for the hand, first count (window / 1 degree):** fast drag 93.8/28.1 to 0/0, middle drag 55.4/4.0 to 0/0, fast dial 92.2/16.8 to 0/0, held arrow 96.7/26.2 to 22.4/1.74 (still over); free turn now at most 60 degrees a second, list running again. Slow drags over the sheets show single odd pictures (4.2 % of the picture with the band, 2.0 in app/): cause wanted before the install.
+
+- 01 Jan 13:47: Attractors, single odd pictures in slow drags explained: one gold fold of a thin sheet seen nearly edge on, sweeping by its own width per picture (strip seen by the lead: clean stripe, all sheets present, band off in those runs). No fault. Open: whether the band, now beginning at 150 px/s, comes and goes in a slow drag at that speed; searched in the next run.
+
+- 01 Jan 13:48: Magnets at half speed, without a browser: all 247 events of 800 s (lines, drops, catches, scenes) at the same moment as installed; 63 starts: quite still 30 to 87 s after letting go (17 to 49 installed), catch, end and resting place identical; largest change of speed after the catch .40 against .55 installed, so no jolt in the figures. Film of the first catch queued for the lead. Chip counts open.
+
+- 01 Jan 13:49: **Forgeries mend, every press counted (11 cases, 14 s each): all 0, joint at most 1, at most one dark per press, none over .12 s, no page error.** Three of nine items done; left: show 150 s, fast turn on the real clock and close in, page tests, six worlds.
+
+- 01 Jan 13:50: Toy, drawing: the 12 odd patches are shadow edges of hillocks worn away by the stroke (sharp pictures), no fault. Mend alone on a copy of app/ (stage.js 0eac75b42b45), close in three runs patch .77/.68/.87 (limit 1, goal .7), half way .35, normal view .12/.15, middle .10: not installed. Next: two more intervals, and the held light while drawing fast. Drawing stays closed. Truth test 4 red of 75 on the copy, being compared with app/.
+
+- 01 Jan 13:52: Magnets, five "Show me" on a copy without the calmer rocking: two weights side by side 1.10 at 13 px (second 10, standing, limit 1), broad patch .42, friction .60, edge .52, colour by time 1.37 (moving sand, moving limits); joint at most 1, no odd picture. All five again on app/ after the install.
+
+- 01 Jan 13:54: Forgeries, odd pictures: none in the eleven recordings of the mend; one in 21 of the installed files, at the moment the drag itself reverses (time and size fit), no fault. Low lamp in set 4 had the same trap as the Chaos Game's (dark ground black for one picture as it fades out), mended by arithmetic, not counted yet.
+
+- 01 Jan 13:54: **Chaos Game y36, low lamp, first 29 s counted (one run):** falling sand 13 px 21.3 to under 1, window 93 to under 25; leaf opening 19.2 to under 1, 1 degree 5.21 to 0; joint and red 0. Left: seconds 28 and 29 (1.74/1.79, plant springing back after the lamp has risen). Trap found and mended: dark ground black for one picture as the lamp finished rising. **Lead has seen six moments: accepted, sharp sand in dusk;** art director asked. Full 115 s queued.
+
+- 01 Jan 13:55: Chaos Game, low lamp: **art director says yes, with changes:** first picture brighter (lamp higher, or start bright on still ground and sink as the sand thickens, a few big near grains), last picture fully lit (middle lightness .32 at 24 s, wanted .40 to .70); the four between stay. New count after the change.
+
+- 01 Jan 13:58: Magnets, second cause in later scenes: in three demonstrations the weight passes the same hills many times before a magnet has it (at half speed: slippery 1.06, row of five 1.00, cluster .96; limit 1). Low view of these three now stands 1.3, 1.3 and 1.25 times as far off; opening and the other seven unchanged; agreed by the lead, stills asked. Events 247/247 same moment, show 214/214. 54 small odd moments (at most .46 %) still to be looked at. Counts running.
+
+- 01 Jan 13:59: Magnets, 0 to 150 s at half speed: patch .37 (installed 1.33, at .65 .54), 1 degree 0, window 4.2, joint 0. Smallest weight in the farther views 62 px at 1280 (six magnets today 56). Phone: the farther eye takes effect only partly, to be counted after the desk version.
+
+- 01 Jan 14:00: **Mandelbrot, second mend clean from the whole set:** fast fingers 0 in three runs (was 2.66, window 28.6), middle 0 in three, wheel .04; no odd picture; the view turns at most twice a second and follows 24 of 25 turns of middle fingers. Close-in counts, keys, Julia by turns and answering times still to come, not installed. Set 3: Julia drag clean at 30 to 1000 px/s (.06, with blur); repeated Zoom out 3 darks in 20 s (app/ 6), - held 1 (5); gaps not measured.
+
+- 01 Jan 14:00: Toy, truth test: the four reds are on unchanged app/ too: small waves and both halves of a cut wave not in the picture beside the text at 1280 (three), 'would soon have stopped' said of patterns that do not stop. Lead: mended in set 5, not only named.
+
+- 01 Jan 14:01: **Chaos Game, calm page: the odd picture is an empty glass just after opening** (4 of 8 pages still black 1.5 s after 'ready', the right picture one or two pictures later); no wrong picture at changes of zoom direction, planted one found. Engineer has read the log and pictures himself. Earlier red runs very likely the same, not proven. Open: does a picture stand before the empty glass? Watched from the very opening in the next ticket.
+
+- 01 Jan 14:02: Magnets, 140 to 320 s at half speed: patch .77 (unequal scene, second 85), 1 degree .17, window 7.1, joint 0. Lead: eye stays, that second three times with one on the real clock, in if the worst is .85 or less. Four largest odd moments looked at: thin string crossing the 13 px grid, no fault.
+
+- 01 Jan 14:02: Mandelbrot, second mend, answering times: single turn .015/.022 s (as today), turn after rapid to and fro at most .32, at most 2 turns a second (today 5), rest within .43 s (today .83); after a long stroke inwards .82 s, over the lead's .5, mended (world.js ee2579ae4d90), not counted. All counts again on that sum.
+
+- 01 Jan 14:04: **Correction: Toy's four reds are not old, they came with this morning's flash mends** (app_toy4 8/8; eye at 60 px/s does not reach both waves in time); the builder had not run the truth suite after installing. Rule in BUILD.md: whole list of page tests on the files that go in; whoever skipped it today runs it now. Lead: if only the held light passes for drawing, drawing opens with set 5.
+
+- 01 Jan 14:05: Whole list after this morning's installs: Attractors no (only real keys and 1991 doors), Chaos Game no (stays closed until y36). Attractors app/ has two older faults, found by set 6's tests and mended there: sentence on the two lines late after a typed number (10 of 20), 'sand torn away' said at settings where it is untrue (3 of 5).
+
+- 01 Jan 14:05: Lead: no engineer's counts on files about to be replaced (Attractors' show and panels out of the line); one count after each install.
+
+- 01 Jan 14:06: Engineer, Mandelbrot on installed files: c = i four runs at most .33, joint 1; Compare and Show me under quick presses 0; odd pictures at c = i are the silver ball bouncing (five pictures in a row seen twice). Left on these files: two Julia sets, longer show, picture check; hand after the second mend.
+
+- 01 Jan 14:08: Mandelbrot: whole list had not run after 11:29 and 13:01 either; running now on the final files (ee2579ae4d90). Without a browser 5 of 7 suites green; red: opens 6/7 (flight switched off, known), pieces 8/9 (a timing of 13.9 ms on a busy computer, being compared). Close-in counts void so far: 14 presses of + got no nearer than 6; aimed anew, engineer told.
+
+- 01 Jan 14:08: Round: all builders alive, 3 runs and 14 tickets, 19 GB free, load 13. Forgeries' chain has reached the fast turn on the real clock.
