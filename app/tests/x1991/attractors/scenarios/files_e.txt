@@ -1,0 +1,12 @@
+# Loaded file: YCURVES, running from the start
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+wait 0.4
+load YCURVES
+wait 5
+key space
+wait 0.4
+wait 0.5
+shot files_e_00

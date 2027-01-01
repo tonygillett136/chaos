@@ -71,7 +71,7 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg4, app_toy3, app_att4, app_for2, app_r7 and app_man2 (one run each at a time). Since 16:20 on 31 Dec also Forgeries until app_for3, one turn at a time (the strip first). Since 18:24 on 31 Dec also the engine step (World 1's builder), one turn at a time, for its own tests only, until it is installed. Since 02:20 on 1 Jan Toy's builder until set 5 is in (the reviewers of app_toy4 are done). Since 03:05 the six reviewers for app_att5, one ticket each at a time. From 04:05 also for app_cg5 (one ticket each in all).
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg4, app_toy3, app_att4, app_for2, app_r7 and app_man2 (one run each at a time). Since 16:20 on 31 Dec also Forgeries until app_for3, one turn at a time (the strip first). Since 18:24 on 31 Dec also the engine step (World 1's builder), one turn at a time, for its own tests only, until it is installed. Since 02:20 on 1 Jan Toy's builder until set 5 is in (the reviewers of app_toy4 are done). Since 03:05 the six reviewers for app_att5, one ticket each at a time. From 04:05 also for app_cg5 (one ticket each in all). From 04:37 the Chaos Game's builder for y29 (bent plants cut off on the phone).
 
 ## A check says what it saw (31 December)
 
@@ -107,3 +107,5 @@ A check of layout first asserts that the thing it measures is there: exactly the
 **No command that could raise a question (added 1 Jan, 01:04).** Nobody is there to answer a permission question, and the command then hangs for good (Mandelbrot 80 min, Chaos Game 33 min). So: no zsh shorthands like `${(f)X}`, no arrays, no `$((...))`, no `rm -rf`; plain loops or Python. Long chains detached with nohup and a log, so that they outlive their builder.
 
 **A chain stops at, or at least reports, its first red line (added 1 Jan, 01:37).** Three failures stood unread in running chains tonight. Each ticket that ends with a code other than 0 wakes its builder at once; the builder tells the lead in the same hour.
+
+- A new or changed test gets a short trial beside the others before it is given a turn alone, and every test gives up by itself after 20 s if what it waits for does not begin (1 January: one new test used up 395 s alone and measured nothing).

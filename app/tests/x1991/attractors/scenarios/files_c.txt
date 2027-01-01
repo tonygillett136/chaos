@@ -1,0 +1,18 @@
+# Loaded files: LZCENT
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+wait 0.4
+load LZCENT
+wait 2
+key space
+wait 0.4
+wait 0.5
+key shift+space
+wait 0.4
+wait 8
+key space
+wait 0.4
+wait 0.5
+shot files_c_01

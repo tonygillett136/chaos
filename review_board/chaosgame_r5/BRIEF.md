@@ -21,7 +21,7 @@ Queue: you may use `python3 tools/slot.py --first --max SECONDS -- cmd`, one tic
 
 All six of you passed app_cg4. So the questions are: is anything worse, are the new things right, and is the world now good enough to be left alone until the board looks at the whole?
 
-**Known and coming (next set), no need to report:** the eye for the Dragon when it is chosen from inside a leaf; two pictures left out at 0 and 179.7 s; the way into a leaf costs 11.7 ms of the chip (aim 9); Undo beside "Show me"; the free space above the phone's panel.
+**Known and coming (next set), no need to report:** the Dragon covers less of the picture when it is chosen from inside a leaf (settled since: it is neither the eye nor the leaf. Chosen outside a leaf a second time it covers 6.58% on the phone and 7.76% wide, as inside one; only the very first choice after the opening is fuller, cause open. What the builder's text says about the Dragon below is corrected by this); two pictures left out at 0 and 179.7 s; the way into a leaf costs 11.7 ms of the chip (aim 9); Undo beside "Show me"; the free space above the phone's panel.
 
 **Stills named in the text** (`evidence/…`) lie in `worlds/chaosgame/evidence/`; two of them, the Dragon and the plant bent back, may arrive a little after this brief.
 

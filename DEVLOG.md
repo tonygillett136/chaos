@@ -2423,3 +2423,20 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 04:08: **Mandelbrot's quiet run not clean (04:05, alone, 2560): not installed.** 1 late frame of 6,358 and one hold of 29 pictures (.5 s) at 92.45 s, on purpose, before the rise; finest sheet missing in 152 frames (limit 63, earlier run 1). Lead's rule before the diagnosis: the hold does not count only if no pixel is over 16 of 255 before, during and after; black for more than 1.5 s in all is a fault of its own; the 1% stays.
 
 - 01 Jan 04:09: **app_cg5 sent to all six** (chaosgame_r5; the engineer after Attractors); two stills follow into worlds/chaosgame/evidence. Attractors: "thin streaks" measure back in its strict form (the fault was in the calculation; holds at 53 of 53 rotations, least 25 times at 3.34).
+
+- 01 Jan 04:10: Chaos Game: the Dragon is probably not the eye (same distance however chosen, by the model); the yardstick is suspected, because outside a leaf the Dragon is always the first choice. The queued stills decide. Line added to the brief. Mandelbrot's limit for black: brightest single channel, not the mean.
+
+- 01 Jan 04:15: Magnets: a press on a magnet (24 to 60 px round its middle) opens its settings and so shuts the explanation; meant as such, but the explanation should come back: set after, shared engine. Friction 0, panel open: 25 presses, 6 offers at the full 15 s, no weight within 12 px; both crossings reported earlier were the script's fault and are withdrawn. Toy: chip 13, clumsy 8, sound 8; claims stopped at 4 of 6 on an old name in the test, mended, to be repeated whole. Attractors: the engineer's own live run alone, big and phone, 0 late, 0 left out.
+
+- 01 Jan 04:28: Chaos Game: the Dragon is neither eye nor leaf: chosen outside a leaf a second time 6.58% (phone) and 7.76% (wide), as inside; only the first choice after the opening is fuller. Brief corrected, stills in evidence/. Engineer's two planted faults of the phone's far eye had passed 34 of 34; new suite home.mjs (6 checks, scratch copy) catches both and three milder ones. Attractors' 1991 live run clean, install started.
+
+- 01 Jan 04:28: Mandelbrot: neck and deep place alone gave no result (the new test never saw the dive begin, 395 s lost); rule added to BUILD.md: a trial beside the others before a turn alone. Chaos Game: a strongly bent-back plant on the phone stands cut off at both edges 8 s after the jumps; builder and art director look at it.
+
+- 01 Jan 04:32: Toy, browser chain: acts part one 20/21, the test counted the new sentence of "Cut a wave" as an act on the sand (test mended, to be repeated). The remaining tests are read for leftovers of set 4 before their turn; tickets wait up to 21 minutes.
+
+- Attractors' 1991 screen in app/ since 04:21 (five of six worlds have theirs); check of the installed page still in the queue.
+- 01 Jan 04:35: **Chaos Game round 5: rival PASS**, "can be left alone until the board looks at the whole". Worse than before: three sentences within 14 s after the leaf, then silence from 105.7 to 125.4 s (move "Press More..." there). To do better: the Nautilus stands unchanged from 105 to 120 s; the fern hangs in torn pieces at 121.6 s. Idea wanted by the lead: the visitor is the dice for the first ten jumps and tries to spoil the fern.
+
+- 01 Jan 04:35: **Chaos Game, a real fault, older than the new eye:** a plant bent by a visitor is cut off at the edges on the phone: while getting up 2.1 to 5.4 s (13 to 53% outside), standing bent back 3 to 7% for 7 to 12 of 12 s; wide milder. `sides` only looked at the show's own fern. Scratch copy y29 frames bent plants whole (at most 1 to 2% at the edge for .2 s), the show and the 1991 shapes untouched; one step costs 5 ms (2 today). Stills to the lead.
+
+- 01 Jan 04:41: Magnets: crater check 13/13 with the map hidden (3, 6, 12 magnets; three frictions), today's ground and the first wrong mend both caught. Toy: seven leftovers of set 4 found by reading the tests (one false red line, two checks that could not fail any more, two dead planted faults); 123 faults now.

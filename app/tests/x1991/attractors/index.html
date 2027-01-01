@@ -1,0 +1,8 @@
+<!doctype html><html lang=en-GB><meta charset=utf-8><meta name=viewport content="width=device-width"><link rel=icon href="data:,"><title>Strange Attractors, 1991 mode, on its own</title>
+<style>body{margin:0;background:#857f79;font:17px/1.4 Georgia,serif;padding:24px}button{font:inherit;min-height:44px;padding:0 14px}</style>
+<p>Test page for the 1991 screen of Strange Attractors. <button id=o>Open it</button></p><div id=root></div>
+<script type=module>
+import { old1991 } from '../../../src/worlds/attractors/x1991/mode91.js';
+const q = new URLSearchParams(location.search), m = old1991({ root: document.getElementById('root'), onClose: () => { document.body.dataset.closed = 1; } });
+window.mode91 = m; o.onclick = () => m.open(); m.open(q.get('open') || undefined);
+</script></html>

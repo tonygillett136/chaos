@@ -1,0 +1,27 @@
+# Loaded files: TRUMPETS YCURVES BIKESEAT
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+wait 0.4
+load TRUMPETS
+wait 5
+key space
+wait 0.4
+wait 0.5
+shot files_b_00
+key shift+space
+wait 0.4
+load YCURVES
+wait 5
+key space
+wait 0.4
+wait 0.5
+key shift+space
+wait 0.4
+load BIKESEAT
+wait 5
+key space
+wait 0.4
+wait 0.5
+shot files_b_02

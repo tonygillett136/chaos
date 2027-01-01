@@ -1,0 +1,17 @@
+# Loaded file: LOGMOIRE, with its hump switched on
+cycles 20000
+run metashel /i && attractx
+wait 2
+key alt+i
+wait 0.4
+load LOGMOIRE
+wait 1
+key o
+wait 0.4
+key shift+o
+wait 0.4
+wait 6
+key space
+wait 0.4
+wait 0.5
+shot files_g_00

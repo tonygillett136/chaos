@@ -1,0 +1,12 @@
+{
+"lorenz": [{"steps":[280],"lost":[]},{"steps":[],"lost":[0]},{"steps":[490],"lost":[]},{"steps":[324],"lost":[0]},{"steps":[329],"lost":[]},{"steps":[268],"lost":[]},{"steps":[321],"lost":[]},{"steps":[197],"lost":[]},{"steps":[10958],"lost":[]},{"steps":[754],"lost":[],"before":93}],
+"henon": [{"steps":[179],"lost":[]},{"steps":[1530],"lost":[]},{"steps":[1532],"lost":[]},{"steps":[0],"lost":[0]},{"steps":[11],"lost":[]},{"steps":[34838],"lost":[]},{"steps":[14099],"lost":[]},{"steps":[13799],"lost":[0]},{"steps":[24602],"lost":[]},{"steps":[24628],"lost":[0]}],
+"logistic": [{"steps":[43678],"lost":[0]},{"steps":[6289],"lost":[]},{"steps":[11673],"lost":[]},{"steps":[18566],"lost":[]},{"steps":[],"lost":[]},{"steps":[],"lost":[]},{"steps":[172],"lost":[]},{"steps":[89],"lost":[]},{"steps":[],"lost":[]},{"steps":[],"lost":[]},{"steps":[219],"lost":[]},{"steps":[114],"lost":[]},{"steps":[0],"lost":[]},{"steps":[],"lost":[]},{"steps":[0],"lost":[]}],
+"yorke": [{"steps":[179],"lost":[]},{"steps":[14548],"lost":[]},{"steps":[10984],"lost":[]},{"steps":[11005],"lost":[]},{"steps":[10609],"lost":[]},{"steps":[10438],"lost":[]},{"steps":[],"lost":[]},{"steps":[43],"lost":[]},{"steps":[10745],"lost":[]},{"steps":[10537],"lost":[]},{"steps":[10551],"lost":[]},{"steps":[6608],"lost":[]},{"steps":[87],"lost":[]},{"steps":[4],"lost":[]},{"steps":[270],"lost":[]},{"steps":[16],"lost":[]}],
+"files_a": [{"steps":[39050],"lost":[]},{"steps":[10628],"lost":[]},{"steps":[21856],"lost":[]},{"steps":[43544],"lost":[]},{"steps":[24],"lost":[]}],
+"files_b": [{"steps":[20638],"lost":[]},{"steps":[1,23131],"lost":[]}],
+"files_c": [{"steps":[5000,5000],"lost":[]}],
+"files_d": [{"steps":[20000],"lost":[]}],
+"files_e": [{"steps":[22041],"lost":[]}],
+"files_g": [{"steps":[9985],"lost":[]}]
+}
