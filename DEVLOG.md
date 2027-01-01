@@ -2593,3 +2593,35 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 07:45: **Mandelbrot app_man3 not installed: rule not met.** Long fall by the wheel alone: installed page 0 late of 4,340 and 0 of 4,297, copy 58 of 4,694 and 89 of 4,775 (worst 50 ms), not the load; late below 1e-12, where our page steers along the edge and is short of sand 75 % against 29 %. Queued: our page along the installed page's way, to separate place from drawing. Steering stays; the mend is to cut the laying into smaller pieces. Goal: same rule, limit reached within 90 s.
 
 - 01 Jan 07:50: **Installed 07:49:51: second flashing mend for the 1991 screens** (7 files): held colour keys (picture every 220 ms, colours once a second), the null error after Restart (old line planted: caught in four screens, 113 to 145 errors each), a colour key right after Restart, random and shifted colours slowed in three screens, at most 60 pictures a second. Doors 217 checks clean on the copy; counts at 120 pictures a second clean for Attractors and Magnets; Attractors at x.3 still counting. Engineer: Mandelbrot held keys 87 cases at most 2 a second (on the files before this install).
+
+- 01 Jan 07:51: **Magnets, live show alone on the final copy: 0 late, 0 left out of 5,999 (100 s, 2560x1440), so the .303 ms stands.** One picture took 69.2 ms from hand-over (middle 13.9), which the counter would not see; named in the brief. Left: cost run, press, fall, hills, page suites, truth faults, 360 look.
+
+- 01 Jan 07:54: Toy set 5 finished, not installed: changes of the whole picture now .8 s apart (at .6, rule buttons in turn gave 2.4 % of places over 2, none over 3; that is what app/ has now), page's own new start counted too; five of five flash faults caught after a run without checks had let one through (such a run is now an error). Magnets: 360 px look clean, changed line seen to fail.
+
+- 01 Jan 07:56: Forgeries round 3: lead's look at the installed page (1280 and phone, no console errors) passed, brief complete, sent to all six.
+
+- 01 Jan 07:57: 1991 Forgeries counted before it goes in: R held at ten times the speed gave a patch of 3.71 % by light; slowed in its own file, counting again. When clean: files in, then two lines in app/'s world.js (app_for3 stays untouched). In the five installed 1991 screens every smooth setting is now counted clean, light and red, at 60 and 120.
+
+- 01 Jan 07:58: **Magnets: the whole ground row clean on the final copy** (12 tests; last press 31/31, fall 17/17, hills 16/16). Left: page suites, general cost run, seven truth faults.
+
+- 01 Jan 08:04: **Mandelbrot: cause of the late frames shown.** Our page along the installed page's way 3 and 0 late of about 1,500, on its own way 51 of 4,340: several small pieces of laying handed over per frame pile up on the chip (67 to 143 ms behind). The installed page's place there is plain black. The three are the repeated search for the edge, 32 to 47 ms in one go. Mended in the copy: one piece at a time, sized to 8 ms; the repeated search about 3 ms a frame. Four runs queued. Morning summary written and given to Tony at 08:05.
+
+- 01 Jan 08:05: Engineer: held keys clean on 1991 Chaos Game, Attractors and Magnets too (87 cases each, new files, sum a5a33660b8, at most 2 a second, no page errors), so every held key counted once on all five; ten-second repeats, Restart and colour buttons queued. Mandelbrot: check for the search in pieces 4/4 (at most 4.5 ms a frame, same edge 16/16), one-go search caught.
+
+- 01 Jan 08:11: 1991 doors on app/ 217 checks clean (08:06:08); Forgeries' 1991 doors on the copy 31 clean, three counts left. Forgeries, where the rain's time goes (by pass, first rain, 31 Dec): drawing the sand 6.5 ms, of it the fine search up to 2.7; water .57 ms a step, 6.8 steps a picture in the second act against 2.1. After the verdicts: time the second act, then a coarser search with two corrections and light by quarters.
+
+- 01 Jan 08:11: **Magnets, cost corrected by the builder:** taking away the round plates (assumed highest sand .11 instead of .04) costs .66 ms (11.76 to 12.42, turns agree); the .303 had it on both sides. So the set costs about 1 ms more than today's page at 2560x1440 with the map (sum, not measured). Decision kept: the live show with both in it was 0 and 0. Whole set to be timed after the install; next set must give back 1 ms.
+
+- 01 Jan 08:16: **Forgeries' 1991 screen is in app/ since 08:16:22** (files of its builder, two lines in world.js), so all six originals are playable; doors on app/ and the modern page's console still to be checked.
+
+- 01 Jan 08:17: Licence checked before the first push of Forgeries' 1991 screen: forge91s.js has no filling of its own any more, fill.js is byte for byte the version written on 31 Dec without sight of ZASTER.C (sha1 7d6dda74e862). The scan's ban on the name forge91s is thereby lifted.
+
+- 01 Jan 08:20: 1991 Forgeries: count of the installed files clean (8 runs of 88 checks, largest patch .01 %); doors on app/ and the modern page's console queued. All six screens: nothing over the limit, largest .93 % (Attractors, colours 2, 120 a second). Open: Mandelbrot at 60 times the speed after R with random moving colours, 13.5 % of scattered places at three or more a second, no joined patch; builder now counts the mean of 8 by 8 blocks.
+
+- 01 Jan 08:22: **Chaos Game round 5 complete:** PASS rival, explorer, passer-by; NOT YET referee, art director, engineer (live alone 3 left out of 12,303, two at the very first picture, one at 179.7 s of the page's age; a bare page without our code had its dearest picture at 179.5 s, so most likely browser or system).
+
+- 01 Jan 08:25: Chaos Game y31 = y30 plus: the first picture is drawn with the clock standing still and the page opens when the chip has finished it (check live_first, limit set beforehand: one left out in five fresh pages together); the grain's 15 MB list made at opening; tighter limits for the far eye on the phone; two sentences decided by the lead. Forgeries: first 7 of 44 old faults caught. Rule from 08:25: old faults of an installed set go to the ordinary queue.
+
+- 01 Jan 08:26: Engineer: Restart pressed and held on all five 1991 screens, no page error (mended); colour buttons held at most 2 a second on the new files. Withdrawn by the engineer: Mandelbrot 'still being drawn' (Whole view draws nothing anew) and the ten-second repeats (colours stood still); both repeated with the same order of keys. Forgeries' 1991 screen and random moving colours at the fastest speed added to the list.
+
+- 01 Jan 08:28: Round of the lead: all builders alive. World 1's touch suites on the final copy: 7 red in 255 checks (2 of 98, 3 of 65, 2 of 92; undo after start again, two 'says why' lines, second offer of the pair, no edge found); cause not known yet, install waits. Mandelbrot's four runs next in line.

@@ -1,0 +1,59 @@
+[slot] waited 267 s
+files all 27 files of the 1991 screens together a6b899a6e6, newest of Jan 01 2027 08:16:11
+copy app chaosgame, mode91.js ad1f42329f, Jan 01 2027 08:22:02, load 11.9
+lists Shape: 21, File: 28, Colouring: 9, Flock: 2, Speed: 4
+buttons Pause | One step | Trace | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+ok   as it opens light 0 joint (most at once 1%), 0.2% by place | red 0 joint (most 0%), 0% by place | 581 pictures in 10 s, 8.4 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint at 0.3 s (most at once 38%), 0% by place | red 0 joint (most 3%), 0% by place | 484 pictures in 10 s, 10.2 ms each, 640x480 1991
+Restart pressed once 0 page errors
+ok   10 s, "Restart" held light 0 joint at 0.2 s (most at once 48%), 0% by place | red 0 joint (most 3%), 0% by place | 287 pictures in 5 s, 7.5 ms each, 640x480 1991
+ok   10 s, "Next colours" held light 1 joint at 2.1 s (most at once 49%), 0% by place | red 0 joint (most 22%), 0% by place | 302 pictures in 5 s, 7.3 ms each, 640x480 1991
+ok   10 s, "Random colours" held light 1 joint at 0.6 s (most at once 38%), 0% by place | red 0 joint (most 7%), 0% by place | 301 pictures in 5 s, 6.7 ms each, 640x480 1991
+ok   10 s, "Grey" held light 0 joint at 0.2 s (most at once 35%), 0% by place | red 0 joint (most 2%), 0% by place | 289 pictures in 5 s, 7.9 ms each, 640x480 1991
+ok   10 s, "One step forward" held light 1 joint at 2.2 s (most at once 29%), 0% by place | red 0 joint (most 8%), 0% by place | 298 pictures in 5 s, 7.2 ms each, 640x480 1991
+ok   10 s, "One step back" held light 1 joint at 0.6 s (most at once 34%), 0% by place | red 0 joint (most 8%), 0% by place | 301 pictures in 5 s, 7 ms each, 640x480 1991
+ok   10 s, "Original colours" held light 0 joint at 0.1 s (most at once 39%), 0% by place | red 0 joint (most 5%), 0% by place | 300 pictures in 5 s, 7.1 ms each, 640x480 1991
+ok   10 s, "Keep them moving" held light 0 joint at 0.2 s (most at once 29%), 0% by place | red 0 joint (most 3%), 0% by place | 301 pictures in 5 s, 7.3 ms each, 640x480 1991
+ok   10 s, key n held light 1 joint at 1 s (most at once 68%), 0% by place | red 0 joint (most 8%), 0% by place | 265 pictures in 5 s, 8.7 ms each, 640x480 1991
+ok   10 s, key T held light 0 joint (most at once 20%), 0% by place | red 0 joint (most 2%), 0% by place | 295 pictures in 5 s, 7.4 ms each, 640x480 1991
+page errors []
+OVER two a second none
+files all 27 files of the 1991 screens together a6b899a6e6, newest of Jan 01 2027 08:16:11
+copy app attractors, mode91.js 42b1e63e7a, Jan 01 2027 08:23:19, load 24.4
+lists Display: 7, File: 11, Speed: 4
+buttons Pause | One step | Next setting | Trails | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+ok   as it opens light 0 joint (most at once 4%), 1% by place | red 0 joint (most 0%), 0% by place | 597 pictures in 10 s, 8.6 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 593 pictures in 10 s, 4.9 ms each, 640x480 1991
+Restart pressed once 0 page errors
+ok   10 s, "Restart" held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 290 pictures in 5 s, 5.9 ms each, 640x480 1991
+ok   10 s, "Next colours" held light 0 joint (most at once 5%), 0% by place | red 0 joint (most 1%), 0% by place | 269 pictures in 5 s, 9.1 ms each, 640x480 1991
+ok   10 s, "Random colours" held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 0%), 0% by place | 258 pictures in 5 s, 9.9 ms each, 640x480 1991
+ok   10 s, "Grey" held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 3%), 0% by place | 279 pictures in 5 s, 7.7 ms each, 640x480 1991
+ok   10 s, "One step forward" held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 301 pictures in 5 s, 7 ms each, 640x480 1991
+ok   10 s, "One step back" held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 300 pictures in 5 s, 7 ms each, 640x480 1991
+ok   10 s, "Original colours" held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 0%), 0% by place | 296 pictures in 5 s, 6.1 ms each, 640x480 1991
+ok   10 s, "Keep them moving" held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 0%), 0% by place | 299 pictures in 5 s, 5.8 ms each, 640x480 1991
+ok   10 s, key t held light 0 joint (most at once 8%), 0% by place | red 0 joint (most 0%), 0% by place | 299 pictures in 5 s, 6.9 ms each, 640x480 1991
+ok   10 s, key T held light 0 joint (most at once 8%), 0% by place | red 0 joint (most 0%), 0% by place | 293 pictures in 5 s, 7 ms each, 640x480 1991
+page errors []
+OVER two a second none
+files all 27 files of the 1991 screens together a6b899a6e6, newest of Jan 01 2027 08:16:11
+copy app pendulum, mode91.js a3339f908a, Jan 01 2027 08:24:35, load 26.0
+lists Layout: 15, Speed: 4, Force: 2, Method: 2, Friction law: 3, Trace: 5
+buttons Let go | Stop | One step | Reverse | Restart | Add a magnet at the club | Remove the magnet you ar | Next colours | Random colours | Grey | One step forward | One step back | Original colours
+ok   as it opens light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 599 pictures in 10 s, 4.9 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 10.4 ms each, 640x480 1991
+Restart pressed once 0 page errors
+ok   10 s, "Restart" held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 300 pictures in 5 s, 11.4 ms each, 640x480 1991
+ok   10 s, "Next colours" held light 0 joint at 0.1 s (most at once 57%), 0% by place | red 0 joint (most 49%), 0% by place | 300 pictures in 5 s, 11.9 ms each, 640x480 1991
+ok   10 s, "Random colours" held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 301 pictures in 5 s, 11.8 ms each, 640x480 1991
+ok   10 s, "Grey" held light 0 joint at 0.5 s (most at once 51%), 0% by place | red 0 joint (most 45%), 0% by place | 299 pictures in 5 s, 10 ms each, 640x480 1991
+ok   10 s, "One step forward" held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 301 pictures in 5 s, 10 ms each, 640x480 1991
+ok   10 s, "One step back" held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 300 pictures in 5 s, 10.3 ms each, 640x480 1991
+ok   10 s, "Original colours" held light 0 joint at 0.6 s (most at once 42%), 0% by place | red 0 joint (most 46%), 0% by place | 301 pictures in 5 s, 11.4 ms each, 640x480 1991
+page errors []
+OVER two a second none
+code 0

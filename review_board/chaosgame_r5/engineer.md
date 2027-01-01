@@ -1,8 +1,8 @@
 # The Chaos Game, round 5: the engineer
 
-**NOT YET, by the live run alone.** The rule allows 2 pictures late or left out together; I counted 3 in the long run at 2560x1440. None of the three is a fault a visitor would notice, and one does not come from this world. Nothing else holds it back.
+**NOT YET, by the live run alone.** The rule allows 2 pictures late or left out together; I counted 3 in the long run at 2560x1440. Two are the very first picture, and the third most likely comes from the browser or the system, not from this world. I do not think a visitor would notice any of them. Nothing else holds it back.
 
-Frozen page `app_cg5`, headless Chrome, this Mac mini, 1 January 2027, 05:42 to 08:30. Scripts and raw output: `review_board/chaosgame_r5/eng/`.
+Frozen page `app_cg5`, headless Chrome, this Mac mini, 1 January 2027, 05:42 to 08:22. Scripts and raw output: `review_board/chaosgame_r5/eng/`.
 
 ## Last time's list
 
@@ -27,11 +27,24 @@ I had nothing under "must change". My two wishes of last time:
   - I wound a fresh page on to that same moment of the show three times: nothing left out, dearest 17 ms.
   - I wound the show on by about a minute and left the page alone: the chip stumbled again at 179.7 s of the **page's age**, at another moment of the show (25 to 30 ms, nothing left out).
   - Strange Attractors, left alone, shows a small one at the same age (19.9 ms at 179.8 s).
-  - So it goes by the age of the page. What does it I do not know. A bare page with none of our code is being run to find out.
-WOUND
+  - So it goes by the age of the page.
+  - A bare page with none of our code, about 10 ms of steady work for the chip, 205 s, alone (load 11.2): of 11,704 pictures the dearest, 18.9 ms, came at 179.5 s. So the same stumble most likely comes from the browser or the system, not from us. That was one run, and the stumble was smaller than ours; what does it I do not know.
+
+### What runs at 70 s, where the first game begins
+
+In the ordinary run nothing was left out there (24 ms at most). In the run wound on, two were. So I wound fresh pages on eight more times (load 17 to 19, more than in the other live runs):
+
+| How it got to 70 s | Left out there | Dearest picture near 70 s |
+|---|---|---|
+| Wound to 40 s, then left to run, four times | 1, 1, 0, 0 | 31.5 and 37.8 ms where one was left out; below 20 throughout in the other two |
+| Wound to 66 s, four times | 0, 0, 0, 0 | 17 to 21.5 ms |
+
+- **Winding on does not bring it every time,** and drawing some pictures while winding makes no difference. I cannot rule winding out: I have only one ordinary run to compare, and that one was clean.
+- Where a picture was left out in these eight, it was at 70.05 or 70.08 s of the show. So this dear moment belongs to this world. Why it costs a picture one time and not the next I do not know; the busy machine may play a part.
+
 ## Must change
 
-1. **The live run has to come under three.** The place to do it is the first picture, for example by not counting or not skipping until it has been drawn once. The one at 180 s is not this world's to mend.
+1. **The live run has to come under three.** The place to do it is the first picture, for example by not counting or not skipping until it has been drawn once. The one at 180 s is most likely not this world's to mend. The beginning of the first game, at 70 s, is the next place to look: it cost nothing in the ordinary run, but it has little to spare.
 
 ## The far eye
 
@@ -69,9 +82,9 @@ The plant bent back on the phone (.08) has no limit at all. What is missing is a
 
 ## Flashing
 
-- **The 1991 screen of this world: counted, nothing over the limit** (in the live `app/`, buttons, lists and fastest speed; at most 1 flash a second, light and red). Held keys follow.
+- **The 1991 screen of this world: counted, nothing over the limit** (in the live `app/`; light and red). Buttons, lists and fastest speed: at most 1 flash a second, on the files before 07:49:50. Every key held for two seconds: at most 2, on the files after it. The colour buttons are being counted again on the new files.
 - **The modern world: NOT counted yet.** Both go into `review_board/flashing/REPORT.md` and can still change this verdict.
-- The 1991 screens in `app/` throw "Cannot read properties of null (reading 'spin')" when Restart is held: 155 errors in three seconds here. `app_cg5` has an older version of that screen; I did not look for the error there.
+- The 1991 screens in `app/` throw "Cannot read properties of null (reading 'spin')" when Restart is held: 155 errors in three seconds here, before 07:49:50. The builder has changed it since; I have not yet pressed it again. `app_cg5` has an older version of that screen; I did not look for the error there.
 
 ## Not checked
 

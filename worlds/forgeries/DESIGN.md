@@ -348,3 +348,12 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Three new live runs on the same copy: 3, 1 and 1** of 11,712, 10,481 and 10,482, load at most 7.7 in any step. The rule is kept. The 19 of the earlier third run stay without a cause.
 - **Checks changed after a failure or after a fault slipped through:** `bench undo` looked for the button before the next picture was drawn (it came 4 to 29 ms after letting go, on older copies too); now it has half a second. `live` compared the new show only with the first storm; now with every storm of the show before. `planted` ends a suite once its check has failed.
 - **For the next set:** while a hill moves, the whole land is sent for every picture; a picture then takes about 20 ms instead of 14 and may narrow to 2253.
+
+### Installed, and the last changes to the checks (1 January, 07:37)
+
+- This set is in `app/` since 07:37 and frozen for the board as `app_for3`.
+- `deaf_rain` slipped through: a free chip hardly shows it. `steps.mjs` tells the page how long the chip took and counts the steps.
+- `covered` slipped through: `bench` now checks that the picture moves aside by half the panel's width. My first yardstick, half the way to the edge of the screen, was wrong.
+- `away_rain` slipped through: the device went a fixed 300 ms after the press. It now goes while the valleys fill.
+- `bench undo` looked one picture too early; it allows half a second.
+- 08:16: the two lines that open the 1991 screen went into `world.js` in `app/`, on the lead's order. `app_for3` does not have them.

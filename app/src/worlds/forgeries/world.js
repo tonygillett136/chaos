@@ -169,6 +169,8 @@ async function open(host) {
   return { ready: true, explain, frame, quiet(v) { sound.hush(v); }, openLink, say: t => ui.say(t), furnish, leave: async () => { sound.disable(); return null; },
     dispose() { if (gone) return; gone = true; turn++; off.abort(); worker.terminate(); s.run = null; known.clear(); sound.dispose(); ui.dispose(); kit?.free(); kit = chip = pic = null; }, parts: { s, ui, sound, act, shows, explain, store, now, address, drop, show, almost, restart, get chip() { return chip; }, get pic() { return pic; }, get kit() { return kit; }, ease: E, errs } };
 }
-export const world = { name: 'forgeries', title: 'Fractal Forgeries', needs: { features: ['float32-filterable'], limits: {} }, open, explain: () => import('./explain.js'),
+import { old1991 } from './x1991/mode91.js';
+export const world = { name: 'forgeries', title: 'Fractal Forgeries',
+  old1991, needs: { features: ['float32-filterable'], limits: {} }, open, explain: () => import('./explain.js'),
   /** For the page to build beforehand, one at a time, while another world plays. */
   prepare({ device, format = navigator.gpu.getPreferredCanvasFormat() }) { const kit = toolkit(device, []), n = OPENING.cells; return [...chipWorks(kit, n).build, ...pictureWorks(kit, n, format, device.features.has('float32-filterable')).build]; } };

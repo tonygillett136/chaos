@@ -1,0 +1,11 @@
+[slot] waited 1289 s
+files all 16 files of the 1991 screens together cb05d9ae9d, newest of Jan 01 2027 03:57:36
+copy app_cg5 chaosgame, mode91.js 8bf0dfc4a6, Jan 01 2027 07:52:21, load 22.5
+OVER planted large, 4 a second light 4 joint at 1.1 s (most at once 31%), 3.5% by place | red 0 joint (most 0%), 0% by place | 239 pictures in 4 s, 4.6 ms each, 640x480 1991
+ok   planted small, 4 a second light 0 joint (most at once 14%), 1.5% by place | red 0 joint (most 0%), 0% by place | 241 pictures in 4 s, 4.4 ms each, 640x480 1991
+OVER planted dots together, 4 a second light 4 joint at 1 s (most at once 50%), 25% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 11.2 ms each, 640x480 1991
+ok   planted dots apart, 4 a second light 0 joint (most at once 15%), 50% by place | red 0 joint (most 0%), 0% by place | 241 pictures in 4 s, 4.2 ms each, 640x480 1991
+OVER planted red, 4 a second light 0 joint (most at once 0%), 0% by place | red 4 joint (most 31%), 3.5% by place | 240 pictures in 4 s, 3.8 ms each, 640x480 1991
+page errors []
+OVER two a second planted large, 4 a second; planted dots together, 4 a second; planted red, 4 a second
+done

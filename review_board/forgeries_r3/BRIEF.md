@@ -1,7 +1,7 @@
 # Fractal Forgeries, board, round 3
 
 Page (frozen, will not change under you): http://127.0.0.1:8798/app_for3/forgeries.html
-The same world inside the whole page, with "What's going on here?" and the strip of worlds (the page above shows neither): http://127.0.0.1:8798/app_for3/index.html#forgeries.
+The same world inside the whole page, with the strip of worlds ("What's going on here?" now opens on both pages): http://127.0.0.1:8798/app_for3/index.html#forgeries.
 What you saw last time: http://127.0.0.1:8798/app_for2/forgeries.html
 Source: `app_for3/src/worlds/forgeries/`. Intentions: `design/DESIGN.md`, `design/MUSTS.md`, `worlds/BUILD.md`.
 
@@ -57,3 +57,9 @@ Write `review_board/forgeries_r3/<your name>.md`: PASS or NOT YET first; then th
 - **Flashing has not been counted.** The engineer counts it for every world.
 
 **Planted faults still to run on this copy: 44.** From what I can still find in my own logs: 26 were last caught on 31 December, on working copies between app_for1 and this one. `asked_wrong` and `feeble_ridge` were not noticed then; their checks are mended but not seen to work. `twin_far` was caught once and then broke off. For 15 I find no record: own_words, always_fewer, same_rain, no_offer, same_ridge, said_early, dry_way, proof_unasked, clouds_price, early_sound, away_line, away_tap, words_covered, words_beside, any_number.
+
+**From the lead.** Changed after results by the lead, so judge them too: the dearest moment (1.0 ms over app_for2 allowed), left-out pictures counted, and the rule of three live runs. Known and coming, no need to report: counting of flashes, clouds, roughness to 3.00, the 1991 screen of this world.
+
+`--first` is allowed for this review: `python3 tools/slot.py --first --max SECONDS -- cmd`, one run at a time each.
+
+**`app/` is no longer the same as `app_for3`** (1 January, 08:16). In Forgeries it differs only by its 1991 screen: the folder `x1991/` and two lines in `world.js` that open it. You are judging `app_for3`, which does not have it. Outside Forgeries, other builders' files in `app/` differ too: 1991 screens and tests.

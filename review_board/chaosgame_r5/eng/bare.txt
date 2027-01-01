@@ -1,0 +1,7 @@
+[slot] waited 271 s
+[slot] load at the start: 11.2 14.7 14.7
+load 11.2
+bare page {"pictures":11704,"loops in the shader":1654,"chip 50/99/most":[10.1,10.4,18.9],"late":[],"dearest":["at 179.48 s gap 17 chip 18.9","at 105.10 s gap 17 chip 15.1","at 30.12 s gap 17 chip 14.9","at 179.46 s gap 17 chip 13.6","at 30.10 s gap 17 chip 12.5","at 119.50 s gap 17 chip 12.1","at 179.71 s gap 17 chip 11.2","at 179.50 s gap 17 chip 10.9","at 86.93 s gap 17 chip 10.8","at 190.00 s gap 17 chip 10.8"],"dearest from 179 to 180.5 s":["at 179.48 s gap 17 chip 18.9","at 179.46 s gap 17 chip 13.6","at 179.71 s gap 17 chip 11.2","at 179.50 s gap 17 chip 10.9"],"errs":[]}
+load 11.5
+[slot] load at the end: 11.5 12.9 13.9
+done

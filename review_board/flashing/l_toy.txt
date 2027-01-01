@@ -1,0 +1,26 @@
+[slot] waited 243 s
+files all 23 files of the 1991 screens together a5a33660b8, newest of Jan 01 2027 07:49:50
+copy app toy, mode91.js dceb8e5f71, Jan 01 2027 08:14:05, load 18.7
+lists Rule: 4, File: 8, Speed: 4
+buttons Pause | One step | Random screen | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+ok   as it opens light 2 joint at 0.9 s (most at once 88%), 0% by place | red 1 joint (most 68%), 0% by place | 1197 pictures in 20 s, 9.6 ms each, 480x344 1991
+speed As fast as possible
+ok   fastest light 1 joint at 1 s (most at once 46%), 0% by place | red 0 joint (most 19%), 0% by place | 1197 pictures in 20 s, 9.8 ms each, 480x344 1991
+Restart pressed once 0 page errors
+ok   10 s, "Restart" held light 0 joint at 0.3 s (most at once 41%), 0% by place | red 0 joint (most 17%), 0% by place | 597 pictures in 10 s, 8.2 ms each, 480x344 1991
+ok   10 s, "Next colours" held light 1 joint at 1.5 s (most at once 91%), 0% by place | red 1 joint (most 62%), 0% by place | 601 pictures in 10 s, 9.1 ms each, 480x344 1991
+ok   10 s, "Random colours" held light 1 joint at 2.7 s (most at once 56%), 0% by place | red 0 joint (most 35%), 0% by place | 601 pictures in 10 s, 5.5 ms each, 480x344 1991
+ok   10 s, "Grey" held light 1 joint at 2 s (most at once 56%), 0% by place | red 0 joint (most 25%), 0% by place | 600 pictures in 10 s, 5.3 ms each, 480x344 1991
+ok   10 s, "One step forward" held light 1 joint at 1.3 s (most at once 45%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 5.1 ms each, 480x344 1991
+ok   10 s, "One step back" held light 1 joint at 0.7 s (most at once 41%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 5.1 ms each, 480x344 1991
+ok   10 s, "Original colours" held light 1 joint at 0.9 s (most at once 43%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 5 ms each, 480x344 1991
+ok   10 s, "Keep them moving" held light 1 joint at 0.7 s (most at once 50%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.7 ms each, 480x344 1991
+ok   10 s, key ArrowRight held light 1 joint at 1.9 s (most at once 49%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 5.3 ms each, 480x344 1991
+ok   10 s, key ArrowDown held light 1 joint at 1 s (most at once 52%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 6.5 ms each, 480x344 1991
+ok   10 s, key Enter held light 1 joint at 1.1 s (most at once 50%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 6.2 ms each, 480x344 1991
+ok   10 s, key , held light 1 joint at 1.1 s (most at once 52%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 7.1 ms each, 480x344 1991
+page errors []
+OVER two a second none
+A fast PC {"last change, s (watched 20)":0,"pictures that changed":0,"lines of the picture changed by 1,2,3,4,8,16 s":{"1":0,"2":0,"3":0,"4":0,"8":0,"16":0},"lines in all":480}
+fast as possible {"last change, s (watched 20)":0,"pictures that changed":0,"lines of the picture changed by 1,2,3,4,8,16 s":{"1":0,"2":0,"3":0,"4":0,"8":0,"16":0},"lines in all":480}
+code 0

@@ -1,0 +1,96 @@
+[slot] waited 93 s
+files all 23 files of the 1991 screens together a5a33660b8, newest of Jan 01 2027 07:49:50
+copy app attractors, mode91.js 42b1e63e7a, Jan 01 2027 07:56:09, load 10.0
+lists Display: 7, File: 11, Speed: 4
+buttons Pause | One step | Next setting | Trails | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+ok   as it opens light 0 joint (most at once 4%), 0.8% by place | red 0 joint (most 0%), 0% by place | 238 pictures in 4 s, 6.5 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 238 pictures in 4 s, 6.3 ms each, 640x480 1991
+ok   key a held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 120 pictures in 2 s, 6.5 ms each, 640x480 1991
+ok   key A held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 6.2 ms each, 640x480 1991
+ok   key b held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 114 pictures in 2 s, 7.3 ms each, 640x480 1991
+ok   key B held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 101 pictures in 2 s, 10 ms each, 640x480 1991
+ok   key c held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 6.1 ms each, 640x480 1991
+ok   key C held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 119 pictures in 2 s, 6.9 ms each, 640x480 1991
+ok   key d held light 1 joint at 1.7 s (most at once 97%), 0% by place | red 0 joint (most 19%), 0% by place | 116 pictures in 2 s, 6.2 ms each, 640x480 1991
+ok   key D held light 1 joint at 0.6 s (most at once 98%), 0% by place | red 0 joint (most 16%), 0% by place | 118 pictures in 2 s, 5.5 ms each, 640x480 1991
+ok   key e held light 0 joint at 0 s (most at once 39%), 0% by place | red 0 joint (most 5%), 0% by place | 120 pictures in 2 s, 5.6 ms each, 640x480 1991
+ok   key E held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 4.5 ms each, 640x480 1991
+ok   key f held light 0 joint (most at once 10%), 0% by place | red 0 joint (most 1%), 0% by place | 120 pictures in 2 s, 4 ms each, 640x480 1991
+ok   key F held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.8 ms each, 640x480 1991
+ok   key g held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 5.8 ms each, 640x480 1991
+ok   key G held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 117 pictures in 2 s, 6.1 ms each, 640x480 1991
+ok   key h held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 116 pictures in 2 s, 5.7 ms each, 640x480 1991
+ok   key H held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 5.8 ms each, 640x480 1991
+ok   key i held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 5.1 ms each, 640x480 1991
+ok   key I held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 5.5 ms each, 640x480 1991
+ok   key j held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 117 pictures in 2 s, 6.4 ms each, 640x480 1991
+ok   key J held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 5.2 ms each, 640x480 1991
+ok   key k held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 5.6 ms each, 640x480 1991
+ok   key K held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 117 pictures in 2 s, 6.5 ms each, 640x480 1991
+ok   key l held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 116 pictures in 2 s, 6.2 ms each, 640x480 1991
+ok   key L held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 118 pictures in 2 s, 6.2 ms each, 640x480 1991
+ok   key m held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 112 pictures in 2 s, 8.4 ms each, 640x480 1991
+ok   key M held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.3 ms each, 640x480 1991
+ok   key n held light 1 joint at 0.9 s (most at once 44%), 0% by place | red 0 joint (most 5%), 0% by place | 115 pictures in 2 s, 5.9 ms each, 640x480 1991
+ok   key N held light 1 joint at 1 s (most at once 44%), 0% by place | red 0 joint (most 6%), 0% by place | 115 pictures in 2 s, 6.1 ms each, 640x480 1991
+ok   key o held light 0 joint at 0.1 s (most at once 32%), 0% by place | red 0 joint (most 4%), 0% by place | 120 pictures in 2 s, 4.6 ms each, 640x480 1991
+ok   key O held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 5.7 ms each, 640x480 1991
+ok   key p held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 112 pictures in 2 s, 8.2 ms each, 640x480 1991
+ok   key P held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 5 ms each, 640x480 1991
+ok   key q held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 5 ms each, 640x480 1991
+ok   key Q held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 116 pictures in 2 s, 6.2 ms each, 640x480 1991
+ok   key r held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key R held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 119 pictures in 2 s, 4.7 ms each, 640x480 1991
+ok   key s held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 5 ms each, 640x480 1991
+ok   key S held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.9 ms each, 640x480 1991
+ok   key t held light 2 joint at 1.6 s (most at once 43%), 0% by place | red 0 joint (most 3%), 0% by place | 97 pictures in 2 s, 10 ms each, 640x480 1991
+ok   key T held light 2 joint at 1.9 s (most at once 39%), 0% by place | red 0 joint (most 3%), 0% by place | 120 pictures in 2 s, 5 ms each, 640x480 1991
+ok   key u held light 0 joint at 0.1 s (most at once 39%), 0% by place | red 0 joint (most 3%), 0% by place | 120 pictures in 2 s, 4.5 ms each, 640x480 1991
+ok   key U held light 0 joint (most at once 17%), 0% by place | red 0 joint (most 3%), 0% by place | 119 pictures in 2 s, 4.8 ms each, 640x480 1991
+ok   key v held light 0 joint (most at once 20%), 0% by place | red 0 joint (most 2%), 0% by place | 120 pictures in 2 s, 3.3 ms each, 640x480 1991
+ok   key V held light 0 joint (most at once 17%), 0% by place | red 0 joint (most 3%), 0% by place | 120 pictures in 2 s, 3.4 ms each, 640x480 1991
+ok   key w held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.2 ms each, 640x480 1991
+ok   key W held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.1 ms each, 640x480 1991
+ok   key x held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.2 ms each, 640x480 1991
+ok   key X held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3 ms each, 640x480 1991
+ok   key y held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.1 ms each, 640x480 1991
+ok   key Y held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.3 ms each, 640x480 1991
+ok   key z held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.1 ms each, 640x480 1991
+ok   key Z held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3.1 ms each, 640x480 1991
+ok   key Alt a held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 3 ms each, 640x480 1991
+ok   key Alt b held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4 ms each, 640x480 1991
+ok   key Alt c held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.4 ms each, 640x480 1991
+ok   key Alt d held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key Alt i held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 118 pictures in 2 s, 4.3 ms each, 640x480 1991
+ok   key Alt j held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key Alt k held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key Alt m held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key Alt n held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key Alt r held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key Alt v held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key Alt y held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key + held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key - held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key ArrowLeft held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key ArrowRight held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key ArrowUp held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key ArrowDown held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.3 ms each, 640x480 1991
+ok   key Enter held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key Space held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key , held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4 ms each, 640x480 1991
+ok   key . held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key F3 held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key 1 held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key 5 held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key Insert held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 3.9 ms each, 640x480 1991
+ok   key Delete held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4 ms each, 640x480 1991
+ok   key PageUp held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 119 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key PageDown held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   key Home held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 4 ms each, 640x480 1991
+ok   key End held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.2 ms each, 640x480 1991
+ok   key Shift Enter held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 4.1 ms each, 640x480 1991
+ok   all keys in a jumble, 30 a second light 0 joint at 0.3 s (most at once 27%), 0% by place | red 0 joint (most 0%), 0% by place | 481 pictures in 8 s, 4.2 ms each, 640x480 1991
+page errors []
+OVER two a second none
+code 0

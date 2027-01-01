@@ -1,0 +1,14 @@
+[slot] waited 1082 s
+[slot] load at the start: 17.2 16.5 14.4
+load 17.2
+wound to 40 s unseen, then lived {"pictures":1983,"left":["show 70.08 LEFT chip -"],"late":0,"dearest":["show 70.05 drawn chip 31.5","show 70.07 drawn chip 29.2","show 61.82 drawn chip 24.2","show 61.83 drawn chip 22.4"]}
+wound to 40 s, drawn now and then, then lived {"pictures":1982,"left":["show 70.05 LEFT chip -"],"late":0,"dearest":["show 70.02 drawn chip 37.8","show 60.38 drawn chip 25.0","show 60.40 drawn chip 25.0","show 60.42 drawn chip 21.2"]}
+wound to 66 s unseen {"pictures":419,"left":[],"late":0,"dearest":["show 66.05 drawn chip 22.1","show 66.52 drawn chip 18.3","show 66.07 drawn chip 18.3","show 70.03 drawn chip 17.8"]}
+wound to 66 s, drawn now and then {"pictures":418,"left":[],"late":0,"dearest":["show 70.07 drawn chip 17.0","show 67.98 drawn chip 16.4","show 68.38 drawn chip 16.2","show 69.37 drawn chip 16.0"]}
+wound to 40 s unseen, then lived {"pictures":1982,"left":[],"late":0,"dearest":["show 44.97 drawn chip 18.8","show 68.87 drawn chip 18.2","show 43.80 drawn chip 18.1","show 68.85 drawn chip 18.1"]}
+wound to 40 s, drawn now and then, then lived {"pictures":1982,"left":[],"late":0,"dearest":["show 52.23 drawn chip 19.8","show 60.48 drawn chip 18.4","show 57.57 drawn chip 18.1","show 61.02 drawn chip 18.1"]}
+wound to 66 s unseen {"pictures":419,"left":[],"late":0,"dearest":["show 66.05 drawn chip 25.0","show 70.07 drawn chip 21.5","show 70.05 drawn chip 19.6","show 66.07 drawn chip 18.7"]}
+wound to 66 s, drawn now and then {"pictures":419,"left":[],"late":0,"dearest":["show 69.60 drawn chip 18.3","show 70.05 drawn chip 17.9","show 70.07 drawn chip 17.7","show 70.03 drawn chip 17.6"]}
+load 18.7
+[slot] load at the end: 18.7 17.7 15.3
+done

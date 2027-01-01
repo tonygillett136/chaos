@@ -1,0 +1,39 @@
+Planted faults of Forgeries: every run, oldest first. Written by a script from the test outputs; the minute is the end of the ticket line.
+Copy: app_for3 (29 files compared, all the same). fault | result | when | the check that named it
+
+deaf_gauge | caught | app_for3 01 Jan 2027 05:29 | FAIL busy, the first rain: the picture gives way until the chip keeps up [2253,54]
+pile | caught | app_for3 01 Jan 2027 05:29 | FAIL busy, the second rain: never more than two pictures on the chip, four until 30 are finished waiting when one was handed over: 2
+deaf_rain | NOT CAUGHT | app_for3 01 Jan 2027 05:38 | nothing noticed
+deaf_rain | caught | app_for3 01 Jan 2027 06:01 | FAIL at 16 ms, before any picture is late, the steps give way [[15,7.58,true],[16,7.5,true],[12,7.42,true],[18,7.33,true]]
+gap_compare | caught | app_for3 01 Jan 2027 06:31 | FAIL one drop left out: the answer comes while the device is away, and is shown once it is back [["gone",{"seed":4,"relief":0,"depth":1,"busy":0,"chip
+gap_shore | caught | app_for3 01 Jan 2027 06:31 | FAIL the ruler along the shore: the answer comes while the device is away, and is shown once it is back [["gone",{"seed":4,"relief":0,"depth":0,"busy"
+covered | NOT CAUGHT | app_for3 01 Jan 2027 06:32 | nothing noticed
+dead_number | caught | app_for3 01 Jan 2027 06:32 | FAIL another number typed: that sand, the same rain, one Undo {"seed":4,"H":0.8,"relief":0,"depth":0,"storm":7,"slider":0,"said":""}
+mark_wrong | caught | app_for3 01 Jan 2027 06:32 | FAIL the four marks stand where their numbers are 0.356 for 0.533, 0.232 for 0.349, 0.000 for 0.000, 0.328 for 0.492
+wrong_words | caught | app_for3 01 Jan 2027 06:32 | FAIL the words tell a moved river from one that stayed One drop of 192,000 was left out. The rivers and the smaller streams stayed where they were. | 
+away_rain | NOT CAUGHT | app_for3 01 Jan 2027 06:41 | nothing noticed
+deaf_less | caught | app_for3 01 Jan 2027 06:41 | FAIL and it is the whole storm but for that drop: the same bits as run straight through 1265705813,4722 / 3495723066,4722,192000
+early_line | caught | app_for3 01 Jan 2027 06:41 | FAIL act: that it rains again is said only when it rains ["The same rain falls again, but with one drop missing.","The same rain falls again, but with
+false_steel | caught | app_for3 01 Jan 2027 06:41 | FAIL it says what was measured {"out":[140443],"skip":140443,"moved":0,"said":"One drop of 192,000 was left out. The rivers stayed where they were, an
+half_storm | caught | app_for3 01 Jan 2027 06:41 | FAIL and it is the whole storm but for that drop: the same bits as run straight through 6018959,4377 / 6018959,4377,186752
+no_filling | caught | app_for3 01 Jan 2027 06:41 | FAIL act: before each rain the valleys fill in sight, and the rain falls from its first step [[{"at":397,"least":1,"mean":0.1098},{"at":2269,"least":1
+wrong_number | caught | app_for3 01 Jan 2027 06:41 | FAIL it says what was measured {"out":[846],"skip":846,"moved":0,"said":"One drop of 192,000 was left out. The rivers stayed where they were, but abou
+late_steep | caught | app_for3 01 Jan 2027 06:53 | FAIL the pit is drawn as with the shortest steps {"far":1329,"of":112000,"steep":86,"errs":[]}
+seam_seen | caught | app_for3 01 Jan 2027 06:53 | FAIL wide: every view the hand can turn to {"n":624,"bad":211,"first":[[[-0.08,0.085,0.03],0,0.16,1.15,153],[[-0.08,0.085,0.03],0.5,0.16,1.15,172],[[-
+show_undo | caught | app_for3 01 Jan 2027 06:53 | FAIL it is still the show, with nothing to undo, and the ridge is offered {"said":[["Your turn. Hold to make it rain, or click to let go of one drop."
+still_hill | caught | app_for3 01 Jan 2027 06:53 | FAIL desk: the hill stands .02 further on, and nothing beyond it moved {"move":[0.314453125,0.530517578125,0.02,0,0.15],"against":{"seed":7,"leftOut":
+covered | caught | app_for3 01 Jan 2027 07:04 | FAIL 1280x720: the picture moves aside by half of what More covers {"moved":0,"covered":381}
+pause_eye | caught | app_for3 01 Jan 2027 07:08 | FAIL 960 wide, paused: nothing moves, and the line stays [[1.5,{"over":859897,"most":175,"mean":6.699},{"over":485200,"most":174,"mean":2.6783,"words"
+pause_line | caught | app_for3 01 Jan 2027 07:08 | FAIL 960 wide, paused: nothing moves, and the line stays [[1.5,{"over":0,"most":0,"mean":0},{"over":0,"most":0,"mean":0,"words":false,"run":false}],[2
+covered | caught | app_for3 01 Jan 2027 07:33 | FAIL 1280x720: the picture moves aside by half the width of More {"moved":0,"wide":340}
+away_rain | caught | app_for3 01 Jan 2027 07:34 | FAIL one drop left out, and the device goes while the rain is made ready: it still comes {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":51
+pause_water | caught | app_for3 01 Jan 2027 07:37 | FAIL 960 wide, paused: nothing moves, and the line stays [[22,{"over":111990,"most":198,"mean":0.5367},{"over":5226,"most":199,"mean":0.0541,"words":t
+own_words | caught | app_for3 01 Jan 2027 08:14 | FAIL no word of ours that a visitor cannot know The land finds its twin.
+said_early | caught | app_for3 01 Jan 2027 08:14 | FAIL a line about the two drops waits for its proof [true,false,true,false,false,false,true,true,true,true,false]
+dry_way | caught | app_for3 01 Jan 2027 08:14 | FAIL from where they enter their rivers both ways lie in deep water [0.713,0.875]
+proof_unasked | caught | app_for3 01 Jan 2027 08:14 | FAIL a line about the two drops waits for its proof [true,true,true,false,false,false,true,false,false,true,false]
+clouds_price | caught | app_for3 01 Jan 2027 08:14 | FAIL mountain is a picture of the land one has
+early_sound | caught | app_for3 01 Jan 2027 08:14 | FAIL no sound object before Sound is pressed ["suspended"]
+away_tap | caught | app_for3 01 Jan 2027 08:15 | FAIL a tap while the device is away: the drop is let go when it is back {"seed":4,"relief":0,"depth":0,"busy":0,"chip":true,"step":4847,"found":true,"
+
+30 faults run on this copy; last result caught: 30; not: none

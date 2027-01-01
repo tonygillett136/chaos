@@ -1,0 +1,33 @@
+files all 23 files of the 1991 screens together a5a33660b8, newest of Jan 01 2027 07:49:50
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 08:05:36, load 11.9
+lists Picture: 22, File: 52, Kind: 5, Inside: 3, Slice: 6, Speed: 4
+buttons Pause | One step | Zoom in | Zoom out | Change cursor | Whole view | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Slower | Faster | Keep them moving
+ok   as it opens light 0 joint (most at once 4%), 0% by place | red 0 joint (most 0%), 0% by place | 1200 pictures in 20 s, 3.7 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 1201 pictures in 20 s, 4 ms each, 640x480 1991
+Restart pressed once 0 page errors
+ok   10 s, "Restart" held light 2 joint at 0.4 s (most at once 100%), 0% by place | red 0 joint (most 0%), 0% by place | 588 pictures in 10 s, 4.5 ms each, 640x480 1991
+ok   10 s, "Next colours" held light 0 joint at 0.1 s (most at once 100%), 0% by place | red 0 joint (most 35%), 0% by place | 600 pictures in 10 s, 4.5 ms each, 640x480 1991
+ok   10 s, "Random colours" held light 0 joint at 0.9 s (most at once 100%), 0% by place | red 0 joint (most 96%), 0% by place | 600 pictures in 10 s, 4.1 ms each, 640x480 1991
+ok   10 s, "Grey" held light 0 joint at 0.2 s (most at once 100%), 0% by place | red 0 joint (most 18%), 0% by place | 600 pictures in 10 s, 4.1 ms each, 640x480 1991
+ok   10 s, "One step forward" held light 0 joint at 0.7 s (most at once 81%), 0% by place | red 0 joint (most 18%), 0% by place | 601 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, "One step back" held light 0 joint at 3.5 s (most at once 81%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.1 ms each, 640x480 1991
+ok   10 s, "Original colours" held light 0 joint at 0.5 s (most at once 100%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4 ms each, 640x480 1991
+ok   10 s, "Keep them moving" held light 2 joint at 2.2 s (most at once 84%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.1 ms each, 640x480 1991
+ok   10 s, key Alt a held light 0 joint at 0.1 s (most at once 85%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4 ms each, 640x480 1991
+ok   10 s, key Alt b held light 0 joint at 0.6 s (most at once 96%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 4.1 ms each, 640x480 1991
+ok   10 s, key Alt j held light 0 joint at 2.2 s (most at once 96%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.1 ms each, 640x480 1991
+ok   10 s, key ArrowRight held light 0 joint at 0.4 s (most at once 40%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key ArrowUp held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key ArrowDown held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key . held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 4.3 ms each, 640x480 1991
+ok   10 s, key F3 held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key 5 held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key PageUp held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key PageDown held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 601 pictures in 10 s, 4.3 ms each, 640x480 1991
+ok   10 s, key Home held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.3 ms each, 640x480 1991
+ok   10 s, key End held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.2 ms each, 640x480 1991
+ok   10 s, key Shift Enter held light 0 joint at 0 s (most at once 96%), 0% by place | red 0 joint (most 0%), 0% by place | 600 pictures in 10 s, 4.1 ms each, 640x480 1991
+page errors []
+OVER two a second none
+code 0
