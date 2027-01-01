@@ -6,7 +6,7 @@ Two stories. The page shows the first with the sand, the rain and the four views
 
 ## What you're looking at
 
-The sand begins as smooth, dry dunes made by the computer, and after a moment it starts to rain. Each drop runs downhill and takes a little sand with it, and where water happens to gather it runs deeper and moves more sand. A channel that is slightly deeper than its neighbours draws in their water as well, and so it grows faster than they do. After a while a few of these channels have become rivers with side valleys.
+Here rain falls on dry sand and cuts rivers into it. Each drop runs downhill and takes a little sand with it. A channel that is slightly deeper than its neighbours draws in their water as well, so it grows faster than they do. After a while a few of these channels have become rivers with side valleys.
 
 Two drops that start side by side on a ridge can end up in different rivers, far apart. The rivers themselves are much harder to disturb. If you run the same rain again with one drop missing, they nearly always end up in the same places, because each river is the work of many thousands of drops.
 
@@ -26,7 +26,7 @@ Richard Voss, who worked with Mandelbrot at IBM, called computer landscapes of t
 **Leave out one drop.** The rain that made the rivers falls again without one of its drops, and the page compares the new rivers with the old.
 [Show me]
 
-**Change all the rain.** Just as many drops fall, but in different places. Unlike leaving out a single drop, this moves many of the rivers to other places, and the page tells you how large a share.
+**Change all the rain.** Just as many drops fall, but in different places. When only a single drop is left out, the rivers nearly always stay in place. This change moves many of the smaller streams and some of the large rivers, and the page tells you what share of the streams has moved.
 [Show me]
 
 **Start with rougher sand.** The large hills stay as they are, and many smaller ones are added before it rains.
@@ -51,7 +51,7 @@ To read next: *The Science of Fractal Images*, edited by Heinz-Otto Peitgen and 
 
 ## What you're looking at
 
-The page works out where the shore would be if water covered about a third of the sand, and if there are several shores, it takes the longest. Planet, Mountain and Map show that water, but the picture of the sand does not. To measure it, the page walks a ruler along the shore from end to end and counts the steps. The line on the sand shows those steps. A long ruler cuts straight across the small bays. A shorter one has to go into them, so the same shore comes out longer. Each time you choose a shorter ruler, there are more bends for it to follow, and the length goes up again.
+The page walks a ruler along a shore and counts the steps, and a shorter ruler nearly always makes the same shore come out longer. The line on the sand shows those steps. The shore is where the edge of the water would be if water covered about a third of the sand, and if there are several shores, the page takes the longest. On the sand you do not see that water. A long ruler cuts straight across the small bays, and a shorter one has to go into them. Each time you choose a shorter ruler, there are more bends for it to follow.
 
 ## The story behind it
 
@@ -69,7 +69,7 @@ His results were printed in 1961, eight years after his death, and might have be
 **Use the shortest ruler.** A much shorter ruler follows bends that a long one misses, and so the shore comes out longer.
 [Show me]
 
-**Measure a rougher shore.** On rougher sand, changing to a shorter ruler makes a greater difference to the length.
+**Measure a rougher shore.** With the same ruler, the shore is usually longer on rougher sand.
 [Show me]
 
 ## The maths
@@ -110,6 +110,8 @@ Checked: I ran it, or read it in the source named. Reported: a search result or 
 | Statement | Source | State |
 |---|---|---|
 | Channels, drops, one drop left out, different rain 36% | DESIGN.md (1,230 storms) and the referee's report, round 1: 191 of 200 moved nothing | Checked by others, read by me |
+| One drop left out, rivers stay; all the rain changed, many smaller streams and some large rivers move | builder's run on the rules of app_for3, 768 cells, first rain finished, 24 lands. One drop of 192,000 left out (one per land): no large river moved on any, of the smaller streams at most 0.1%. All rain changed: smaller streams 36 to 42% (middle about 39%), large rivers 11 to 35% (middle about 21%). Large river: drains at least 1/20 of the sand; smaller stream: between 1/400 and 1/20. From app_for3 on, the page prints the share of the smaller streams only | Checked by the builder |
+| Shorter ruler, longer shore, nearly always | same run, rained sand: 288 of 288 steps, 24 lands with three rains each, two of which differ in one drop only. On dry sand, 384 cells: 359 of 360 | Checked by the builder |
 | Water also makes most channels shallower while a few win | referee's report | Read; left out of the text |
 | Carpenter: Boeing 1978, mountain behind the aircraft, a hundred triangles, the book read twice, three days, triangles into four | his own words in the NOVA programme "Hunting the Hidden Dimension", transcript read | Checked |
 | New corners moved by chance | Fournier, Fussell and Carpenter, *Communications of the ACM* 25 (1982), p. 379, read: the midpoints of the sides get their position from a random step, and this is repeated | Checked for the published method; that the first pictures of 1978 used it exactly so is inferred |
@@ -122,7 +124,7 @@ Checked: I ran it, or read it in the source named. Reported: a search result or 
 | 1991: waves, four views, 2 to 3 | manual p. 171 to 173 | Checked |
 | Five rulers 1/8 to 1/128 | `parting.js` | Checked |
 | Shore gets longer: 1.68 to 2.94 widths | referee's own ruler | Checked by the referee; not in the text |
-| Shorter ruler makes a greater difference on rougher sand | builder's run after rain, 256 cells, 4 lands: 1/128 against 1/16 gives 1.46 to 1.51, 1.39 to 1.55, 1.40 to 1.59, 1.45 to 1.63 | Checked by the builder, four lands only |
+| With the same ruler, the shore is usually longer on rougher sand | builder's count in the browser, 50 lands at the button's roughness, end of the rain, rulers 1/64 and 1/128: true in 96 of 100 comparisons. The older sentence, that a shorter ruler makes a greater difference there, rested on four lands and was true on only 13 of the 50, so it is gone | Checked by the builder |
 | Water over about a third | builder: 35% of the cells lie below one level sea, in the copy to be installed | Checked by the builder in code |
 | Richardson: Quaker, Friends' Ambulance Unit 1916 to 1919, causes of war, died 30 September 1953 | MacTutor and Wikipedia, search results | **Reported** |
 | 987 and 1,214 km, one from each country (several secondary sources agree, but not on which country gave which); the question whether borders matter for war | Wikipedia "Coastline paradox", read; sources differ on which country gave which | Checked there, countries not named on purpose |

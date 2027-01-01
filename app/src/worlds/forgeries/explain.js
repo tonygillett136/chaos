@@ -99,7 +99,7 @@ export default {
           },
           {
             "title": "Measure a rougher shore.",
-            "text": "On rougher sand, changing to a shorter ruler makes a greater difference to the length.",
+            "text": "With the same ruler, the shore is usually longer on rougher sand.",
             "show": "roughshore"
           }
         ]

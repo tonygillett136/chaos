@@ -181,6 +181,9 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const focusPoint = () => document.activeElement === ground || !base() || (state().view.w != null && Math.abs(unit(state().view, base()).x) > .5) ? { x: state().view.x, y: state().view.y } : base();
   const zoomBy = (f, how = 'step', e = f < 1 && target(), a = e || focusPoint()) => { const v = state().view, u = v.w == null || e ? { x: 0, y: 0 } : unit(v, a); setView(zoomed(v, a, u, width(v) * f), how); };
   const zoomTo = (w, how) => { const v = state().view, e = w < width(v) && target(), a = e || focusPoint(); setView(zoomed(v, a, v.w == null || e ? { x: 0, y: 0 } : unit(v, a), w), how === 'commit' ? 'commit' : how); };
+  // Keys and buttons: the picture jumps at most once a second: each jump shows bare sand, coarse sand and fine sand in turn, and a faster run of them flashes. Presses that come sooner are added together, so none is lost.
+  const paced = go => { let sum = null, next = 0, timer = 0; const now = () => { timer = 0; next = performance.now() + 1000; const s = sum; sum = null; if (!dead) go(s); }; return add => { sum = add(sum); if (timer) return; const left = next - performance.now(); if (left > 0) timer = setTimeout(now, left); else now(); }; };
+  const zoomPace = paced(f => zoomBy(f)), panPace = paced(p => panBy(...p, 'step')), zoomStep = f => zoomPace(s => (s ?? 1) * f), panStep = (x, y) => panPace(s => [(s?.[0] ?? 0) + x, (s?.[1] ?? 0) + y]);
   const panBy = (ux, uy, how) => { const v = state().view; if (v.w == null) return; stray(); setView(zoomed(v, v, { x: ux, y: uy }, v.w), how, 'pan'); };
   let panAt = null, pinch = null;
   // The size of a pinch and the place under it, worked from where it began, so nothing drifts.
@@ -287,7 +290,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   const cycleMap = () => { if (mapBusy() || state().map.show === 'drops') return askMap('all'); const o = ['drops', 'all', 'none']; setMap({ show: o[(o.indexOf(state().map.show) + 1) % 3] }); };
   async function toggleSound() { if (!sound) return; const want = !sound1; try { await (want ? sound.enable() : sound.disable()); sound1 = want; tell(want ? L.soundOn : L.soundOff, 'time', 2000); } catch { tell(L.failed); } sync(); }
   const api = { signal, note: 0, cards: notes, state, edit, tell, announce, aim: aimNow, setAim: p => { aim = p; sync(); }, letGoAim, throwOn: () => throwOn, setThrow: v => { throwOn = v; sync(); }, thrown: () => thrown, setThrown: t => { Object.assign(thrown, t); sync(); }, addMagnet: () => addMagnet(), removeMagnet, selected: () => magnet, closeMagnet,
-    setMap, zoomBy, zoomTo, nudge, findEdge, ring, parting, precision, standOnEdge, layout, fallIn, fallWord, falling, canFall, canClip: () => !!clipOf(), clip: () => films, clipShape: s => { films.shape = s; films.forget(); sync(); }, makeClip, cancelClip: () => films.cancel(), copyMoment, job: () => job?.name ?? null, result: () => result, paused: () => paused, setPaused, step, undo, redo, hold, swap, stamp, copyLink, reset, get has1991() { return !!mode91; }, open1991: () => mode91?.open(), describe, openPage, letters: () => letters,
+    setMap, zoomBy: zoomStep, zoomTo, nudge, findEdge, ring, parting, precision, standOnEdge, layout, fallIn, fallWord, falling, canFall, canClip: () => !!clipOf(), clip: () => films, clipShape: s => { films.shape = s; films.forget(); sync(); }, makeClip, cancelClip: () => films.cancel(), copyMoment, job: () => job?.name ?? null, result: () => result, paused: () => paused, setPaused, step, undo, redo, hold, swap, stamp, copyLink, reset, get has1991() { return !!mode91; }, open1991: () => mode91?.open(), describe, openPage, letters: () => letters,
     setLetters: v => { letters = v; try { localStorage.setItem('mp-letters', v ? 'on' : 'off'); } catch { /* private window */ } announce(v ? L.lettersOn : L.lettersOff); } };
   const strip = createStrip(roll, api);
 
@@ -374,7 +377,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
   on(window, 'gesturestart', e => { e.preventDefault(); if (fingers || in1991()) return; wake(); if (stopFall() || touch() === 'back') { spread = 0; return; } spread = 1; pinch = null; if (e.target === ground) pinchStart({ x: e.clientX, y: e.clientY, d: 1 }); }, { passive: false });
   on(window, 'gesturechange', e => { e.preventDefault(); if (fingers || in1991() || !spread || !(e.scale > 0)) return; wake(); if (pinch) pinchMove({ x: e.clientX, y: e.clientY, d: e.scale }); else zoomBy(spread / e.scale); spread = e.scale; }, { passive: false });
   on(window, 'gestureend', e => { e.preventDefault(); if (pinch && !fingers) { pinch = null; settle(); } }, { passive: false });
-  on(ground, 'keydown', e => { const a = ARROW[e.key]; if (a) { e.preventDefault(); const k = e.shiftKey ? .5 : e.altKey ? .01 : .1; panBy(-a[0] * k, -a[1] * k, 'step'); } });
+  on(ground, 'keydown', e => { const a = ARROW[e.key]; if (a) { e.preventDefault(); const k = e.shiftKey ? .5 : e.altKey ? .01 : .1; panStep(-a[0] * k, -a[1] * k); } });
   on(tSame, 'click', () => pairUp()); on(tOver, 'click', () => nudge()); on(bKeep, 'click', () => { openPage('clip'); strip.first(); }); on(bFall, 'click', () => fallIn()); on(bMap, 'click', toggleMap); on(line, 'click', () => { if (W.text) openPage(W.about); });
   on(bPause, 'click', () => setPaused(!paused)); on(bSound, 'click', toggleSound); on(bLook, 'click', () => { if (magnetOnly) { openPage('numbers'); } else setOpen(!open); });
   // The loupe is a dial: drag or press to turn it, arrows to step it round.
@@ -402,7 +405,7 @@ export function createUI({ root, store, sim, picture, show = null, sound = null,
     if (e.key === 'Escape') { if (G.cancel()) return e.preventDefault(); if (films.cancel()) return; if (job) { stopJob(); say(''); return sync(); } if (magnet != null && page === 'magnet') return closeMagnet(true); if (open) { const inside = roll.contains(document.activeElement); setOpen(false); if (inside) bLook.focus({ preventScroll: true }); return; } if (showOf()?.playing) showOf()?.leave?.(); return; }
     if (typing(e.target)) return;
     if (e.key === ' ') { const t = e.target.closest?.('button,[role=slider],input'); if (t && t !== byMouse) return; e.preventDefault(); if (!e.repeat && !spaceDown) { spaceDown = true; spaceUsed = false; } return; }
-    if ((k === '+' || k === '=' || k === '-') && (letters || document.activeElement === ground || document.activeElement === bob)) { e.preventDefault(); if (k === '-' && state().view.w == null) return; return zoomBy(k === '-' ? 1.5 : 1 / 1.5); }
+    if ((k === '+' || k === '=' || k === '-') && (letters || document.activeElement === ground || document.activeElement === bob)) { e.preventDefault(); if (k === '-' && state().view.w == null) return; return zoomStep(k === '-' ? 1.5 : 1 / 1.5); }
     if (!letters || e.altKey) return;
     if (e.code === 'Period' || k === '.') { e.preventDefault(); return step(e.shiftKey ? 10 : 1); }
     if (e.repeat && !/[[\]]/.test(k)) return; const f = LETTERS[k]; if (f) { e.preventDefault(); f(); }

@@ -2858,3 +2858,45 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 10:32: 1991 Lorenz at +50 ms: both displays done over 40,000 steps, .69 % each, never over. With N .15 and .13 % so far; other displays at most .23 % (46 settings). Engineer agrees to the install when the rest is through.
 
 - 01 Jan 10:33: **Modern Attractors, panel mend in app/ 10:32:48** (bench.js c3c8680c8586, show.js 455502e5be05): page test 9 of 9 with real mouse and keys; Enter held opens once (old page: 90 changes in 3 s). 'More' every .5 s still 34.2 % in the fullest window (limit 25). Whole show being counted, app/ by the engineer, the set by its builder.
+
+- 01 Jan 10:39: Round of the lead: all alive, 22 tickets in the line, 19 GB free (falling: builders asked to clear their own old copies).
+
+- 01 Jan 10:40: **Attractors' show over the limits in four passages** (engineer, app/, nothing pressed): close view of the flying sand 24 to 30 s (39.8 % window, 2.26 % at 1 degree), 70 s 34.0 %, 102 s 26.4 %; joint and red 0. Slower alone cures the last two (estimate), not the close view; seven views plus camera blur and softer grains being tried. Small mend for app/ ordered.
+- 01 Jan 10:40: Chaos Game, first 11 s: y34 like app/, window 93 % in second 5, over 25 % in seconds 0 to 8, 2.43 % at 1 degree in seconds 5 and 6, joint 0. Causes being read. Toy's gate (ui.js, world.js) in app/ since 10:35:40, but one check says More does not open on index.html; being looked at. Mandelbrot's standing page in app/ since 10:38:05.
+
+- 01 Jan 10:41: **Chaos Game, causes** (y34, whole show): over in four passages (0 to 8 s 92.9 % window, 2.43 % at 1 degree; 13 to 20 s 93.8 / 4.86; 90 s 34.0; 111 s 44.6), joint at most 2. The curling leaf makes the 1 degree fault (a third slower .87 %), single grains before dark ground the window fault (speed hardly helps; 35 % light still 53.8). Lead has looked at the stills: near view kept for now; leaf slower, camera blur tried from saved pictures, distant eye last. Engineer asked whether the window limit is meant for unpatterned sand with joint 0; limit stays until the answer.
+
+- 01 Jan 10:42: Mandelbrot's standing page confirmed in app/ (10:38:05, world.js 4a1b97d0e6, bench.js d995d82307): flash counter 0 on every limit over 20 s standing (on the tested copy); installed page 7 of 8, known: .237 % of the dots tremble, edge smoothing that repeats every 16 frames. Wheel, two fingers, + and - as fast as before and not measured: user stays off.
+
+- 01 Jan 10:43: **First table for the shared mend** (Magnets' flight, estimates from saved pictures with the engineer's counter; joint / 1 degree / window): today 5 / 19.8 / 100; three times slower 0 / .2 / 90; six times 0 / 0 / 19.8; camera blur .2 s 0 / .35 / 21.5; **.3 s 0 / 0 / 0**; twice slower with .2 s 0 / 0 / 8.7; stripes as their mean (.2 s) 0 / 12.2 / 100. Blur is the strongest so far. Magnets' small mend built (app_w2), 214 of 214 without a browser, two of three counts still running.
+
+- 01 Jan 10:44: **Lead's decision: camera blur .2 s and half speed for flights** (still seen: sheet_b.png, looks like a real camera); shared part made by Magnets' builder, at most .6 ms, real count decides. Stripes as their mean dropped.
+
+- 01 Jan 10:45: Toy's gate in app/ since 10:35:40: whole page with panel 6 of 6 within the limits (joint at most 2, before 3 to 6), panel 30, keys 15, touch 23. The red line 'More does not open on index.html' came from a wrong link in the test (#toy for #toy.), repeat waiting. Open in app/: fastest wheel, arrows and drags under the camera limits.
+
+- 01 Jan 10:49: **Magnets' small mend in app/ 10:49:18** (show.js c43599b80185, ui.js da2c1832ff86): flights jump through the dark. 150 s with nothing pressed: joint 0, over only at 7 s (1.04 %) and 64 to 66 s (1.91 %, window 29 %); deep fall 0 / 0 / 0; + and - held: joint 2, rest 0, at most one jump a second (two a second gave joint 3, 4.7 %, 59 %). Not counted: wheel, trackpad, fingers, width number, arrows, each Show me. Shared blur: first version written (app_w1, src/engine/blur.js, arithmetic 11 of 11), not yet run in a browser.
+
+- 01 Jan 10:50: **Chaos Game: blur mends the whole show by estimate** (115 s, window / 1 degree): none 93.8 / 4.86; .1 s 49.0 / 1.74 (over only at 14 to 16 s); .1 rising to .17 s at 13.5 to 16.5 s 21.9 / under 1; .2 s 3.3 / 0. Slower alone does not (three times slower 2.6 % at 1 degree). Lead has seen the stills: at .1 s still sand, approved for y34 and app/; near view stays, distant eye dropped. Shared file with Magnets; film piece to be seen before the install.
+
+- 01 Jan 10:50: **Mandelbrot's table** (estimates, joint / 1 degree / window): flight at 1 halving a second 1 / 3.99 / 87, at 1/2 0 / 3.65 / 58.7, at 1/8 0 / 0 / 4.7; **with .2 s of blur every measured speed is clean** (1/2: 0 / 0 / 0); wheel today 5 / 8.85 / 78, with .2 s 0 / 0 / 0 (one second of movement only). Lead has seen the stills: half a halving a second with .2 s for set 3, running mean because the sand changes in flight. app/ meanwhile: wheel and fingers at 1/8, + and - through the dark, goes in if its counts are clean.
+
+- 01 Jan 10:50: **Attractors: blur of .1 s keeps the close view** (estimates, window / 1 degree at 24 to 30 s): none 39.8 / 2.26, mean .1 s 14.8 / .69, fading trail .05 s 13.7 / .87, .08 s 8.3 / .17. All four worlds take one shared file, Magnets' builder in charge; trail against mean to be chosen by looks and cost. Small mend for app/ (eye stays outside, 70 s and 102 s slower) waits for its count of 150 s. Press list of the set: 36 of 1,569 fail, all of known kinds; planted fault 'late' not noticed, being looked at.
+
+- 01 Jan 10:55: **Toy in app/: movement by hand far over the limits** (real page, Ripples, 20 s each, 10:54:32; joint / 1 degree / window): wheel 6 / 28.3 / 100, arrow held 6 / 75 / 100, drag 6 / 66.5 / 100, pinch 6 / 70.1 / 100; drawing with a finger clean. Show and panel clean. Typed rules not clean by the old count; named rules, twelve Show me, chases not counted by today's limits. Lead: keys and wheel through a short darkness as a small mend; for drags and pinch two ways to be counted: shared blur, and contrast taken out while the hand moves. Every world's drags must be counted.
+
+- 01 Jan 10:55: Forgeries: 5.5 GB of raw numbers of the finished water helper deleted by the builder (reports and tools kept; 2.3 h to remake); 23 GB free. Lead saw the stills: marks of moved streams pass, the line round the crest passes; but the new crest moves under 1 % of the streams, so choose the crest with the most effect (at least 3 %). 'Crest' instead of 'hilltop'. Shore sentence 94 of 98, rule 95 of 100 stays.
+
+- 01 Jan 10:55: Shore sentence now with 'usually' (editor's point, accepted by the lead).
+
+- 01 Jan 10:55: Attractors' small mend NOT installed: 150 s still over in five seconds (71 and 72 34 %, 42, 43 and 141 just over); cause is the eye moving over the finished tree, not the sand. By estimate today's page with the fading trail alone is clean over the engineer's 110 s (.05 s 13.9 / .87, .08 s 9.2 / .17). Lead: trail alone goes into app/ after film, cost, own count, and counts of drags, wheel, pinch, keys.
+
+- 01 Jan 10:59: Mandelbrot: fading mean clean in all ten runs (estimates on true frames): .1 s worst 0 / .35 / 19.4, .2 s 0 / 0 / 3.0; .2 s chosen, shortened as the eye slows, end of flight and short bursts of the wheel to be counted. Second mend for app/ (copy, real page, 20 s held): wheel 0 / 0 / 7.1, fingers 0 / 0 / 6.8, minus 1 / 0 / 0, wheel over a Julia set 0 / 0 / 0; plus repeated over an edge point, then it goes in.
+- Toy: contrast while dragging at 1,500 px/s must fall to .15 without blur, .25 with .1 s; .2 s and middle speeds being worked out.
+
+- 01 Jan 11:00: **Forgeries, false sentence in app/:** 'On rougher sand, changing to a shorter ruler makes a greater difference to the length.' was true on 12 of 49 lands; goes now as a small text mend, replaced by the 'usually' sentence or taken out. 18 crests being tried for the opening land.
+
+- 01 Jan 11:01: **Toy, drags and pinch: contrast .4 with .2 s of blur** (estimates, Ripples; highest clean contrast at the strictest case without blur .1, with .1 s .25, with .2 s .4); slow drags under about 300 px/s unchanged. Lead has seen the still and agreed, for set 5 on the shared blur; colours to be kept if the red count allows. To and fro needs it at lower speeds. One count void: the port served another copy; rule added to BUILD.md.
+
+- 01 Jan 11:01: Toy's fast drag: lead chose 'light levelled, hue kept' with .2 s of blur (drag_fade_light.png, bottom right), if the red count is clean.
+
+- 01 Jan 11:02: Forgeries: false shore sentence replaced in app/ 11:00:44 (explain.js md5 45891ad98b77, one line; it stood only in the explanation).

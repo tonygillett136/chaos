@@ -385,9 +385,30 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **The planted faults for this.** `flash_sand`, `flash_pace`, `flash_typed`, `flash_step`, `flash_link`: 5 of 5 caught on the final files. `flash_typed` was missed at first for two reasons of its own: it broke a line that the cap after it made good, and its rule name held a comma, at which the list of checks was cut, so that no check ran. A run without any check now ends with code 2. With the cap taken away, three of seven typed rules go over (worst 69.8 in 100).
 
-**Final count on the files of set 5** (120 runs: every named rule at speeds 1, 2, 4 and with One step held, 11 typed ones, and the other keys and ways): 120 within the limit. Worst over two: the whole bed pushed 1.0, which is right at the limit, then a saved Ripples state .7, Hodge .6. Worst over three: the whole bed pushed .2. Saturated red: 0 over two in all 120.
+**An earlier count, on the files of set 5 as they were before the second round of mends below** (120 runs: every named rule at speeds 1, 2, 4 and with One step held, 11 typed ones, and the other keys and ways): 120 within the limit. Worst over two: the whole bed pushed 1.0, which is right at the limit, then a saved Ripples state .7, Hodge .6. Worst over three: the whole bed pushed .2. Saturated red: 0 over two in all 120.
 
 **Left out of the count:** glints, grains carried sideways, a finger's furrows, blur and softening in time, and numbers turned up and down by hand. The lamp is taken at its brightest everywhere. The window is a quarter of the bed.
+
+### Second round, 1 January: blocks, the camera and the panel
+
+**What the first count could not see.** It sat on fixed places of the bed, so a moving camera was invisible to it. It lasted 6 seconds. And it averaged the pigments before the tone curve, which made the light 5 to 6 % too high. The average is now taken of the linear light, dot by dot. All processor counts above this heading were made the old way.
+
+**The count now (`app/tests/toy/blocks.mjs`, `blocks.test.mjs`).** The page's picture at 1280 by 720 through the page's own camera, in places of 6.7 px, in means of 13 px and in means over 1 degree (40 px). Standing picture: joint count at most 2 in any second, and the largest joined patch with three or more flashes in the same second at most 1 %, for places and for 13 px means. Moving camera (the lead's decision, BUILD.md 136): joint count at most 2, the 1 degree patch at most 1 %, and at most 25 % of any window a third by a third; the 13 px patch is reported beside them. A run lasts 30 seconds at least, and until the largest patch has not grown for 15 seconds.
+
+**Where the copy and the chip differ.** For camera movement they agree (23.6 and 23.5 %). In the light of the mazes the copy is too strict (6.2 %, the chip 0 and .02 %). So the show is judged on the chip.
+
+**Mends in `app/`, all on set 4:**
+
+| Minute | What | Before | After |
+|---|---|---|---|
+| 09:33:03 | No jolt of the camera at a push; Push switched off, with a sentence, under rules with crowding | | push button 10 of 10 in the browser |
+| 09:55:31 | The show is black while the mazes are run ahead (it was 3 % light) | red 4.69 % | red 0, light .02 %, joint at most 1 |
+| 10:18:14 | The picture slides slowly beside the panel, and waits until the panel has come to rest | 23.5 % | 0 in 8 of 8 cases |
+| 10:35:40 | The panel itself: a press within .3 s of the last one that counted does nothing, nor does a key held down (`engine/hold.js`) | joint 3 to 6 | joint at most 2, patch 0, in 6 of 6 cases |
+
+**In set 5.** One rule for the camera (`glide()` in `stage.js`): it never crosses the picture faster than 60 px a second, whatever moves it. A far place asked for by hand is reached through darkness, at most every 1.5 s. After a push the camera waits 1.5 s. A push has a ceiling on how rough it makes the sand (`ROUGH` in `sim.js`), and Push works under every rule again. The camera in the third scene of the show hardly moves.
+
+**New planted faults:** `push_jolt`, `eye_chase`, `eye_cuts`.
 
 **Known weakness in set 5: a glider has no shape.** In LIFE and its kin, cells that touch stand as one heap. A glider set by hand on an empty bed can be seen to walk, as one small hill with a coloured top, but its five cells cannot be told apart. It was the same on set 4 (`worlds/progress/tmp_toy/glider_new.png`, `glider_old.png`).
 

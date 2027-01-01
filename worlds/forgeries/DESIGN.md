@@ -410,3 +410,22 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Counted in the model, 60 pattern numbers each:** a real top on 31 of the smoothest sands, 54 at slider 6, 60 at slider 10. In view from the usual eye and lit at the top on all 180.
 - **The opening land has none,** even within half the radius: its dunes are crests that run on uphill. What is moved there is a piece of a crest. Whether the word stays "hilltop" is with the lead.
 - Not yet seen in a picture. It is in the working copy only.
+
+## "Crest", and whose work a dried-up river is (1 January 2027, 10:55)
+
+- **Word, decided by the lead:** "crest" everywhere; button "Move one crest a little" if it fits on a phone, otherwise "Move one crest". It fits at 360 and 390 px.
+- **The new place moves little.** On the opening land with the opening's rain, each of three presses moved less than 1% of the smaller streams; the old place gave 1, 3 and 2%. One run each.
+- **Wrong line found in a still, mended in the working copy:** after rain by hand, a river that dried up in another valley was marked as if the visitor's rain had done it. Now a line counts only if its stream comes within .1 of the width of a place where it was rained by hand (`byHand` in `parting.js`). Not yet seen in a new still.
+- **Marks for moved rivers** run as whole streams with thin ends instead of dashes. Still sent to the lead, not settled.
+
+## Shore sentence, marks, and a crest that moves something (1 January 2027, 10:59)
+
+- **Explanation, decided by the lead on the editor's wording:** "With the same ruler, the shore is usually longer on rougher sand." It held in 96 of 100 comparisons on 50 lands (button's roughness, rulers 1/64 and 1/128). The old sentence was true on 13 of the 50.
+- **Marks for moved rivers** as whole streams with thin ends: passed by the lead.
+- **The crest on the opening land is to be chosen for its effect** (order of the lead): among crests in view and lit, the one from which most of the smaller streams change their way, 3% at least; reckoned once beforehand, not on the page. If none reaches 3%, today's place stays. The page claims nothing about crests in general. Search under way (model, 768 cells, the opening's whole storm, 18 places).
+
+## Small text mend in app/, and the colours first (1 January 2027, 11:00)
+
+- **Installed in `app/` 1 January 2027, 11:00:44, by order of the lead:** one sentence of `explain.js`, "With the same ruler, the shore is usually longer on rougher sand." (sum 45891ad98b77). Nothing else changed. It fits what the button shows: always pattern number 4, where the shore is 3.07 on smooth sand and 3.36 on rough, same ruler (1/128).
+- **The writer's whole new text** (sum 1490fe977881) goes in with the next set, not before.
+- **Order of two sentences turned round (lead), in the working copy:** as the marks appear, first what gold and silver mean, then, 7 s later (5 s if nothing moved), the result with the percentage.

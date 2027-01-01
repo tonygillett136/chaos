@@ -7,7 +7,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "The sand begins as smooth, dry dunes made by the computer, and after a moment it starts to rain. Each drop runs downhill and takes a little sand with it, and where water happens to gather it runs deeper and moves more sand. A channel that is slightly deeper than its neighbours draws in their water as well, and so it grows faster than they do. After a while a few of these channels have become rivers with side valleys.",
+          "Here rain falls on dry sand and cuts rivers into it. Each drop runs downhill and takes a little sand with it. A channel that is slightly deeper than its neighbours draws in their water as well, so it grows faster than they do. After a while a few of these channels have become rivers with side valleys.",
           "Two drops that start side by side on a ridge can end up in different rivers, far apart. The rivers themselves are much harder to disturb. If you run the same rain again with one drop missing, they nearly always end up in the same places, because each river is the work of many thousands of drops."
         ]
       },
@@ -34,7 +34,7 @@ export default {
           },
           {
             "title": "Change all the rain.",
-            "text": "Just as many drops fall, but in different places. Unlike leaving out a single drop, this moves many of the rivers to other places, and the page tells you how large a share.",
+            "text": "Just as many drops fall, but in different places. When only a single drop is left out, the rivers nearly always stay in place. This change moves many of the smaller streams and some of the large rivers, and the page tells you what share of the streams has moved.",
             "show": "rain"
           },
           {
@@ -73,7 +73,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "The page works out where the shore would be if water covered about a third of the sand, and if there are several shores, it takes the longest. Planet, Mountain and Map show that water, but the picture of the sand does not. To measure it, the page walks a ruler along the shore from end to end and counts the steps. The line on the sand shows those steps. A long ruler cuts straight across the small bays. A shorter one has to go into them, so the same shore comes out longer. Each time you choose a shorter ruler, there are more bends for it to follow, and the length goes up again."
+          "The page walks a ruler along a shore and counts the steps, and a shorter ruler nearly always makes the same shore come out longer. The line on the sand shows those steps. The shore is where the edge of the water would be if water covered about a third of the sand, and if there are several shores, the page takes the longest. On the sand you do not see that water. A long ruler cuts straight across the small bays, and a shorter one has to go into them. Each time you choose a shorter ruler, there are more bends for it to follow."
         ]
       },
       {
@@ -99,7 +99,7 @@ export default {
           },
           {
             "title": "Measure a rougher shore.",
-            "text": "On rougher sand, changing to a shorter ruler makes a greater difference to the length.",
+            "text": "With the same ruler, the shore is usually longer on rougher sand.",
             "show": "roughshore"
           }
         ]

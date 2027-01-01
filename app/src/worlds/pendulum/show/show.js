@@ -4,6 +4,7 @@
 import { OPENING, DEMO, HEARD, CHOSEN, FALL } from './words.js';
 import { SCENES } from './scenes.js';
 import { createHand } from '../../../engine/show/hand.js';
+import { makeGate } from '../../../engine/hold.js';
 import { createSim as realSim } from '../model/sim.js';
 import { SLICK } from '../model/questions.js';
 import { rulesKey, SPEED, defaultRules, run } from '../model/physics.js';
@@ -12,6 +13,8 @@ import { GRAIN } from '../../../engine/bed/grains.js';
 import { BED, TENFOLD, between, below, decades, plain, stored, viewOfFork, lean } from './travel.js';
 export { lean };
 
+// A flight over the map makes the whole picture flash, so the picture goes from one place to the next through the dark: seconds to darken; and dark at most, while the new sand is laid. At most one such passage begins in a second, whatever asks for it.
+const DIM = 0.35, DARK = 0.9;
 export const FULL = 0.75;                // the whole map, never more: bare sand always shows
 const HOLD = 0.7, HAND = 1, LAG = 3;     // a bob is held before it is let go; the hand arrives first; the map waits after the visitor's bob stops
 const CLEAR = 8, LEAST = .85;              // pixels between a sign and the edge of the window; and how much of its size a hill must keep when the camera steps back for that
@@ -60,6 +63,9 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   const media = globalThis.matchMedia?.('(prefers-reduced-motion:reduce)');
   const calm = () => reduced ?? media?.matches ?? false;
   const hand = createHand(picture, root), offs = []; let gone = false;   // offs: how to stop listening, for dispose()
+  const curtain = root && globalThis.document?.createElement ? document.createElement('div') : null; let shut = false, black = 0, lift = 0;
+  if (curtain) { curtain.setAttribute('aria-hidden', 'true'); curtain.style.cssText = 'position:fixed;inset:0;background:#0b0907;opacity:0;pointer-events:none'; const box = root.querySelector?.('.mp'); box ? box.before(curtain) : root.append(curtain); }   // under the controls, which stay lit
+  const draw = dt => { if (!shut && !black) return; black = Math.max(0, Math.min(1, black + (shut ? dt : -dt) / DIM)); if (!curtain) return; curtain.style.opacity = black; clearTimeout(lift); if (black) lift = setTimeout(() => { curtain.style.opacity = 0; }, 600); };   // by the show's own clock; but Pause never leaves the picture dark
   const hear = (what, event, fn) => offs.push(what.on?.(event, fn));
   let mode = null, T = 0, clock = 0, here = false, asked = false, line = '', until = null, note = null;
   const mine = sheet(); let ends = new Map(), ours = new Set(), guests = new Set(), quiet = 0, holdMap = false, raise = false, count = 0, seenFill = 0, veil = 1, relay = false;
@@ -157,8 +163,8 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   function out() { if (mode || (store.state.view.w == null && !away)) return; const at = view(); dive = null; away = { phase: 'out', at, saw: JSON.stringify(store.state.view), hurry: null }; travel(plain(null), quickly(at, null, 0.55, 1)); }
   function homeward(fast) { if (!away || away.phase === 'home') return; away.phase = 'home'; travel(plain(store.state.view), quickly(view(), store.state.view, fast ? 0.2 : 0.4, fast ? 0.6 : 1)); }
   function wander(dt) {
-    if (!away) return; away.t += dt; const k = away.v !== undefined ? climb(dt) : away.dur > 0 ? away.t / away.dur : 1; away.at = between(away.from, away.to, away.v !== undefined ? k : ease(k)); picture.setView?.(stored(away.at));
-    if (away.phase === 'home') { if (k >= 1) { const v = away.home ?? store.state.view; away = null; picture.setView?.(v.w >= BED ? stored(v) : v); } return; }
+    if (!away) return; away.t += dt; const k = away.v !== undefined ? climb(dt) : away.dur > 0 ? away.t / away.dur : 1; away.at = between(away.from, away.to, away.v !== undefined ? k : ease(k)); look(away.at, away.to);
+    if (away.phase === 'home') { if (k >= 1 && seen(away.to)) { const v = away.home ?? store.state.view; away = null; picture.setView?.(v.w >= BED ? stored(v) : v); } return; }
     if (away.hurry !== null && clock > away.hurry) return homeward(true);   // touched, and nothing was let go by it
     if (k >= 1 && !guests.size && !waiting.length && quiet > BACK) homeward(false);
   }
@@ -171,11 +177,26 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   // Up again. Slowly while the bed is between half and one and a half wide: there the picture has to lay new sand, over a second's work, and bare bed shows round a small plate if it is outrun.
   const CLIMB = w => w < 0.3 ? 3 : w < 1.7 ? 0.6 : 1.7;      // octaves a second
   function climb(dt) { const a = away, all = Math.log2(BED / a.from.w), left = Math.log2(BED / a.at.w); a.v += (CLIMB(a.at.w) - a.v) * (1 - Math.exp(-dt / 0.45)); const l = left - Math.min(a.v, 0.05 + left * 1.5) * dt; return l < 2e-3 ? 1 : 1 - l / all; }
-  const rise = () => { const at = view(); dive = null; away = { phase: 'home', at, to: null, home: plain(demo ? null : store.state.view), saw: JSON.stringify(store.state.view), hurry: null }; travel(away.home, 0); if (!calm()) away.v = 0; };
+  const rise = () => { const at = view(); dive = null; away = { phase: 'home', at, to: null, home: plain(demo ? null : store.state.view), saw: JSON.stringify(store.state.view), hurry: null }; travel(away.home, 0); };
   // The table turns slippery while one watches, and its pattern breaks up finer and finer. Only the picture is told: the visitor's own rules are never touched.
   const icy = g => picture.setRules({ ...store.state.rules, g });
   function freeze(dt) { if (!slip || slip.done) return; slip.t += dt; const k = calm() ? 1 : ease(slip.t / 6); icy(store.state.rules.g + (OPEN.slip - store.state.rules.g) * k); if (k >= 1) slip.done = true; }
   const thaw = () => { if (slip) { slip = null; picture.setRules(store.state.rules); } };
+  let dark = null, lit = null;   // dark: the jump on its way {to, t, done}; lit: the view the picture has
+  const word = v => JSON.stringify(stored(plain(v))), may = makeGate(1);
+  function look(at, goal) { // instead of every view on the way
+    if (calm()) { lit = word(at); return picture.setView?.(stored(at)); }
+    if (dark && !dark.done) dark.to = goal; else if (!dark && word(goal) !== lit && may(clock)) dark = { to: goal, t: 0, done: false };
+  }
+  const seen = v => calm() || !dark && lit === word(v);   // a flight is over when its last picture has come out of the dark
+  const stop = d => { if (d.up) return plain(null); const all = decades(d.from, { x: 0, y: 0, w: d.to }), k = Math.floor(d.deep + 1e-6) + 1, n = all - k < 1 ? all : k; return d.own ? below(d.from, d, n) : between(d.from, { x: d.x, y: d.y, w: d.to }, n / all); };
+  function pass(dt) {
+    if (!dark) { if (!dive && !away) lit = word(demo ? null : store.state.view); return; }
+    if (!dark.done && !dive && !away) { dark = null; shut = false; return; }   // overtaken: whoever ended the flight has set the view
+    dark.t += dt; if (!dark.done) { shut = true; if (dark.t >= DIM) { dark.done = true; dark.t = 0; lit = word(dark.to); picture.setView?.(stored(dark.to)); } return; }
+    if (shut && dark.t >= 0.1 && (picture.exact !== false || dark.t >= DARK)) { shut = false; dark.t = DARK; }
+    if (dark.t >= DARK + DIM) dark = null;
+  }
   function sink(dt) {
     const d = dive; if (!d) return;
     if (d.up) { d.up.t += dt; const k = d.up.dur > 0 ? d.up.t / d.up.dur : 1; d.at = between(d.up.from, null, ease(k)); if (k >= 1) { d.up = null; d.from = plain(null); } }
@@ -185,12 +206,12 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
       else { d.v += (1 / TENFOLD * (1 - 0.85 * clamp(((picture.behind ?? 0) - 0.7) / 0.8)) - d.v) * (1 - Math.exp(-dt / 0.6)); d.deep += Math.min(left, Math.min(d.v, 0.04 + left * 1.4) * dt); }
       // The show's own falls come up again, so they go down the straight way, by which they will return: the picture keeps the sand it laid on the way down, and only sand
       // it has kept can fill the picture on the way up. By any other way bare bed shows round a small round plate.
-      d.at = d.own ? below(d.from, d, d.deep) : between(d.from, { x: d.x, y: d.y, w: d.to }, d.deep / (was + left)); if (left <= 1e-4) { d.at.w = d.to; d.over = true; if (d.own) return land(); }
+      d.at = d.own ? below(d.from, d, d.deep) : between(d.from, { x: d.x, y: d.y, w: d.to }, d.deep / (was + left)); if (left <= 1e-4 && seen(stop(d))) { d.at.w = d.to; d.over = true; if (d.own) return land(); }
     }
-    picture.setView?.(stored(d.at));
+    look(d.at, stop(d));
   }
   function land() { // where it is, once, as one step that can be undone
-    const v = stored(dive.at), change = dive.join ? store.amend : f => store.commit('fall', f); dive = null; picture.setView?.(v); change(s => { s.view = v; if (s.map.show !== 'all') s.map.show = 'all'; });
+    const v = dive.over || calm() ? stored(dive.at) : JSON.parse(lit ?? word(dive.at)), change = dive.join ? store.amend : f => store.commit('fall', f); dive = null; picture.setView?.(v); change(s => { s.view = v; if (s.map.show !== 'all') s.map.show = 'all'; });
     const n = BED / (v.w ?? BED), t = +n.toPrecision(2); if (n >= 2) { say(FALL.closer(t, v.w), after(v.w < GRAIN ? 9 : 6)); ui?.announce?.(HEARD.fell(t)); }
   }
   const up = () => high(store.state.rules, [...guests].filter(r => !r.done).flatMap(r => pathOf(r.start, r.rules ?? store.state.rules)));
@@ -340,7 +361,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
   const show = {
     inset, get playing() { return mode; }, get cam() { return cam; }, get note() { return note; }, get line() { return line; }, get time() { return T; }, get scene() { return demo?.scene?.name ?? null; },
     get demoSim() { return demo?.sim ?? null; },
-    get falling() { return !!dive?.own; }, pair, studio, get landing() { return !!away; },
+    get falling() { return !!dive?.own; }, pair, studio, get landing() { return !!away; }, get dark() { return !!dark; },
     // Falls towards a place, unaided, until the bed is `to` wide. Any touch stops it where it is. Either way the view is then written once.
     fall({ x, y, to = 1e-4, join = false }) { if (mode) show.touched(); here = true; letGo(); plunge({ x, y, to, join }, true); },
     // The page is ready. With starts already there, or own: a link was opened, even one to bare sand, there is no opening.
@@ -383,7 +404,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     tick(seconds) { if (gone) return; do { const dt = Math.min(seconds, 1 / 30); one(dt); seconds -= dt; } while (seconds > 1e-9); },
     // Stops listening and lets go of everything; tick() does nothing afterwards. The sim, store, picture and sound belong to whoever made them.
     dispose() {
-      if (gone) return; gone = true; for (const off of offs.splice(0)) off?.(); deaf(); hand.dispose(); mode = null; film = demo = twins = joined = away = dive = until = null; line = ''; note = null;
+      if (gone) return; gone = true; for (const off of offs.splice(0)) off?.(); deaf(); hand.dispose(); clearTimeout(lift); curtain?.remove(); mode = null; film = demo = twins = joined = away = dive = until = null; line = ''; note = null;
       waiting = []; later = []; leaving = []; shown = []; fresh = []; guests.clear(); ours.clear(); ends.clear(); mine.patches = [];
     },
   };
@@ -415,7 +436,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
       if (asked && mode === null && !store.state.strip && !store.state.held) begin();
     }
     const to = (demo ? demo.sheet : mine).fill; seenFill += Math.max(-1.5 * dt, Math.min(1.5 * dt, to - seenFill)); veil = Math.min(1, veil + dt * 1.6); // no jump when sheets change places
-    freeze(dt); sink(dt); wander(dt);
+    freeze(dt); sink(dt); wander(dt); pass(dt); draw(dt);
     if (until?.()) say('', null);
     camera(dt);
   }
