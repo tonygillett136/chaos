@@ -3982,3 +3982,45 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 21:04: Magnets stills explained: pace .7 was on; stills were named by seconds since the first recorded picture, and the show began 2.9 s after it in the old recording, .3 s in the new. Checked by where the picture moves against where the weight must be. Counts stand; comparison second by second does not. Pace .7 made the first turn worse (.71 to .75 before, 1.25 now), all after it far better. First throw at .6 in the line; stills and film by the show's own clock from now on.
 
 - 01 Jan 21:04: Art director. Forgeries' longer flights: keep; drops faster at film 18 to 28 s, eye to brake more softly at 41.3 s (now stops within half a second), light to fall earlier and more slowly (seen at 41 to 43.5 s). Chaos Game: curling yes; rust opening right direction, a quarter to a third less colour, even fade from 3 to 11 s; near-black at 8 s down from 24 to 6 %.
+
+- 01 Jan 21:05: Forgeries: drops faster (silver one at its river about film second 25 instead of 30), eye brakes over 3.5 s, light falls over 6 s; dry only; count 0 to 75 s and new film queued. Caption test 27 of 27, five planted faults caught.
+
+- 01 Jan 21:06: Mandelbrot .15 part 2 (flight 3) void: drawing size was not .8 throughout (larger steps read as a slow computer). Hint only: window 5.9, 13 px .62, 1 degree, joint and red 0. Runs again with the pace judge off during larger steps; part 1 running since about 21:01.
+
+- 01 Jan 21:06: **Toy slow zoom explained:** at about 100 px/s it lay under the speed (220) from which Ripples' light was held, so slower was worse; the log now counts notches really given. With work25: three starts window 0, 13 px .04, joint 1 (71.9 to 96.4 and 14.95 to 34.66 before). work26: light follows the eye's real speed, held from 65 px/s, whole at 100, from distance .8 inwards; not counted. Tube drawing, three starts: at most 15.1 / .68 / 1 degree .52. Watching Ripples close in without a hand still to count. Flatness figure corrected (sand rests at .127).
+- 01 Jan 21:06: Two rules added to BUILD.md: hand movements really received are logged; drawing size for the whole recording, seconds by the show's own clock.
+
+- 01 Jan 21:08: **Mandelbrot set 3, first true-size count of the opening (part 1, 0 to 63 s, valid, one run): flight 1 far over, window 56.1 in second 11, over in every second from 4 to 16, 13 px 8.66 while moving; flight 2 22.4 / 1.27; before flight 1, 1 degree, joint, red 0.** The 1280 count of the same recording reads 0. All six worlds now have a first true-size count; every one except Toy's show was over somewhere. Lead: light held by the eye's real speed first, then a longer flight 1, longer joining last. World stays closed; app/ never counted there.
+
+
+- 01 Jan 21:09: Forgeries' five ball counts void by the new rule (movements received by the page not logged); repeated with sent against received, two starts, single flick included, on the tightened speed limit.
+
+- 01 Jan 21:10: **Magnets app_w9, visitor's weights from the far edge at true size: a press near the edge in the widest view makes the eye jump (88.7 / 20.37 on the first, 28.5 / 2.68 on the second)**, the land's coloured stripes sweep 300 points in .8 s; weight itself 12.3 / 1.16 wide, 9.7 / .93 near. Probably the same in app/ (older code), not counted. Lead: that move takes at least 4 s, begins at the press, only if needed; the weight may be cut by a third for a second; visitors' weights at pace .7 in large windows with the seconds told from that clock.
+
+- 01 Jan 21:11: Toy work25/26: JAZZ drawing, three starts: window at most 16.7, 1 degree .17, 13 px .93 and .71 at start 0, mostly away from the finger (so probably JAZZ itself seen close in, inferred); all patterns watched without a hand at .35 and .30 written as tickets. Six new page checks pass, five planted faults caught.
+
+- 01 Jan 21:12: **Forgeries' captions on the show's real lands: 18 rounds on the real page and chip, all four sentences said and true every time, none replaced or left out**; drops end 38 to 43 % of the sand's width apart. The old fault in app/ would have been true in content there, perhaps up to a second early (inferred).
+
+- 01 Jan 21:15: Mandelbrot flight 1, reckoned mixes (window / 13 px): as recorded 56.1 / 8.66; light .85 46.5 / 5.67; light .6 20.1 / 1.18; 1.5 times as long 16.1 / 1.06; that with .85 10.4 / .46; joining over .05 s 13.9 / .62; **joining .05 s with light .85 6.8 / .37: chosen by lead** (about 7 points of softness at the edges, only in motion). To be built by the eye's speed for flights and hand alike, then counted.
+
+- 01 Jan 21:17: Magnets app_w10: eye follows a weight only as far as needed, land at most 120 points a second (487 before), one move for a row of presses; visitors' weights at .7 with seconds from that clock. Price: a weight let go at the top or side edge is out of the picture up to .68 s (the old version .38 s, its test never tried such places). **Lead's new rule: out at most .7 s after one press, 2.1 s in a row of five; a press in the opening's first second may leave the start point out for 2.5 s.** Nothing counted yet on this copy.
+
+- 01 Jan 21:18: **Toy app/ show, third visit clean** (180 to 305 s, real clock, alone, full size): 13 px .73, window 9.2, 1 degree and red 0, joint 1. Five passes of the small waves over three visits .69 / .60 / .77 / .73 / .27; everything else at most .10. Show stays open. Four watches next. Mandelbrot set 3 with joining .05 s and light .85 by speed built, in the line (flights 1 and 2, then stills).
+
+- 01 Jan 21:21: **Forgeries' black pictures come from the filming:** eight more in four new films, each while the page's own canvas, read separately, was lit (35 to 63), all at a press or release; the page was never dark. Run-on in the films: normal 24 degrees, rests 1.15 s after letting go; fast 20 degrees, 2.15 s; pressed again stops in .2 s; held hand 12 degrees, .6 s. Ball at most .173 rad/s over several pictures. Art director has the films.
+
+- 01 Jan 21:22: Art director: Forgeries' ball now reads as weight (normal and fast stroke); open: in the held stroke it slows from 68 to 15 points a second while the hand still moves evenly; builder to explain before the count.
+
+- 01 Jan 21:24: tools/shadow.py (from Forgeries' builder) finds names imported and declared again in the same file. Lead ran it over app/: besides the known `may` in forgeries/world.js only local or shader-text cases, read one by one; no second fault of that kind. Forgeries' ball: brake in the held stroke was the end of its turn at 1.2 rad; now 1.6, slows in the last .08; runs down more gently.
+
+- 01 Jan 21:24: Forgeries' ball: **turned far, the mirror seam comes to the middle and the land reads as a face** (art director, seen by lead in earlier stills too). Lead takes back 1.6 rad: the turn of hand, run-on and sway ends while the seam is well off the middle; stills at five angles each side; ball counts wait for it. A different far half is for set 5.
+
+- 01 Jan 21:26: **Art director: Attractors' trail .27 far / .16 near accepted**, on condition that all five pinches pass by true size; brush-like edges are there with the short trail too. Next set: looser edges at 31 and 38 s, hide the even steps in the trail at 5 s. 
+
+- 01 Jan 21:27: **Magnets opening with the first throw at .6, others .7, 164 points, true size, 36 s: inside every limit** (13 px .85 in seconds 3 to 4, then .62; 1 degree .17; window 9.7; red 0), before the rule 2.55 / 1.22 / 24.8. Two more runs of the first 9 s; lead: stands if the worst is at most .9. Phone's land moves .24 of the width a second (.047 in the big window): to be counted before release.
+
+- 01 Jan 21:28: Forgeries' ball: seam in the middle at 1.57 rad, end set at 1.318 (a quarter radius off); rest position at most .5 instead of .8, so the hand has at least .82 rad one way and 1.82 the other (lead chose B of three). Ball counts and films follow on that copy.
+
+- 01 Jan 21:28: **Chaos Game y69 by true size, 0 to 187 s, one run: inside every limit, big fern included** (fern under 16.3 / .5; 156 to 158 s 16.3 / 1.06 while the eye moves at 87 px/s and more; joint, 1 degree 0, red .02). Art director: opening yes at a quarter less colour; fern not yet, 36 to 45 % of the picture nearly black from 88 to 97 s: lift only the wall's dark side, under 15 %.
+
+- 01 Jan 21:30: Chaos Game y70: wall comes back within 2 s of the last grain while the lamp stays low (mend for the near-black at the fern); dry 11 of 11 and 46 of 46; 76 to 247 s and all changes queued; y69's count kept for 0 to 76 s, where nothing changed.

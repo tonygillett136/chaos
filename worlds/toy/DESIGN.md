@@ -482,3 +482,17 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 **Small steps (later the same evening).** The engineer read the recordings again for a screen of 2560 x 1440, where a flash covers a smaller part of a larger page. One notch of the wheel in and out by turns, close in on Ripples, came to a window of 26.4 % (limit 25). One notch is so short that the eye goes it at its slow 60 px a second, and that movement was never told to the part that holds the light. Now it is, and for 1.2 s after a turn the light is held from 25 px a second, whole at 50 (`BACK`). A turn counts only when the movement before it is less than 1.2 s old.
 
 **Slow notches in one direction.** On Tube the light came and went with them: with a notch every .8 s it changed 9 times in 8 s. Now light that is once held stays held until the notches or presses have stopped for 1.5 s (`STEPS`); a finger that drags is left out of this. Checks: `ONLY=turns`, 6 in all. Faults: `turn_steps`, `notch_pulse`, both noticed.
+
+### Counted at the size of a large screen, close in (1 January, night; not installed yet)
+
+**The sand under a finger sinks** (`SINK`, `SOFT` in `table.js`). On Tube, quick small strokes close in came to a window of 29.3 % (limit 25) and a 13 px patch of 2.39 % (limit 1) at 2560 x 1440, density 2. Stills picture by picture showed why: a hill under the finger vanished in one picture, and its shadow with it, or the shadow of the hill behind fell there at once. Now swept sand of the quick patterns sinks within a third of a second. Same start afterwards: 12.8 and .27. Ripples takes its stroke at once, as before.
+
+**The light follows the speed of the eye close in** (`NEAR` and `broad` in `stage.js`). A grain is about 12 pixels of the large screen at the nearest view, close to the 13 of a patch that is counted. Left and right arrow by turns gave a window of 70.7 % there, and zooming in slowly 71.9 to 96.4 %. From distance .8 inwards the waves are held from 65 pixels a second, whole at 100; at 1.1 and farther as before (220 and 360). Within the first half second of a movement the speed is taken over the time that has passed.
+
+**A quick start waits for the light** (`GATHER`). Arrows, + and -, and the wheel set off at once at 60 pixels a second and gather speed over .35 s as the light comes on. Close in the picture goes 750 pixels a second at most, farther out 1500. A drag stays under the finger and cannot wait.
+
+**Without the held light it does not work.** With the new speeds and the light switched off, arrows by turns came to 88.2 % and a held arrow to 100 %.
+
+**A count that misled.** The slow zoom looked clean in a probe and red in the count. The page was slow in the count and skipped about half of the notches, so the zoom was slower there, and slower was worse. The log now gives the number of notches really sent.
+
+**Checks:** `ONLY=near` in `truth.mjs`, 6. Faults `near_wide`, `quick_start`, `swift_late`, `sink_none`, `press_hard`, all five noticed.

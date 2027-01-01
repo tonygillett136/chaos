@@ -645,3 +645,11 @@ Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to
 **The trail follows the eye's distance (1 January, 21:00, in the draft).** .27 s from afar, .16 s close by (between 1.36 and 1.285 from what the eye looks at), never changing faster than all the way in three seconds; everywhere but over the flying sand .16. Reason: from afar fine bands flash in seconds 4 to 10 and the long trail is what helps there; close by it turned the edges into bristles (art director). Reckoned at 13 px: pinch 1 .33, 2 .10, 3 .31, 4 .15 %. True size at .13 and .16 had read 4.11, 1.62, 1.20 and .96 %.
 
 "Most grains ..." stays at about 52 s: at 48 s the colours still lie in broad bands (art director). `trail.mjs` (new) keeps both: the trail's rule, and two neighbours in three parted at that moment in every pinch (66.7 to 71.3 %). `tour.mjs` runs 1300 s (1150), for fewer pinches fit.
+
+**The art director accepts the trail (1 January, 21:30): .27 s from afar, .16 s close by, not .3.** If .27 fails the count: slow the opening, do not lengthen the trail. The bristles are there with .16 too. Judged from stills, not in motion.
+
+What the sentence counts: neighbours are two grains .01 model units apart when the cloud is let go; parted means more than 5 units apart (the shape is about 42 tall). 4,000 pairs in each pinch: 66.7, 69.4, 69.9, 70.1 and 71.3 % at 51.6 s, sand time 7.75.
+
+Pinch 5 at true size on the copy before: 1.72 % at 13 px, seconds 4 to 6; reckoned with this mend .17. A visitor's sand poured at the spot of pinch 4, before the mend: .85.
+
+**For the next set (art director):** break up the regular rows of grains, so that edges at 31 and 38 s look like loose sand and not like a brush; at about 5 s the trail shows as evenly spaced steps in the gold arm and the green bowl, with every length: more steps in between, or uneven ones.
