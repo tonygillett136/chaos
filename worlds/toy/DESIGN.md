@@ -495,4 +495,6 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **A count that misled.** The slow zoom looked clean in a probe and red in the count. Both gave the same number of notches, but on a screen of density 2 the count's notch reaches the page as half a notch (`deltaY` -50, not -100, read in the page). So the zoom was slower in the count, and slower was worse. The log now gives the number of notches really sent, and `NOTCH` chooses whole or half ones.
 
+**The nearest view is .45 for every pattern (was .30).** Watched without a hand from .30, at true size, Ripples (window 81.8 %, 13 px 23.7 %), Tube (40.3, 3.36) and JAZZ (41.8, 6.06) were over the limits of 25 and 1. Sliding less, softer shading between beads, less light and a slower wave did not mend it in Ripples. Ripples at .45 is clean from three starts. What is lost: on a screen of 2560 x 1440 points a bead in the middle of the picture is 4.8 points wide, and was 7.2 (computed from the camera and the size of a grain). The last quarter of the way in gets slower and slower, so that a pinch does not stop dead. Checks: `ONLY=nearest`, 4; faults `nearest_none`, `nearest_show`, `nearest_rule`, `nearest_link`, `nearest_bump`.
+
 **Checks:** `ONLY=near` in `truth.mjs`, 6. Faults `near_wide`, `quick_start`, `swift_late`, `sink_none`, `press_hard`, all five noticed.

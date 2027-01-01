@@ -4104,3 +4104,43 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 22:50: **Toy work26: Ripples watched at the new nearest view .45 clean from four starts of 24 s** at true size: 6.8 / .12, 5.6 / .10, 4.7 / .06, 0 / .06 (full size held not logged for the fourth); waves crossed the near corner each time. 13 checks green, 12 planted faults caught; six cases of changes clean, to be repeated on the final files.
 
 - 01 Jan 22:50: Chaos Game y72, going close at true size: seconds 7, 12, 20, 30, 45 inside (at most 11.6 / .64); **second 1 far over, 97 / 59, red 1.5**: the fern is still rolled up and the eye ends inside it. y73: no closer than .9 until the fern is open; no wind close in (it swept whole leaves past the eye after 20 s). Phone eye back to its old limit of 25 px/s and slower, 19.1. All to be counted.
+
+- 01 Jan 22:51: Pushed 831a865. Magnets: press from close up at the near edge clean from three starts (7.5 / .39 at most); one single weight from close up still 1.60 at 13 px at the pace of .6: cause to be located, then one try (calmer metal or another). app_w13: whole show at .6, opening 121 s (109 before), tests 226, 11, 9, 15 green. Forgeries' builder had slept since 22:06 with finished tickets; woken.
+
+- 01 Jan 22:51: Mandelbrot hand: dissolve reckons clean both ways (one halving in .8 to 1 s, 0 everywhere; ten halvings 8 to 10 s), first browser run queued, then count and films of both hands. Calmer sand dropped. Today's hand: two fingers at 2.8 halvings a second at most (3.2), sharp again after .2 s (.3), to be counted.
+
+- 01 Jan 22:52: **Toy work26: Tube and JAZZ merely watched at .30 are over** at true size (40.3 / 3.36 and 41.8 / 6.06; JAZZ at .35 17.9 / .48). One nearest view of .45 for every pattern (lead agrees). Next: Tube, JAZZ, SQUARES, then the rest at .45. Builder's guess 15 to 20 tickets to the freeze. Ripples' fourth start void (full size not logged), three valid. Magnets: the last weight over flashes on the slope of the blue hill 2.1 to 3.9 s after the press, eye already at rest; eight recordings with one thing changed each.
+
+- 01 Jan 22:53: Magnets app_w12: press in the opening's first second clean, 7.1 / .64, 1 degree .17 (.89 before); with the press from close up at the near edge (7.5 / .39) both exceptions to the follow's limit now rest on a count (one run each).
+
+- 01 Jan 22:54: Toy work26: nearest view .45 for every pattern; a bead there 4.8 points wide at Tony's size (7.2 at .30, 2.6 in the normal view, calculated). Attractors: art director accepts the long trail on the butterfly's tree from stills; fault in old and new: the sentence 'This tree ...' comes while the tree lies cut off in the corner under it.
+
+- 01 Jan 22:54: Forgeries' show, 0 to 82 s by true size, one run: 16.5 / .62, 1 degree, joint, red 0 (builder's figures; second 45 steady at .60, .66, .62 in three recordings). Changed again from second 53 on so that the eye slows only once; counted again, then by the engineer.
+
+- 01 Jan 22:55: **Forgeries' ball settled by the art director from stills: ends at .9 to the right, 1.0 to the left, rest at .5**; films and counts may start. New fault in the show film, its seconds 30 to 37: as the light falls the bright sand goes flat and grey (brightest 1 % from 241 to 150 while the middle stays); light is to fall evenly for lit and shaded sand, or stop at the 30 s level; then a new count.
+
+- 01 Jan 22:56: Mandelbrot: the dissolve runs in the page (1280x720 trial): a notch flies as before, 16 notches in give 5 dissolves, out 7, each begins within .2 s and ends exactly on its view. Next: count at true size, then films of both hands. 'FL is not defined' once, probably the test (to be confirmed by the count).
+
+- 01 Jan 22:57: Toy app/, pressed at .62 in the small waves, true size: Eat 3.3 / .14, NLUKY 3.8 / .14, red and 1 degree 0. All four open patterns now counted from there; Tube from the maze (toy_close3) is the last before the advice to press early can go.
+
+- 01 Jan 22:59: **Toy work26 at the new nearest view .45, watched, true size**, one start of 20 s each: Tube 1.2 / .04, JAZZ 2.4 / .06, SQUARES 0 / .04 (at .30 40.3 and 41.8 in the window). Second starts and 15 more patterns follow.
+
+- 01 Jan 23:03: Attractors p18/p19: pinch 2 .21, pinch 5 .27 (13 px; .37 and .69 on p17), red 0. Aim of the eye at the simpler tree right; sentence now 'Here a much simpler rule draws a tree that splits in a similar way.' Toy's pair of Tube at .30 and .45 accepted by the lead.
+
+- 01 Jan 23:03: Attractors p18, true size, one run each (builder's figures): **flight to the simpler tree 0 / .10** (34 / 2.31 on p17), tree and back 4.7 / .23, tiny change on and off 3.3 / .37; highest so far .66 after 'Change one number' in the opening and .73 once in four after 'More' early in the show: depends on the moment, to be repeated.
+
+- 01 Jan 23:04: Chaos Game: going close at second 0, the fern still rolled up, clean on y73 (0 / 0, red 0; 97 / 59 on y72). Three other moments void (coarser picture while running ahead), 15 cases again with full size held. Leaving: no jump of the plant; a small jerk of the wind mended; the eye set off with a jolt of 49 px in the first game close in, 10 to 11 in y74. 'sides' 19 of 19 at the old limit.
+
+- 01 Jan 23:05: Forgeries' show gshow_lit4, 0 to 82 s, counted by builder and engineer: **seconds 73 and 74, the bend, too near the limits** (18.2 / 1.52 and 24.0 / 2.12; inside only because the eye moves at 61 to 68 px/s); before the bend at most .68. Light rose again during the bend; now held at .70 until the ball is round (gshow_lit5, 0 to 86 s, queued).
+
+- 01 Jan 23:07: **Toy app/, Tube pressed in the maze at .62: up to 1.16 at 13 px while the view glides out** (engineer, toy_close3; standing limit 1, moving case open until the speed is known). Advice to choose the card soon after opening stays. work26: Tube at .45 second start 1.4 / .04.
+
+- 01 Jan 23:08: **Mandelbrot, zoom by dissolves, first true-size count** (trial copy, one run): two fingers 0 / 0, slow in 3.1 / .14 (8.1 halvings in 9 s), one notch in 4.3 / .35; slow out over in its first two seconds 30.9 / 2.47, then 0: probably the first sharp notch before the dissolves begin. Mend: that one flight joined; films of both hands next, then the recount.
+
+- 01 Jan 23:09: **Magnets app_w12: three quick presses over** at true size, two starts: 19.1 / 2.39 and 17.0 / 1.47, about 3 s each, in narrow strips along the tracks (places change 7 to 14 times in 1.6 s). Fewer weights alone will not do; the weight itself comes first. Eight comparison recordings (ball, shadow, string, lamp spot, metal) again, the first ticket was lost to a script fault.
+
+- 01 Jan 23:11: Magnets app_w12: four quick presses .83 (start A, where three gave 2.39 with the same first weights) and 1.89 (start B): **one run per case may not be enough in this world**, good figures included; each to be counted three times on the frozen files. Without string and pin the close-up weight still reaches 1.31 (1.60): not the main cause. Ball, shadow and hill next.
+
+- 01 Jan 23:13: Magnets, why 2.39 and .83 from the same start: the fourth press sends the eye another way (round to the left with three weights, almost straight up with four); 497 against 137 squares flash at the peak, so not a matter of the threshold. Inferred by the builder: the sideways movement adds to the weight's own flicker. Aim for a mend now: .5 or less as counted and under .7 with a 10 % smaller change of light. Lead: the weight first; the eye without going round is to be calculated, built only if the weight's mend is not enough.
+
+- 01 Jan 23:15: Magnets: the sideways path cannot be the only cause (four presses, start B: no sideways movement, 1.89). The eye that only draws back, calculated on four cases: land faster (139 points a second for 106 to 120), rest later, magnets smaller: **kept in reserve, not built.** A run of start A with three weights on the other run's path is queued as the direct test.

@@ -659,3 +659,9 @@ Pinch 5 at true size on the copy before: 1.72 % at 13 px, seconds 4 to 6; reckon
 **Changes by a visitor, same copy, from before the press.** Over: butterfly's tree to simpler tree 2.31 % and window 34 %, seconds 13 and 14 (the eye flies close past the spinning sand, and the trail was short there); six rules in six seconds 1.22 % at 13 px. All others inside, highest: the butterfly's tree .96.
 
 **Mended in the next copy:** the trail is long too over the butterfly's tree and as long as Lorenz's sand is in the air; sand that is let go flies on at .1, not .2. Reckoned with the long trail, tree to tree: .23 %, window 2.1 %.
+
+**Copy `p18`, true size (1 January, 23:00), 13 px:** tree to tree .10 % (window 0), butterfly's tree and back .23, two grains and off .37, pinch 5 .27, pinch 2 .21. "More" pressed about a second into the recording: .73, .15, .12 and .08 in four runs, so the moment matters.
+
+**The art director accepts the long trail over the butterfly's tree and the slower falling sand**, no softer than that. The trail changes back between 9 and 12 s after the press; on empty ground neighbouring seconds then differ by .4 of 255, so nothing jumps.
+
+**Two sentences changed (`p19`, words only):** "This tree comes from a much simpler rule ..." stood beside the old tree, which the hand was just clearing away; the new one is poured from about 5 s on. Now "Here a much simpler rule draws a tree that splits in a similar way." and "Here a very simple rule draws a tree. The rule can also become chaotic."

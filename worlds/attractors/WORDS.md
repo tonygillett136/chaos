@@ -159,8 +159,8 @@ ${times} is "one height" or "two different heights". Numbers up to twelve are wr
 
 | When | Old words | New words |
 |---|---|---|
-| Opened from the flying sand | One dial, turned slowly. | This is the logistic map, a very simple rule that can also become chaotic. The growth rate, r, rises from left to right. |
-| Opened from the tree of rho | The simplest rule that splits like this. | This is the logistic map, a much simpler rule that splits in a similar way. |
+| Opened from the flying sand | One dial, turned slowly. | Here a very simple rule draws a tree. The rule can also become chaotic. |
+| Opened from the tree of rho | The simplest rule that splits like this. | Here a much simpler rule draws a tree that splits in a similar way. |
 | First split (stands 1.4 s) | One answer becomes two. | One value splits into two. |
 | Second | Then four. | Two split into four. |
 | Further | Eight, sixteen, faster and faster. | Each branch splits again and again. |

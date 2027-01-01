@@ -9,9 +9,9 @@ go(){ out=c_$1.txt; python3 ../../tools/slot.py --first --safety --max 390 -- /b
 H="node hand.mjs attractors"
 # Toy on app/: every way in which sand is laid again (coordinator, 1 January, 19:40). The first laying after loading is in show.mjs from the first picture on, and read 0 in seconds 0 to 12
 # The card pressed while the show stands closest, .62 (coordinator, 1 January, 22:35): part 2 (small waves) and part 1 (maze)
-( go toy_close1 "export FINE=1 BIG=1 READY=4 SECS=42; AT=2:3 CHANGE='{\"close small Tube\":[[1,\"More\"],[2,\"Tube\"]],\"close small Hodge\":[[1,\"More\"],[2,\"Hodge\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close1.txt
-( go toy_close2 "export FINE=1 BIG=1 READY=4 SECS=42; AT=2:3 CHANGE='{\"close small Eat\":[[1,\"More\"],[2,\"Eat\"]],\"close small NLUKY\":[[1,\"More\"],[2,\"NLUKY\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close2.txt
-( go toy_close3 "export FINE=1 BIG=1 READY=4 SECS=42; AT=1:3.6 CHANGE='{\"close maze Tube\":[[1,\"More\"],[2,\"Tube\"]]}' node hand.mjs toy; AT=2:3 CHANGE='{\"close small Spirals\":[[1,\"More\"],[2,\"Spirals\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close3.txt
+# toy_close1 to 3 are in (23:05). Tube pressed in the maze read 1.16 % at 13 px and .87 % at 1 degree: two more moments of it, then the other three open cards from the same moment of the maze
+( go toy_close4 "export FINE=1 BIG=1 READY=4 SECS=24; AT=1:3.0 CHANGE='{\"close maze Tube b\":[[1,\"More\"],[2,\"Tube\"]]}' node hand.mjs toy; AT=1:4.4 CHANGE='{\"close maze Tube c\":[[1,\"More\"],[2,\"Tube\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close4.txt
+( go toy_close5 "export FINE=1 BIG=1 READY=4 SECS=24; AT=1:3.6 CHANGE='{\"close maze NLUKY\":[[1,\"More\"],[2,\"NLUKY\"]],\"close maze Hodge\":[[1,\"More\"],[2,\"Hodge\"]],\"close maze Eat\":[[1,\"More\"],[2,\"Eat\"]]}' node hand.mjs toy" ); python3 near.py c_read_toy_close5.txt
 # "Try the Game of Life" in NLUKY: cut off in big_showme1 when its 390 s were up (1 January, 20:08)
 ( go toy_life "export FINE=1 BIG=1 READY=5 SECS=18 CHOICES=ask FROM=9; PATTERN=NLUKY node hand.mjs toy; PATTERN=Tube node hand.mjs toy" ); python3 near.py c_read_toy_life.txt
 ( go toy_starts "export FINE=1 BIG=1 READY=8; SECS=22 STARTS=1 node hand.mjs toy 'restart every 7 s,away and back'; SECS=12 STARTS=1 node hand.mjs toy 'restart quick'" ); python3 near.py c_read_toy_starts.txt

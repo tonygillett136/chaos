@@ -1,0 +1,4 @@
+[slot] waited 595 s
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 14.5
+    the show at part, second, distance: show 1 3.00 0.655
