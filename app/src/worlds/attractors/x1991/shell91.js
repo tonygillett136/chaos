@@ -11,8 +11,12 @@
 //   an engine sets idle while its picture is finished and nothing is left to do,
 //   still: true when there is nothing to stop or step; an engine may carry its own size: [w, h] and may change it, and tall: true asks
 //   for pixels a fifth taller than wide, as 320 by 200 pictures had on their screens,
+//   colours: { program: its name in colours91.js, every(g, delay): turns between two steps of the colour cycling, delay: where that delay starts, if comma and full stop
+//     change it, still: true where the cycling is left out because the picture would flash, may(g): false while new colours have to wait for the picture, drawn(g): how often the picture was begun again },
 //   spot(x, y): the key a place in the picture stands for, click(g, x, y, right): anything else a click does
 import { click as tapOrClick } from '../../../engine/text.js';
+import { Slower91, SLOWER } from './slower91.js';
+import { Colours91, Shown91, BUTTONS, ROWS, MOVES, NOTE, LEFT, MOVE, isKey } from './colours91.js';
 
 const PACES = [['A slow PC of 1991', 0.3], ['A fast PC of 1991', 1], ['Ten times faster', 10], ['As fast as possible', 0]];
 const CSS = `
@@ -54,35 +58,40 @@ export function createShell91({ root, onClose = null, spec }) {
   const canvas = h('canvas', { width: W, height: H, tabIndex: 0, role: 'application', 'aria-label': spec.label });
   const view = h('div', { className: 'x91-view' }, canvas), ctx = canvas.getContext('2d', { alpha: false }); let small = false,  img, px; const pal = new Uint32Array(256);
   const cut = () => { img = ctx.createImageData(W, H); px = new Uint32Array(img.data.buffer); }; cut();
-  let g = null, raf = 0, last = 0, budget = 0, speed = 1, crop = 0, opener = null, said = '', named = null, colours = null, dead = false;
+  let g = null, raf = 0, last = 0, budget = 0, speed = 1, crop = 0, opener = null, said = '', named = null, colours = null, dead = false, turns = 0, delay = 0, drawn = 0;
+  const shown = new Shown91(spec.colours?.still && !spec.colours.may ? 1000 : 0); let paints = null, base = null; const slower = new Slower91(spec.counted), calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-  const press = (key, shift = false) => { if (!g) return; g.key(key, shift); if (g.stopped) g.turn(); };
+  const press = (key, shift = false) => { if (!g) return; if (paints && (key === 'Alt+Y' && (calm.matches || spec.colours.still) || paints.key(key))) return;
+    if (spec.colours?.delay !== undefined && (key === ',' || key === '.')) { delay = key === '.' ? delay >> 1 : delay < 16384 ? delay * 2 || 1 : delay; return; }
+    slower.key(key, performance.now()); g.key(key, shift); if (g.stopped) g.turn(); };
   const btn = (text, fn) => h('button', { type: 'button', onclick: fn }, text);
   const pick = (label, options, fn, aria = label) => { const s = h('select', { 'aria-label': aria, onchange: () => fn(s.value) }, options.map(([t, v]) => h('option', { value: v }, t))); return { s, row: h('label', {}, label, s) }; };
-  const lists = spec.lists.map(l => ({ ...l, ...pick(l.label, l.options, v => { if (g) { l.choose(g, v, press); if (g.stopped) g.turn(); } }, l.aria) }));
+  const lists = spec.lists.map(l => ({ ...l, ...pick(l.label, l.options, v => { if (g) { slower.soon(performance.now()); if (!l.counted) slower.set(); l.choose(g, v, press); if (g.stopped) g.turn(); } }, l.aria) }));
   const stop = btn('Pause', () => press(' ', g.stopped)), pace = pick('Speed', PACES.map(([t], i) => [t, i]), v => { speed = PACES[v][1]; budget = 0; }); pace.s.value = 1;
   const row = h('div', { className: 'x91-paper x91-row' }, [lists.map(l => l.row), spec.still ? null : [stop, btn('One step', () => { if (!g.stopped) press(' '); press(' '); })],
     spec.buttons.map(([t, fn]) => btn(t, () => { fn(g, press); })), btn('Restart', () => begin(opened)), pace.row, btn('Close', () => shut())].flat(2).filter(Boolean));
   const fold = (title, ...body) => h('details', {}, h('summary', {}, title), h('div', { className: 'x91-body' }, ...body));
   // A touch screen has no keys, so there each row carries buttons that do what the keys did. A row without them is about something the page already has a button for.
-  const touch = tapOrClick() === 'tap', rows = spec.keys.filter(k => !touch || k[2]), cell = ([names, , press2]) => !touch ? names : typeof press2 === 'string' ? press2 : press2.map(([t, k, shift]) => btn(t, () => press(k, shift)));
+  const touch = tapOrClick() === 'tap', rows = [...spec.keys, ...(spec.colours ? [...ROWS, ...(spec.colours.still ? [] : [MOVES]), ...(spec.colours.delay === undefined ? [] : [['Comma, full stop', 'Make the colours move slower or faster']])] : []), ['Esc, Alt X', 'Close this screen']].filter(k => !touch || k[2]), cell = ([names, , press2]) => !touch ? names : typeof press2 === 'string' ? press2 : press2.map(([t, k, shift]) => btn(t, () => press(k, shift)));
   const keys = fold(touch ? 'The keys of 1991, as buttons' : 'Keys', h('p', { className: 'soft' }, touch ? 'These buttons do what the keys did.' : 'Click the picture first, and then these keys work.'),
     h('table', { className: touch ? 'x91-touch' : '' }, h('tbody', {}, rows.map(k => h('tr', {}, h('td', {}, cell(k)), h('td', {}, k[1]))))));
+  const moving = btn('', () => press('Alt+Y')), tint = !spec.colours ? null : fold('Colours', h('p', { className: 'soft' }, spec.colours.still ? LEFT : NOTE),
+    [...BUTTONS, ...(spec.colours.delay === undefined ? [] : [['Slower', ','], ['Faster', '.']])].map(([t, k]) => btn(t, () => press(k))), moving);
   const faults = fold(`Faults of the 1991 program that we kept (${spec.faults.length})`, h('dl', {}, spec.faults.map(f => [h('dt', {}, f.name), h('dd', {}, f.text)])));
   const about = fold('How close is this to the original?', spec.about.map(t => h('p', {}, t)));
   const status = h('span', { role: 'status' }), note = h('div', { className: 'x91-paper x91-note' });
   const side = h('div', { className: 'x91-side x91-paper' }, h('div', { className: 'x91-head' }, h('h2', {}, spec.title),
     h('p', { className: 'soft' }, 'By Josh Gordon, Rudy Rucker and John Walker, for Autodesk. From James Gleick\u2019s CHAOS: The Software. ',
-      h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source code'), ', GPL version 3.')), keys, faults, about);
+      h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source code'), ', GPL version 3.')), keys, ...(tint ? [tint] : []), faults, about);
   el.append(h('style', {}, CSS), h('div', { className: 'x91-in' }, h('div', { className: 'x91-main' }, view, row, note), side)); root.append(el);
 
   let opened;
-  function begin(what) { opened = what; g = spec.start(what); W = 0; budget = 0; named = null; said = ''; colours = null; }
+  function begin(what) { slower.begin(performance.now()); if (what && !spec.smooth?.(what)) slower.set(); opened = what; g = spec.start(what); paints = null; turns = 0; delay = spec.colours?.delay ?? 0; W = 0; budget = 0; named = null; said = ''; }
 
   canvas.addEventListener('keydown', e => {
     if (!g || e.metaKey || e.ctrlKey) return;
     if (e.altKey && e.code === 'KeyX') { e.preventDefault(); return shut(); }
-    const k = e.code === 'Space' ? [' ', e.shiftKey] : spec.keyOf(e);
+    const k = e.code === 'Space' ? [' ', e.shiftKey] : spec.colours?.delay !== undefined && !e.altKey && (e.key === ',' || e.key === '.') ? [e.key] : spec.colours && isKey(e) ? [isKey(e)] : spec.keyOf(e);
     if (k) { e.preventDefault(); press(...k); }
   });
   el.addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); shut(); } e.stopPropagation(); });
@@ -101,19 +110,31 @@ export function createShell91({ root, onClose = null, spec }) {
     if (g.stopped || g.idle) budget = 0;
     else if (speed) { const each = spec.pace(g) / speed; budget += dt / each; for (let n = 0; budget >= 1 && !g.stopped; n++) { budget--; g.turn(); if (!(n & 15) && performance.now() > until) { budget = 0; break; } } }
     else while (performance.now() < until) for (let i = 0; i < 16 && !g.stopped; i++) g.turn();
-    paint(); sync();
+    if (spec.colours && !spec.colours.still && !g.stopped) turns += dt * (speed || 30) / spec.pace(g);                       // the colours go on moving when the picture is finished
+    paint(now); sync();
   }
-  function paint() {
+  // New colours wait here until they may be shown: see the limit on flashing in colours91.js.
+  function tints(now) {
+    const own = spec.palette(g); if (!spec.colours) return own;
+    if (!paints) { paints = new Colours91(spec.colours.program, own); base = own; } else if (own !== base) { base = own; paints.begin(own); }
+    if (calm.matches) paints.spin = 0;
+    const begun = spec.colours.drawn?.(g); if (begun !== drawn) { drawn = begun; if (paints.anew) paints.chance(); }
+    if (!paints.spin) turns = 0; if (shown.at(paints, !spec.colours.still && turns >= spec.colours.every(g, delay), now, spec.colours.may && (() => spec.colours.may(g)))) turns = 0;
+    return shown.now;
+  }
+  function paint(now) {
+    if (slower.holds(speed, now)) return;
     const [w, q] = g.size || spec.size; if (w !== W || q !== H) { W = w; H = q; cut(); fit(); }
-    const p = spec.palette(g);
+    const p = tints(now);
     if (p !== colours) { colours = p; p.forEach((c, i) => { pal[i] = 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16); }); }
     for (let i = 0; i < px.length; i++) px[i] = pal[g.fb[i]];
     ctx.putImageData(img, -crop, 0);
   }
   function sync() {
     const t = g.stopped ? 'Pause' : ''; if (stop.dataset.at !== t) { stop.dataset.at = t; stop.textContent = g.stopped ? 'Play' : 'Pause'; }
+    if (tint) { const m = MOVE[paints.spin]; if (moving.textContent !== m) moving.textContent = m; moving.hidden = calm.matches || !!spec.colours.still; }
     for (const l of lists) { const v = String(l.value(g)); if (l.s.value !== v && document.activeElement !== l.s || l.s.dataset.v !== v) { l.s.value = v; l.s.dataset.v = v; } }
-    const f = spec.faults.find(q => q.near?.(g)) || null, s = spec.state(g), id = f ? f.id : '';
+    const f = spec.faults.find(q => q.near?.(g)) || null, s = spec.state(g) + (slower.slow(speed) ? ' ' + SLOWER : ''), id = f ? f.id : '';
     if (s === said && id === named) return;
     if (s !== said) status.textContent = said = s;
     if (id !== named) { named = id; note.replaceChildren(h('p', { className: 'soft' }, status), ...(f ? [h('p', {}, h('b', {}, f.name), f.text)] : [])); }

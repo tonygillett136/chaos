@@ -1,0 +1,30 @@
+[slot] waited 362 s
+app_cg4 show, 5 s {"without a loss [mean, % far off]":[33.6,31.9],"first after the loss":[33.22,31.3],"errs":[]}
+app_cg4 fern turning into the next shape, 102.5 s {"without a loss [mean, % far off]":[18.99,16.8],"first after the loss":[19.79,17.3],"errs":[]}
+app_cg4 later round, 192 s {"without a loss [mean, % far off]":[6.31,4.7],"first after the loss":[6.59,5.1],"errs":[]}
+app_cg4 triangle chosen {"without a loss [mean, % far off]":[4.21,3.3],"first after the loss":[4.63,3.8],"errs":[]}
+app_cg4 one grain {"without a loss [mean, % far off]":[6.31,2.6],"first after the loss":[4.81,2.2],"errs":[]}
+app_cg4 inside a leaf {"without a loss [mean, % far off]":[16.78,13.9],"first after the loss":[16.18,13.4],"errs":[]}
+app_cg5 show, 5 s {"without a loss [mean, % far off]":[33.55,31.8],"first after the loss":[32.99,31],"errs":[]}
+app_cg5 fern turning into the next shape, 102.5 s {"without a loss [mean, % far off]":[13.96,11.3],"first after the loss":[14.28,11.9],"errs":[]}
+app_cg5 later round, 192 s {"without a loss [mean, % far off]":[7.7,6],"first after the loss":[6.89,5],"errs":[]}
+app_cg5 triangle chosen {"without a loss [mean, % far off]":[5.35,4.4],"first after the loss":[5.08,4],"errs":[]}
+app_cg5 one grain {"without a loss [mean, % far off]":[6.29,2.6],"first after the loss":[4.93,2.2],"errs":[]}
+app_cg5 inside a leaf {"without a loss [mean, % far off]":[17.06,15.3],"first after the loss":[16.82,15.3],"errs":[]}
+open, 3 s {"graphics MB, objects":[130.3,18],"heap used, arrays MB":[2.9,1.6],"elements":328,"listeners":16}
+shapes in the list 50
+all shapes, round 1 {"graphics MB, objects":[130.3,18],"heap used, arrays MB":[3.5,1.6],"elements":331,"listeners":16}
+all shapes, round 2 {"graphics MB, objects":[130.3,18],"heap used, arrays MB":[3.7,1.6],"elements":331,"listeners":16}
+all shapes, round 3 {"graphics MB, objects":[130.3,18],"heap used, arrays MB":[3.7,1.6],"elements":331,"listeners":16}
+30 surprises, 1 {"graphics MB, objects":[126.3,18],"heap used, arrays MB":[4.4,2],"elements":331,"listeners":16}
+30 surprises, 2 {"graphics MB, objects":[126.3,18],"heap used, arrays MB":[4.6,2.1],"elements":331,"listeners":16}
+the show, minutes 7 {"graphics MB, objects":[126.3,18],"heap used, arrays MB":[4.6,16.8],"elements":332,"listeners":16}
+the show, minutes 13 {"graphics MB, objects":[126.3,18],"heap used, arrays MB":[4.7,16.8],"elements":332,"listeners":16}
+the show, minutes 20 {"graphics MB, objects":[126.3,18],"heap used, arrays MB":[4.7,16.8],"elements":332,"listeners":16}
+the show, minutes 27 {"graphics MB, objects":[126.3,18],"heap used, arrays MB":[4.7,16.8],"elements":332,"listeners":16}
+errs [[],[]]
+empty page [MB, objects, listeners] [0,0,14]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,14,0,0],["sound",0,0,14,0,0],["two plants",0,0,14,0,0],["a leaf held",0,0,14,0,0],["more",0,0,14,0,0],["link",0,0,14,0,0],["one grain",0,0,14,0,0],["being mended",0,0,14,0,0],["no device",0,0,14,0,0],["reading back",0,0,14,0,0],["copied a moment ago",0,0,14,0,0]]
+heap before, after [[2.4,1.6],[3.5,17.8]]
+errs [[],null]
+done

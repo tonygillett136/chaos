@@ -1,0 +1,19 @@
+// Does any way a visitor has make the picture flash? A flash: the light of one place goes up and down again by a tenth of full brightness or more. On the processor; light.mjs says what is left out.
+// The limits: at no place more than two a second on average over the bed, at most 5 places in 100 over two in the worst second and 1 in 100 over three.
+// nice -n 10 node app/tests/toy/flash.mjs   ONLY=Hodge,keys   APP=<another copy's src/worlds/toy/>: an unmended one must fail
+import{createStage,PRESETS,begin,fakeSim,device,eye,counter}from'./light.mjs';
+const only=process.env.ONLY?.split(',').filter(Boolean),PAUSE=.6;let n=0,bad=0;
+const table=(k,rule=PRESETS[k])=>{const sim=fakeSim(),s=createStage({calm:()=>false,on(){}});s.furnish({device,sims:[sim]});s.place({...rule},...begin(k));for(let i=0;i<4000&&(s.busy||s.bow);i++)s.frame(1/60);return{s,E:eye(sim)}};
+function look(name,{s,E},secs,each){const c=counter(E.n);let w=[0,0],t0=s.bed.t;for(let f=0;f<secs*60;f++){each?.(f/60,f);const r=s.frame(1/60);if(f%2)continue;E.see({part:r.table.part,fade:r.look.fade,peak:r.look.peak,exposure:r.look.exposure});const q=c.feed(E.area,f/60);w=w.map((a,i)=>Math.max(a,q[i]))}
+ let a=0;for(const v of c.all)a+=v;const mean=a/2/E.n/secs,good=mean<=2&&w[0]<=.05&&w[1]<=.01;n++;if(!good)bad++;console.log(good?'pass':'FAIL',name.padEnd(38),`${mean.toFixed(2)} a second; over two ${(100*w[0]).toFixed(1)}%, over three ${(100*w[1]).toFixed(1)}%; ${((s.bed.t-t0)/secs).toFixed(1)} steps a second`)}
+const every=(gap,f)=>{let next=0;return t=>{if(t>=next-1e-9){next=t+gap;f()}}};
+const rules=(process.env.RULES??'Hodge,LIFE,BRAIN,Eat').split(',');
+for(const k of rules){if(only&&!only.includes(k))continue;for(const v of[1,2,4]){const T=table(k);T.s.setSpeed(v);look(`${k}, speed ${v}`,T,6)}for(const held of[11,30]){const T=table(k);T.s.pause(true);look(`${k}, One step held, ${held} a second`,T,6,every(1/held,()=>T.s.step()))}}
+// keys and buttons that change the whole picture: at the rate the page lets them through (world.js, soon; the browser part of the check is tests/toy/keys.mjs), and with HELD=1 as a held key would send them
+const gap=process.env.HELD?1/30:PAUSE,way=(name,k,f)=>{if(only&&!only.includes('keys')&&!only.includes(name))return;const T=table(k);for(let i=0;i<60;i++)T.s.frame(1/60);let i=0;look(name,T,6,every(gap,()=>f(T.s,i++)))};
+way('0 restarts the show','Ripples',s=>s.again());way('another pattern','Hodge',(s,i)=>s.place({...PRESETS.Hodge},'static',i+2,38));way('undo and redo','LIFE',(s,i)=>{if(!i){s.place({...PRESETS.LIFE},...begin('LIFE'));return}i%2?s.undo():s.redo()});
+way('rule buttons in turn','Hodge',(s,i)=>s.carry({...PRESETS[['LIFE','Hodge','Tube','Eat'][i%4]]},0,begin('Hodge')));way('the whole bed pushed','Ripples',s=>s.shake(.7));way('Show me, again and again','Swimmers',s=>s.place({...PRESETS.Swimmers},...begin('Swimmers')));
+if(!only||only.includes('typed'))for(const[name,r]of[['ripples typed, quickest',{name:'ripples',b:.01,g:0,r:2,a:.4,e:.015}],['ripples typed, thin',{name:'ripples',b:.01,g:0,r:2,a:1.1,e:.015}],['ripples typed, crowded',{name:'ripples',b:.01,g:.5,r:2,a:.6,e:.015}],['ripples typed, slow to rise',{name:'ripples',b:.02,g:0,r:2,a:.5,e:.06}]]){const T=table('Ripples',r);T.s.setSpeed(4);look(name+', speed 4',T,6)}
+/* the story of a saved state is run again in slices: here one slice of eight steps a frame, as on a slow machine */
+if(!only||only.includes('link'))for(const k of['Hodge','Ripples']){const now=performance.now.bind(performance);const T=table(k),l=(()=>{const A=T.s.tables[0];T.s.down([20,20]);T.s.up();A.run(600,0);return T.s.link()})();let tick=0;look(`a saved state opened, ${k}`,T,5,(t,f)=>{if(f===30){T.s.openLink(l);performance.now=()=>now()+(tick+=100)}});performance.now=now}
+console.log(`${n-bad} of ${n} passed`);process.exit(bad?1:0);

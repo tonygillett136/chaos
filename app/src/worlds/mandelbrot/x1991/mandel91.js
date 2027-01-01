@@ -25,7 +25,7 @@ export const figures = (x, n = 6) => { if (!x) return '0'; const e = +x.toExpone
 export class Mandel91 {
   constructor() {
     this.fb = new Uint8Array(W * H); this.pic = new Uint8Array(WIDE * HIGH); this.stopped = false; this.once = 0; this.steps = 0; this.preset = -1; this.loaded = null; this.words = '';
-    Object.assign(this, { type: 'mandelbrot', fill: 'blank', slice: 'UV', iterations: 50, u: 0.3, v: 0.2, a: 0, b: 0, pick: 0, line: 0, narrow: false, wrong: false, newjulia: false });
+    Object.assign(this, { type: 'mandelbrot', fill: 'blank', slice: 'UV', iterations: 50, u: 0.3, v: 0.2, a: 0, b: 0, pick: 0, line: 0, four: 0, wide: 1, narrow: false, wrong: false, newjulia: false });
     this.look(START); this.views = { start: START, mandel: START, cubic: START, rudy: START };
     this.small = []; this.keep = true; this.first = true; this.whole = false; this.box = false; this.panel(); this.home(); this.use();
   }
@@ -82,7 +82,7 @@ export class Mandel91 {
   }
   // --- useview: make the view ready, round it if this is the first narrow one, keep a small picture, clear, begin
   use(words = '', centre = false) {
-    if (this.julia) { if (this.newjulia) this.look(this.views.start); this.newjulia = false; } else this.look(this.views[HOLDS[this.type]]);
+    if (this.julia) { if (this.newjulia) this.look(this.views.start); this.newjulia = false; } else { this.look(this.views[HOLDS[this.type]]); if (this.four && this.type === 'cubic mandelbrot') this.middle(); }
     const all = () => ({ type: this.type, fill: this.fill, slice: this.slice, steps: this.iterations, u: this.u, v: this.v, a: this.a, b: this.b, ...view(this) }); let V = ready(all()); this.rounded = false;
     if (V.real && !this.narrow) {                                // the program takes the view back from its whole numbers, and loses what they could not hold
       const cut = x => int(x * V.one) / V.one; for (const k of ['x0', 'x1', 'y0', 'y1', 'u', 'v', 'a', 'b']) this[k] = cut(this[k]); this.rounded = true; const R = all(); V = { ...ready(R), R, real: true, dx: (R.x1 - R.x0) / WIDE, dy: (R.y1 - R.y0) / HIGH };
@@ -92,6 +92,8 @@ export class Mandel91 {
     this.whole = false; this.pic.fill(0); this.rect(MINX - 3, 0, 639, HIGH - 1, 0); this.smalls(); if (centre) this.home(); else this.redraw(this.curx, this.cury);
     if (words) this.line = 0; if (words) this.say(words); else this.tell(); this.left = this.note(); this.order = passes(WIDE, HIGH); this.done = this.idle = false; this.work = 0; this.rows = 0; this.pass = 8;
   }
+  // Key D: the cubic map is drawn around the two numbers it shows (popview in MAND_2.C)
+  middle() { const [p, q] = AXES[this.slice], w = (this.x1 - this.x0) / 2, h = (this.y1 - this.y0) / 2; this.look({ x0: this[p] - w, x1: this[p] + w, y0: this[q] - h, y1: this[q] + h }); this.store(); }
   turn() {
     if (this.done) { this.once = 0; return; }
     if (this.stopped && !this.once) return; const row = this.y;
@@ -100,7 +102,7 @@ export class Mandel91 {
   one() {
     const r = this.order.next(); if (r.done) { this.done = this.idle = this.whole = true; return; }
     const [i, j, size, tile, odd] = r.value; if (tile < 8 && this.pass === 8) this.whole = true; this.pass = tile; this.y = j;
-    const n = countAt(this.V, i, j), c = band(n), P = this.pic; this.work += (Math.min(n || this.iterations, this.iterations) - this.work) / 64; this.steps++;
+    const n = countAt(this.V, i, j), c = band(n, this.wide), P = this.pic; this.work += (Math.min(n || this.iterations, this.iterations) - this.work) / 64; this.steps++;
     const set = (x, y, k) => { if (x >= 0 && x < WIDE && y >= 0 && y < HIGH) { P[y * WIDE + x] = k; this.dot(x, y); } };
     set(i, j, c); if (size === 2) { set(i + 1, j, c); set(i, j + 1, c); set(i + 1, j + 1, c); }
     else if (tile === 2) { if (!odd) { set(i - 1, j, 0); set(i - 2, j + 1, 0); } else set(i + 1, j - 1, 0); }
@@ -137,7 +139,7 @@ export class Mandel91 {
     if (t === 'mandelbrot') { if (this.cubic) { this.views = { ...this.views, mandel: this.views.start }; this.iterations = 50; } this.type = t; }
     else if (t === 'rudy') { this.type = t; this.iterations = 20; }
     else if (t === 'julia') { if (!this.julia) this.newjulia = true; this.type = this.cubic ? 'cubic julia' : 'julia'; }
-    else { if (!this.cubic) { this.a = this.b = this.u = this.v = 0; this.views = { ...this.views, cubic: this.views.start }; this.iterations = 20; } this.type = 'cubic mandelbrot'; }
+    else { if (!this.cubic) { this.four = this.a = this.b = this.u = this.v = 0; this.views = { ...this.views, cubic: this.views.start }; this.iterations = 20; } this.type = 'cubic mandelbrot'; }
     this.keep = true; this.use();
   }
   key(k, shift = false) {
@@ -152,7 +154,15 @@ export class Mandel91 {
     else if (k === 'x') { this.pick ^= 1; this.redraw(this.curx, this.cury); this.tell(); }
     else if (k === 'Insert') { if (this.pick) this.choose(); else this.zoom(ZOOM); } else if (k === 'Delete') { if (this.pick) this.back(); else this.zoom(1 / ZOOM); }
     else if (k === 'i') { this.line = (this.line + 1) % 3; this.tell(); }
-    else if (k === 'Alt+C') { this.look(START); this.views = { start: START, mandel: START, cubic: START, rudy: START }; this.iterations = this.cubic ? 20 : 50; this.keep = true; this.use(); }
+    else if (k === 'c') { Object.assign(this, { type: this.cubic ? 'cubic mandelbrot' : 'mandelbrot', fill: 'blank', slice: 'UV', u: 0, v: 0, a: 0, b: 0, wide: 1, newjulia: false }); this.key('Alt+C'); }
+    else if (k === 'd') this.four ^= 1;                                                                 // nothing is drawn again until something else asks for it
+    else if (k === 'fewer' || k === 'more') {                                                           // only the dots still to come use the new number
+      const n = this.iterations; this.iterations = k === 'more' ? n === 10 ? 15 : n < 50 ? n + 10 : n < 200 ? n + 50 : n < 32600 ? n + 100 : n : n > 200 ? n - 100 : n > 50 ? n - 50 : n > 10 ? n - 10 : 10;
+      this.V.R.steps = this.iterations; this.left.iterations = this.iterations; this.tell();
+    } else if (k === 'w' || k === 'W') {                                                                // the old program went on and read past the end of its numbers
+      const w = k === 'w' ? Math.max(0.001, this.wide / 2) : this.wide * 2; if (w * this.iterations >= 32000) return; this.wide = w; this.keep = true; this.use();
+    }
+    else if (k === 'Alt+C') { this.four = 0; this.look(START); this.views = { start: START, mandel: START, cubic: START, rudy: START }; this.iterations = this.cubic ? 20 : 50; this.keep = true; this.use(); }
   }
   click(x, y, right = false) {
     if (x < MINX) { const k = SMALL.findIndex(t => y >= t && y <= t + 56); if (k >= 0 && x >= 8 && x <= 77) this.recall(k); return; }

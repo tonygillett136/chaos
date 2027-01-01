@@ -21,3 +21,5 @@ export const TURN_UP=2400;
 export const STATIC=Object.freeze([[8,56,2],[87,56,4],[58,45,4],[34,45,4],[105,56,4]]);
 /** Generations a second for the whole-number rules, so that a cell goes round its colours about once a second. 1991 on its reference machine ran about 6.6. Fast sets off three flashes a second. */
 export const PACES=Object.freeze({ripples:120,hodge:8,eat:40,'eat every':8,nluky:10,tube:4,copier:2});
+/** No place of the picture may go from light to dark and back more than twice a second, whatever a visitor does. That takes about two generations of a whole-number rule, so there are at least GAP seconds between any two of them, by every way a visitor has; .25 would be enough if the sand went straight from one height to the next, but the count finds places where it swings twice. The ripples change little from one step to the next: for them it is enough to end at the quickest pace that was counted (app/tests/toy/flash.mjs). The show keeps the paces of its own scenes. */
+export const GAP=.4,QUICKEST=Object.freeze({ripples:160,swimmers:320});

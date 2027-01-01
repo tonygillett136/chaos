@@ -43,6 +43,8 @@ export function createTable(bed,sim,device){let gen=0,sand=0,high=null,hue=null,
   /** Real time. pace: generations a second. Returns how many went by. */
   flow(dt,pace){gen+=dt*pace;let k=0;if(bed.f){k=Math.max(0,Math.ceil(gen));gen-=k;T.run(k);T.part=1+gen;return k}k=Math.floor(gen);gen-=k;sand+=dt*SETTLE;const s=Math.max(0,Math.ceil(sand));sand-=s;T.run(k,s);T.part=1+sand;return k},
   still(){gen=0;T.part=1},
+  /** The next generation is a whole one away. */
+  rest(){gen=0},
   /** The sand and its pigments as they lie, read back now and then, so that a lost chip does not lose them. */
   async note(){if(noting)return;noting=true;try{const d=await sim.read();const ink=new Uint8Array(n),h=new Float32Array(n);for(let k=0;k<n;k++){ink[k]=d[k*4+2];h[k]=d[k*4+3]}noted={ink,h}}catch{/* the chip went away meanwhile: the last note stands */}finally{noting=false}},
   /** The bed set aside: the cells here, the sand on the chip. */

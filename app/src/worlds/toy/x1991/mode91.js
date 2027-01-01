@@ -23,7 +23,10 @@ export class Slow91 extends Toy91 {
   constructor() { super(); this.due = this.begin = false; this.asked = true; const now = performance.now(); if (drawn && now - last < APART) { this.fb.set(drawn.fb); this.shown = drawn.shown; this.begin = true; } else { this.shown = this.name; last = now; drawn = this; } }
   get idle() { return this.due; }                                // one generation is waiting, so the page need not ask again
   turn() { if (this.stopped && !this.once) return; this.once = Math.min(1, this.once); this.due = true; }
-  show() {
+  // New colours count as a new picture: they come together with one, or while the program is stopped, and then the next picture waits.
+  may() { const now = performance.now(); if (this.fresh91) return true; if (!this.stopped || this.due || now - last < APART) return false; last = now; this.asked = false; return true; }
+  show() { const n = this.steps, b = this.begin, p = this.next(); this.fresh91 = this.steps !== n || this.begin !== b; return p; }
+  next() {
     const now = performance.now(); if (!this.asked) { this.asked = true; if (now - last > 34) last = now; }      // a slow frame: count from when it can have been seen
     if (now - last < APART || !(this.begin || this.due)) return PALETTES[this.shown];
     const n = this.steps; if (this.begin) { this.draw(); this.begin = false; } else { super.turn(); this.due = false; if (this.steps === n) return PALETTES[this.shown]; }      // no new picture, so no new colours
@@ -31,7 +34,7 @@ export class Slow91 extends Toy91 {
   }
 }
 const spec = {
-  title: 'Toy Universes, 1991', label: 'The 1991 picture. Press T for the next rule, Space to stop, and Tab to leave.', size: [W, H], palette: g => g.show(),
+  title: 'Toy Universes, 1991', label: 'The 1991 picture. Press T for the next rule, Space to stop, and Tab to leave.', size: [W, H], palette: g => g.show(), colours: { program: 'toy', still: true, may: g => g.may() }, counted: 'all', smooth: () => true,
   start(what) { const g = new Slow91(); if (FILES.includes(what)) g.loadFile(what); else if (what >= 1 && what <= 4) g.name = RULES[what - 1]; return g; },
   pace: () => 0.1,
   state: g => `${g.stopped ? 'Paused. ' : ''}${NAMES[g.name]}: ${numbers(g)}.${g.cells.wrap ? '' : ' Wrap off.'} ${SLOWER}`,

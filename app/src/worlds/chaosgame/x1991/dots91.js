@@ -56,7 +56,7 @@ export class Dots91 {
     [this.lox, this.loy, this.hix, this.hiy] = [a, b, c, d].map(whole); this.dx = i16(this.hix - this.lox); this.dy = i16(this.hiy - this.loy);
     this.whole = this.maps.map(m => m.map(whole)); this.restart();
   }
-  restart() { this.clear(); this.fill(); }
+  restart() { this.clear(); this.fill(); this.drawn = (this.drawn || 0) + 1; }
   fill() {
     // A key is read in the middle of a step, so the step that was going on finishes with the old number of dots.
     const was = this.wasReal ? this.fn : this.n; if (!this.at) this.limit = this.real === !!this.wasReal ? was : -1; else if (this.real !== !!this.wasReal) this.todo = 0; this.wasReal = this.real;

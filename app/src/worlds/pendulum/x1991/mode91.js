@@ -15,6 +15,8 @@ import { Magnets91, W, H, MINX } from './magnets91.js';
 import { PALETTE, FILES } from './data91.js';
 import { hotspotAt } from './panel91.js';
 import { FAULTS } from './faults91.js';
+import { Slower91, SLOWER } from '../../attractors/x1991/slower91.js';
+import { Colours91, Shown91, BUTTONS, ROWS, LEFT, isKey } from '../../attractors/x1991/colours91.js';
 
 // Steps a second, measured from the real program at 20,000 DOSBox cycles (thought to be about a 33 MHz 486): each step cost
 // 0.65 ms and each magnet 0.052 ms more. A 1991 machine ran at its own speed; there was no right one.
@@ -66,17 +68,17 @@ const KEYLIST = [
   ['D', 'Smaller ring, or larger with Shift', pair('D')], ['+ and \u2212', 'Make magnets attract or repel', [['+', '+'], ['\u2212', '-']]], ['H, I', 'Random places, random charges', [['H', 'h'], ['I', 'i']]], ['Insert, Delete', 'Add a magnet at the club, remove the magnet you are holding'],
   ['J', 'Basins on or off'], ['T, L', 'Change the kind and the length of the trace', [...pair('T'), ...pair('L')]], ['A, E, Y, U', 'Force, method, friction law, reversible'], ['N', 'Keep this layout until you close the page', [['N', 'n']]],
   ['Comma, full stop', 'Slower, faster', [['Slower', ','], ['Faster', '.']]], ['Alt R', 'Clear the screen', [['Alt R', 'Alt+R']]], ['Alt V', 'Sound'], ['Z, Ctrl Z', 'Basins: how long to wait, and colour by time', [...pair('Z'), ['Ctrl Z', 'Ctrl+Z']]],
-  ['Esc, Alt X', 'Close this screen']];
+  ...ROWS, ['Esc, Alt X', 'Close this screen']];
 
 export function createMode91({ root, onClose = null, seed = null } = {}) {
   const el = h('section', { className: 'x91', hidden: true, 'aria-label': 'Magnets and Pendulum, 1991 version' });
   const canvas = h('canvas', { width: W, height: H, tabIndex: 0, role: 'application', 'aria-label': 'The 1991 screen. Press Enter to let the bob go, the arrow keys to move the club, Space to stop, and Tab to leave.' });
   const ctx = canvas.getContext('2d', { alpha: false }), img = ctx.createImageData(W, H), px = new Uint32Array(img.data.buffer);
-  const pal = Uint32Array.from(PALETTE, c => 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16));
+  const pal = new Uint32Array(16), paints = new Colours91('magnets', PALETTE), shown = new Shown91(1000), slower = new Slower91(['Enter', ' ', 'Shift+Space', 'Stop', 'Run', 'Step', 'r', 'F3', 'Alt+V']); let painted = null;
   let g = null, raf = 0, last = 0, budget = 0, speed = 1, clock = 0, crop = 0, opener = null, audio = null, lastState = '', pushedAt = -1e9, lastNote = null, dead = false;
 
   // ----- controls -----
-  const press = (key, big) => { if (g) { g.key(key, big); if (key === 'Enter' && g.clubflag === 1) pushedAt = g.steps; } };
+  const press = (key, big) => { if (g && key !== 'Alt+Y' && !paints.key(key)) { slower.key(key, performance.now()); g.key(key, big); if (key === 'Enter' && g.clubflag === 1) pushedAt = g.steps; } };
   const btn = (text, fn, props = {}) => h('button', { type: 'button', onclick: fn, ...props }, text);
   const pick = (label, list, fn) => { const s = h('select', { 'aria-label': label, onchange: () => fn(s.value) }, list.map(([t, v]) => h('option', { value: v }, t))); return { s, row: h('label', {}, label, s) }; };
   const layout = pick('Layout', [...[1, 2, 3, 4, 5, 6, 7].map(n => [String(n), n]), ...Object.keys(FILES).map(n => [n, n])], v => load(v));
@@ -87,13 +89,13 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
 
   const nums = [['Charge', 'charge', () => g.samecharges === false ? '' : g.chargeunit], ['Cap', 'cap', () => g.xsection], ['Rad', 'rad', () => g.magnetradius],
     ['Pull', 'pull', () => g.centerpull], ['Freq', 'freq', () => g.freq], ['Friction', 'fric', () => +g.friction.toFixed(4)]].map(([t, what, get]) => {
-    const i = h('input', { type: 'text', inputMode: 'decimal', onchange: () => { if (!i.value.trim() || !g.setNumber(what, +i.value.replace('\u2212', '-'))) i.value = get(); } });
+    const i = h('input', { type: 'text', inputMode: 'decimal', onchange: () => { slower.set(); if (!i.value.trim() || !g.setNumber(what, +i.value.replace('\u2212', '-'))) i.value = get(); } });
     return { what, i, get, row: h('label', {}, t, i) };
   });
   const flip = (field, key) => v => { if (g[field] !== +v) press(key); };
   const force = pick('Force', [['Inverse square', 0], ['Inverse linear', 1]], flip('forcetype', 'a'));
   const calc = pick('Method', [['Lively', 0], ['Physical', 1]], flip('rkflag', 'e'));
-  const law = pick('Friction law', [['None', 0], ['Linear', 1], ['Square', 2]], v => { v = +v; if (!v) g.setNumber('fric', 0); else if (!g.frictiontype) { press('F'); if (v === 2) press('y'); } else if (g.frictiontype !== v) press('y'); });
+  const law = pick('Friction law', [['None', 0], ['Linear', 1], ['Square', 2]], v => { slower.set(); v = +v; if (!v) g.setNumber('fric', 0); else if (!g.frictiontype) { press('F'); if (v === 2) press('y'); } else if (g.frictiontype !== v) press('y'); });
   const trace = pick('Trace', [['None', 0], ['Lines', 1], ['Lines and bobs', 2], ['Fading lines', 3], ['Fading lines and bobs', 4]], v => { for (let i = (+v - g.tracetype + 5) % 5; i > 0; i--) press('T'); });
   const tick = (label, field, key) => { const c = h('input', { type: 'checkbox', onchange: () => { if (key === 'Alt+V') wake(); press(key); } }); return { c, field, row: h('label', {}, label, c) }; };
   const ticks = [tick('Reversible', 'reversibleflag', 'u'), tick('Basins', 'basinflag', 'j'), tick('Sound', 'soundflag', 'Alt+V')];
@@ -105,21 +107,22 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   const touch = click() === 'tap', rows = KEYLIST.filter(k => !touch || k[2]), cell = ([names, , buttons]) => touch ? buttons.map(([t, k]) => btn(t, () => press(k))) : names;
   const keys = h('details', {}, h('summary', {}, touch ? 'The keys of 1991, as buttons' : 'Keys'), h('div', { className: 'x91-body' }, h('p', { className: 'soft' }, touch ? 'These buttons do what the keys did.' : 'Click the picture first, and then these keys work.'),
     h('table', { className: touch ? 'x91-touch' : '' }, h('tbody', {}, rows.map(k => h('tr', {}, h('td', {}, cell(k)), h('td', {}, k[1])))))));
+  const tint = h('details', {}, h('summary', {}, 'Colours'), h('div', { className: 'x91-body' }, h('p', { className: 'soft' }, LEFT), BUTTONS.map(([t, k]) => btn(t, () => press(k)))));
   const faults = h('details', {}, h('summary', {}, `Faults of the 1991 program that we kept (${FAULTS.length})`), h('div', { className: 'x91-body' }, h('dl', {}, FAULTS.map(f => [h('dt', {}, f.name), h('dd', {}, f.text)]))));
   const about = h('details', {}, h('summary', {}, 'How close is this to the original?'), h('div', { className: 'x91-body' },
     h('p', {}, 'In every run that we stopped and compared, the picture was the same as in the 1991 program. One of them was a finished basin map, which takes almost four million steps.'),
     h('p', {}, 'The speed cannot be the same, because the original ran as fast as each PC allowed.'),
-    h('p', {}, 'We left out the help pages, menus, palettes and picture files. Their buttons open the lists on this page instead.')));
+    h('p', {}, 'We left out the help pages, menus, the colour editor and picture files. Their buttons open the lists on this page instead.')));
   const note = h('div', { className: 'x91-paper x91-note' }), said = h('span', { role: 'status' }), steps = h('span', { className: 'soft' });
   const side = h('div', { className: 'x91-side x91-paper' }, h('div', { className: 'x91-head' }, h('h2', {}, 'Magnets and Pendulum, 1991'),
     h('p', { className: 'soft' }, 'By Josh Gordon, Rudy Rucker and John Walker, for Autodesk. From James Gleick\u2019s CHAOS: The Software. ',
-      h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source code'), ', GPL version 3.')), switches, faults, keys, about);
+      h('a', { href: 'https://github.com/rudyrucker/chaos', target: '_blank', rel: 'noopener' }, 'Their source code'), ', GPL version 3.')), switches, faults, keys, tint, about);
   const view = h('div', { className: 'x91-view' }, canvas), mainCol = h('div', { className: 'x91-main' }, view, row, note); let small = false;
   el.append(h('style', {}, CSS), h('div', { className: 'x91-in' }, mainCol, side)); root.append(el);
   const show = d => { d.open = true; d.scrollIntoView({ block: 'nearest' }); d.querySelector('input,select,summary').focus(); };
 
   function load(what) {
-    const file = Object.hasOwn(FILES, what);
+    slower.begin(performance.now()); const file = Object.hasOwn(FILES, what); if (file) slower.set();
     const keep = g ? g.soundflag : 0;
     if (!file || !g) {                               // a layout starts as the program would, F3 by F3, so the clock number means what it meant
       g = new Magnets91({ seed: clock }); g.soundflag = keep;
@@ -173,8 +176,8 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   }
   const NAMED = { ArrowUp: 'Up', ArrowDown: 'Down', ArrowLeft: 'Left', ArrowRight: 'Right', Home: 'Home', End: 'End', PageUp: 'PageUp', PageDown: 'PageDown', Enter: 'Enter', Insert: 'Insert', Help: 'Insert', Delete: 'Delete', Backspace: 'Delete' };
   canvas.addEventListener('keydown', e => {
-    if (!g) return; let k = null; const c = e.code;
-    if (e.altKey && !e.metaKey && !e.ctrlKey) { if (c === 'KeyX') { e.preventDefault(); return shut(); } if (['KeyR', 'KeyN', 'KeyV'].includes(c)) k = 'Alt+' + c[3]; else if (c === 'KeyL') { e.preventDefault(); return layout.s.focus(); } }
+    if (!g) return; let k = isKey(e); const c = e.code;
+    if (k) ; else if (e.altKey && !e.metaKey && !e.ctrlKey) { if (c === 'KeyX') { e.preventDefault(); return shut(); } if (['KeyR', 'KeyN', 'KeyV'].includes(c)) k = 'Alt+' + c[3]; else if (c === 'KeyL') { e.preventDefault(); return layout.s.focus(); } }
     else if (e.ctrlKey && c === 'KeyZ') k = 'Ctrl+Z';
     else if (e.metaKey || e.ctrlKey) return;
     else if (c === 'Space') k = e.shiftKey ? 'Shift+Space' : ' ';
@@ -208,9 +211,14 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
       if (each) { budget += dt / each - 1; while (budget >= 1) { budget--; if (!(moving = g.loop())) break; if (performance.now() > until) { budget = 0; break; } } }
       else while (performance.now() < until) { for (let i = 0; i < 50 && moving; i++) moving = g.loop(); if (!moving) break; }
     } else budget = 0;
-    paint(); sound(moving); sync();
+    paint(now); sound(moving); sync();
   }
-  function paint() { const fb = g.fb; for (let i = 0; i < px.length; i++) px[i] = pal[fb[i]]; ctx.putImageData(img, -crop, 0); }
+  function paint(now) {
+    if (g.clubflag === 2) slower.set();       // a magnet was taken up, so the layout is no longer one that was counted
+    if (slower.holds(speed, now)) return;
+    shown.at(paints, false, now);       // in 1991 the colours could also move by themselves; with the bob running, some places would flash too often
+    if (shown.now !== painted) { painted = shown.now; painted.forEach((c, i) => { pal[i] = 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16); }); }
+    const fb = g.fb; for (let i = 0; i < px.length; i++) px[i] = pal[fb[i]]; ctx.putImageData(img, -crop, 0); }
   function stateText() {
     if (g.basinsDone) return 'The basins are finished.';
     if (g.stopped) return 'Stopped. Press Run to go on.';
@@ -222,7 +230,7 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
     return i >= 0 ? `The bob is caught by magnet ${i + 1}. You can knock it loose with the club.` : 'Waiting.';
   }
   function sync() {
-    const s = stateText(); if (s !== lastState) { said.textContent = s; lastState = s; }
+    const s = stateText() + (slower.slow(speed) ? ' ' + SLOWER : ''); if (s !== lastState) { said.textContent = s; lastState = s; }
     steps.textContent = ` Step ${g.steps.toLocaleString('en-GB')}`;
     const set = (e, k, v) => { if (e[k] !== v) e[k] = v; };
     set(go, 'textContent', g.clubflag === 1 ? 'Push' : g.clubflag === 2 ? 'Drop' : 'Let go'); set(stop, 'textContent', g.stopped ? 'Run' : 'Stop');
@@ -255,7 +263,7 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
     open(what = 1) {
       if (dead || !el.hidden) return;
       opener = document.activeElement; clock = (seed ?? Math.floor(Date.now() / 1000)) & 0xffff;    // randomize() read the clock, in seconds
-      el.hidden = false; el.scrollTop = 0; el.setAttribute('data-mode91-open', ''); g = null; load(FILES[what] || (what >= 1 && what <= 7) ? what : 1);
+      el.hidden = false; el.scrollTop = 0; el.setAttribute('data-mode91-open', ''); g = null; paints.spin = 0; paints.grey = false; paints.number = 0; paints.reset(); load(FILES[what] || (what >= 1 && what <= 7) ? what : 1);
       fit(); lastNote = null; last = performance.now(); raf = requestAnimationFrame(frame); canvas.focus({ preventScroll: true });
     },
     close() {

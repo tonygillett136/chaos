@@ -206,7 +206,7 @@ export class Attract91 {
   flat() {
     const f = this.flock2; let k = this.ribbonindex;
     for (let i = 0; i < f.n; i++) {
-      this.c = f.color[i];
+      this.c = f.color[i] & 15;                                // an added point takes the last colour plus 4, and the screen kept only four bits of it
       const s = f.atom[i], t = this.dimension === YORKE ? this.yorke(s) : this.henon(s), c = this.c;
       f.atom[i] = t;
       const q = this.convert(t);
@@ -403,6 +403,11 @@ export class Attract91 {
       this.slide(); this.ribbonlength = Math.max(4, Math.min(128, Math.trunc(this.ribbonlength * (k === 'L' ? 2 : 0.5))));
       if (dim === LORENZ && this.trihedroncount > 1 && this.tritrace === 1 && this.ribbonlength < 16) this.ribbonlength = 16;
       reset(); this.trihedronon = 0; this.installmode();
+    } else if (both(k) === 's') { if (dim === LORENZ) { this.tritrace ^= 1; reset(); } }
+    else if (both(k) === 'f') {
+      this.slide(); this.addflock();
+      if (dim === LORENZ) { this.ribbonlength = Math.max(16, this.ribbonlength); if (this.flocktype !== 2) this.installmode(); reset(); }
+      if (dim === LOGISTIC) { this.launch = 1; this.logstartval = (this.dice() & 0x7fff) / 0x7fff; }
     } else if (k === ',') this.delay += 10; else if (k === '.') this.delay = Math.max(0, this.delay - 10);
   }
   nextDisplay() {
@@ -419,6 +424,18 @@ export class Attract91 {
     else { this.logstartval = LOGSTART; if (this.tracetype === 0) { this.pushview(); this.delay = this.fancy ? 10 : 30; } this.launch = 1; this.tracetype++; }
     this.fillflock(); this.flock3.n = 6;
     this.statusline = line; this.announce();
+  }
+  place(x, y) { if (x > MINX && x < W && y >= 0 && y <= MAXY) { this.erasecursor(); this.curx = x; this.cury = y; this.drawcursor(); } }
+  // OVER.C addflock: one more point, where the cursor is. In the Lorenz display it is an aeroplane.
+  addflock() {
+    const two = this.dimension === YORKE || this.dimension === HENON, f = two ? this.flock2 : this.flock3, across = (this.curx - MINX) / MAXX, down = this.cury / MAXY;
+    if (this.dimension === LOGISTIC || f.n >= MAXFLOCK) return;
+    if (!two) { if (f.n === 1 && !this.trihedroncount) { f.n = 0; this.long = 0; this.installmode(); } this.trihedroncount++; }      // a single point without an aeroplane is replaced
+    const n = f.n++, x = this.flox + (this.fhix - this.flox) * across, y = this.fhiy - (this.fhiy - this.floy) * down, z = this.fhiz - (this.fhiz - this.floz) * down; f.release[n] = this.long;
+    if (two) { f.atom[n] = [x, y]; f.color[n] = f.color[n - 1] + 4 & 255; if (this.tracetype === 1) { const u = this.convert(f.atom[n]); for (let i = 0; i < this.ribbonlength; i++) this.ribbon[i][n] = u; } return; }
+    if (this.fly) { const p = (this.fhix - this.flox) * (across - 0.5), q = (this.fhiy - this.floy) * (0.5 - down), [N, B] = this.viewframe; f.atom[n] = [0, 1, 2].map(i => this.viewspot[i] + p * N[i] + q * B[i]); }
+    else f.atom[n] = this.axis === 'x' ? [this.fcx, this.floy + (this.fhiy - this.floy) * across, z] : this.axis === 'y' ? [x, 0, z] : [x, y, this.pcanvasz];
+    f.color[n] = colorize((f.color[n - 1] ?? 0) + 4); const u = this.project(f.atom[n]); for (let i = 0; i < this.ribbonlength; i++) this.ribbon[i][n] = u;
   }
   pushview() { this.view1 = [this.flox, this.fhix, this.floy, this.fhiy]; }
   nextYorke() {

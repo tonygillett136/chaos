@@ -1,0 +1,38 @@
+ok   wide: forty games were watched, most of them after pulls 40 after pulls, the shortest 598 pictures
+ok   wide: the grain is never out of the picture for more than half a second longest 0.00 s in 27 games
+ok   wide: nor for more than .8 s if one zooms in meanwhile longest 0.48 s in 13 games
+ok   wide: the eye does not jerk furthest in one picture 0.104
+ok   phone: forty games were watched, most of them after pulls 40 after pulls, the shortest 598 pictures
+ok   phone: the grain is never out of the picture for more than half a second longest 0.00 s in 27 games
+ok   phone: nor for more than .8 s if one zooms in meanwhile longest 0.05 s in 13 games
+ok   phone: the eye does not jerk furthest in one picture 0.121
+ok   wide, speed 1: also with plants pulled into spirals the grain is never out for more than half a second 0 of 24 games too long; longest 0.00 s at jump 9, with the plant left alone 0.05 s
+ok   wide, speed 2: also with plants pulled into spirals the grain is never out for more than half a second 0 of 24 games too long; longest 0.02 s at jump 14, with the plant left alone 0.00 s
+ok   wide, speed 4: also with plants pulled into spirals the grain is never out for more than half a second 0 of 24 games too long; longest 0.13 s at jump 19, with the plant left alone 0.17 s
+ok   wide: and in these games the plant was the one meant, and the eye did not leap 72 of 72; furthest step in one picture 0.105 of its distance
+ok   phone, speed 1: also with plants pulled into spirals the grain is never out for more than half a second 0 of 24 games too long; longest 0.35 s at jump 0, with the plant left alone 0.05 s
+ok   phone, speed 2: also with plants pulled into spirals the grain is never out for more than half a second 0 of 24 games too long; longest 0.40 s at jump 0, with the plant left alone 0.05 s
+ok   phone, speed 4: also with plants pulled into spirals the grain is never out for more than half a second 0 of 24 games too long; longest 0.47 s at jump 0, with the plant left alone 0.07 s
+ok   phone: and in these games the plant was the one meant, and the eye did not leap 72 of 72; furthest step in one picture 0.062 of its distance
+ok   wide: with our fern, a pulled one and every shape of 1991, never out for more than half a second 23 games, longest 0.02 s (Sierpinski, jump 18)
+ok   wide: and the ordinary game fills the free part 0.80 of its height, 0.20 of its breadth
+ok   wide, explanation open: with our fern, a pulled one and every shape of 1991, never out for more than half a second 23 games, longest 0.12 s (our fern, jump 14)
+ok   wide, explanation open: and the ordinary game fills the free part 0.88 of its height, 0.32 of its breadth
+ok   phone: with our fern, a pulled one and every shape of 1991, never out for more than half a second 23 games, longest 0.00 s (our fern, jump 0)
+ok   phone: and the ordinary game fills the free part 0.71 of its height, 0.78 of its breadth
+ok   phone, explanation open: with our fern, a pulled one and every shape of 1991, never out for more than half a second 23 games, longest 0.00 s (our fern, jump 0)
+ok   phone, explanation open: and the ordinary game fills the free part 0.80 of its height, 0.28 of its breadth
+ok   wide: the grain is in the picture at each of the first ten jumps games with a loss, by jump 1 to 10: 0 0 0 0 0 0 0 0 0 0
+ok   wide: and before the first, but for a moment at the edge one pressed 0.00 s at most
+ok   wide: large enough and in the light 9.9 px, light 0.64
+ok   wide: with the far eye the ground goes at no more than a tenth of a width a second and does not turn 17 such games; 0.077 widths, 0.01 degrees
+ok   wide: at 1,000 jumps the shape stands near the middle and is large leaning over: at least 0.35 of the height, bent back: 0.24; middle at 0.53 0.63 0.54 0.59 0.50 0.55 0.60 0.59 0.56 0.46 0.55 0.51 0.53 0.62 0.62 0.60 0.50
+ok   phone: the grain is in the picture at each of the first ten jumps games with a loss, by jump 1 to 10: 0 0 0 0 0 0 0 0 0 0
+ok   phone: and before the first, but for a moment at the edge one pressed 0.62 s at most
+ok   phone: large enough and in the light 7.6 px, light 0.38
+ok   phone: with the far eye the ground goes at no more than a tenth of a width a second and does not turn 11 such games; 0.071 widths, 0.00 degrees
+ok   phone: at 1,000 jumps the shape stands near the middle and is large leaning over: at least 0.20 of the height, bent back: 0.07; middle at 0.50 0.51 0.59 0.51 0.65 0.48 0.55 0.51 0.55 0.59 0.51
+34 of 34 passed (34 expected)
+(node:49586) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 visibilitychange listeners added to El. MaxListeners is 10. Use events.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:49586) MaxListenersExceededWarning: Possible EventTarget memory leak detected. 11 keydown listeners added to EventTarget. MaxListeners is 10. Use events.setMaxListeners() to increase limit

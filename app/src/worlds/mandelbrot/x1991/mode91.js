@@ -12,7 +12,7 @@ import { FAULTS } from './faults91.js';
 
 const NAMES = { mandelbrot: 'Mandelbrot', julia: 'Julia', 'cubic mandelbrot': 'Cubic Mandelbrot', 'cubic julia': 'Cubic Julia', rudy: 'Rudy' }, INSIDE = { blank: 'Blank', bullseyes: 'Bullseyes', feathers: 'Feathers' };
 const spec = {
-  title: 'Mandelbrot and Julia sets, 1991', label: 'The 1991 screen. Move the square with the arrow keys and press Enter to zoom in. Press Tab to leave.', size: [W, H], crop: MINX, palette: () => PALETTE,
+  title: 'Mandelbrot and Julia sets, 1991', label: 'The 1991 screen. Move the square with the arrow keys and press Enter to zoom in. Press Tab to leave.', size: [W, H], crop: MINX, palette: () => PALETTE, colours: { program: 'mandelbrot', delay: 128, every: (g, delay) => 8 * (delay + 1) }, counted: 'all', smooth: () => true,
   start(what) {
     const g = new Mandel91(); if (typeof what === 'string') g.loadFile(what); else if (what >= 1 && what <= PRESETS.length) g.go(what - 1);
     else if (what && TYPES.includes(what.type)) g.show({ fill: 'blank', slice: 'UV', x: 0, y: 0, w: 5.6, steps: 50, u: 0, v: 0, a: 0, b: 0, ...what }); return g;
@@ -30,16 +30,19 @@ const spec = {
     if (e.altKey) return e.code === 'KeyI' ? ['i'] : e.code === 'KeyC' ? ['Alt+C'] : null;
     if (e.key.startsWith('Arrow') || e.key === 'Insert' || e.key === 'Delete') return [e.key];
     if (e.key === 'Enter') return [e.shiftKey ? 'Delete' : 'Insert']; if (e.key === 'Backspace') return ['Delete']; if (e.key === '+' || e.key === '=') return ['+']; if (e.key === '-') return ['-'];
-    const k = e.key.length === 1 ? e.key.toLowerCase() : ''; return k && 'mjernfsluvabx'.includes(k) ? [e.shiftKey && 'luvab'.includes(k) ? k.toUpperCase() : k] : null;
+    const k = e.key.length === 1 ? e.key.toLowerCase() : ''; if (k === 'i') return [e.shiftKey ? 'more' : 'fewer']; return k && 'mjernfsluvabxcdw'.includes(k) ? [e.shiftKey && 'luvabw'.includes(k) ? k.toUpperCase() : k] : null;
   },
   click: (g, x, y, right) => g.click(x, y, right),
   keys: [['Click', 'Zoom in at that place. A right click zooms out. On a touch screen, use the Zoom out button', 'Tap'], ['Arrow keys', 'Move the square. Enter zooms in there, and Shift Enter zooms out', [['\u2190', 'ArrowLeft'], ['\u2192', 'ArrowRight'], ['\u2191', 'ArrowUp'], ['\u2193', 'ArrowDown'], ['Enter', 'Insert'], ['Shift Enter', 'Delete']]], ['X', 'Change the square to one with a diamond in it. A click then draws the Julia set of that point', [['X', 'x']]], ['+ and \u2212', 'Next and last built-in picture', [['+', '+'], ['\u2212', '-']]],
     ['M, J, E, R', 'Mandelbrot, Julia, Cubic Mandelbrot and Rudy', [['M', 'm'], ['J', 'j'], ['E', 'e'], ['R', 'r']]], ['N, F, S', 'Next colouring of the inside, for Mandelbrot, for Cubic Mandelbrot and for Rudy', [['N', 'n'], ['F', 'f'], ['S', 's']]], ['L', 'Last slice, or the next one with Shift', [['L', 'l'], ['Shift L', 'L']]], ['U, V, A, B', 'Make that number a little smaller, or larger with Shift', [...'uvab'].flatMap(k => [[k.toUpperCase(), k], ['Shift ' + k.toUpperCase(), k.toUpperCase()]])],
+    ['I', 'Use fewer steps for each dot. With Shift, use more. Dots already drawn stay as they are', [['I', 'fewer'], ['Shift I', 'more']]], ['W', 'Make the bands of colour wider. With Shift, make them narrower', [['W', 'w'], ['Shift W', 'W']]], ['C', 'Everything back to the numbers at the start', [['C', 'c']]],
+    ['D', 'Cubic Mandelbrot: from the next picture on, centre the view on the point given by the two numbers that vary across the picture. Press again to switch this off', [['D', 'd']]],
     ['Alt I', 'Show the place of the cursor, then the settings, then nothing', [['Alt I', 'i']]], ['Alt C', 'Whole view', [['Alt C', 'Alt+C']]], ['Small pictures', 'Click one to go back to it'], ['Space', 'Stop, then one row of dots at a time. Shift Space runs again']],
   faults: FAULTS,
   about: ['We compared this screen with pictures of the running 1991 program: the opening picture while it was being drawn, all five kinds, the 21 built-in pictures, zooming, and picking a Julia set. Every dot was the same.',
     'The whole numbers of the 1991 computer are copied too. They run out in narrow views, and the ragged edges you see there are from 1991. A computer without a 386 chip used shorter numbers, and we left those out.',
-    'On the 1991 computer the Space key opened a frame for zooming. Stopping and stepping are ours. We left out the frame, the sound, the moving colours, saving, the screens for typing in numbers, and the help pages.'],
+    'On the 1991 computer the Space key opened a frame for zooming. Stopping and stepping are ours. We left out the frame, the sound, saving, the screens for typing in numbers, and the help pages.',
+    'Shift W stops here at the narrowest bands the old program had numbers for. The old program went on beyond that and took its colours from another part of the memory.'],
   spot: (x, y) => x < 8 || x > 76 ? null : y >= 4 && y <= 25 ? 'F1' : y >= 31 && y <= 52 ? 'F2' : y >= 58 && y <= 79 ? 'F3' : y >= 138 && y <= 182 ? 'Alt+X' : null,
 };
 export const old1991 = ({ root, onClose = null }) => createShell91({ root, onClose, spec });
