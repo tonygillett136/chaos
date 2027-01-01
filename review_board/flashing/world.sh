@@ -15,7 +15,9 @@ case $w in
 mandelbrot) show mandelbrot; go first a_mandelbrot_hand.txt "SECS=20 node hand.mjs mandelbrot"; go first a_mandelbrot_more.txt "node more.mjs slow mandelbrot; node more.mjs held mandelbrot"; slow mandelbrot
 go first a_mandelbrot_ci.txt "./press.sh ci"; go first a_mandelbrot_press.txt "./press.sh compare; ./press.sh showme; ./press.sh julia"; go first a_mandelbrot_showlong.txt "./press.sh showlong; READY=21 ./press.sh showlong"
 go first a_mandelbrot_shot.txt "SECS=5 node shot.mjs mandelbrot undo,panel"; go first a_mandelbrot_shot2.txt "SECS=5 node shot.mjs mandelbrot plus,julia";;
-mandelbrotnear) near mandelbrot 6; near mandelbrot 14;;
+mandelbrotnear) # the pointer on the thread's tip: whole set, 6 and 14 presses of +; a run that does not reach its depth stops the job
+ for n in 0 6 14; do i=0; for c in 'wheel' 'pinch' 'plus held,minus held' 'arrow held,turns'; do i=$((i+1)); go first a_mandelbrot_near${n}_$i.txt "SECS=20 FAR=$n node hand.mjs mandelbrot '$c'"; done; done
+ go first a_mandelbrot_near_real.txt "REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'pinch fast'; REAL=1 READY=19 SECS=20 FAR=14 node hand.mjs mandelbrot 'pinch fast'"; go first a_mandelbrot_near_real2.txt "REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'plus held,minus held'";;
 pendulum) show pendulum; go first a_pendulum_more.txt "node more.mjs slow pendulum; EVERY=72 node more.mjs slow pendulum; EVERY=120 node more.mjs slow pendulum"; hand pendulum; slow pendulum; near pendulum 3.4; near pendulum .3; near pendulum .003;;
 chaosgame) hand chaosgame; slow chaosgame; near chaosgame 3; near chaosgame 6;;
 attractors) show attractors; more attractors;;

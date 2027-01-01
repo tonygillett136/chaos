@@ -3213,3 +3213,77 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 14:08: Mandelbrot: whole list had not run after 11:29 and 13:01 either; running now on the final files (ee2579ae4d90). Without a browser 5 of 7 suites green; red: opens 6/7 (flight switched off, known), pieces 8/9 (a timing of 13.9 ms on a busy computer, being compared). Close-in counts void so far: 14 presses of + got no nearer than 6; aimed anew, engineer told.
 
 - 01 Jan 14:08: Round: all builders alive, 3 runs and 14 tickets, 19 GB free, load 13. Forgeries' chain has reached the fast turn on the real clock.
+
+- 01 Jan 14:08: **Forgeries app/: 365 of 2,540 checks of the press list (without a browser) fail, 248 of them real faults, all already in app_for3, none from today's mends:** untrue 'These are different hills, and they get the same rain' 128; Show me silent 7 to 16 s 50; Pause 27; rain by hand 25; others 18. 101 ruler cases cannot be judged on this version, 16 only expect newer wording. Set 4 passes the list 3007/3007, not yet run whole on its real page. Lead: no further small change to app/, all with set 4. Second mend 4 of 9 clean, the 150 s of the show among them.
+
+- 01 Jan 14:09: Mandelbrot: install waits for three flash tickets and four page-test tickets on ee2579ae4d90. pieces red is timing noise (red on app/ too in one of two runs). 6 presses of + at a thread's tip now reach .11 wide. **Opening, look A: hair still visible at .1 s blur, crisp without;** goes on the sheet without blur, three runs if chosen; stills of B and C to come.
+
+- 01 Jan 14:10: Engineer: Mandelbrot's close-in cases follow a thread's tip at c = i, width logged after every press, run void if the depth is not reached (tried on the stand-in page only). **His earlier '+ held' and '+ and - by turns' counts are weaker than reported** (pointer at a fixed place, width not logged); all fast and middle hand cases again after the install at three depths, about 13 tickets.
+
+- 01 Jan 14:10: Magnets: seconds 640 to 800 gave .87 in the unequal scene (over .85), its low view now 1.15 times as far off; 247 events at the same times, suites 25/20/214. **Gap: each scene has three pairs of weights over about 30 minutes, only the first round and the start of the second counted.** Lead: rounds two and three after the install, world cleared only then; page list split as for Attractors. Catch at half speed accepted from the strip (same path, no jolt seen; motion to be judged in round 5). Whole list had not run after the 12:04 install either.
+
+- 01 Jan 14:11: Forgeries set 4, ball, first count: bending with the low lamp and no blur .10, window 2.1; two darks 3.65 s apart (path to the ridge too fast) mended; flight back 1.39 at 13 px, window 13.4, open whether it counts as moving (speed logged next time); pressed sand read as khaki, warmed by calculation, not seen. Second count, 172 s with the restart, queued.
+
+- 01 Jan 14:12: Mandelbrot ee2579ae4d90 (builder's copy): two fingers after 6 presses at most .02, after 14 on the real clock 0, depths .11 and .00043 reached. Held + and -: patch 0, joint 2 = the limit, two more runs. Engineer's own + held run: picture dark after .3 s and not back to full light; asked the builder. Whole-set figures on this sum still missing.
+
+- 01 Jan 14:12: **Toy, drawing mend found:** swept sand flattened again every .03 s (was .12): close in .10/.08, 1 degree 0/.17; every .45 s 1.12/1.87 out; held light 0 but flat and grey. Lead takes the .03 s way (stage.js 4e71b123f97a), can go into app/ without band.js after counts at all distances, Tube, JAZZ and the whole page list. Price: story of 2000 entries full in under 20 s of scribbling, link 180,000 characters after 10 s (29,000 before): test of the full story before the install, short link in set 5. Set 5: 'would soon have stopped' green, three framing checks still red.
+
+- 01 Jan 14:13: Engineer: Toy's odd patches while drawing are real movement in the two strips looked at (crest flattened; shadow edge over the spot and back); 35 cases found in 110 pictures, two looked at. Cost of fast drawing at 2560x1440 asked for before the install.
+
+- 01 Jan 14:13: **Mandelbrot, + held: black every 1.0 s, 20 darks in 20 s (.07 to .12 s each, with fade about .35 s more); - held 11 in 12 s from deep in.** Joint 2, at the limit, but against the rule of one dark per press. Lead: no change now, holding + or - stays excluded when the world is cleared; set 3 at most one dark. Engineer's lasting dark was the inside of the set; + must stop before the last edge leaves the picture (set 3).
+
+- 01 Jan 14:13: Magnets: really 6 rounds of 10 scenes, about an hour (each pair from both sides), not 30 minutes. Scenes ranked by how much of the picture the weight passes twice within a second (correlation .63 with the counts; row, 1.00 with the old eye, ranks low, so the order is to be tested first). Lead: to clear, first round, worst third and a sample of six; above .85 anywhere, all 60; all 60 before release.
+
+- 01 Jan 14:14: Mandelbrot set 3, opening flight: art director and lead take look A (half speed, sharp, full light); B and C out, the black of the set turns grey. Still to come down from 1.79 at 13 px and window 18.4: slower in those seconds, then start nearer; two tries, then three runs.
+
+- 01 Jan 14:14: Magnets, page test on the mended copy: 17 of 243 red; 11 likely the missing ground.jpg in the copy (inferred), 6 unexplained (undo after Start again, plus/minus keys, zoom button, view after sliding away, show without keys). ui.js same as app/, so possibly there already; same four groups queued on app/ twice. No install until explained.
+
+- 01 Jan 14:15: Mandelbrot set 3 opening: seconds 5 to 13 all between .75 and 1.79, so the whole flight is slowed; first try .18 halvings a second from 2.3 halvings before the end; art director judges stills at 0, 4, 8, 12, 17 s.
+
+- 01 Jan 14:15: Magnets stills: slippery old/new ready; unequal, row, cluster taken at the wrong moments (computed scene times differ from the page's clock), again. Second 85's three runs to be checked for the same slip.
+
+- 01 Jan 14:18: Magnets, 310 to 490 s on the final files: worst .41 (1.06 with the old eye), window 6.3, joint 0, odd moments 54 down to 1 (looked at, no fault). **Ranking of scenes has not held** (rank correlation about .4; unequal round 1 second by count, seventh of nine by calculation): all 60 scenes are counted after the install before the world is cleared; engineer counts round one and the ten highest.
+
+- 01 Jan 14:19: Magnets, 480 to 650 s on the final files: worst .50 (1.00 with the old eye), 1 degree .35, window 5.4, no odd moments. Before the install still: second 85 three times, 720 to 832 s, six unexplained reds, stills, page tests.
+
+- 01 Jan 14:19: **Mandelbrot, second mend on the final file (ee2579ae4d90): fast fingers from the whole set 0 in three runs, one on the real clock; 0 after 6 presses twice; no odd pictures.** Answering times 19 of 19, long stroke inwards rests in .38 s (.82 before). Left before the install: real clock after 6, all after 14, Julia by turns, held keys twice, four page-test tickets.
+
+- 01 Jan 14:20: Attractors, tests without a browser on app/ and band copy: 15 suites clean on both; tour 21/22 red on both (planning the eye's path over 3 ms, load 18, to be repeated when quiet); kinds-check stopped by the builder's own 200 s limit, running again. Nothing newly red from the band. Slow drags over thin sheets running.
+
+- 01 Jan 14:21: Magnets, second 85: the three runs (.56, .69, .46) void, they end within .2 s of its start; .77 stands; again 6 s later in the show. Queue at 14:20: 3 running, 15 waiting, load 17, 18 GB free.
+
+- 01 Jan 14:21: Mandelbrot, second mend: Julia set with fast fingers by turns .04 twice (one real clock), middle .04; 14 presses fast 0 twice; joint 0, no odd pictures. Left: 6 presses real clock, fast and middle after 14, held keys twice, four page-test tickets.
+
+- 01 Jan 14:25: **Forgeries: the mouse wheel has been almost dead in app/ since the first mend (12:39)**, 20 notches .672 to .656 instead of .160; same in the second mend; cause: the top speed threw away the rest of each step; the page test for the wheel had not been run. 'Close in' runs of check 5 void. Lead: one install with both mends, later; show and presses carry over only if the difference is the wheel path alone. Rule in BUILD.md, all worlds asked.
+
+- 01 Jan 14:27: Magnets: no movement swallowed (six quick presses, two jumps, the exact factor). Six reds, inferred: quick presses wait up to 1 s since ui.js of 10:49, the test waits .65 s; **probable real fault: a waiting press is still carried out after Start again or undo.** Ticket queued; if confirmed, mended in this install. Mandelbrot asked for the same.
+
+- 01 Jan 14:27: **Mandelbrot, same two faults, from the code and a calculation:** waiting + presses still carried out after Undo or Start again; **wheel very weak since the speed limit: 20 notches .2 to 1.9 halvings instead of 7.7.** Picture right, so both into set 3 (there 7.7 at normal speed, 3.9 at 20 notches a second); wheel counts of set 3 anew at the real movement. Asked for the same table for two fingers.
+
+- 01 Jan 14:28: Mandelbrot, two fingers as weak as the wheel (calculated): one stroke .14 halvings (.09 on touch screens with the mend) instead of 1.0 to 2.3, five strokes .49 instead of 5 to 11; set 3 1.0 to 2.3. Single presses of + are the way in until set 3. **The clean finger and wheel counts hold for these slow movements only; set 3 counted anew at full speed.**
+
+- 01 Jan 14:28: **Toy's clearing narrowed.** Engineer: his log showed the distance asked for, not drawn. Reached: Ripples by wheel and + held, fast drawing close in. Never counted close in: Tube and JAZZ; gaps: two fingers from the opening view, + and - by turns only far off. Warning back for Tube and JAZZ (zooming, moving the view), two fingers, + and - by turns; three gap tickets on app/ first in line. Forgeries: engineer never counted wheel or fingers there.
+
+- 01 Jan 14:28: Chaos Game: y36 swallows no movement against app_cg5 (27 of 27, without the chip). **Older fault, in app_cg5 too: within 2 % of the opening view every zoom snaps back to 1**, slow fingers and a trackpad zooming out never get away; mended in y36, four new checks running.
+
+- 01 Jan 14:29: Attractors, hand with the band, ten cases on the even clock: window at most 12.8, 1 degree .35, joint 1; held arrow 22 to within (1.74 to .35). Speed limit had swallowed turns (20 arrow presses 615 degrees, then 142, now 362; throw 281/135/279), mended, reach.mjs 13 of 13. Left: three real-clock cases, arrows and throws again on copy hc, four tickets. Look under the band pale and misty.
+
+- 01 Jan 14:29: Engineer counts Toy's gaps on app/ (two fingers, + and - and arrows by turns, Tube and JAZZ) at far 1, .6, .35, drawn distance saved per picture. From the code, no top speed for the zoom in the Chaos Game (app/) and World 1. Attractors' band: lead accepts the misty look as a stopgap in app/ only; set 6 goes to the art director.
+
+- 01 Jan 14:30: Forgeries: keys, fingers and fast drags lost movement too; one mend for all (world.js 06e24cdcc505, show.js f72852bbd94e): one notch x.891 (before today .871, app/ .999), 20 quick notches x.671 (.238, .977), + x.895, drag still a fifth of before; rest within .95 s, turning back after .02 s. Coming nearer has a higher top speed (.4), counts decide. Needed tests before the install, rest after.
+
+- 01 Jan 14:30: Mandelbrot, page tests on ee2579ae4d90: undo 16/16, referee 9/9, ground 12/12; red: labels 21/29, facts 36/43 (**Sound may be silent**), hand 15/16 (weak wheel), **wheel suite 0/1, 17 never ran: it waited for the Pause button and has tested nothing**, stands 7/8 (.24 % of dots change, .1 allowed). Likely mostly the switched-off flight, not proven; same suites running on app/. No install before the comparison. Held keys: joint never above 2.
+
+- 01 Jan 14:30: Chaos Game: reach check 31 of 31 on y36, planted faults turn it red; slow fingers and a gentle trackpad stuck at the opening view confirmed in app/ too, mended with y36 (world closed).
+
+- 01 Jan 14:31: Mandelbrot, from the code: Sound comes from motion and is off while the picture stands, so without the opening flight the button probably gives nothing until the view moves; being measured. If so: about 1.5 s of sound as an answer, with this install. Map of changing dots and the wheel suite (18 checks, no longer waiting for Pause) queued for both pages.
+
+- 01 Jan 14:32: Forgeries set 4, drag: low lamp comes on within .25 s of a fast turn, top speed 58 to 432 px/s at 1280; 150 px/s turns as far as app_for3 (.609), 500 px/s seven tenths. Flash count queued, short repeated drags added (lamp must not pulse).
+
+- 01 Jan 14:32: Toy app/: no movement swallowed, every hand reaches .30 and 2.20 as in app_toy4 (without the chip); a drag trails for up to 8 s (stopgap, set 5 follows at once). Drawing mend: first more run close in .04; full story of 2000 entries: Undo, Redo, link give the same sand, 0 cells different. Framing in set 5: small wave 250/250, other two still 1 of 175 and 50 of 750 red.
+
+- 01 Jan 14:33: **Mandelbrot, second mend: all flash counts in and clean** (fast fingers 0 at three distances, three runs each with one on the real clock; Julia .04; wheel and fingers held .33, window 6.4; keys held joint 2). Install waits for page tests only: reds compared with app/, sound, dots, wheel suite, framing, six worlds, cost.
+
+- 01 Jan 14:33: **Magnets, second round over the limit: unequal 1.08 and 1.04, 41 s into the scene, in a late view; two .89, four .77.** Undo after three quick + and Start again really fails in app/ (not in app_r7), cause not fully explained, trace queued. Four of 79 touch checks red on app/ too (test waits too short, likely). New sentence in the notes not whole at any size. Lead: no interim install; all late views farther off by one rule, all 60 scenes counted on the copy, then one install and one engineer's count.
+
+- 01 Jan 14:34: Round: all builders alive, 3 runs (Toy's gap count, Mandelbrot framing, Chaos Game's whole show) and 9 tickets, 18 GB free, load 20.

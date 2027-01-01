@@ -485,3 +485,11 @@ Judged from five sheets at reduced size, not in motion and not on a phone.
 - Until a ball like that passes the count, red included, the short dark stays there.
 - The blur of .3 s (A) is out everywhere.
 The lead's choice beside it: a visitor's drops keep the standing view close to the ridge.
+
+## The hand keeps its steps (1 January, 14:30)
+Since the mend against flashing of this morning (12:39) the top speed for the hand threw away whatever one picture could not carry out. Without a browser, twenty notches of the wheel came from .672 to .656 map widths; the version before reached .160. One press of + or of an arrow did next to nothing. `hand.mjs`, which tests the wheel, had not been run for that install.
+- What is asked for beyond the top speed is now carried out afterwards, but never more than LEAD (.8 s) ahead. So nothing piles up, and the view rests within a second.
+- The other way round starts from where the picture stands, not from where it was still going.
+- Coming nearer and going back have a top speed of their own (NEARER .4; turning keeps CLEAN .16). Whether .4 is clean is being counted, at three distances.
+- The eye goes round its aim instead of straight across: a long to and fro no longer creeps nearer.
+- Still so, on purpose: a fast drag turns less far than the hand goes.

@@ -1,0 +1,3 @@
+[slot] waited 285 s
+toy load 20.6
+    distance: far 1.004 asked for 1

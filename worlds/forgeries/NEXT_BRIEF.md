@@ -38,3 +38,17 @@ Begun 1 January 2027, 09:35. Nothing here is in `app/`; it goes in only after th
 - `darks.mjs`: one press brings at most one dark, without a press at least 5 s between two.
 - The list of presses (3,007 of 3,007) ran without the real page's clock, and so never met the case the passer-by met: a press during the first rain, answered 10.6 s later without a word. `wish.mjs` plays that case on the real page; in the working copy the answer now stands within .04 s.
 
+
+## Faults app/ has now, by name (1 January, 14:08)
+The press list without a browser (chip, picture and worker stood in for), run on `app_for3`, on `app/` before today's mends, and on the second mend (5d0a0d33a6b0 / 520f446f4d19). Failed of 2,540: 369, 369, 365. No failure on the mend that `app_for3` lacks. 117 of the 365 are no faults of the page: 101 stop because the list needs data this version does not have (ruler cases, so **not judged**), 16 only expect the new wording for a moved crest. The other 248:
+- **Untrue sentence, 128:** "These are different hills, and they get the same rain." comes after the slider or the number for roughness, where the hills are the same and only rougher or smoother (116); after a second storm the rain is not the same either (16 of those, and 12 more with really different hills).
+- **Silent too long, 50:** "Show me" during the opening or while rain falls answers after 7 to 16 s; during Pause in the second storm never within 30 s.
+- **Pause, 27:** a press that needs time does not start it again, or it never gets there.
+- **Rain by hand, 25:** old lines stay on land that has changed (11); nothing is said of what the rain did (14).
+- **A sentence outlives its picture, 7. A hand on the ball flattens it, 6. From close by the eye stays close on new land, 4. "Move one hill" a fourth time, 1.**
+The next set passes all 3,007 of its own list, these included; on the real page that is still to be shown for the whole list.
+
+**Decided by the lead (1 January, 14:08):** these 248 faults are mended with the next set, with no further small change to `app/`. The ruler cases must all be judged there, none left unchecked. `hard`, `pile` and `live` run on the set's final files only, one after the other, when the lead gives the time. After the second mend's install the rest of the page tests follow on the same files: anything newly red is mended, or the install is taken back.
+
+**The hand in the next set (1 January, 14:31).** At ordinary pace a drag should turn the land as far as in `app_for3`. Unhindered, a hand at 150 px/s moves the picture at 262 px/s and one at 500 px/s at 876 px/s (the places that move most, 1280 wide); CLEAN allows 58. First try: when a hand turns the land faster than is clean, the lamp burns low within a quarter of a second, and the top speed rises to 1.2 half heights a second. Worked out without a browser: 150 px/s turns as far as before, 500 px/s seven tenths. Not counted yet.
+Also taken over: the mend that keeps the steps of wheel, keys and fingers (`LEAD`, `NEARER`), and a page test for how far each of them reaches, beside `app_for3`.
