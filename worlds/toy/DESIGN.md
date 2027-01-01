@@ -478,3 +478,7 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 **Test and faults.** `ONLY=turns` in `truth.mjs`, 3 checks; `turn_open` and `turn_always`, both noticed.
 
 **A test that was wrong.** "And a cut" in `seen.mjs` counted raised cells in a whole square. On a press while the bed is paused, all sand comes to rest at once (set 4 does the same), so cells outside the stroke rose as well. It now counts the swept cells alone, and every one must be flat at once.
+
+**Small steps (later the same evening).** The engineer read the recordings again for a screen of 2560 x 1440, where a flash covers a smaller part of a larger page. One notch of the wheel in and out by turns, close in on Ripples, came to a window of 26.4 % (limit 25). One notch is so short that the eye goes it at its slow 60 px a second, and that movement was never told to the part that holds the light. Now it is, and for 1.2 s after a turn the light is held from 25 px a second, whole at 50 (`BACK`). A turn counts only when the movement before it is less than 1.2 s old.
+
+**Slow notches in one direction.** On Tube the light came and went with them: with a notch every .8 s it changed 9 times in 8 s. Now light that is once held stays held until the notches or presses have stopped for 1.5 s (`STEPS`); a finger that drags is left out of this. Checks: `ONLY=turns`, 6 in all. Faults: `turn_steps`, `notch_pulse`, both noticed.

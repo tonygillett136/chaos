@@ -200,3 +200,30 @@ For a small flash mend in app/ the order may be: before the install every test w
 - 1 Jan 18:34: **Strokes at 2560x1440:** count the worst hand cases both with the 1280 speeds and lengths and with both doubled (the same share of the page); a hand on a large screen does either. The log names px/s and page size.
 
 - 1 Jan 18:45: **Full size held at 2560x1440, density 2.** In a shared turn on the real clock the page steps its drawing size down and the count is of a smaller picture. Count on the even clock with the size held (a step makes the case void); real clock only with --alone, one ticket a world for the worst case.
+
+- 1 Jan 18:55: **True size before the freeze.** Worst cases and the show are forecast (review_board/flashing/forecast.mjs) and then counted by true size at 2560x1440 on the candidate; freeze after that, and run the whole list once.
+
+
+## The count by true size (the engineer, 1 January, 19:18)
+
+The count by true size is proven, and only it clears a case for Tony's screen (2560x1440 points, density 2, canvas up to 5120x2880).
+
+The Magnets builder's planted flashes and mine come out as reckoned. His two reds are explained: two recordings that began one picture apart; moved by one picture, all 187 are equal byte for byte.
+
+WHY: a true window is about 10 degrees. On Tony's page it covers a quarter of the area it covered at 1280x720, so the old count can pass a flash that is over. One recording now gives two counts, the whole picture and true size. Same limits for both; both must be inside.
+
+HOW, in /Volumes/SSD1/code/research/chaos/review_board/flashing/:
+- With my recorders: BIG=1 FINE=1 node hand.mjs WORLD "case", or BIG=1 FINE=1 node show.mjs WORLD SECONDS. They save NAME.gz (whole) and NAME.fine.gz (true size).
+- With your own: FL.save = FL.only = FL.fine = true before FL.on = true; wait for FL.t0 !== null && FL.end - FL.t0 >= ms; FL.on = false; then gather(page, '/abs/NAME.fine.gz') from fine.mjs writes the fine file and returns the whole picture's groups, for you to gzip as NAME.gz. Sheets in FL.over are mixed into both.
+- Read both: node series.mjs NAME.gz and node series.mjs NAME.fine.gz (absolute paths work). The last line names the raster; keep it in your log. darks.mjs and odd.mjs take only NAME.gz.
+- Don't change flash_lib.mjs, series.mjs or fine.mjs; a wish goes to me. Sums 56384d0a20d6, e2b35e48f263, 1d89d11a5b09.
+
+RULES at this size:
+1. Even clock with the full size held. Log the real canvas size and your page's own step; a step down makes the case void. hand.mjs marks that VOID for Toy and Mandelbrot; for other worlds it only says SIZE CHANGED, so compare the size with your own full size.
+2. Real clock only with slot.py --alone: one ticket a world, for the worst case.
+3. Drags and two-finger cases twice: the old px and px/s, and both doubled (PX2=1 in hand.mjs). Log the px/s. Keys, notches and clicks are not doubled.
+4. Every case logs what it moved; if nothing moved it is NOT RUN. Look at the still from the middle (hand.mjs saves NAME_middle.png on the even clock), so that an empty scene is not taken for a clean one.
+
+THE FORECAST (forecast.mjs, no chip, from your 1280 recordings): "over" means mend. "Near" or "under" clears nothing, because it can be too low: Toy's show was forecast at window 0 and 13 px under .1, and by true size it reads 8.2 and .69.
+
+NOT TRIED: recordings longer than 105 s by true size. Look at the memory on your first long one.

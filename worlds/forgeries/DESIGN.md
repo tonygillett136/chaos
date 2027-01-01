@@ -516,3 +516,12 @@ Since the mend against flashing of this morning (12:39) the top speed for the ha
 - The frame round the clouds and the one round the land now change with the view, behind the curtain. Before, they changed at the press: one leap in 94 % light on leaving the clouds, and on a narrow page also at the press and at the first touch on the clouds. That fault is in app/ today.
 - Measured without a browser: fastest picture at the first touch in the worst low view 3.77 half picture heights a second before, .32 after; clouds on a wide page 34 before, none over .7 after; on a narrow page 115 before, .81 after. The camera of the untouched show differs by at most .00002 map widths over 175 s.
 - To be counted on the page: first touch at 30 s and 35 s of the show at 150 and 500 px/s; a real drop close in and then a drag; clouds in, touched and back; the files with the old lift as the planted fault.
+
+### Large pages (2027-01-01 18:59, decided by the lead, candidate for set 4, not installed)
+
+- Why: the same share of a larger picture covers up to four times the share of what the eye sees at once. The engineer's forecast from recordings 1280 wide, for a page of 2560 x 1440 points, puts the fullest window (limit 25 %) at 28.5 % for the ball turned at 150 px/s and 27.8 % for a darker view turned at 500 px/s. A forecast, not a count.
+- Ball under the hand: 45 % light on a page 720 points high, sliding to 35 % at 1440, no lower above that. The art director sees a still of it at 2560 x 1440 beside the one at 45 %. If he refuses, a slower top speed for the ball there instead.
+- Land: the top speed for turning by hand, in shares of the picture, is a fifth lower at 1440 than at 720, sliding in between, the same above. The light stays as it is, since no view goes under 15 %. Coming nearer and going back keep their speed.
+- The height counts in points, not in the screen's own dots, and is taken at the press: it does not change while the hand or its light is at work.
+- **Correction:** the two drags of the ball counted at 45 % (9.5 and 9.7 % at 1280) did not begin where the worst one at 55 % (21.4 %) began. The turn was the same, the ball's own sway was at 16.05 s instead of 11.0 s. They are true, but not the worst start known; that one is still to be counted.
+- The files are frozen only after the true-size counts of the ball and the darker view are in on the candidate.
