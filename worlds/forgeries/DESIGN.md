@@ -508,3 +508,11 @@ Since the mend against flashing of this morning (12:39) the top speed for the ha
 4. The untouched show over both rounds that differ (the second begins at about 142 s with another storm), with the seconds counted named.
 5. 2560x1440 at density 2, real clock: the show, the worst land case and the worst ball case, each counted twice, over the whole picture and over the liveliest quarter at the raster of the 1280 counts. The quarter comes from review_board/flashing/flash_lib.mjs, not from a counter of our own.
 6. Page check: Pause twice, "Show me", Close, Sound, More; after each a key must still move the picture.
+
+### The cover and the frame never make the picture leap (2027-01-01 18:39, candidate for set 4, not installed)
+
+- The cover that keeps the eye above the sand is always on, also in the show, and only fades as the land bends into the ball. Before, a drop, a second drop, a new storm or a comparison took it off without moving the eye; close in, the eye was then drawn in the sand and leapt up at the next touch. In the candidate only, never in app/.
+- A lift never moves the picture faster than the hand may in that light. If it has far to go the light falls first.
+- The frame round the clouds and the one round the land now change with the view, behind the curtain. Before, they changed at the press: one leap in 94 % light on leaving the clouds, and on a narrow page also at the press and at the first touch on the clouds. That fault is in app/ today.
+- Measured without a browser: fastest picture at the first touch in the worst low view 3.77 half picture heights a second before, .32 after; clouds on a wide page 34 before, none over .7 after; on a narrow page 115 before, .81 after. The camera of the untouched show differs by at most .00002 map widths over 175 s.
+- To be counted on the page: first touch at 30 s and 35 s of the show at 150 and 500 px/s; a real drop close in and then a drag; clouds in, touched and back; the files with the old lift as the planted fault.

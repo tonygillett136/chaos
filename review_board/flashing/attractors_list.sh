@@ -3,13 +3,18 @@
 cd "${0:A:h}"; R=/private/tmp/claude-501/s/596039168403/scratchpad
 go(){ out=c_$1.txt; python3 ../../tools/slot.py --first --safety --max 390 -- /bin/zsh -c "set -e; $2" > $out 2>&1; c=$?; echo "code $c" >> $out
  L=(); for g in $(grep -ohE '^[0-9]{6}_[^ ]+' $out | sed 's/\.gz$//' | sort -u); do for d in hand/ more/ ""; do [[ -f $R/eng_flash/$d$g.gz ]] && L+=($d$g.gz); done; done
- (( ${#L} )) && { for g in $L; do echo "$g $(node series.mjs $g | tail -2 | tr '\n' ' ')"; done; node darks.mjs $L; node odd.mjs $L } > c_read_$1.txt 2>&1
+ (( ${#L} )) && { for g in $L ${L/%.gz/.fine.gz}; do [[ -f $R/eng_flash/$g ]] && echo "$g $(node series.mjs $g | tail -2 | tr '\n' ' ')"; done; node darks.mjs $L; node odd.mjs $L } > c_read_$1.txt 2>&1
  if [[ $c != 0 ]] || grep -qE "Uncaught|TypeError|ReferenceError|SyntaxError|UNEQUAL|NOT FOUND|no buttons of this kind" $out; then echo "STOPPED at $out, code $c, $(date +%T)"; exit 1; fi
  shasum -c c_files.txt > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Attractors or band.js"; echo "$(date +%T) $1 done, ${#L} recordings, $(grep -c "NOT RUN" $out) not run" }
 H="node hand.mjs attractors"
+# Mandelbrot's map at Tony's screen, by true size, real clock (coordinator, 1 January, 18:40): this ticket decides about the map, two fingers and clicking. Without the true-size count it would decide nothing and is not run.
+mf=m_files.txt; shasum ../../app/src/worlds/mandelbrot/*.js > $mf
+if [[ -f FINE_ON ]]; then ( go man_big "export FINE=1 BIG=1 REAL=1 BUSY=1 SLOW=1 SECS=12 FAR=1 PX2=1; node hand.mjs mandelbrot 'notches,fingers,plus'" ); ( go man_big2 "export FINE=1 BIG=1 REAL=1 BUSY=1 SLOW=1 SECS=12 FAR=1; node hand.mjs mandelbrot 'slow clicks'; SECS=24 node hand.mjs mandelbrot 'set back'" ); python3 near.py c_read_man_big.txt; python3 near.py c_read_man_big2.txt; shasum -c $mf > /dev/null 2>&1 || echo "CHANGED WHILE COUNTING: files of Mandelbrot"; else echo "STOPPED before man_big: no count by true size"; fi
 # Toy first: slow turns close in on Ripples, at Tony's screen. They are NOT open to Tony (coordinator, 1 January, 18:35); this ticket decides, and it runs only if the four tickets before it stayed under .7 of every limit
 near=$(for f in f_read_big_open.txt f_read_big_watch.txt f_read_big_showme1.txt f_read_big_showme2.txt; do [[ -s $f ]] && python3 near.py $f || echo "NOT READ $f"; done)
-if [[ -z $near ]]; then go toy_big_near "BIG=1 REAL=1 READY=10 SLOW=1 SECS=12 FAR=.35,.3 node hand.mjs toy 'arrows,plus,notches,fingers'"; python3 near.py c_read_toy_big_near.txt; else echo "STOPPED before toy_big_near: $near"; fi
+if [[ -z $near ]]; then ( go toy_big_near "[[ -f FINE_ON ]] && export FINE=1 || export FINE=0; BIG=1 REAL=1 READY=10 SLOW=1 SECS=12 FAR=.35,.3 PX2=1 node hand.mjs toy 'arrows,plus,notches,fingers'" ); python3 near.py c_read_toy_big_near.txt; else echo "STOPPED before toy_big_near: $near"; fi
+# 1 January, 18:50: pinch 4 of the installed show is over (1.18 % at 13 px, second 303; its builder's recording, counted again by me) and is being mended; nothing is counted on files about to be replaced. An empty file ATT_GO beside this one lets the list go on
+if [[ ! -f ATT_GO ]]; then echo "STOPPED before Attractors: pinch 4 is being mended"; exit 0; fi
 go att_show1 "COPY=app AFTER=95 GIVEUP=200 node show.mjs attractors 150"
 go att_show2 "COPY=app FASTTO=16 GIVEUP=200 node show.mjs attractors 150"
 go att_panels "node more.mjs slow attractors"

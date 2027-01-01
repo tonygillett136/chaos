@@ -189,6 +189,14 @@ For a small flash mend in app/ the order may be: before the install every test w
 
 - 1 Jan 18:12: **Hand counts reach the ends.** The distances of a hand list include the nearest and the widest view the code allows (Toy .30, Magnets .0001 wide, Chaos Game .35 and 1.6), not only the usual ones; the log shows they were reached.
 
-- 1 Jan 18:21: **Double density.** The showpiece screen is 5120x2880 at 2 device pixels per point (looks like 2560x1440). Every world's list has, on the frozen files, the show and the worst hand case once at 2560x1440 with deviceScaleFactor 2, real clock; the log gives the real canvas size. Found 1 Jan: all flash counts so far ran at 1280x720, density 1.
+- 1 Jan 18:21: **Double density.** The showpiece screen is 5120x2880 at 2 device pixels per point (looks like 2560x1440). Every world's list has, on the frozen files, the show and the worst hand case once at 2560x1440 with deviceScaleFactor 2 (even clock with the size held, see "Full size held" below); the log gives the real canvas size. One --alone ticket a world for the real clock is granted, no need to ask. Found 1 Jan: all flash counts so far ran at 1280x720, density 1.
 
 - 1 Jan 18:23: **Two counts at 2560x1440:** the whole picture, and the liveliest quarter (1280x720 points) at the raster of the 1280 counts. Same limits for both.
+
+- 1 Jan 18:29: **One picture with every count.** Each counted case saves one still from its middle, and the builder looks at it before the figure is reported: a clean figure from an empty or wrong scene is not a result (Attractors' set 6 counted an almost bare table, Forgeries' "red view" was another view).
+
+- 1 Jan 18:30: **A control repeats the fault's own recorded order,** every step before it included; do not shorten it. Chaos Game's shortened controls stayed clean twice (throw, arrows) and the runs proved nothing.
+
+- 1 Jan 18:34: **Strokes at 2560x1440:** count the worst hand cases both with the 1280 speeds and lengths and with both doubled (the same share of the page); a hand on a large screen does either. The log names px/s and page size.
+
+- 1 Jan 18:45: **Full size held at 2560x1440, density 2.** In a shared turn on the real clock the page steps its drawing size down and the count is of a smaller picture. Count on the even clock with the size held (a step makes the case void); real clock only with --alone, one ticket a world for the worst case.

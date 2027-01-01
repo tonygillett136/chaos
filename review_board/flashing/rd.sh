@@ -1,0 +1,3 @@
+# sourced: rd RESULT READ NAME: reads every recording of a ticket, the whole picture and, where there is one, the count by true size
+R=/private/tmp/claude-501/s/596039168403/scratchpad
+rd(){ L=(); M=(); for g in $(grep -ohE '^[0-9]{6}_[^ ]+' $1 | sed 's/\.gz$//' | sort -u); do for d in hand/ more/ ""; do [[ -f $R/eng_flash/$d$g.gz ]] && L+=($d$g.gz); [[ -f $R/eng_flash/$d$g.fine.gz ]] && M+=($d$g.fine.gz); done; done; (( ${#L} )) && { for g in $L $M; do echo "$g $(node series.mjs $g 2>&1 | tail -2 | tr '\n' ' ')"; done; node darks.mjs $L; node odd.mjs $L } > $2 2>&1; echo "$(date +%T) $3 done, ${#L} recordings, ${#M} of them by true size too, $(grep -c 'NOT RUN' $1) not run, $(grep -cE 'NOT FOUND|Error' $1) errors"; python3 near.py $2 }
