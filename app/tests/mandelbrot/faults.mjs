@@ -1,7 +1,8 @@
 // Faults planted one at a time in what is served (lib.mjs), never in the files. at: the suite, and the section of it, that ought to notice.
 export const FAULTS = [
   { name: 'sound while hidden', file: 'sound.js', from: 'quiet(q) { muted = q;', to: 'quiet(q) { return;', at: ['facts', 'sound'] },
-  { name: 'Sound makes none', file: 'sound.js', from: "on && !muted && !still ? .22 : 0", to: "0", at: ['facts', 'sound'] },
+  { name: 'Sound makes none', file: 'sound.js', from: "on && !muted && (!still || A.currentTime < ring) ? .22 : 0", to: "0", at: ['facts', 'sound'] },
+  { name: 'Sound is dead over a standing picture', file: 'sound.js', from: 'ring = on ? A.currentTime + .7 : 0', to: 'ring = 0', at: ['facts', 'sound'] },
   { name: 'Sound cannot be put out', file: 'sound.js', from: 'set(want) { on = want;', to: 'set(want) { on = true;', at: ['facts', 'sound'] },
   { name: 'size ten times wrong', file: 'words.js', from: "Math.floor(Math.log10(two) / 3 + 1e-9)), m = +(two / 1000 ** k)", to: "Math.floor(Math.log10(two) / 3 + 1e-9)), m = +(two / 100 / 1000 ** (k - 1) / 100)", at: ['facts', 'words'] },
   { name: 'closer by the wrong number', file: 'bench.js', from: 'const near = 3.4 / +v.w', to: 'const near = 4 / +v.w', at: ['facts', 'place'] },
@@ -36,6 +37,7 @@ export const FAULTS = [
   { name: 'a press throws', file: 'world.js', from: 'function press(u, v) {', to: "function press(u, v) { if (u > .6) throw new Error('planted');", at: ['clumsy', '1', '12'] },
   { name: 'the new chip gets no sand', file: 'world.js', from: 'if (twin()) lay(); else', to: 'if (twin()) { } else', at: ['lost'] },
   { name: 'less motion not heeded', file: 'world.js', from: 'if (host.calm) run = 0;', to: '', at: ['lost'] },
+  { name: 'the view does not follow the fingers', file: 'world.js', from: 'wheel.pace += (want - wheel.pace)', to: 'wheel.pace += (0 - wheel.pace)', at: ['turns'] },
   { name: 'the wheel turned round', file: 'world.js', from: 'const d = -e.deltaY *', to: 'const d = e.deltaY *', at: ['wheel'] },
   { name: 'the wheel leaves the pointer', file: 'way.js', from: 'p = [v.ox + (x * c - z * n) * u, v.oy + (x * n + z * c) * u], f = path.fall', to: 'p = [v.ox + (x * c - z * n) * u * .5, v.oy + (x * n + z * c) * u * .5], f = path.fall', at: ['wheel'] },
   { name: 'a pinch enlarges the page', file: 'world.js', from: "canvas.style.touchAction = 'none';", to: '', at: ['wheel'] },

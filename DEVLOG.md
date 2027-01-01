@@ -3339,3 +3339,46 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 14:58: **Toy app/ without a hand, real clock, one run each: Tube far .35 .23, far .6 .08; JAZZ far .35 .21; joint 0 or 1.** Patterns themselves within the limits so far; more runs on the way, Tube and JAZZ stay closed till then. Set 5: in fast patterns (from .25 changes a cell a second) the swept sand stands flat while the finger goes on and 1.2 s more, then flows back; waiting for the chip. Framing four of four green, small waves seen from 1.2. Link 33,500 letters after 10 s. 'Would soon have stopped' red 2 of 3 on app/, cause not proven (builder suspects load): lead asks for proof and a decision by generations.
 
 - 01 Jan 14:59: **Forgeries, first lamp trial (light at 1/5) red close in:** fastest drag window 100, 13 px 32.5, joint 5; 300 px/s 91/28.6/3; a little further off fastest 49/7.95/0; + held 41/4.4; two fingers 21/2.4; 1 degree up to 19.4. Slow drags clean but on a dark slope, so proving little. Builder's second: land held under a tenth of full light in fast drags. Lead: may be counted, but lowering and raising count as darks (5 s apart), aim .07, ordinary drag keeps at least half its light, lit slope and roughest sand; last try with the lamp, otherwise a slower hand.
+
+- 01 Jan 14:59: Round: pushed 5ca2eccc26de. Disk 18 GB. 12 tickets waiting, load 18. **Attractors stood still since 14:34 without a ticket in the line**: kinds-check had ended clean at 14:46 (27 min, 30,201 places, on copy hb), nobody noticed; builder woken, tickets for hc to be queued.
+
+- 01 Jan 15:00: Engineer's list for app/ was 41 tickets (11 Toy, 30 Mandelbrot). Lead: cut to about a dozen, only what would be opened now; drawing, More, held keys, set comparison are counted on sets 5 and 3. By his comparison of the code the new Mandelbrot world.js changes only how the view follows wheel and fingers and which view is drawn when paths change.
+
+- 01 Jan 15:02: Attractors: both waiting jobs had waited for themselves (search of the process list found its own command); stopped, tickets for hc in the line since 14:59:55. kinds-check counts for hc (same sums). Set 6 reckoned from a run without trail: half the pace .37 at the usual view, close view 1.7 even at a fifth, so the eye has to stay further off there; adjustable distance built in a scratch copy, counted after the install.
+
+- 01 Jan 15:05: Mandelbrot installed page: opens clean with the other worlds, answering 19/19, turning 11/12 (the red is the test's own, mended in a copy). Browser list: clumsy 6/6; bench 21/25 and stopped (ball not dropped in a Julia set, Escape does not close the 1991 screen, a click finding nothing); lost 10/13 (fall after a lost chip, less motion, a phone button under 44 px). Not known whether new: both running on the page as it was before.
+
+- 01 Jan 15:09: **Toy, 'would soon have stopped': cause found, not the load.** Same sentence with the processor slowed 40 times. The page took the first generation without a change for the end, which can be a lull (Tube to Eat at 1018: lull after 274, longer one after 470; two red runs not stopped within 800). Untrue now and then in app/ too. Set 5: stopped only when no cell has a neighbour left that could change it; ten runs going. Tube on app/ without a hand .23/.33/.41 at far .35, JAZZ .21/.17, joint at most 1. Lead: 1 s limit for the choice stays, 2 s only at load above 8.
+
+- 01 Jan 15:09: **Forgeries set 4, lamp follows the hand's speed:** up to 190 px/s only the brightest places held (1/7.5, the land keeps about 80 % of its light by reckoning), faster 1/14.3; back in two steps, darks at least 5.9 s apart without a browser. Ball's second count passes (window 13.5, 1 degree 0, joint 0, 13 px 1.39 at 124 px/s). 24 hand cases, sheet and darks queued; cost figures asked for first.
+- 01 Jan 15:09: Toy app/ without a hand, all builder's runs inside the limits: Tube .23/.33/.41 (.35), .08 (.6), .06 (1); JAZZ .21/.17, .02 (1); joint at most 1. Drawing on both red in app/ (12.1 and 11.7). Opening waits for the engineer's ticket.
+
+- 01 Jan 15:09: **Forgeries, first cost ticket (alone on the chip, load 18): rain 14.7 to 16.1 ms in set 4, 14.8 to 15.3 in app_for3, limit 12**; just after release 9.2 against 9.4 (limit 9); crest 14.1 against 18.8. Second ticket in the other order running. Lead: pass by pass timing next, dearest pass mended first.
+
+- 01 Jan 15:13: **Forgeries cost, both tickets (opposite order, load 18):** rain 14.7 to 16.1 ms, the same in app_for3 and set 4; release 9.2/10.0 (9.4/9.0); flight 11.8/12.3; crest 14.1/14.7 (18.8/19.2); processor about .3 ms, so it is the chip. Pass ticket queued. Old deep lamp (1/10.5): no flash in ten hand cases, close in included. Trembling hand: lamp goes down once and stays.
+
+- 01 Jan 15:14: Toy set 5: 'soon have stopped' tested on both sides (1011 and 1018 end, 1013 and 1020 only lull, none within 1600), old rule planted and caught; cost .25 ms on average. 1 s limit back, 2 s only above load 8 and logged. A stroke begins once per movement (planted: 121 times). Drawing counts in the line.
+
+- 01 Jan 15:14: Attractors hc, arrows and throws even clock clean: window at most 13.0, 1 degree .52, joint 1, red 0. Hand count complete; captions/framing (2), real keys and six worlds, cost before the install.
+
+- 01 Jan 15:16: Magnets app_w7: three planted faults of the show suite not caught, all faults of the tests (two no longer took hold, one check had become empty), mended, running again; show with the real weights 125/125. Needless guard runs ended, two processor jobs at a time from now on.
+
+- 01 Jan 15:16: Toy set 5: in fast patterns a third of the old cells stand again within about .3 s after the rest, so a strip could rise at once. Lead: second copy now, height of the sand grows back over 1.5 to 2 s from the edges, drawing only; both copies in one ticket.
+
+- 01 Jan 15:18: Toy set 5: copy B built, sand grows back in 1.8 s, edges first (4 checks green, three planted faults caught, story 0 cells different). Copies A and B in one ticket, 12 runs on the real clock. Lead: lift 3.4 s, quick strokes as a case, send only the strip's rows.
+
+- 01 Jan 15:18: Forgeries, fallback without the lamp (opening view only): fast pinch window 47.4 at speed .28 and 28.1 at .20, both red; wheel, held keys, turning inside. A slower hand alone would need a pinch below .20, so the lamp that follows the hand stays the first choice.
+
+- 01 Jan 15:19: **Toy, Show me of Ripples cleared again:** engineer's count of six (Ripples four, two of them with Swimmers; Hodge two) 13 px at most .08, window 0, joint 1, red 0, on the served files (stage 6b677bd94700, world 71abc643213e, ui 15a5c9fe6557); builder's twelve clean on the same sums at 12:39. Hodge's two are clean too, told to Tony with the rest. Eat, NLUKY, Tube next.
+
+- 01 Jan 15:19: Mandelbrot: bench 21/25 and lost 10/13 the same on the page before the install, so none of the reds is new; 7 checks of bench run on neither page. Turning test 12/12, planted fault caught. Panel 24/28 at 2560 and 1024 (two reds from before). Needle 6/7 (wheel stops at .0084), on the earlier page not yet run. Escape in 1991 and the ball in a Julia set: small check of the page itself queued.
+
+- 01 Jan 15:19: Toy set 5, copy B sends only the strip's rows between generations (5 of 171 for a level stroke); ticket of 12 runs: lifting 3.6 s, second stroke, quick strokes one a second of .4 s; Tube and NLUKY on A and B, Hodge on B.
+
+- 01 Jan 15:20: **Fault in tools/slot.py found and mended:** an ordinary --alone held two turns empty while it waited for the third, with twelve --first behind it. Now it stays outside while somebody with --first waits, 45 minutes at most (tried on a scratch line: first1 to 4, ordinary, then alone). Toy's waiting ticket ended by the lead before it had begun.
+
+- 01 Jan 15:22: Toy app/ without a hand set to far .35, real clock, one run each: Hodge .04, NLUKY .02, Eat 0, Swimmers 0 (its own eye moves there), joint, 1 degree, window 0. With Tube and JAZZ, no pattern counted so far flashes by itself. Hand close in on these not counted.
+
+- 01 Jan 15:24: **Forgeries, look of the lamp refused by the lead:** holding down the bright places at 1/7.5 leaves 44 % of the light (the builder's 80 % was wrong, taken back by the builder), ribs 18.7 to 5.7, sand olive, gold lines gone. Instead even dimming of the whole land (ribs 11.8 at 27 % by reckoning, ordinary drag to about 40 % if the count allows), no cut-off in fast drags but a lower top speed with the view finishing its way; one trial, otherwise a slower hand at full light.
+
+- 01 Jan 15:24: Forgeries: art director independently chose even dimming too (27 % the lowest in an ordinary drag, 20 % in a fast one, light rising by 1 s and full by 2.5 to 3 s, judged from stills). Lead: single drag back soon, a series of drags keeps the lamp down till 3 s of rest, darks still 5 s apart.

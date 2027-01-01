@@ -11,13 +11,21 @@ hand(){ go first a_$1_hand.txt "SECS=20 node hand.mjs $1" }
 more(){ go first a_$1_more.txt "node more.mjs slow $1" }
 # half way and close in (since 1 January, 13:45; the opening view is the hand case itself): the page afresh before each case, + pressed $2 times
 near(){ go first a_$1_near$2a.txt "SECS=20 FAR=$2 node hand.mjs $1 'wheel,drag,pinch fast'"; go first a_$1_near$2b.txt "SECS=20 FAR=$2 node hand.mjs $1 'pinch middle,held,turns'" }
+# a part read as soon as it is through: limits, darks, odd pictures
+say(){ L=(); for g in $(grep -ohE '^[0-9]{6}_[^ ]+\.gz' a_${w}_$1.txt a_mandelbrot_$1.txt 2>/dev/null | sort -u); do for d in hand/ more/ shot/ ""; do [[ -f /private/tmp/claude-501/s/596039168403/scratchpad/eng_flash/$d$g ]] && L+=($d$g); done; done; (( ${#L} )) && { for g in $L; do echo "$g $(node series.mjs $g | tail -2 | tr '\n' ' ')"; done; node darks.mjs $L; node odd.mjs $L } > a_read_mandelbrot_$1.txt 2>&1 }
 case $w in
 mandelbrot) show mandelbrot; go first a_mandelbrot_hand.txt "SECS=20 node hand.mjs mandelbrot"; go first a_mandelbrot_more.txt "node more.mjs slow mandelbrot; node more.mjs held mandelbrot"; slow mandelbrot
 go first a_mandelbrot_ci.txt "./press.sh ci"; go first a_mandelbrot_press.txt "./press.sh compare; ./press.sh showme; ./press.sh julia"; go first a_mandelbrot_showlong.txt "./press.sh showlong; READY=21 ./press.sh showlong"
 go first a_mandelbrot_shot.txt "SECS=5 node shot.mjs mandelbrot undo,panel"; go first a_mandelbrot_shot2.txt "SECS=5 node shot.mjs mandelbrot plus,julia";;
-mandelbrotnear) # the pointer on the thread's tip: whole set, 6 and 14 presses of +; a run that does not reach its depth stops the job
- for n in 0 6 14; do i=0; for c in 'wheel' 'pinch' 'plus held,minus held' 'arrow held,turns'; do i=$((i+1)); go first a_mandelbrot_near${n}_$i.txt "SECS=20 FAR=$n node hand.mjs mandelbrot '$c'"; done; done
- go first a_mandelbrot_near_real.txt "REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'pinch fast'; REAL=1 READY=19 SECS=20 FAR=14 node hand.mjs mandelbrot 'pinch fast'"; go first a_mandelbrot_near_real2.txt "REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'plus held,minus held'";;
+mandelbrotall) # after the mend of 14:57:26, in the order in which parts can be cleared; the pointer on the thread's tip; a run that does not reach its depth stops the job
+ h(){ go first a_mandelbrot_$1.txt "$2"; say $1 }
+ for n in 0 6 14; do h fingers$n "SECS=20 FAR=$n node hand.mjs mandelbrot pinch"; done; h fingersreal "export REAL=1 READY=19 SECS=20; FAR=0 node hand.mjs mandelbrot 'pinch fast'; FAR=14 node hand.mjs mandelbrot 'pinch fast'"
+ for n in 0 6 14; do h wheel$n "SECS=20 FAR=$n node hand.mjs mandelbrot wheel"; h keys$n "SECS=20 FAR=$n node hand.mjs mandelbrot 'arrow held,turns'"; done
+ h julia "SECS=20 JULIA=1 FAR=0 node hand.mjs mandelbrot 'pinch,wheel'; REAL=1 READY=19 SECS=20 JULIA=1 FAR=0 node hand.mjs mandelbrot 'pinch fast'"; h ci2 "./press.sh ci"; h compare "./press.sh compare; ./press.sh julia"
+ h show2 "COPY=app EVEN=1 GIVEUP=300 node show.mjs mandelbrot 120"; h showlong2 "./press.sh showlong; READY=21 ./press.sh showlong"; h showme "SECS=20 CHOICES=ask node hand.mjs mandelbrot"
+ h panels "node more.mjs slow mandelbrot; node more.mjs held mandelbrot"; h choices1 "SECS=12 CHOICES=More TO=9 node hand.mjs mandelbrot"; h choices2 "SECS=12 CHOICES=More FROM=10 TO=19 node hand.mjs mandelbrot"; h choices3 "SECS=12 CHOICES=More FROM=20 TO=29 node hand.mjs mandelbrot"
+ h slow2 "SPEEDS=1 SPOT=1 SECS=14 node hand.mjs mandelbrot"; h shot1 "SECS=5 node shot.mjs mandelbrot undo,panel"; h shot2 "SECS=5 node shot.mjs mandelbrot plus,julia"
+ h held "SECS=20 FAR=0 node hand.mjs mandelbrot 'plus held,minus held'; REAL=1 READY=19 SECS=20 FAR=0 node hand.mjs mandelbrot 'plus held,minus held'";;
 pendulum) show pendulum; go first a_pendulum_more.txt "node more.mjs slow pendulum; EVERY=72 node more.mjs slow pendulum; EVERY=120 node more.mjs slow pendulum"; hand pendulum; slow pendulum; near pendulum 3.4; near pendulum .3; near pendulum .003;;
 chaosgame) show chaosgame; more chaosgame; hand chaosgame; slow chaosgame; near chaosgame 3; near chaosgame 6;;
 attractors) show attractors; more attractors;;

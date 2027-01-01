@@ -30,10 +30,21 @@ def older(me):
 # a lock alone lets anybody in, not whoever came first (31 Dec: one waited 80 minutes while others passed); --first has a line of its own
 me=f'{t0-(1800 if "--safety" in o else 0):017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
 while older(me):time.sleep(.05 if first else .3)
+def before():                                   # does somebody with --first wait?
+    F=os.path.join(D,'tickets_first')
+    for n in os.listdir(F) if os.path.isdir(F) else ():
+        try:f=open(os.path.join(F,n))
+        except OSError:continue
+        try:fcntl.flock(f,fcntl.LOCK_SH|fcntl.LOCK_NB)
+        except BlockingIOError:return True
+        finally:f.close()
+    return False
 while not first:
     gate=take('gate',fcntl.LOCK_EX,True)            # one at the door at a time, so whoever waits to be alone gets a turn
     if ticket:os.unlink(os.path.join(T,me));ticket.close();ticket=None
     if not alone:break
+    if before() and time.time()-t0<2700:            # somebody with --first waits: an ordinary --alone stays outside for up to 45 minutes (1 Jan: one of them held two turns empty while twelve with --first waited)
+        gate.close();time.sleep(2);continue
     free=take('long',fcntl.LOCK_EX)                 # a long run is on: wait outside, not in the doorway (31 Dec: one shut out 20 others)
     if free:free.close();break
     gate.close();time.sleep(2)
@@ -48,15 +59,6 @@ else:
         g=take('shut',fcntl.LOCK_SH)
         if g:g.close()
         return not g
-    def before():                                   # does somebody with --first wait?
-        F=os.path.join(D,'tickets_first')
-        for n in os.listdir(F) if os.path.isdir(F) else ():
-            try:f=open(os.path.join(F,n))
-            except OSError:continue
-            try:fcntl.flock(f,fcntl.LOCK_SH|fcntl.LOCK_NB)
-            except BlockingIOError:return True
-            finally:f.close()
-        return False
     while not held:
         if not first and closed():time.sleep(.25);continue
         for k in (2,) if not first and before() else range(2 if first and queue() else 3):   # then only the third turn (31 Dec: three of the ordinary queue ran while eleven with --first waited)
