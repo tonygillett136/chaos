@@ -1,0 +1,10 @@
+[slot] waited 214 s
+opening the browser 11:07:18
+11:07:34
+
+== mandelbrot {"more":{"text":"More","panel":"md-panel md-paper 20% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 20.8
+110718_slow_mandelbrot_0 | nothing pressed | 605 pictures 1280x720 12.6 ms | 0 presses, panel opened or shut 0 times
+110718_slow_mandelbrot_1 | more, button every .5 s | 1206 pictures 1280x720 11.8 ms | 41 presses, panel opened or shut 40 times
+110718_slow_mandelbrot_2 | ask, button every .5 s | 1202 pictures 1280x720 9.9 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a55, engine/explain.js de1d42ebf819, mandelbrot/world.js 4a1b97d0e69c, mandelbrot/model/decimal.js 819ed34f14ed, mandelbrot/model/falls.js ccd71a45fe47, mandelbrot/path.js 96e1f3ddd68c, mandelbrot/sound.js bd8bdad0e9cc, mandelbrot/gauge.js 622069bffcf6, mandelbrot/way.js e45ea724cb9c, mandelbrot/picture.js c4d9f084c5a8, mandelbrot/almost.js 8bedcea0b7ef, mandelbrot/words.js 38ad8fa184f9, mandelbrot/bench.js d995d823076f, mandelbrot/model/state.js 57a498af6115, mandelbrot/model/nudge.js 1358489eb6d7, mandelbrot/model/field.js 32b25e921504, mandelbrot/model/pinch.js 8ccd6a2ee2f7, mandelbrot/borrowed.js 24e2334d6490, mandelbrot/model/leaps.js 8cef9cbf3a7d, mandelbrot/model/copies.js 2951705f4545, mandelbrot/model/deep.js 9c84b3816cee, mandelbrot/model/exact.js cfcadbdd644f, mandelbrot/model/julia.js c5cf0bc91226, mandelbrot/model/presets91.js d6df00825643, mandelbrot/model/rules91.js fdd0fe65829e, mandelbrot/wgsl.js 4778d7ff3e38, mandelbrot/explain.js 68df5677cf8f
+code 0

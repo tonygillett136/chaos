@@ -429,3 +429,30 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Installed in `app/` 1 January 2027, 11:00:44, by order of the lead:** one sentence of `explain.js`, "With the same ruler, the shore is usually longer on rougher sand." (sum 45891ad98b77). Nothing else changed. It fits what the button shows: always pattern number 4, where the shore is 3.07 on smooth sand and 3.36 on rough, same ruler (1/128).
 - **The writer's whole new text** (sum 1490fe977881) goes in with the next set, not before.
 - **Order of two sentences turned round (lead), in the working copy:** as the marks appear, first what gold and silver mean, then, 7 s later (5 s if nothing moved), the result with the percentage.
+
+## The flight is blurred, and slower (1 January 2027, 11:26, working copy)
+Counted on the real page with nothing pressed, the land's lit and shaded ribs flashed by in four flights: to the ridge, back from it, as the land bends into the ball, and as it opens again. The fullest window reached 100 % of its places (limit 25), 1 degree 6.6 % (limit 1).
+- Each picture is mixed with those before it by the shared `engine/blur.js`, used as it is: kind `mean`, `seconds: .3`, so weights fall off by e^(-age / .15 s). It sets in when a place in view moves more than .08 half picture heights a second, and stops below .05. Kind `path` follows only the eye, and in two of the four flights it is the land that moves.
+- Drops, their ways and the lines carry a mark in the picture's fourth number (64 more than the distance) and are drawn once more, sharp, over the blurred land.
+- The eye needs less speed as well. It sets out for the ridge earlier and arrives at 31.6 s (was 30), the drops go at 32.2 s (was 30.6), and it draws back in 8 s (was 5).
+- Counted again on the real page, 112 s: fullest window 21.4 %, 1 degree .35 %, no joint flash, no red. Estimates from saved pictures served only to choose where to start.
+
+## Which crest the opening land moves (1 January 2027, 11:26, working copy)
+The place is chosen for its effect. Of 25 crests that are real tops, lit and in view, one push at (.2493, .6243) sends the largest share of the smaller streams another way: 2.91 % at the first press, 1.54 and 1.12 % at the next two, 4.33 % when it goes back. The runner-up gave 2.47 % at the first press. The same land rained on twice gave 0. `OPENING.crest` keeps it; every other land still looks for its own. The page therefore claims nothing about crests in general.
+
+## Three ideas of the explorer: design only, nothing built (1 January 2027, 11:26)
+**Drag a crest by hand.** Now a button moves one crest by a fixed push. By hand: press on a crest with the "Move one crest" tool on, and the land there follows the finger up and down, at most three pushes. Letting go fills the valleys and the same rain falls. What stands in the way: a hold on the sand already means rain, so this needs a state of its own, with a visible way out; and the land is sent to the chip anew for each picture while it moves. Cost not measured. Worth building only if the percentage afterwards stays as honest as now.
+
+**Rain held on one slope.** First the question whether the pit under a long hold is water's work or the rule's. The same hold of 5 s in the model, with one part of the rule left out at a time; depth of the pit in map widths:
+
+| left out | deepest |
+|---|---|
+| nothing | .0345 |
+| water picks up no sand | .0047 |
+| sand does not slump | .0382 |
+| sand does not creep | .0346 |
+| picks up at half the pace | .0336 |
+
+So in this model the pit is dug by water that carries sand away, and not by slumping or creeping. Whether real rain would dig it that deep is not answered: nothing here was compared with a real slope. The run had no case without a hold, so it says nothing about heaps further off. A "Show me" could hold the rain on one slope for 5 s and then say what was cut, in the words the page already uses for a visitor's own rain.
+
+**Leave out 1, 10, 100 or 1,000 drops.** One of 192,000 changes nothing that can be seen, other places for all of them do. Between the two something must tip. Design: four small buttons, and after each rain the two percentages side by side. Before building: run each number with several choices of drops on the chip, because one run each could show a step that is only luck. If the share grows smoothly, the page must not speak of a tipping point.

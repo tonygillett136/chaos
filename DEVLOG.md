@@ -2900,3 +2900,40 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 11:01: Toy's fast drag: lead chose 'light levelled, hue kept' with .2 s of blur (drag_fade_light.png, bottom right), if the red count is clean.
 
 - 01 Jan 11:02: Forgeries: false shore sentence replaced in app/ 11:00:44 (explain.js md5 45891ad98b77, one line; it stood only in the explanation).
+
+- 01 Jan 11:06: **Forgeries' own show over the limits** (engineer, app/, 110 s): window up to 100 %, 1 degree up to 6.6 %, seconds 26 to 30, 34 to 40, 48 to 50, 62 to 65; the rain is clean. So every world but Toy was over in its own show. Shared blur goes in there too.
+- **Blur proven on the real page** (Chaos Game y35, 24 s): window 17.5, 1 degree 0; lead has seen film and still, approved with the slower uncurl. Its builder installs blur.js (sha1 125160e55780) with the small mend after 115 s, Show me and cost. Form for all: fading mean.
+- Magnets' and the 1991 builder hung since 10:50 and 10:40 on commands that never started (probably an unanswered permission question); stopped and resumed by the lead without those commands. Mandelbrot after its mend: 110 s with nothing pressed, 0 everywhere.
+
+- 01 Jan 11:06: **Third limit stays** (engineer's answer, sources in review_board/flashing/REPORT.md): W3C's 'concurrently' is nearer to the joint count, television's guideline covers regular patterns only, but no source was found that clears random flicker above .1 degree; a figure for 'places that go together' (r squared .20) was chosen after seeing the cases and is not adopted. Since the blur keeps all three limits, falling sand needs no exception.
+- Toy's stopgap for app/: first five of eight cases clean on the chip (wheel, arrows, drag to and fro: joint at most 1, rest 0). Red 0 in all 12 estimated cases of the new drag. Engineer's recount of Magnets, 150 s: flights 0 / 0 / 0, left are seconds 7 and 64 to 67.
+
+- 01 Jan 11:07: 1991 Lorenz and the other Attractors displays at +50 ms: all counts done, never over (.69, .69, .15, .15 over 40,000 steps; 75 settings at most .23; real timing 620 s .69 and .42). Short test, then it installs itself. Shared blur: two files, builders told; its `seconds` is twice the time constant (Mandelbrot begins at .3); a count with a still picture is void (trap found by Magnets' builder).
+
+- 01 Jan 11:08: Toy: stopgap 8 of 8 hand cases clean on the chip (joint at most 1, 1 degree at most .35 %, window 0); suites next, then app/. Set 5's fast drag seen in the browser for the first time; old fault found: the sand moves only about 70 % as far as the finger, mended in set 5.
+
+- 01 Jan 11:08: 1991 Attractors at +50 ms in app/ (11:08:30; mode91.js 9dd352a61d05, places91.test.mjs da23b616abe8); doors on app/ still running, builder's report to come.
+
+- 01 Jan 11:09: Mandelbrot: seven long runs with the shared blur's rule (estimates): `seconds` .2 worst 0 / .35 / 6.1, .3 worst 0 / 0 / 3.0, without blur none clean (20 %, 100 %); both to be counted on the real page, .2 preferred. Set 3's opening: whole set 2.5 s, dark, last 4.5 halvings flown. Second mend for app/ clean in five cases but held back: + held goes in once and then does nothing; page or test, being probed.
+
+- 01 Jan 11:10: **First world clean over its whole show on the real page: Chaos Game y35 with the shared blur**, 115 s, 6,905 pictures, nothing pressed: window 17.5 %, 1 degree 0, joint 0, red 0 (before 93.8 / 4.86 / 2). Every Show me, cost, blur test, six worlds to come, then app/.
+
+- 01 Jan 11:11: **Panels every .5 s in app/** (engineer): Magnets' explanation 3 / 3.8 / 93, Mandelbrot 'More' 3 / 6.3 / 92, its explanation 5 / 6.1 / 93: over; Magnets' 'More' clean; Forgeries cured (37 % in the first 2 s, likely its show); Attractors .7 % and 33 %, likely its show. Ordered: shared gate in engine/explain.js into app/ now, hold and gate into Mandelbrot's second mend.
+
+- 01 Jan 11:17: 1991 Attractors' doors on app/ 41 clean (11:13:25); engineer's own count to come. Chaos Game y35: all eight Show me clean (13 s each). Mandelbrot: + was a real fault of the page (view's width handed on twice as wide), mended in the copy; screen also stayed black while held, now full light between steps, so + and - are counted again; hold and gate in the same mend.
+
+- 01 Jan 11:22: **Toy set 5, drags with blur and levelled light on the chip: 3 of 12 clean, 9 over** (fast pinch 23.3 % at 1 degree, rare jerks 16.2, slow pinch 10.2, drag at 350 px/s 4.7): the estimate from stretched pictures was too kind. Lead's proposal: contrast from the rule's own span of light, so that the moving picture spans under .1 and cannot flash at all; held until .5 s after the last movement. Stopgap for app/ clean in 8 of 8, waits for the last Show me parts.
+
+- 01 Jan 11:22: Toy's builder found better than the lead's contrast per rule: light pressed into a band .096 wide round the mean, hue kept (a flash needs .1). Still seen (drag_band.png): chosen, with blur for fast and without for slow movement; mean held steady; red, start and letting go to be counted.
+
+- 01 Jan 11:25: **Mandelbrot set 3 on the real page with the shared blur, clean at 1.5 halvings a second**: `seconds` .2: opening 45 s 0 / 0 / 2.4, wheel 0 / .52 / 24.0; .3: opening 0 / 0 / 0, wheel 0 / 0 / 6.3: **.3 chosen**. 3.2 with .2 over (1.22, 29.2). Estimates had been four times too kind (6.1). Second mend for app/: wheel, fingers, + and - clean, both panels still over in the window (58 and 64 %) because the slide itself drags ridges past; picture now jumps to its new place, counted again.
+
+- 01 Jan 11:25: **Forgeries' whole show clean on the real page** (working copy, 112 s, 6,725 pictures): window 21.4 (was 100), 1 degree .35 (was 6.6), joint 0, red 0; `seconds` .3, flight to the ridge slower, drops and lines drawn sharp over the blur. Lead has seen the stills, approved. Crest: best of 25 moves 2.91 %, accepted. Open: big rivers run dry in the picture after 8 s of hand rain; Show me, hand movements, cost.
+
+- 01 Jan 11:26: **Toy's camera stopgap in app/ 11:25:57** (stage.js 6b677bd94700, tests/toy/panel.mjs b55198853e45): eight hand cases clean on Ripples (joint at most 1, 1 degree at most .35, window 0; before up to 75 %). Drags lag behind the finger, short dark on far ways. Twelve Show me and named rules being counted next.
+
+- 01 Jan 11:27: 1991 screens: all six hold with Faster pressed to the end (Toy and Mandelbrot counted at 60 a second, 0 %, 120 running; the others by the 220 ms rule). Lorenz keeps one pace for all palettes (per palette 17 to 52 ms, original colours 42.2 against 57.2 now: gains little).
+
+- 01 Jan 11:27: Engineer: with 'calm' on, panels every .5 s clean in five worlds (Toy to come). His 1991 runs give way to the builders' blur work; 'after' counts stay first. review_board/flashing/busy.sh tells whether app/ is being counted.
+
+- 01 Jan 11:29: **Mandelbrot's second mend in app/ 11:29:44** (world.js 6262d6c6d0, bench.js d372237c8c, held.mjs 7e711851aa): wheel, fingers, + and - held, wheel over a Julia set, both panels every .5 s all within the limits in the copy (joint 2 for + and -, exactly at the limit; window at most 6.6). Same count on the installed page and the engineer's own to come; 'Two Julia sets' pressed in quick turn not counted.

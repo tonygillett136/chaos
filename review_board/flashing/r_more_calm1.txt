@@ -1,0 +1,17 @@
+[slot] waited 235 s
+opening the browser 11:12:26
+11:12:42
+
+== forgeries {"more":{"text":"More","panel":"fg-more fg-paper 20% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 25.6
+111226_slowcalm_forgeries_0 | nothing pressed | 603 pictures 1126x634 13.3 ms | 0 presses, panel opened or shut 0 times
+111226_slowcalm_forgeries_1 | more, button every .5 s | 1205 pictures 1126x634 8.9 ms | 41 presses, panel opened or shut 40 times
+111226_slowcalm_forgeries_2 | ask, button every .5 s | 1204 pictures 1280x720 8.5 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a55, engine/explain.js de1d42ebf819, forgeries/world.js 7a84756a2100, forgeries/chip.js 6d13d1187d3f, forgeries/borrowed.js 36ed3f7aaf11, forgeries/picture.js ec7fb2cde999, forgeries/model/water32.js f6bfd6ebba9b, forgeries/model/best.js 93ce8c73e81f, forgeries/parting.js 515dd9016e4d, forgeries/model/land.js 41fdfe2ec7f1, forgeries/model/state.js f6e83a33a3b1, forgeries/show.js ead58c4d0b15, forgeries/words.js d1aab61e5c78, forgeries/sound.js 533d5d21bb04, forgeries/ui.js 8d5adccfb465, forgeries/gpu_copy.js 860087dfa09b, forgeries/model/num.js 77aca88849f9, forgeries/model/almost.js d7d76b8ad42d, forgeries/model/rivers.js d17f74dc251d, forgeries/model/coast.js de8c424fd32d, forgeries/paint.js 7589cf360e77, forgeries/model/water.js 3ff646ed7fee, forgeries/model/forge91.js d3e8b6f8d63e, forgeries/explain.js 10f1c86d4a7f
+11:13:51
+
+== mandelbrot {"more":{"text":"More","panel":"md-panel md-paper 20% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 21.7
+111226_slowcalm_mandelbrot_0 | nothing pressed | 606 pictures 1280x720 9.7 ms | 0 presses, panel opened or shut 0 times
+111226_slowcalm_mandelbrot_1 | more, button every .5 s | 1202 pictures 1280x720 10.7 ms | 41 presses, panel opened or shut 40 times
+111226_slowcalm_mandelbrot_2 | ask, button every .5 s | 1205 pictures 1280x720 13.1 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a55, engine/explain.js de1d42ebf819, mandelbrot/world.js 4a1b97d0e69c, mandelbrot/model/decimal.js 819ed34f14ed, mandelbrot/path.js 96e1f3ddd68c, mandelbrot/picture.js c4d9f084c5a8, mandelbrot/way.js e45ea724cb9c, mandelbrot/model/falls.js ccd71a45fe47, mandelbrot/sound.js bd8bdad0e9cc, mandelbrot/almost.js 8bedcea0b7ef, mandelbrot/gauge.js 622069bffcf6, mandelbrot/words.js 38ad8fa184f9, mandelbrot/bench.js d995d823076f, mandelbrot/model/state.js 57a498af6115, mandelbrot/model/leaps.js 8cef9cbf3a7d, mandelbrot/model/pinch.js 8ccd6a2ee2f7, mandelbrot/model/field.js 32b25e921504, mandelbrot/model/nudge.js 1358489eb6d7, mandelbrot/borrowed.js 24e2334d6490, mandelbrot/model/copies.js 2951705f4545, mandelbrot/model/deep.js 9c84b3816cee, mandelbrot/wgsl.js 4778d7ff3e38, mandelbrot/model/julia.js c5cf0bc91226, mandelbrot/model/exact.js cfcadbdd644f, mandelbrot/model/presets91.js d6df00825643, mandelbrot/model/rules91.js fdd0fe65829e, mandelbrot/explain.js 68df5677cf8f
+code 0
