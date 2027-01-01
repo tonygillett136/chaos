@@ -71,7 +71,7 @@ Planted faults and long sums that need no browser: at most three processes at a 
 
 ## Going first (31 December)
 
-`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg4, app_toy3, app_att4, app_for2, app_r7 and app_man2 (one run each at a time). Since 16:20 on 31 Dec also Forgeries until app_for3, one turn at a time (the strip first). Since 18:24 on 31 Dec also the engine step (World 1's builder), one turn at a time, for its own tests only, until it is installed. Since 00:49 on 1 Jan the six reviewers for app_toy4, one run each at a time.
+`tools/slot.py --first` takes the next free turn ahead of the queue. Only the world the lead has named may use it, with at most two runs at once. Named now: the six reviewers for app_cg4, app_toy3, app_att4, app_for2, app_r7 and app_man2 (one run each at a time). Since 16:20 on 31 Dec also Forgeries until app_for3, one turn at a time (the strip first). Since 18:24 on 31 Dec also the engine step (World 1's builder), one turn at a time, for its own tests only, until it is installed. Since 02:20 on 1 Jan Toy's builder until set 5 is in (the reviewers of app_toy4 are done).
 
 ## A check says what it saw (31 December)
 

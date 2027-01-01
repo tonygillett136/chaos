@@ -2355,3 +2355,24 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Mandelbrot: wheel 21/21 with 2 of 2 faults, neck's faults 3 of 3 caught.
 - Attractors, mended page: told 11/11, words 9/9, away 10/10, rain 6/6, left 7/7, sayings 10/10.
 - Toy set 5, row of stills 47 to 66 s: maze passed by the lead; the two waves not yet (four in the picture, striped, and the meeting cut away).
+
+- Mandelbrot, 01 Jan 02:14: counting at the left place ended after 71.1 s; clock now runs while a sheet is laid too (one line in picture.js, planted fault), limit stays 60 s. Places, wheel, undo, neck repeated. facts was cut off at 395 s (10 of 46), repeated alone; logs without a last line count as failed from now on. Neck's faults 3/3 were partly caught by other checks than meant, run again to the end.
+
+- Magnets, offers with the panel open, 02:13 (reported): 16 of 16 in time, the 15 s limit held in four cases; 3 of 12 lines red, two the test's own new step, one open: no weight seen crossing the offers' place (camera moves after the press). Lead: 12 px as the page measures, starts chosen in the final view, at least 3 of 8 near and one right through, planted fault on that line.
+
+- **Toy set 5, thin stretch passed by the lead's eye** (01 Jan 02:15, desk and phone): blue and red wave meet about 51 to 52.6 s, flat sand 1.4 s, mazes from 54.6 s. Set closed; suites, faults, live run to come. Builder found "Both halves have survived" false in 13 of 68 cuts on a crowded bed (now silent when in doubt).
+
+- Chaos Game y28, 01 Jan 02:19: live spiral games alone 0 late, 1 left out of 2,183; planted hitch caught (21 late). One other line of that test asked the wrong layer for the press; corrected, must be seen failing. choose still queued.
+- Mandelbrot: deep place 6 late of 530 (limit 2, load 6 to 7, chip shared); copy, shore, landing none late. Three visits alone by turns with the installed page.
+- Magnets, offers: planted faults 1 to 3 caught, each on its line.
+
+- **Forgeries app_for3 NOT installed** (01 Jan 02:30): live runs 1, 1 and 19 (limit: two within 2, worst 4). Run 3: 16 of 19 after "Move one hill", 3 with the pit; load 6.1 to 13.3 during it; cause not shown. Show and opening clean in all three. bench aside 20.2 s (limit 18, was 16.0). Next: both by turns with app_for2, alone, with load noted; rule for the outcome set before the runs.
+- Magnets, offers' faults 4 to 6 missed 0 of 3: the crossing run had never started (a hidden variable), no suitable weight found; test mended. Figures for waits over 15 s at friction 0 doubtful (camera at rest), measured again.
+- Toy set 5: joint 33/33, small waves 6/6, 61 of 61 "Both halves" true, 21 of 150 silent, none of them with two halves; touch 14/16 (old sentences in the test), mended, again.
+
+- Forgeries, 01 Jan 02:31: app_for2 has no "Move one hill", so the lead's rule could not be applied; builder's wording taken before any run (rain and pit against app_for2; hill at most 2 in each of two runs; repeat once if load above 8). Second red suite: bench undo 8/9, Undo not at the foot of the page after a hand has rained, open.
+- Toy set 5: truth found a real fault (a push, then Small waves: a reason was given that need not be true), one line in stage.js; all suites start again.
+
+- Mandelbrot, deep place alone by turns, 01 Jan 02:33: 0 late in three visits of 660 frames, mine and installed. Laying a sheet again up to 22.5 ms (set after: in pieces). Cleared by the lead; 10 late frames after 9.5 s of the dive in a shared run to be judged in the quiet live run.
+
+- 01 Jan 02:37, lead's round. Attractors: all eight repeats clean on the mended page (told, words, away, rain, left, sayings, crown-check 9/9, page), live run queued. Chaos Game: choose red for the Dragon on y28 (68 to 70 %, limit 70), y22 next; rule set before its result. Magnets: hills for three magnets 28/28 (at least .016 each, faults caught).

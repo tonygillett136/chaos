@@ -192,6 +192,8 @@ After the freeze also: a rough picture first, sharpened while it is looked at.
 
 **The picture shook while a panel was open (Tony, 31 Dec; cause found by the lead's measurement):** once the eye had gone fully aside, `aside` went one step back and one forward again in every other frame, and the whole picture with it, by about a dot at 2560. Mended with `Math.max(to, ...)`; `opens.mjs` holds the eye to 1e-6 over 60 frames, with the page and with More open. My model said that the eye was at rest after 0.57 s because I had written the easing anew, as I took it to be meant, instead of running the page's own line.
 
+**First for the set after app_man3 (lead, 1 Jan):** lay a sheet again in smaller pieces, as the disc search is now cut. At the deep place (-0.7436439 + 0.1318259i, 1e-5 wide) the longest wait for the chip during it was 22.5 ms, measured alone on the chip from handing over to done; that is more than one frame, and a slower computer will show it.
+
 **For the set after app_man3 (lead, 31 Dec):** at notches 6 to 8 of the wheel the grains are coarse for a moment, before the finer sheet is there.
 
 **app_man3 goes in with black (lead, 31 Dec, 21:55).** What the page could not decide is black, and the page says "is shown in black". The grey sand comes as a set of its own afterwards. Why: at the neck it left a step in the ground, and the mend changes the ground at rest everywhere, so nine places would have had to run again while all else waited. The notes on the grey below are for the brief of that later set.
