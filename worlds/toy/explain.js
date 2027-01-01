@@ -7,8 +7,8 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Spirals form here when a long wave is broken, because each broken end usually curls round into the sand behind it. The sand passes each wave on from one small patch to the next. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.",
-          "The rule itself says nothing about spirals. At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. A cut through a long wave therefore usually leaves you with two spirals, one for each end. A small wave that is cut in two can grow back into two whole waves instead."
+          "The rule behind this sand says nothing about spirals, but they usually appear when a long wave is broken. Each broken end curls round into the sand behind it. The sand passes each wave on from one small patch to the next. A patch lies flat until enough of the sand beside it is raised, and then it rises too. Afterwards it sinks back and has to rest for a moment before anything can raise it again. That rest is why a wave only moves forwards: the sand in front is ready, and the sand behind is still resting.",
+          "At a broken end there is flat sand to the side. The wave spreads into it, and then round into the sand behind, once that has rested. The end goes on turning about the same spot and sends out one new wave after another. After a cut right through a long wave, the wave itself soon closes again, but usually a piece of it stays behind, and the two ends of that piece wind up into two spirals. If only the front of the wave is cut, nothing is left behind. A small wave that is cut in two can grow back into two whole waves instead."
         ]
       },
       {
@@ -38,8 +38,8 @@ export default {
             "show": "swim"
           },
           {
-            "title": "Cut a small wave from front to back.",
-            "text": "One of the small waves is cut in two. If both halves survive, each grows to full size again.",
+            "title": "Cut a small wave in two.",
+            "text": "One of the small waves is cut along its path, the direction in which it travels. If both halves survive, each grows to full size again.",
             "show": "halve"
           }
         ]
@@ -55,7 +55,7 @@ export default {
           {
             "formula": "d*v*/d*t* = *u* − *v*"
           },
-          "With *g* = 0 this is a model that Dwight Barkley published in 1991. Here *b* is a threshold, *a* sets the width of the waves, *e* is a delay, and *g* is the strength of the crowding, which holds a patch back. *S* is an average of *u* around the patch. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and waves held together by crowding were known before.",
+          "With *g* = 0 this is a model that Dwight Barkley published in 1991. Here *b* is a threshold, *a* sets the width of the waves, *e* is a delay, and *g* says how strongly the raised sand around a patch holds it back. *S* is an average of *u* around the patch. The spirals use *a* = 0.75, *b* = 0.06, *e* = 0.02 and *g* = 0. For the small waves, *b* is 0.07 and *g* is 2.5. We found these numbers by trying many, and small waves held together in this way were known before.",
           "A real reaction has many more substances in it, and heart muscle is more complicated still. The left edge of the sand is joined to the right edge and the top to the bottom. The heights of the dunes, the colours and the sliding of the grains are ours, and the rule never looks at them."
         ],
         "read": [
@@ -73,7 +73,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell holds a whole number, drawn as a height and a colour. A cell that is climbing takes the average of its eight neighbours at every step and adds a little, until it reaches the highest number allowed. At the next step it drops to 0. There it stays until the average of its neighbours is at least 1, and then it starts to climb again. When Hodge begins from random numbers, blots form first, and after about twelve seconds you can see curling waves."
+          "Curling waves form here, made by numbers that climb and fall. Each square cell of the sand holds a whole number, drawn as a height and a colour. The number climbs to the highest value allowed, drops to 0 and later starts again. While a cell climbs, it takes the average of its eight neighbours at every step and adds a little. After the drop it stays at 0 until the average of its neighbours is at least 1. When Hodge begins from random numbers, blots form first, and the waves come after about twelve seconds."
         ]
       },
       {
@@ -120,7 +120,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell belongs to one of nine kinds, drawn as heights and colours. The kinds are arranged in a ring, and each kind is eaten by the next. At every step a cell looks at one of its eight neighbours, picked at random. If that neighbour is of the kind that eats it, the cell turns into that kind too. Small patches form first, and within about half a minute you can see large spirals."
+          "Large spirals form here, made by cells that eat one another. Each square cell of the sand belongs to one of nine kinds, drawn as heights and colours. The kinds are arranged in a ring, and each kind is eaten by the next. At every step a cell looks at one of its eight neighbours, picked at random. If that neighbour is of the kind that eats it, the cell turns into that kind too. Small patches form first, and the spirals follow within about half a minute."
         ]
       },
       {
@@ -166,7 +166,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell is on, off or resting. To begin with, a cell that is off switches on when two or three of its eight neighbours are on. It stays on only while exactly two of them are on, and afterwards it rests for seven steps. The waves that result have square corners and look like a maze. The five letters of the name stand for five numbers you can change, which are explained under The maths."
+          "With its usual numbers, NLUKY makes waves that have square corners and look like a maze. Each square cell of the sand can be switched on by its neighbours, and after it has been on it has to rest. A cell that is off switches on when two or three of its eight neighbours are on. It stays on only while exactly two of them are on, and afterwards it rests for seven steps. The five letters of the name stand for five numbers you can change, which are explained under The maths."
         ]
       },
       {
@@ -212,7 +212,7 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Here the sand is a grid of square cells, and each cell is a worm that lives in a tube. The sand is raised where worms are out. A worm stays out until three or more of its eight neighbours are out as well, which alarms it. The worm takes a few steps to react, then hides for a while and comes out again. When Tube begins from a random start, neighbouring worms soon fall into step, and whole patches come out and hide together."
+          "Here whole patches of sand come to rise and sink together. Each square cell of the sand is a worm that lives in a tube, and the sand is raised where worms are out. A worm stays out until three or more of its eight neighbours are out as well, which alarms it. The worm takes a few steps to react, then hides for a while and comes out again. When Tube begins from a random start, neighbouring worms soon fall into step, and that is how the patches form."
         ]
       },
       {

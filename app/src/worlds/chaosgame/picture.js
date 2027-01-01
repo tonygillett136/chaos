@@ -35,7 +35,7 @@ export async function createPicture(canvas, device, { format = navigator.gpu.get
   /** Grains that have fallen and lie on the bed: x, z, when each lands, colour. They follow the plant's own in the same list. */
   let spent = 0, after = -1; function lie(list, grains) { spent = Math.min(list.length / 4, most - grains); after = grains; device.queue.writeBuffer(spot, grains * 16, list, 0, spent * 4); }
   /** A slice of words for the next shape. Told every time, also when the picture itself is left out: a lost slice would spoil the shape. */
-  function words({ turn }) { if (!turn?.words) return; const { pack, at, bytes, key: k } = turn.words; key[pack] = k; device.queue.writeBuffer(letters, pack * S.WORDS * 8 + at * 8, bytes); }
+  function words({ turn }) { for (let w = turn?.words; w; w = w.more) { const { pack, at, bytes, key: k } = w; key[pack] = k; device.queue.writeBuffer(letters, pack * S.WORDS * 8 + at * 8, bytes); } }
   function frame({ rule, lift = { tip: 0, bow: 0 }, grains = 400000, t = 0, look = {}, times, game = null, turn = null, answer = null }) {
     const o = { ...LOOK, ...look }; resize(); if (!turn?.on) { deal(rule, 0); if (o.twin[3] > 0) deal(rule, 1); } if (spent && after !== grains) throw Error('the spent grains were laid after another number'); const at = seat(rule) ?? [0, 0], d = Math.hypot(...o.cam.map((v, i) => v - o.tgt[i])), P = PIGMENTS;
     device.queue.writeBuffer(maps, 0, turn?.rows ?? rows(rule, lift));

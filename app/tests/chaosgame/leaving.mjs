@@ -23,9 +23,9 @@ for (const p of sets) { const name = p?.name ?? 'Our fern', open = async () => {
 const worst = (f, k = 4) => [...all].sort((a, b) => f(b) - f(a)).slice(0, k).map(v => `${v.name}: ${+f(v).toFixed(2)}`).join('; ');
 ok('every leaf was entered, and seen on arrival', all.length > 45 && !other.length && all.every(v => v.leaf > 20 && v.pictures > 40), `${all.length} leaves of ${sets.length} plants; not: ${other.slice(0, 5).join('; ')}; fewest pictures ${Math.min(...all.map(v => v.pictures))}, smallest leaf ${Math.min(...all.map(v => v.leaf))} squares`);
 ok('the old plant still stands 1.4 s before arrival, in nearly all of them', all.filter(v => v.before > 10).length > .9 * all.length, `${all.filter(v => v.before > 10).length} of ${all.length}; on arrival some of it is left in ${all.filter(v => v.stood > 10).length}`);
-ok(`and little of it lies in front of the leaf by then (of ${MANY})`, all.every(v => v.rest <= .03 * MANY), worst(v => v.rest));
-ok(`from then on no more of its grains lie in front of the leaf than on arrival (of ${MANY})`, all.every(v => v.most <= v.rest + .015 * MANY), worst(v => v.most - v.rest));
-ok('a second later hardly any', all.every(v => v.late <= .01 * MANY), worst(v => v.late));
+ok(`and little of it lies in front of the leaf by then (of ${MANY})`, all.every(v => v.rest <= .022 * MANY), worst(v => v.rest));
+ok(`from then on no more of its grains lie in front of the leaf than on arrival (of ${MANY})`, all.every(v => v.most <= v.rest + .005 * MANY), worst(v => v.most - v.rest));
+ok('a second later hardly any', all.every(v => v.late <= .0025 * MANY), worst(v => v.late));
 ok('it thins out: in no fifth of a second does half of it fall', all.filter(v => v.peak > 100).length > 40 && all.every(v => v.peak < 100 || v.fast < .5), `${all.filter(v => v.peak > 100).length} leaves; ` + worst(v => v.peak < 100 ? 0 : v.fast));
 ok('and none is left on the glass at the end', all.every(v => v.end === 0), worst(v => v.end));
 ok('the last has gone within a second and a half', all.every(v => v.gone < 1.5), worst(v => v.gone));

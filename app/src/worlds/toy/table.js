@@ -24,12 +24,14 @@ export function createTable(bed,sim,device){let gen=0,sand=0,high=null,hue=null,
    else if(f&&e?.how==='long')eachOfWave(W,H,e.block,(x,y,on)=>{h[y*W+x]=on?.6:.2});
    else if(f)for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=at(f,x,y);h[y*W+x]=e?0:Math.max(f.u[i]>.5?.5:0,f.u[i]>.5?0:f.v[i]*.8)}
    sim.put(f??none,ink,h);T.told()},
+  /** The same bed further on, run on the processor beforehand: sand as high as its cells say, in the colours it began with. */
+  skip(b,e){bed=b;gen=0;const f=bed.f,h=new Float32Array(n);for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=at(f,x,y);h[y*W+x]=f.u[i]>.5?.5:f.v[i]*.8}sim.put(f,Uint8Array.from({length:n},(_,k)=>INKS[Math.floor((k%W)*e.block/W)%3]),h);T.told()},
   press(pts,w,deep=1){const P=pts.length>1?pts:[pts[0],pts[0]],R=w*1.5+7;T.submit(e=>{for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++){const X=i*W,Y=j*H;for(let k=1;k<P.length;k++){const[a,b]=[P[k-1],P[k]];if(Math.max(a[0],b[0])+X<-R||Math.min(a[0],b[0])+X>W+R||Math.max(a[1],b[1])+Y<-R||Math.min(a[1],b[1])+Y>H+R)continue;sim.press(e,a[0]+X,a[1]+Y,b[0]+X,b[1]+Y,w,deep)}}})},
-  act(ev){const was=bed.rule;act(bed,ev);if(ev.do==='start')T.lay(ev);else if(ev.do==='rule'){if(!was)return T;if(was.name!==bed.rule.name)T.hold();/* the same cells look quite different under another rule */T.told();if(bed.f&&!isField(was))T.mend()}
+  act(ev){const was=bed.rule,lay=ev.do==='draw'&&bed.f?bed.f.u.slice():null;act(bed,ev);if(ev.do==='start')T.lay(ev);else if(ev.do==='rule'){if(!was)return T;if(was.name!==bed.rule.name)T.hold();/* the same cells look quite different under another rule */T.told();if(bed.f&&!isField(was))T.mend()}
    else if(ev.do==='cut'){T.press(ev.pts,ev.w,ev.w>20?.0:1);T.tell()}
    else if(ev.do==='push'){if(bed.f){T.submit(e=>sim.shake(e,ev.s));T.mend()}}
    else if(ev.do==='wave'){if(bed.f){const on=new Set();eachOfWave(W,H,ev.x,(x,y)=>on.add(y*W+x));T.mend((x,y)=>on.has(y*W+x)?ev.ink??1:-1)}}
-   else{const c=ev.pts?.[0]??[ev.x,ev.y],near=(x,y)=>Math.abs(((x-c[0])%W+W*1.5)%W-W/2)<16&&Math.abs(((y-c[1])%H+H*1.5)%H-H/2)<16;T.mend(ev.do==='flip'?null:(x,y)=>near(x,y)?ev.ink??Math.floor(c[0]*7+c[1]*3)%3:-1,T.asleep?(x,y,u)=>near(x,y)&&u>.5?.5:-1:null)}if(T.asleep&&!bed.f)T.submit(e=>sim.steps(e,60));return T},
+   else{const c=ev.pts?.[0]??[ev.x,ev.y],near=(x,y)=>Math.abs(((x-c[0])%W+W*1.5)%W-W/2)<16&&Math.abs(((y-c[1])%H+H*1.5)%H-H/2)<16;T.mend(ev.do==='flip'?null:(x,y)=>near(x,y)&&(!lay||lay[at(bed.f,x,y)]<=.5&&bed.f.u[at(bed.f,x,y)]>.5)/* a press colours the sand it raises, not a wave that was there before */?ev.ink??Math.floor(c[0]*7+c[1]*3)%3:-1,T.asleep?(x,y,u)=>near(x,y)&&u>.5?.5:-1:null)}if(T.asleep&&!bed.f)T.submit(e=>sim.steps(e,60));return T},
   /** Nothing moves: what a hand does is then shown at once and not when the bed goes on. */asleep:false,
   /** What still moves is parted into families that lie close together, and each brings another pigment: the grains it lifts from now on are of that kind. */
   tint(near=[W/2,H/2]){if(!bed.f)return;const P=pieces(bed.f,8),w=(d,n)=>d-n*Math.round(d/n),far=(p,q)=>Math.hypot(w(p.x-q.x,W),w(p.y-q.y,H)),F=[];for(const p of P){const f=F.find(f=>f.some(q=>far(p,q)<40));if(f)f.push(p);else F.push([p])}

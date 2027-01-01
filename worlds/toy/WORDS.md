@@ -5,6 +5,37 @@ Old words are quoted exactly from the version being prepared on 31 December. But
 Words used throughout: **wave** (the raised, coloured sand that moves), **small wave** (one of the moving pieces under high crowding), **spiral**, **rest**. "Swimmers" is the name in the list of rules only up to the set app_toy3; after that it is not used. Not used: wake, crowd, mind, bed, curl as a noun, pinch, grain as a measure, brass.
 {drag} needs no second version: "drag" is right for mouse and finger.
 
+## For set 5
+
+Not on the page yet. "Crowding" and "from front to back" are then no longer used.
+
+| Where | Present words | New words |
+|---|---|---|
+| The show, mazes begin | This rule from the 1991 program builds mazes with square corners. | The same sand can also build mazes. |
+| The show, a small wave is cut | This small wave is cut in two, from front to back. | This small wave is cut in two. |
+| The show, the next small wave is in view | Your turn. Try to cut a small wave from front to back. | Your turn. Try to cut a small wave in two along its path. |
+| After "Watch the small waves travel." | These small waves travel on their own. Try cutting one from front to back. | These small waves travel on their own. Try cutting one in two along its path. |
+| The visitor cut a small wave | If you cut a small wave from front to back, both halves can survive. | If you cut a small wave in two along its path, both halves can survive. |
+| The show, after the strong push | All the sand has rested, so a new wave can cross it unbroken. | The sand is flat again, so a new wave can cross it unbroken. |
+| Name of the number g | crowding | holding back |
+| Help for g | How much waves hold each other back. At high values only small waves survive. | How strongly raised sand holds back the sand around it. At high values only small waves survive. |
+| Help for "range" | How far crowding reaches. Higher values make the small waves larger. At crowding 0 it does nothing. | How far the holding back reaches. Higher values make the small waves larger. If holding back is 0, it does nothing. |
+
+### What a cut did (set 5, about two seconds after it)
+
+These replace "If you cut a small wave in two along its path, both halves can survive."
+
+| What happened | New words |
+|---|---|
+| Long wave has closed, a small piece with both loose ends is left and grows | The wave closed again, but a small piece was left behind. Watch it grow. |
+| Long wave has closed, nothing is left, and the stroke went right across | The wave closed again, and nothing was left behind. Try another cut. |
+| Long wave has closed, nothing is left, and the stroke did not go right across | unchanged: That did not cut the wave. Drag all the way across it. |
+| Long wave, only while the gap is really open (a long gap stays open for some seconds, a straight cut by hand closes within about a second) | You cut a wave. Watch what the two ends do. |
+| Small wave, both halves survive | unchanged: Both halves have survived, so there are two small waves instead of one. |
+| Small wave, the halves grow together | The two halves have grown together again. Try another cut. |
+| Small wave, one half is left | Only one of the two halves has survived. Try another cut. |
+| Small wave, neither is left | Neither half has survived. Try cutting another small wave. |
+
 ## For the set after app_toy3
 
 Not on the page yet. These lines replace the present ones when that set is installed. "Swimmers" is then no longer used anywhere on the page. The name inside links and in the code stays, so that old links go on working.

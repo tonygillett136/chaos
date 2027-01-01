@@ -6,3 +6,5 @@ const plant=(file,text)=>{if(!FAULT||FAULTS[FAULT][0]!==file)return text;const[,
 export async function launch(){const b=await lib.launch(),make=b.newContext.bind(b);b.newContext=async o=>{const c=await make(o);await c.addInitScript(p=>{window.SRC=p},`/${PAGE}/src/worlds/toy/`);if(FAULT){const f=FAULTS[FAULT][0];await c.route('**/src/worlds/toy/'+f,r=>r.fulfill({contentType:'text/javascript',body:plant(f,fs.readFileSync(new URL('src/worlds/toy/'+f,DIR),'utf8'))}))}return c};b.newPage=async o=>(await b.newContext(o)).newPage();return b}
 /** One of the page's own files, for a test that needs no browser; with the fault in it, if it is there. */
 export async function own(file){const u=new URL('src/worlds/toy/'+file,DIR);if(!FAULT||FAULTS[FAULT][0]!==file)return import(u);const t=plant(file,fs.readFileSync(u,'utf8')).replace(/from'(\.[^']+)'/g,(_,p)=>`from'${new URL(p,u)}'`);return import('data:text/javascript,'+encodeURIComponent(t))}
+/** The farthest the eye may stand. It follows from the page: the small waves of the show open at 1.75, times 1.4 on an upright screen, which is 2.45 (scenes.js, small). Fault eye_far plants 2.6. */
+export const FAREST=2.46;

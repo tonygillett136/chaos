@@ -17,8 +17,8 @@ function minute({seed,n,h,way:[c,s],g,k:[a,b],g2}){const P=(o,r)=>[h[0]-s*o+c*r,
   cam:[[0,near(-4,20,.8)],[5,near(-3,30,.8)],[10,near(-2,40,.86)],[17,low(G[0]-3,G[1]-3,.86)],[32,low(G[0]+3,G[1]-1,.8)],[35,low(m[0],m[1]-2,.68)],[39.5,low(m[0]+1,m[1]-3,.7)],[50,low(F[0],F[1]-2,.84)],[53,low(F[0]+1,F[1]-3,.86)],[61,at(F[0]*.6+G[0]*.4,F[1]*.6+G[1]*.4-8,1.7)]],
   words:[[1.2,5.9,SHOWN.spirals[0]],[6.2,10.4,SHOWN.spirals[1]],[11.6,16,SHOWN.spirals[2]],[17,32.4,SHOWN.spirals[3]],[35,39.5,SHOWN.spirals[4]]]}}
 /** For whoever stays: a rule from the disk of 1991, whose waves have square corners. */
-function maze(){return{long:30,still:9,run:350,pace:10,log:[{t:0,do:'rule',rule:rule91('nluky'),over:0},{t:0,do:'start',how:'1991',seed:29,block:20}],strokes:[{at:9,takes:1.2,pts:[[302,6],[258,32]],w:10}],
-  cam:[[0,low(276,24,.62)],[9,low(280,20,.7)],[14,low(280,20,.72)],[24,low(292,12,.86)],[30,at(286,20,1.4)]],words:[[1.4,7,SHOWN.mazes[0]],[12,16.5,SHOWN.mazes[1]],[18,24,SHOWN.mazes[2]]]}}
+function maze(){return{long:17,still:4.6,run:350,/* the maze closes a gap in four to eight steps: while it is cut and grows back, the bed goes slowly enough to be watched */pace:[[0,10],[4.8,10],[5.8,1.4],[9.2,1.4],[10.4,10],[17,10]],log:[{t:0,do:'rule',rule:rule91('nluky'),over:0},{t:0,do:'start',how:'1991',seed:29,block:20}],strokes:[{at:6,takes:.9,pts:[[200,92],[200,42]],w:16}],
+  cam:[[0,low(196,68,.7)],[5.6,at(200,66,.62)],[10,at(200,66,.66)],[17,at(203,62,1)]],words:[[1.2,5,SHOWN.mazes[0]],[7,11,SHOWN.mazes[1]],[11.8,16.4,SHOWN.mazes[2]]]}}
 /** How fast the bed goes at t, where that changes on the way. */
 export function paceAt(S,t){return between(S.pace,t)+(S.more?between(S.more,t):0)}
 function between(K,t){let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const[a,p]=K[i],[b,q]=K[i+1],k=ease(Math.max(0,Math.min(1,(t-a)/(b-a))));return p+(q-p)*k}
