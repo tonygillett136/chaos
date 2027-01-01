@@ -3035,3 +3035,21 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 12:21: **Mandelbrot's mend for the balls, round one of three clean:** two Julia sets 1 / 0 / 0 (before up to 1.22), worst of seven pictures c = i with .17 / 3.0; world.js b4bb2e9ed565, almost.js 33247b2982c5. Rounds two (real clock) and three (other start), panel count in paper colour and page tests before the install.
 
 - 01 Jan 12:22: Rule added: of three repeats one on the browser's real clock, each from another starting moment; every world's worst case once on the real clock before it is cleared.
+
+- 01 Jan 12:24: Engineer's Toy hand run and JAZZ crashed in the counting script at the start (FL.over missing; mended 12:22:26), so neither counted; Tube runs on the mended script. To be queued again at the head.
+
+- 01 Jan 12:24: Engineer, independent, Toy in app/, Tube, normal view: no hand, 100 and 150 px/s clean (window 0, 1 degree 0, joint at most 1; without the mend 150 px/s was 2 / 1.9 / 81). Hand and JAZZ queued again behind it; new chain final4.sh stops at a crash.
+
+- 01 Jan 12:31: **Toy in app/, builder, chip: nothing over so far** (18 named rules; twelve Show me; JAZZ and Tube at 100, 150 px/s and slow pinch: joint at most 1, 1 degree .35, window 8.5). JAZZ is the finest of all 20 rules. Left: OCTAGONS, RAINZHA, chases, Push, 16 worst typed rules. Set 5: blur out; typed rule 39 (Tube with 1, 2, 9, 1, One step held) 33.2 % window on the processor copy, being counted on the chip; the new hand test found a gap in the band for nearly black dots, mended.
+
+- 01 Jan 12:36: 1991 Attractors' six other displays, 20 minutes each: at most .29 %, 22 checks, none failed. Forgeries 11 written at 0, Toy first of two running, doors waiting. Toy app/: Push clean (38 pushes, joint 1); hand test for set 5 10 of 10, six planted faults caught by name.
+
+- 01 Jan 12:39: **1991 Forgeries, 20 minutes, 12 pictures and files: 0** (each finished within 15 to 60 s and then still; only keys can flash there, counted at most .02 %). All six 1991 screens under 1 % in everything counted so far; left: Toy's 20 minutes, doors, the engineer.
+
+- 01 Jan 12:39: Toy set 5: art director accepts the new colours under a moving hand (yellow as dark honey, olive gone where it mattered), on condition of a clean flash count with red; wish: less peach on the way back; to measure: does the light drop in one step when a drag begins.
+
+- 01 Jan 12:39: **Toy in app/, builder's list complete, nothing over** (stage 6b677bd94700, world 71abc643213e, ui 15a5c9fe6557, explain 71028b8d2677): by hand JAZZ 1/.17/11.6, Tube 1/.35/14.1, Ripples 1/.35; 20 named rules at top speed 0; twelve Show me 1/.17/0; chases 0; Push 1/0/0. Most ran before the new explain.js; engineer repeats that page. Missing for clearing: the engineer's list and the worst case on the real clock. Set 5: typed rule 39 clean on the chip (0/0), light at the start of a drag falls over 6 to 8 pictures (largest 26 %), colours frozen, hand list running.
+
+- 01 Jan 12:39: **Mandelbrot's mend: all three rounds clean** (round two on the real clock): two Julia sets 1/0/0, worst c = i 1/.17/3.0 in all three; explanation page in paper colour joint at most 2, else 0. Not installed: page tests and the run of all six Show me with a press every 7 s still wait.
+
+- 01 Jan 12:40: **Forgeries' flashing mend in app/ since 12:39:31** (world.js 40e7eb59e62f, show.js 0326c78866ec): page tests 26/26, 14/14, 79/79; panels every .5 and 1.2 s and Enter held 0; Planet, Map, Sand by turns .25, .5, 1.1 s 0, joint 1, blacks at least 1.00 s apart; highest hand case 7.6. Not counted: phone, arrows, + and -, flashing during Show me, the dark at 114 s. Mandelbrot and Toy next to the engineer.

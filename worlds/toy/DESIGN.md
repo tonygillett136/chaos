@@ -425,9 +425,15 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **Blur or not: no blur.** Both were filmed. The lead and the art director chose the band alone: the spirals stay spirals under the fastest hand, while with blur JAZZ was only streaks.
 
-**Colours in the band.** Yellow that loses light looks olive, and blue that gains light looks electric. So darkened yellow and cream go towards warm sand, and lightened blue loses some colour. Neither changes the light.
+**Colours in the band.** Yellow that loses light looks olive, and blue that gains light looks electric. So darkened yellow and cream go towards dark honey (bare sand stays as it is), and lightened blue loses some colour. Neither changes the light. In a first try the bare sand went the same way, and yellow spirals almost vanished into it. Accepted by the art director, who would have liked less peach on the way back.
 
-**New test** `tests/toy/hand.mjs` (10 checks) and planted faults `band_off`, `band_wanders`, `band_red`, `band_late`, `drag_slips`.
+**The way in and out.** Going in, the spread of light falls over about 6 pictures on JAZZ and 8 on Ripples. The largest single picture carries 26 and 14 % of it, so there is no step. Coming back it grows evenly over about half a second.
+
+**New test** `tests/toy/hand.mjs` (10 checks) and planted faults `band_off`, `band_wanders`, `band_red`, `band_late`, `band_black`, `drag_slips`: 6 of 6 noticed.
+
+**What keeps the cuts through darkness safe.** Going dark takes .35 s and coming back .5 s, so the picture cannot do it more than about once a second, even without the wait of 1.5 s between two cuts. The wait is a margin. The fault `eye_cuts` at first took away only the wait, and the count rightly found nothing. It now takes away the slow way in and out as well.
+
+**Typed rule 39 (Tube with 1, 2, 9, 1), One step held.** The processor copy filled 33.2 % of a window, the limit being 25. The chip gives 0, joint 0. The copy is too strict here as it is for the mazes, and the chip decides.
 
 **Known weakness in set 5: a glider has no shape.** In LIFE and its kin, cells that touch stand as one heap. A glider set by hand on an empty bed can be seen to walk, as one small hill with a coloured top, but its five cells cannot be told apart. It was the same on set 4 (`worlds/progress/tmp_toy/glider_new.png`, `glider_old.png`).
 

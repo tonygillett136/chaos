@@ -1,33 +1,5 @@
-[slot] waited 97 s
+[slot] waited 50 s
 pattern JAZZ asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":1}
-toy load 10.6
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-page.evaluate: TypeError: Cannot set properties of undefined (setting 'length')
-    at eval (eval at evaluate (:311:30), <anonymous>:1:20)
-    at UtilityScript.evaluate (<anonymous>:313:16)
-    at UtilityScript.<anonymous> (<anonymous>:1:44)
-    at /Volumes/SSD1/code/research/chaos/review_board/flashing/hand.mjs:27:209 {
-  log: []
-}
-
-Node.js v22.17.1
-pattern JAZZ asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":1}
-farthest view, far 2.199047086375467
-toy load 10.0
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-page.evaluate: TypeError: Cannot set properties of undefined (setting 'length')
-    at eval (eval at evaluate (:311:30), <anonymous>:1:20)
-    at UtilityScript.evaluate (<anonymous>:313:16)
-    at UtilityScript.<anonymous> (<anonymous>:1:44)
-    at /Volumes/SSD1/code/research/chaos/review_board/flashing/hand.mjs:27:209 {
-  log: []
-}
-
-Node.js v22.17.1
-code 1
+toy load 10.8
+124021_toy_no_hand.gz | 843 differ from the one before | 844 pictures | of them not drawn 0 | real time 14.1 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
