@@ -1,0 +1,67 @@
+[slot] waited 192 s
+files all 27 files of the 1991 screens together 927c6dcd9c, newest of Jan 01 2027 08:54:18
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 09:17:34, load 16.8
+files the 1991 files come from my copy before_mend/, kept at 08:31
+speed Ten times faster
+ok   1: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins light 2 joint at 0.7 s (most at once 91%), 0.2% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 466 pictures in 8 s, 13.8 ms each, 640x480 1991 | Third pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   1: fastest, R, palette 3, colours moving before the drawing begins light 2 joint at 0.7 s (most at once 100%), 0.1% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 287 pictures in 5 s, 15.1 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   1: fastest, E, palette 3, colours moving before the drawing begins light 2 joint at 0.7 s (most at once 99%), 1% by place, groups 0.1%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 90%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 292 pictures in 5 s, 13.2 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed Ten times faster
+OVER 2: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins light 3 joint at 1.3 s (most at once 99%), 13.5% by place, groups 12.4%, patch 6.9% at 1.3 s, joint of groups 3, within 100 ms: blocks 3 groups 3 | red 2 joint (most 90%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 481 pictures in 8 s, 11.7 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   2: fastest, R, palette 3, colours moving before the drawing begins light 2 joint at 0.7 s (most at once 100%), 0.1% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 296 pictures in 5 s, 10.4 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   2: fastest, E, palette 3, colours moving before the drawing begins light 2 joint at 0.7 s (most at once 93%), 5.9% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 90%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 294 pictures in 5 s, 11.7 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed Ten times faster
+OVER 3: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins light 3 joint at 1 s (most at once 99%), 26.7% by place, groups 29.3%, patch 28.7% at 1.3 s, joint of groups 3, within 100 ms: blocks 3 groups 3 | red 2 joint (most 90%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 481 pictures in 8 s, 11.5 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   3: fastest, R, palette 3, colours moving before the drawing begins light 2 joint at 0.6 s (most at once 100%), 0.1% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 297 pictures in 5 s, 9.4 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   3: fastest, E, palette 3, colours moving before the drawing begins light 2 joint at 0.7 s (most at once 93%), 6.8% by place, groups 0.9%, patch 0.3% at 0.6 s, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 2 joint (most 90%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: 2 2 | 299 pictures in 5 s, 9.5 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+files served to this page, sha1 attractors/colours91.js cfc25ce7291c, attractors/shell91.js dcf4501c71f2, attractors/slower91.js 1025b5e0aa83, mandelbrot/count91.js 5b2044520c9e, mandelbrot/faults91.js ad57e05cc0a6, mandelbrot/mandel91.js d6a8f59bd6dd, mandelbrot/mode91.js 9ffbc8d4d18e, pendulum/data91.js a03f9640d383, pendulum/panel91.js 7e922e6f816e
+page errors []
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) 2: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins; 3: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins
+files all 27 files of the 1991 screens together 927c6dcd9c, newest of Jan 01 2027 08:54:18
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 09:18:52, load 19.9
+speed Ten times faster
+ok   1: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins light 1 joint at 1.1 s (most at once 90%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 479 pictures in 8 s, 8.6 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   1: fastest, R, palette 3, colours moving before the drawing begins light 1 joint at 0.8 s (most at once 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 298 pictures in 5 s, 9.2 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   1: fastest, E, palette 3, colours moving before the drawing begins light 1 joint at 1.1 s (most at once 77%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 71%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 300 pictures in 5 s, 8.6 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed Ten times faster
+ok   2: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins light 1 joint at 0.8 s (most at once 91%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 479 pictures in 8 s, 10.6 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   2: fastest, R, palette 3, colours moving before the drawing begins light 1 joint at 0.8 s (most at once 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 280 pictures in 5 s, 16 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   2: fastest, E, palette 3, colours moving before the drawing begins light 1 joint at 1.1 s (most at once 91%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 71%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 289 pictures in 5 s, 12.8 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed Ten times faster
+ok   3: x10, the opening picture drawn again (C), palette 3, colours moving before the drawing begins light 1 joint at 0.5 s (most at once 96%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 469 pictures in 8 s, 15.9 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   3: fastest, R, palette 3, colours moving before the drawing begins light 1 joint at 0.7 s (most at once 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 294 pictures in 5.1 s, 14.3 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+speed As fast as possible
+ok   3: fastest, E, palette 3, colours moving before the drawing begins light 1 joint at 0.5 s (most at once 91%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 71%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 293 pictures in 5 s, 9.6 ms each, 640x480 1991 | Last pass > The picture is finished
+   the button for the colours says Move them the other way
+files served to this page, sha1 attractors/colours91.js cfc25ce7291c, attractors/shell91.js 29ca31f500de, attractors/slower91.js 57716dbb09bd, mandelbrot/count91.js 5b2044520c9e, mandelbrot/faults91.js ad57e05cc0a6, mandelbrot/mandel91.js d6a8f59bd6dd, mandelbrot/mode91.js 9ffbc8d4d18e, pendulum/data91.js a03f9640d383, pendulum/panel91.js 7e922e6f816e
+page errors []
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) none
+code 0

@@ -1,0 +1,30 @@
+[slot] waited 236 s
+files all 27 files of the 1991 screens together 927c6dcd9c, newest of Jan 01 2027 08:54:18
+copy app mandelbrot, mode91.js 9ffbc8d4d1, Jan 01 2027 08:59:26, load 28.5
+speed As fast as possible
+ok   order: Restart, then Shift Enter held for 10 s light 2 joint at 6.4 s (most at once 100%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 4%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 462 pictures in 10.3 s, 12.5 ms each, 640x480 1991 | Third pass > Third pass
+   the button for the colours says, before and after Keep them moving > Keep them moving
+ok   order: Restart, Enter five times, then Shift Enter held for 10 s light 2 joint at 8.5 s (most at once 72%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 0 joint (most 4%), 0% by place, groups 0%, patch 0%, joint of groups 0, within 100 ms: 0 0 | 548 pictures in 10 s, 8.8 ms each, 640x480 1991 | Third pass > Last pass
+   the button for the colours says, before and after Keep them moving > Keep them moving
+ok   order: Restart, Alt Y once, then Shift Enter held for 10 s light 2 joint at 8.3 s (most at once 92%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 1 joint (most 90%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 450 pictures in 10 s, 12.6 ms each, 640x480 1991 | Third pass > Third pass
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Enter five times, Alt Y once, then Shift Enter held for 10 s light 2 joint at 5.6 s (most at once 93%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 1 joint (most 93%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 494 pictures in 10 s, 10.8 ms each, 640x480 1991 | Third pass > Last pass
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Alt Y once, full stop 16 times, then Shift Enter held for 10 s light 2 joint at 7.3 s (most at once 100%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 1 joint (most 97%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 552 pictures in 10 s, 8.7 ms each, 640x480 1991 | Third pass > Third pass
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Enter five times, Alt Y once, full stop 16 times, then Shift Enter held for 10 s light 2 joint at 1.3 s (most at once 93%), 0% by place, groups 0%, patch 0%, joint of groups 2, within 100 ms: blocks 2 groups 2 | red 1 joint (most 86%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 428 pictures in 10.1 s, 13.9 ms each, 640x480 1991 | Third pass > Third pass
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Alt Y once, full stop 16 times, + three times, then Shift Enter held for 10 s light 1 joint at 1 s (most at once 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 100%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 540 pictures in 10 s, 8.8 ms each, 640x480 1991 | Third pass > Second pass
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Alt Y once, then ArrowLeft held for 10 s light 1 joint at 0.9 s (most at once 82%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 599 pictures in 10 s, 9.1 ms each, 640x480 1991 | The picture is finished > The picture is finished
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Alt Y once, then ArrowRight held for 10 s light 1 joint at 0.8 s (most at once 82%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 601 pictures in 10 s, 9.3 ms each, 640x480 1991 | The picture is finished > The picture is finished
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Alt Y once, then ArrowUp held for 10 s light 1 joint at 0.9 s (most at once 82%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 601 pictures in 10 s, 10 ms each, 640x480 1991 | The picture is finished > The picture is finished
+   the button for the colours says, before and after Move them the other way > Move them the other way
+ok   order: Restart, Alt Y once, then ArrowDown held for 10 s light 1 joint at 0.7 s (most at once 82%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: blocks 1 groups 1 | red 1 joint (most 81%), 0% by place, groups 0%, patch 0%, joint of groups 1, within 100 ms: 1 1 | 600 pictures in 10 s, 11.5 ms each, 640x480 1991 | The picture is finished > The picture is finished
+   the button for the colours says, before and after Move them the other way > Move them the other way
+files served to this page, sha1 attractors/colours91.js cfc25ce7291c, attractors/shell91.js 29ca31f500de, attractors/slower91.js 57716dbb09bd, mandelbrot/count91.js 5b2044520c9e, mandelbrot/faults91.js ad57e05cc0a6, mandelbrot/mandel91.js d6a8f59bd6dd, mandelbrot/mode91.js 9ffbc8d4d18e, pendulum/data91.js a03f9640d383, pendulum/panel91.js 7e922e6f816e
+page errors []
+OVER (joint more than 2 a second, or a joined patch of more than 1 %) none
+code 0

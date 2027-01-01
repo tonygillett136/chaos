@@ -1,0 +1,30 @@
+white noise, half the dots lit, new at every picture 
+     single places 100% | blocks .1 degree 100% | groups .3 degree 100%, joined 100% | joint 6, within 100 ms 6 | about 1 degree: joined 0%, joint 0
+grains of 1 dot, 5 %, camera still 
+     single places 0% | blocks .1 degree 0% | groups .3 degree 0%, joined 0% | joint 0, within 100 ms 0 | about 1 degree: joined 0%, joint 0
+grains of 1 dot, 5 %, camera 60 dots a second 
+     single places 78.1% | blocks .1 degree 80.1% | groups .3 degree 0%, joined 0% | joint 0, within 100 ms 0 | about 1 degree: joined 0%, joint 0
+the same, 300 a second 
+     single places 78.4% | blocks .1 degree 100% | groups .3 degree 0%, joined 0% | joint 6, within 100 ms 0 | about 1 degree: joined 0%, joint 0
+grains of 1 dot, 20 %, 60 a second 
+     single places 100% | blocks .1 degree 100% | groups .3 degree 0%, joined 0% | joint 0, within 100 ms 0 | about 1 degree: joined 0%, joint 0
+the same, 300 
+     single places 100% | blocks .1 degree 100% | groups .3 degree 38%, joined 4.8% | joint 6, within 100 ms 1 | about 1 degree: joined 0%, joint 0
+grains of 2 dots, 20 %, 300 
+     single places 100% | blocks .1 degree 100% | groups .3 degree 100%, joined 100% | joint 6, within 100 ms 6 | about 1 degree: joined 0%, joint 0
+grains of 4 dots (.1 degree), 20 %, 60 
+     single places 68.9% | blocks .1 degree 93.5% | groups .3 degree 26.3%, joined 1.3% | joint 0, within 100 ms 1 | about 1 degree: joined 0%, joint 0
+the same, 300 
+     single places 99.7% | blocks .1 degree 100% | groups .3 degree 100%, joined 100% | joint 6, within 100 ms 6 | about 1 degree: joined 2.3%, joint 0
+grains of 12 dots (.3 degree), 20 %, 300 
+     single places 94.3% | blocks .1 degree 98.2% | groups .3 degree 99.6%, joined 99.6% | joint 0, within 100 ms 6 | about 1 degree: joined 92%, joint 2
+bands of thick and thin grain, camera 60 
+     single places 73.7% | blocks .1 degree 66.6% | groups .3 degree 0.1%, joined 0.1% | joint 0, within 100 ms 0 | about 1 degree: joined 0%, joint 0
+the same bands, camera shaken to and fro 4 times a second over 96 dots 
+     single places 88.2% | blocks .1 degree 99.9% | groups .3 degree 100%, joined 100% | joint 6, within 100 ms 4 | about 1 degree: joined 100%, joint 4
+PLANT: 20 % of 1 dot twinkling together, 4 a second 
+     single places 18.1% | blocks .1 degree 81.6% | groups .3 degree 99.7%, joined 99.7% | joint 4, within 100 ms 4 | about 1 degree: joined 100%, joint 4
+squares of 24 dots (.6 degree) changing places 4 times a second 
+     single places 100% | blocks .1 degree 100% | groups .3 degree 100%, joined 100% | joint 4, within 100 ms 4 | about 1 degree: joined 100%, joint 4
+5 % twinkling together, 4 a second 
+     single places 4.9% | blocks .1 degree 18.2% | groups .3 degree 0.6%, joined 0% | joint 0, within 100 ms 0 | about 1 degree: joined 0%, joint 0

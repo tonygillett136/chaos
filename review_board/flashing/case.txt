@@ -1,0 +1,43 @@
+pictures 900 rows 900 last moment 14983.333
+blocks light, sides, joined          2.146% at 7.12 s
+blocks light, sides, all             3.542% at 8.77 s
+blocks light, corners, joined        2.917% at 7.12 s
+blocks light, corners, all           3.542% at 8.77 s
+blocks red, sides, joined            0.958% at 6.13 s
+blocks red, sides, all               2.063% at 4.85 s
+blocks red, corners, joined          1.854% at 5.30 s
+blocks red, corners, all             2.063% at 4.85 s
+places light, corners, joined        0.884% at 6.75 s
+places light, corners, all           1.326% at 8.50 s
+places red, corners, joined          0.013% at 11.00 s
+places red, corners, all             0.052% at 4.25 s
+my usual blocks and groups: light {"joint, flashes in a second":0,"at":null,"window from":null,"most of a window at once, %":7,"by place, %":3,"groups, %":3.7,"patch, %":3,"patch at":6.6,"joint of groups":0,"joint of blocks within 100 ms":0,"joint of groups within 100 ms":0,"at ":8.6} 
+   red {"joint, flashes in a second":0,"at":null,"window from":null,"most of a window at once, %":3,"by place, %":0.5,"groups, %":2,"patch, %":1,"patch at":5,"joint of groups":0,"joint of blocks within 100 ms":0,"joint of groups within 100 ms":0,"at ":4.4}
+== five swings
+pictures 900 rows 900 last moment 14983.333
+blocks light, sides, joined          3.292% at 7.13 s
+blocks light, sides, all             3.667% at 8.82 s
+blocks light, corners, joined        3.396% at 7.13 s
+blocks light, corners, all           3.667% at 8.82 s
+blocks red, sides, joined            1.083% at 5.98 s
+blocks red, sides, all               2.729% at 5.90 s
+blocks red, corners, joined          2.458% at 5.38 s
+blocks red, corners, all             2.729% at 5.90 s
+places light, corners, joined        1.115% at 7.00 s
+places light, corners, all           1.544% at 8.75 s
+places red, corners, joined          0.018% at 6.00 s
+places red, corners, all             0.062% at 7.75 s
+== six swings, black as team 1991 has it, nearly
+pictures 900 rows 900 last moment 14983.333
+blocks light, sides, joined          2.146% at 7.12 s
+blocks light, sides, all             3.542% at 8.77 s
+blocks light, corners, joined        2.917% at 7.12 s
+blocks light, corners, all           3.542% at 8.77 s
+blocks red, sides, joined            0.958% at 6.13 s
+blocks red, sides, all               2.063% at 4.85 s
+blocks red, corners, joined          1.854% at 5.30 s
+blocks red, corners, all             2.063% at 4.85 s
+places light, corners, joined        0.884% at 6.75 s
+places light, corners, all           1.326% at 8.50 s
+places red, corners, joined          0.013% at 11.00 s
+places red, corners, all             0.052% at 4.25 s

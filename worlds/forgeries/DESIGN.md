@@ -364,3 +364,16 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Mend:** once the rain is over and nothing lies on the land, the button is there. About 4 s after letting go, or when the rain is over, the line that names it stands for 7 s. The button looks for a ridge near where the hand last rained.
 - **Kept on purpose:** the show does not start again by itself after a touch, or it would take the visitor's land away.
 - **To do with the next set:** run `ft3/watches.mjs`; give the planted fault `no_offer` the new text of that line in `world.js`; add a fault for the missing line.
+
+- **`twin_far`** (01 January, 09:00): `touch` waited for the second drop and timed out instead of naming the fault. It now waits only for the pair and has a check of its own, "on the ridge both drops are let go". In the working copy of the tests; `app/` still has the old one.
+
+### No press without an answer (1 January, 09:02; working copy only, not yet run in a browser)
+
+- **"Show me" while the first rain falls** (reported by the rival at 11 s). The page took the sand back to dry, ran the whole rain again and said nothing: up to 14 steps a picture, on a slow chip only 2, which is over 30 s. Now the rain that is falling finishes quickly, in at most about 7 s if the chip can, on the land that is there, and the line says "Please wait until the rain stops."
+- **"Different hills" from close by** (also the rival). The eye stayed where it was. New hills, a hill that moves, rain that falls again and the first press on the ruler now show the whole land. Afterwards the eye is the visitor's again.
+- **Found on the way:** during Pause a drop hung in the air, and "Show me" could wait for ever. Both now let time go on, as "Leave out one drop" already did.
+- **Found on the way:** while the first rain still fell, a tap during the second rains and the ruler gave a wrong reason ("Running the rain again to bring these hills and rivers back."). They now say that the rain has to stop first.
+- **Found by the list** (09:18): a "Show me" pressed while rain falls again had no answer for 13 s, because the line of the earlier press still stood there. It now says at once that the rain has to stop first.
+- **Also found by it:** at 20 pictures a second the rain that somebody waits for went down to 2 steps a picture, slower than the show itself. It now takes at most about 15 s, rather with fewer pictures (`WAITED`).
+- **Pause:** where a press lets time go on, the button says "Pause" with the next picture and the sound comes back. On a phone the explanation has a Pause button of its own; it looks every .7 s (shared file, next set of its builder).
+- **The rule, and its test:** within 3 s something is said or seen; a "Show me" always gets there and is never silent for longer than 3 s on the way. The list (21 states by 20 presses) and its judge are in `states_list.mjs`. `states_dry.mjs` runs all of it without a browser: real `world.js`, `ui.js`, `sound.js` and store; the chip only counts, the worker's answers are made up. `states.mjs` runs 17 pairs in a browser.

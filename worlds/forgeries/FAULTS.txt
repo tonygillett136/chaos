@@ -43,5 +43,35 @@ any_number | caught | app_for3 01 Jan 2027 08:45 | FAIL what is out of range is 
 link_rain | caught | app_for3 01 Jan 2027 08:46 | FAIL a link makes the same land, bit for bit 374389336,5109 / 2033374575,5109
 link_eye | caught | app_for3 01 Jan 2027 08:47 | FAIL and it is seen from the same place
 link_side | caught | app_for3 01 Jan 2027 08:47 | FAIL and the two drops take the same ways [[[898,[0.13028711363467008,0.9988972515785239]],[751,[0.5901199999196316,0.9989741665862982]]],[[898,[0.130
+asked_wrong | caught | app_for3 01 Jan 2027 08:48 | FAIL the dimension it says was asked for is the one the sand was made with [2.34,2.32]
+feeble_ridge | caught | app_for3 01 Jan 2027 08:49 | FAIL and so does the nearest ridge to each of 36 places [0.46,0.46,0.46,0.46,0.412,0.412,0.46,0.46,0.46,0.46,0.412,0.412,0.46,0.46,0.46,0.412,0.412,0.
+twin_far | BROKE OFF | app_for3 01 Jan 2027 08:50 | stopped page.waitForFunction: Timeout 15000ms exceeded. {"mode":"yours","step":5383,"pours":24,"let":[0,null],"went":[289,0],"gap":0.00030098003945079
+same_ridge | caught | app_for3 01 Jan 2027 08:51 | FAIL pressed four times: four different ridges [0,[[0.736328125,0.8079427083333334],[0.736328125,0.8079427083333334],[0.736328125,0.8079427083333334],
+no_offer | caught | app_for3 01 Jan 2027 08:53 | FAIL it is still the show, with nothing to undo, and the ridge is offered {"said":[["Your turn. Hold to make it rain, or click to let go of one drop."
+always_fewer | caught | app_for3 01 Jan 2027 08:55 | FAIL a second drop left out is called another, not one fewer One drop of 192,000 was left out. The rivers and the smaller streams stayed where they we
+same_rain | caught | app_for3 01 Jan 2027 08:57 | FAIL left alone: first one drop fewer, then as many drops elsewhere, then the ridge Your turn. Hold to make it rain, or click to let go of one drop. |
+wrong_gap | caught | app_for3 01 Jan 2027 08:58 | FAIL and the figure said is how far apart they lie [[0.46013559088500394,25,0.3595774015573327],[0.4116520222319726,29,0.41806516538602045],[0.4597243
+rough_silent | caught | app_for3 01 Jan 2027 08:59 | FAIL rougher sand is taken when asked for 10
+rough_flat | caught | app_for3 01 Jan 2027 08:59 | FAIL the slider makes the sand rougher
+late_panel | caught | app_for3 01 Jan 2027 09:00 | FAIL while it rains the two storms cannot be compared, from the moment More opens
+rain_behind | caught | app_for3 01 Jan 2027 09:00 | FAIL while a picture is shown the land waits, bit for bit 3893247931,4829 / 562895693,4845
+water_goes_on | caught | app_for3 01 Jan 2027 09:01 | FAIL back to the sand: the same picture as before the first visit, water levelled out 1.4109; still after 2.1 and 2.8 s, nothing pressed 0.0000, after
+still_ball | caught | app_for3 01 Jan 2027 09:02 | FAIL the ball turns 0.00
+one_picture | caught | app_for3 01 Jan 2027 09:02 | FAIL Mountain and Map are each painted in their own colours {"mountain":-535931264,"map":-535931264}
+clouds_back | caught | app_for3 01 Jan 2027 09:03 | FAIL Clouds is not offered in this set
+sound_hidden | caught | app_for3 01 Jan 2027 09:04 | FAIL quiet: no sound at all {"state":"running","out":0.7871694564819336,"on":true}
+sound_early | caught | app_for3 01 Jan 2027 09:04 | FAIL no sound before it is asked for {"state":"suspended","out":0.800000011920929,"on":true}
+never_finer | caught | app_for3 01 Jan 2027 09:05 | FAIL quick again: the picture climbs back 1536 of 2560
+never_coarser | caught | app_for3 01 Jan 2027 09:06 | FAIL late pictures: fewer pixels 2560 to 2560
+loss_forgets | caught | app_for3 01 Jan 2027 09:06 | FAIL lost and made again: the same land, bit for bit 3569140913,2145 / 1096556120,2145
+leak | caught | app_for3 01 Jan 2027 09:06 | FAIL opened and closed ten times: nothing held [200,0,[]]
+no_skip | caught | app_for3 01 Jan 2027 09:06 | FAIL a drop left out is left out on the chip too  [5.9e-2]
+ruler_same | caught | app_for3 01 Jan 2027 09:06 | FAIL a shorter ruler finds a longer shore [1.99,1.99,1.99]
+ruler_moves | caught | app_for3 01 Jan 2027 09:07 | FAIL the land waits while its shore is measured, bit for bit 1234523956,4677 / 907625178,4693
+restless | caught | app_for3 01 Jan 2027 09:07 | FAIL less motion: the eye holds still through the rain ["0.03259259259259259,0.31296296296296294,-0.46444444444444444","0.08518518518518589,0.27407407
+dead_control | caught | app_for3 01 Jan 2027 09:07 | FAIL 1280x720: every control can be reached and none is cut off {"seen":21,"bad":["shorter"],"wide":true,"width":340,"tall":0.7388888888888889,"foot":
+too_wide | caught | app_for3 01 Jan 2027 09:07 | FAIL 1280x720: it never scrolls sideways
+step_runs | caught | app_for3 01 Jan 2027 09:07 | FAIL Step goes on a little and stops 16
+twin_far | caught | app_for3 01 Jan 2027 09:10 | FAIL on the ridge both drops are let go [0,null]
 
-38 faults run on this copy; last result caught: 38; not: none
+67 faults run on this copy; last result caught: 67; not: none

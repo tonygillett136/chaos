@@ -1,0 +1,88 @@
+084025_before_drawing_001.gz next picture, colours as the button sets them | light 0 0 0 0 | red 0 0 0 0 | 842 of 842
+084025_before_drawing_002.gz next picture, colours as the button sets them | light 0 0 0 0 | red 0 0 0 0 | 840 of 840
+084025_before_drawing_003.gz next picture, colours at their fastest | light 0 0 0 0 | red 0 0 0 0 | 841 of 841
+084025_before_drawing_004.gz next picture, colours at their fastest | light 0 0 0 0 | red 0 0 0 0 | 841 of 841
+084025_before_drawing_005.gz next picture, colours as the button sets them | light 0 0 0 0 | red 0 0 0 0 | 361 of 361
+084025_before_drawing_006.gz next picture, colours as the button sets them | light 0 0 0 0 | red 0 0 0 0 | 361 of 361
+084025_before_drawing_007.gz next picture, colours at their fastest | light 0 0 0 0 | red 0 0 0 0 | 361 of 361
+084025_before_drawing_008.gz next picture, colours at their fastest | light 0 0 0 0 | red 0 0 0 0 | 361 of 361
+084025_before_drawing_009.gz next picture, colours as the button sets them | light 0 0 1 1 | red 0 0 0 0 | 297 of 297
+084025_before_drawing_010.gz next picture, colours as the button sets them | light 0 0 1 1 | red 0 0 0 0 | 298 of 298
+084025_before_drawing_011.gz next picture, colours at their fastest | light 0 0 0 0 | red 0 0 0 0 | 292 of 292
+084025_before_drawing_012.gz next picture, colours at their fastest | light 0 0 1 1 | red 0 0 0 0 | 295 of 295
+084759_before_drawing_001.gz Restart, colours as the button sets them | light 0.4 0.4 2 2 | red 0 0 1 1 | 840 of 840
+084759_before_drawing_002.gz next picture, colours as the button sets them | light 0 0 1 1 | red 0 0 1 1 | 832 of 832
+084759_before_drawing_003.gz next picture, colours as the button sets them | light 0 0 1 1 | red 0 0 1 1 | 835 of 835
+084759_before_drawing_004.gz Restart, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 830 of 830
+084759_before_drawing_005.gz next picture, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 842 of 842
+084759_before_drawing_006.gz next picture, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 840 of 840
+084759_before_drawing_007.gz Restart, colours as the button sets them | light 0.6 0.1 2 2 | red 0 0 1 1 | 364 of 364
+084759_before_drawing_008.gz next picture, colours as the button sets them | light 0.1 0.1 2 2 | red 0 0 1 1 | 361 of 361
+084759_before_drawing_009.gz next picture, colours as the button sets them | light 0 0 2 2 | red 0 0 1 1 | 362 of 362
+084759_before_drawing_010.gz Restart, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 366 of 366
+084759_before_drawing_011.gz next picture, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 360 of 360
+084759_before_drawing_012.gz next picture, colours at their fastest | light 0.2 0.1 2 2 | red 0 0 1 1 | 361 of 361
+084759_before_drawing_013.gz Restart, colours as the button sets them | light 2.1 0.7 2 2 (live: 2.1 0.3 2 2) | red 0 0 1 1 | 304 of 304
+084759_before_drawing_014.gz next picture, colours as the button sets them | light 0.1 0 2 2 | red 0 0 1 1 | 296 of 296
+084759_before_drawing_015.gz next picture, colours as the button sets them | light 0 0 2 2 | red 0 0 1 1 | 299 of 299
+084759_before_drawing_016.gz Restart, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 305 of 305
+084759_before_drawing_017.gz next picture, colours at their fastest | light 0.3 0 2 2 | red 0 0 1 1 | 300 of 300
+084759_before_drawing_018.gz next picture, colours at their fastest | light 8.3 3.1 2 2 | red 0 0 1 1 | 300 of 300
+090339_drawing_001.gz Restart, colours as the button sets them | light 0 0 1 1 | red 0 0 1 1 | 843 of 843
+090339_drawing_002.gz next picture, colours as the button sets them | light 0 0 1 1 | red 0 0 1 1 | 840 of 840
+090339_drawing_003.gz next picture, colours as the button sets them | light 0 0 1 1 | red 0 0 1 1 | 841 of 841
+090339_drawing_004.gz Restart, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 801 of 801
+090339_drawing_005.gz next picture, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 716 of 716
+090339_drawing_006.gz next picture, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 841 of 841
+090339_drawing_007.gz next picture, colours as the button sets them | light 0 0 0 0 | red 0 0 0 0 | 361 of 361
+090339_drawing_008.gz next picture, colours as the button sets them | light 0 0 0 0 | red 0 0 0 0 | 360 of 360
+090339_drawing_009.gz Restart, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 363 of 363
+090339_drawing_010.gz next picture, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 361 of 361
+090339_drawing_011.gz next picture, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 360 of 360
+090339_drawing_012.gz Restart, colours as the button sets them | light 0 0 1 1 | red 0 0 1 1 | 305 of 305
+090339_drawing_013.gz next picture, colours as the button sets them | light 0 0 2 2 | red 0 0 1 1 | 298 of 298
+090339_drawing_014.gz next picture, colours as the button sets them | light 0 0 2 2 | red 0 0 1 1 | 295 of 295
+090339_drawing_015.gz Restart, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 267 of 267
+090339_drawing_016.gz next picture, colours at their fastest | light 0 0 2 2 | red 0 0 1 1 | 229 of 229
+090339_drawing_017.gz next picture, colours at their fastest | light 0 0 1 1 | red 0 0 1 1 | 260 of 260
+47 cases, 1 different from the live count
+084333_before_zoomout_001.gz order: Restart, then Shift Enter held for 10 s | light 0.3 0 1 1 | red 0 0 0 0 | 590 of 590
+084333_before_zoomout_002.gz order: Restart, Enter five times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 0 0 | 578 of 578
+084333_before_zoomout_003.gz order: Restart, Alt Y once, then Shift Enter held for 10 s | light 15.1 14.5 3 3 | red 0 0 1 1 | 596 of 596
+085151_before_zoomout_001.gz order: Restart, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 0 0 | 461 of 461
+085151_before_zoomout_002.gz order: Restart, Enter five times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 0 0 | 511 of 511
+085151_before_zoomout_003.gz order: Restart, Alt Y once, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 539 of 539
+085151_before_zoomout_004.gz order: Restart, Enter five times, Alt Y once, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 567 of 567
+085151_before_zoomout_005.gz order: Restart, Alt Y once, full stop 16 times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 0 0 | 548 of 548
+085151_before_zoomout_006.gz order: Restart, Enter five times, Alt Y once, full stop 16 times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 561 of 561
+085151_before_zoomout_007.gz order: Restart, Alt Y once, full stop 16 times, + three times, then Shift Enter held for 10 s | light 0 0 1 1 | red 0 0 0 0 | 578 of 578
+085929_zoomout_001.gz order: Restart, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 0 0 | 462 of 462
+085929_zoomout_002.gz order: Restart, Enter five times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 0 0 | 548 of 548
+085929_zoomout_003.gz order: Restart, Alt Y once, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 450 of 450
+085929_zoomout_004.gz order: Restart, Enter five times, Alt Y once, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 494 of 494
+085929_zoomout_005.gz order: Restart, Alt Y once, full stop 16 times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 552 of 552
+085929_zoomout_006.gz order: Restart, Enter five times, Alt Y once, full stop 16 times, then Shift Enter held for 10 s | light 0 0 2 2 | red 0 0 1 1 | 428 of 428
+085929_zoomout_007.gz order: Restart, Alt Y once, full stop 16 times, + three times, then Shift Enter held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 540 of 540
+085929_zoomout_008.gz order: Restart, Alt Y once, then ArrowLeft held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 599 of 599
+085929_zoomout_009.gz order: Restart, Alt Y once, then ArrowRight held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 601 of 601
+085929_zoomout_010.gz order: Restart, Alt Y once, then ArrowUp held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 601 of 601
+085929_zoomout_011.gz order: Restart, Alt Y once, then ArrowDown held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 600 of 600
+21 cases, 0 different from the live count
+090610_rudy_001.gz after R, moving, random colours 1 | light 0 0 1 1 | red 0 0 0 0 | 286 of 286
+090610_rudy_002.gz after R, moving, random colours 2 | light 0 0 1 1 | red 0 0 1 1 | 301 of 301
+090610_rudy_003.gz after R, moving, random colours 3 | light 0 0 1 1 | red 0 0 0 0 | 301 of 301
+090610_rudy_004.gz after R, moving, random colours 4 | light 0 0 1 1 | red 0 0 0 0 | 301 of 301
+090610_rudy_005.gz after R, moving, random colours 5 | light 0 0 1 1 | red 0 0 0 0 | 301 of 301
+090610_rudy_006.gz after R, moving, random colours 6 | light 0 0 2 2 | red 0 0 1 1 | 301 of 301
+090610_rudy_007.gz after R, moving, random colours 7 | light 0 0 1 1 | red 0 0 0 0 | 301 of 301
+090610_rudy_008.gz after R, moving, random colours 8 | light 0 0 2 2 | red 0 0 0 0 | 301 of 301
+090610_rudy_009.gz after R, moving, random colours 9 | light 0 0 1 1 | red 0 0 0 0 | 300 of 300
+090610_rudy_010.gz after R, moving, random colours 10 | light 0 0 1 1 | red 0 0 1 1 | 299 of 299
+090610_rudy_011.gz after R, moving, Random colours held | light 0 0 0 0 | red 0 0 0 0 | 300 of 300
+090610_rudy_012.gz random colours moving, key r held | light 0 0 1 1 | red 0 0 0 0 | 221 of 221
+090610_rudy_013.gz random colours moving, key s held | light 0 0 1 1 | red 0 0 0 0 | 248 of 248
+090610_rudy_014.gz random colours moving, key w held | light 0 0 1 1 | red 0 0 0 0 | 221 of 221
+090610_rudy_015.gz random colours moving, key W held | light 0 0 1 1 | red 0 0 0 0 | 267 of 267
+090610_rudy_016.gz random colours moving, key l held | light 0 0 1 1 | red 0 0 0 0 | 219 of 219
+090610_rudy_017.gz random colours moving, key u held | light 0 0 1 1 | red 0 0 0 0 | 244 of 244
+17 cases, 0 different from the live count

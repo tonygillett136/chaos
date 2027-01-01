@@ -1,0 +1,92 @@
+090941_mandelbrot_001.gz as it opens | light 0 0 0 0 | red 0 0 0 0 | 174 of 174
+090941_mandelbrot_002.gz fastest | light 0 0 0 0 | red 0 0 0 0 | 178 of 178
+090941_mandelbrot_003.gz key a held | light 0 0 0 0 | red 0 0 0 0 | 93 of 93
+090941_mandelbrot_004.gz key A held | light 0 0 0 0 | red 0 0 0 0 | 92 of 92
+090941_mandelbrot_005.gz key b held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_006.gz key B held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_007.gz key c held | light 0 0 1 1 | red 0 0 0 0 | 67 of 67
+090941_mandelbrot_008.gz key C held | light 0 0 1 1 | red 0 0 0 0 | 69 of 69
+090941_mandelbrot_009.gz key d held | light 0 0 0 0 | red 0 0 0 0 | 89 of 89
+090941_mandelbrot_010.gz key D held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_011.gz key e held | light 0 0 0 0 | red 0 0 0 0 | 68 of 68
+090941_mandelbrot_012.gz key E held | light 0 0 0 0 | red 0 0 0 0 | 66 of 66
+090941_mandelbrot_013.gz key f held | light 0 0 1 1 | red 0 0 0 0 | 64 of 64
+090941_mandelbrot_014.gz key F held | light 0 0 0 0 | red 0 0 0 0 | 64 of 64
+090941_mandelbrot_015.gz key g held | light 0 0 0 0 | red 0 0 0 0 | 86 of 86
+090941_mandelbrot_016.gz key G held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_017.gz key h held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_018.gz key H held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_019.gz key i held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_020.gz key I held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_021.gz key j held | light 0 0 0 0 | red 0 0 0 0 | 83 of 83
+090941_mandelbrot_022.gz key J held | light 0 0 0 0 | red 0 0 0 0 | 84 of 84
+090941_mandelbrot_023.gz key k held | light 0 0 0 0 | red 0 0 0 0 | 78 of 78
+090941_mandelbrot_024.gz key K held | light 0 0 0 0 | red 0 0 0 0 | 74 of 74
+090941_mandelbrot_025.gz key l held | light 0 0 0 0 | red 0 0 0 0 | 82 of 82
+090941_mandelbrot_026.gz key L held | light 0 0 0 0 | red 0 0 0 0 | 78 of 78
+090941_mandelbrot_027.gz key m held | light 0 0 0 0 | red 0 0 0 0 | 75 of 75
+090941_mandelbrot_028.gz key M held | light 0 0 1 1 | red 0 0 0 0 | 71 of 71
+090941_mandelbrot_029.gz key n held | light 0 0 1 1 | red 0 0 0 0 | 69 of 69
+090941_mandelbrot_030.gz key N held | light 0 0 1 1 | red 0 0 0 0 | 71 of 71
+090941_mandelbrot_031.gz key o held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_032.gz key O held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_033.gz key p held | light 0 0 0 0 | red 0 0 0 0 | 92 of 92
+090941_mandelbrot_034.gz key P held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_035.gz key q held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_036.gz key Q held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_037.gz key r held | light 0 0 0 0 | red 0 0 0 0 | 75 of 75
+090941_mandelbrot_038.gz key R held | light 0 0 0 0 | red 0 0 0 0 | 74 of 74
+090941_mandelbrot_039.gz key s held | light 0 0 0 0 | red 0 0 0 0 | 73 of 73
+090941_mandelbrot_040.gz key S held | light 0 0 0 0 | red 0 0 0 0 | 72 of 72
+090941_mandelbrot_041.gz key t held | light 0 0 0 0 | red 0 0 0 0 | 88 of 88
+090941_mandelbrot_042.gz key T held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_043.gz key u held | light 0 0 0 0 | red 0 0 0 0 | 76 of 76
+090941_mandelbrot_044.gz key U held | light 0 0 0 0 | red 0 0 0 0 | 75 of 75
+090941_mandelbrot_045.gz key v held | light 0 0 0 0 | red 0 0 0 0 | 83 of 83
+090941_mandelbrot_046.gz key V held | light 0 0 0 0 | red 0 0 0 0 | 81 of 81
+090941_mandelbrot_047.gz key w held | light 0 0 0 0 | red 0 0 0 0 | 79 of 79
+090941_mandelbrot_048.gz key W held | light 0 0 0 0 | red 0 0 0 0 | 78 of 78
+090941_mandelbrot_049.gz key x held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_050.gz key X held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_051.gz key y held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_052.gz key Y held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_053.gz key z held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_054.gz key Z held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_055.gz key Alt a held for 10 s | light 0 0 0 0 | red 0 0 0 0 | 601 of 601
+090941_mandelbrot_056.gz key Alt b held for 10 s | light 0 0 0 0 | red 0 0 0 0 | 600 of 600
+090941_mandelbrot_057.gz key Alt c held | light 0 0 0 0 | red 0 0 0 0 | 78 of 78
+090941_mandelbrot_058.gz key Alt d held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_059.gz key Alt i held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_060.gz key Alt j held for 10 s | light 0 0 0 0 | red 0 0 0 0 | 601 of 601
+090941_mandelbrot_061.gz key Alt k held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_062.gz key Alt m held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_063.gz key Alt n held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_064.gz key Alt r held | light 0 0 0 0 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_065.gz key Alt v held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_066.gz key Alt y held | light 0 0 2 2 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_067.gz key F4 held | light 0 0 1 1 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_068.gz key F5 held | light 0 0 1 1 | red 0 0 0 0 | 90 of 90
+090941_mandelbrot_069.gz key F6 held | light 0 0 1 1 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_070.gz key F7 held | light 0 0 1 1 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_071.gz key + held | light 0 0 1 1 | red 0 0 1 1 | 81 of 81
+090941_mandelbrot_072.gz key - held | light 0 0 1 1 | red 0 0 0 0 | 82 of 82
+090941_mandelbrot_073.gz key ArrowLeft held | light 0 0 1 1 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_074.gz key ArrowRight held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 600 of 600
+090941_mandelbrot_075.gz key ArrowUp held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 600 of 600
+090941_mandelbrot_076.gz key ArrowDown held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 601 of 601
+090941_mandelbrot_077.gz key Enter held | light 0 0 1 1 | red 0 0 0 0 | 81 of 81
+090941_mandelbrot_078.gz key Space held | light 0 0 0 0 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_079.gz key , held | light 0 0 0 0 | red 0 0 0 0 | 89 of 89
+090941_mandelbrot_080.gz key . held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 596 of 596
+090941_mandelbrot_081.gz key F3 held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 600 of 600
+090941_mandelbrot_082.gz key 1 held | light 0 0 1 1 | red 0 0 0 0 | 91 of 91
+090941_mandelbrot_083.gz key 5 held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 601 of 601
+090941_mandelbrot_084.gz key Insert held | light 0 0 1 1 | red 0 0 0 0 | 88 of 88
+090941_mandelbrot_085.gz key Delete held | light 0 0 1 1 | red 0 0 0 0 | 87 of 87
+090941_mandelbrot_086.gz key PageUp held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 600 of 600
+090941_mandelbrot_087.gz key PageDown held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 601 of 601
+090941_mandelbrot_088.gz key Home held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 600 of 600
+090941_mandelbrot_089.gz key End held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 601 of 601
+090941_mandelbrot_090.gz key Shift Enter held for 10 s | light 0 0 1 1 | red 0 0 1 1 | 572 of 572
+090941_mandelbrot_091.gz all keys in a jumble, 30 a second | light 0 0 2 2 | red 0 0 0 0 | 472 of 472
+91 cases, 0 different from the live count
