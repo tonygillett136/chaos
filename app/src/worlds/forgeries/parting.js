@@ -30,10 +30,12 @@ let land = null, tilt = 0, held = null, raw = null;
 const JOBS = {
   make({ n, make }) { land = ground(n, make); tilt = make.tilt; raw = null; return Float64Array.from(land); },
   part: (h, q) => part(h, q.n, q.near, q.touched, q.here, q.water, q.not),
-  hold(h, { n }) { const d = drain(h, n), m = channels(d); held = { m, lines: lines(d, m, n) }; return true; },
+  hold(h, { n }) { const d = drain(h, n), m = channels(d); held = { m, big: channels(d, RIVER), lines: lines(d, m, n) }; return true; },
   compare(h, { n }) { if (!held) return null; const d = drain(h, n), m = channels(d); const by = g => q => g[Math.min(n - 1, Math.floor(q[1] * n)) * n + Math.min(n - 1, Math.floor(q[0] * n))], old = by(grow(held.m, n, NEAR * n)), young = by(grow(m, n, NEAR * n)), away = at => ([a, b]) => !at(a) && !at(b), share = moved(held.m, m, n);
-    // three kinds of line: rivers both rains made (thin, once a good part has moved), rivers only the first made, rivers only the second made. Scraps shorter than a fortieth of the map are left out: they are the edges of the measure, not rivers
-    const gone = runs(held.lines, away(young)), now = runs(lines(d, m, n), away(old)), lost = new Set(gone); return { moved: share, was: share < .0005 ? held.lines : [...held.lines.filter(l => !lost.has(l)).map(([a, b, w]) => [a, b, Math.max(.0009, w * .45)]), ...gone], gone: gone.length, now }; },
+    // Large rivers and the streams beside them are counted apart: a twentieth of the land drains through a river, here as in 'different rivers'. A piece of either has moved if no channel of the other rain, large or small, is near: a river that only shrank to a stream still runs where it ran.
+    const big = channels(d, RIVER), oldAll = grow(held.m, n, NEAR * n), newAll = grow(m, n, NEAR * n), T = [0, 0, 0, 0]; for (let i = 0; i < n * n; i++) for (const [large, any, Y] of [[held.big[i], held.m[i], newAll[i]], [big[i], m[i], oldAll[i]]]) if (large) { T[0]++; if (!Y) T[1]++; } else if (any) { T[2]++; if (!Y) T[3]++; }
+    // Drawn is only what differs, wide enough to be found: where only the first rain made water run, and where only the second did. If less than a hundredth differs, all of the first rain's water is drawn, to show that the new rivers lie on it. Scraps shorter than a fortieth of the map are left out: they are the edges of the measure, not rivers
+    const gone = runs(held.lines, away(young)), now = runs(lines(d, m, n), away(old)), wide = a => a.map(([p, q, w]) => [p, q, Math.max(.0042, w * 1.25)]); return { moved: share, rivers: T[0] ? T[1] / T[0] : 0, streams: T[2] ? T[3] / T[2] : 0, all: share < .01, was: share < .01 ? held.lines : wide(gone), gone: gone.length, now: wide(now) }; },
   sea: h => seaOf(h),
   view(h, { n, show }) { const z = show === 'mountain' || show === 'map' ? above(h, seaOf(h)) : level(h, n, tilt); return { rgba: paint(show, z, n), middle: z.middle }; },
   thumbs: (h, { n }) => thumbs(h, n, tilt),

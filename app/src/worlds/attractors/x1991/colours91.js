@@ -63,7 +63,9 @@ export class Colours91 {
   // Another rule of Toy Universes: its palette comes back as it was left, and the cycled order stays.
   begin(start) { this.kept.set(this.start, this.vga); this.start = start; if (!this.p.each) return this.reset(); this.vga = this.kept.get(start) || this.first(); this.changed(); }
   first() { return this.start.map(c => [six(c.slice(1, 3)), six(c.slice(3, 5)), six(c.slice(5, 7))]); }
-  reset() { this.vga = this.first(); this.at = this.vga.map((_, i) => i); this.changed(); }
+  // Counted for flashes, place by place: the original colours, each set that Next colours brings, and the original ones in grey. Random and shifted colours can be anything.
+  get counted() { return this.clean && !(this.grey && this.number !== this.p.number); }
+  reset() { this.clean = true; this.vga = this.first(); this.at = this.vga.map((_, i) => i); this.changed(); }
   preset() {
     const { sets, fixed, keeps } = this.p; this.number = (this.number + 1) % sets.length; const set = sets[this.number];
     if (!set) return this.reset();
@@ -71,6 +73,7 @@ export class Colours91 {
     if (!keeps) this.at = this.at.map((_, i) => i); this.changed();
   }
   chance() {
+    this.clean = false;
     const hundred = () => int(this.random() * 100);
     for (const i of this.p.all ? UP_ALL.slice().sort((a, b) => a - b).slice(1) : MOVING) { let c; do c = [hundred(), hundred(), hundred()]; while (0.3 * c[0] + 0.59 * c[1] + 0.11 * c[2] <= this.p.dark); this.vga[i] = c.map(v => int(v * 63 / 99)); }
     if (!this.p.keeps) this.at = this.at.map((_, i) => i); this.changed();
@@ -87,7 +90,7 @@ export class Colours91 {
   // True when the key was one of ours.
   key(k) {
     if (this.p.halts && (k === 'Alt+J' || k === 'Alt+K')) this.spin = 0;
-    if (k === 'Alt+A') this.preset(); else if (k === 'Alt+B') this.chance(); else if (k === 'Alt+D') this.reset(); else if (k === 'Alt+J') this.step(1); else if (k === 'Alt+K') this.step(-1);
+    if (k === 'Alt+A') this.preset(); else if (k === 'Alt+B') this.chance(); else if (k === 'Alt+D') this.reset(); else if (k === 'Alt+J' || k === 'Alt+K') { this.clean = false; this.step(k === 'Alt+J' ? 1 : -1); }
     else if (k === 'Alt+M') { this.grey = !this.grey; this.changed(); } else if (k === 'Alt+Y') this.spin = (this.spin + 1) % 3; else if ((k === 'l' || k === 'L') && this.p.halts) this.anew = !this.anew; else return false;
     return true;
   }
@@ -103,11 +106,11 @@ export const isKey = e => e.altKey && !e.metaKey && !e.ctrlKey && /^Key[ABDJKMY]
 
 // The colours on the page now. New ones wait until they may be shown; the cycling takes a step when one is due and the last has been shown.
 export class Shown91 {
-  // apart: the least time between two changes, in ms. Where the picture itself moves, a held key must not add its flashes to those of the picture.
+  // apart: the least time between two changes made by keys, in ms, so that a held key does not add its flashes to those of the picture or of the moving colours.
   constructor(apart = 0) { this.gate = new Gate91(); this.now = null; this.moved = 0; this.apart = apart; this.last = -1e9; }
   at(c, due, ms, may = () => true) {
     let took = false; if (c.spin && due && c.css === this.now) { const way = c.spin === 1 ? 1 : -1; if (ms - this.moved >= c.gap(way) - 4) { this.moved = ms; c.step(way); took = true; } }
-    if (c.css !== this.now && (!this.now || ms - this.last >= this.apart && this.gate.allows(c.css, ms) && may())) { this.gate.shown(c.css, ms); this.now = c.css; this.last = ms; } return took;
+    if (c.css !== this.now && (!this.now || (took || ms - this.last >= this.apart) && this.gate.allows(c.css, ms) && may())) { this.gate.shown(c.css, ms); this.now = c.css; if (!took) this.last = ms; } return took;
   }
 }
 

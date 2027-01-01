@@ -1,0 +1,87 @@
+[slot] waited 206 s
+copy app chaosgame, mode91.js ad1f42329f, Jan 01 2027 07:15:41, load 6.5
+lists Shape: 21, File: 28, Colouring: 9, Flock: 2, Speed: 4
+buttons Pause | One step | Trace | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+ok   as it opens light 0 joint (most at once 2%), 0.2% by place | red 0 joint (most 0%), 0% by place | 347 pictures in 6 s, 11.8 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint at 0.2 s (most at once 46%), 0% by place | red 0 joint (most 3%), 0% by place | 267 pictures in 6 s, 13.2 ms each, 640x480 1991
+ok   fastest, Shape Nautilus light 0 joint at 0.1 s (most at once 36%), 0% by place | red 0 joint (most 3%), 0% by place | 104 pictures in 3 s, 19.6 ms each, 640x480 1991
+ok   fastest, Shape Cloud light 0 joint at 0.2 s (most at once 60%), 0% by place | red 0 joint (most 6%), 0% by place | 112 pictures in 3 s, 17.9 ms each, 640x480 1991
+ok   fastest, Shape Peitgen tree light 0 joint at 0.2 s (most at once 78%), 0% by place | red 0 joint (most 5%), 0% by place | 80 pictures in 3 s, 29.2 ms each, 640x480 1991
+ok   fastest, Shape Nooks light 0 joint at 0 s (most at once 31%), 0% by place | red 0 joint (most 2%), 0% by place | 137 pictures in 3 s, 12.5 ms each, 640x480 1991
+ok   fastest, Shape Surf light 0 joint at 0.1 s (most at once 30%), 0% by place | red 0 joint (most 2%), 0% by place | 142 pictures in 3 s, 11.3 ms each, 640x480 1991
+ok   fastest, Shape Brooch light 0 joint at 0.1 s (most at once 49%), 0% by place | red 0 joint (most 4%), 0% by place | 166 pictures in 3 s, 8.1 ms each, 640x480 1991
+ok   fastest, Shape Wood light 0 joint at 0.1 s (most at once 44%), 0% by place | red 0 joint (most 4%), 0% by place | 152 pictures in 3 s, 9.9 ms each, 640x480 1991
+ok   fastest, File Airburst light 0 joint at 0.2 s (most at once 63%), 0% by place | red 0 joint (most 4%), 0% by place | 94 pictures in 2.9 s, 22.6 ms each, 640x480 1991
+ok   fastest, File Cabbage light 0 joint at 0.2 s (most at once 49%), 0% by place | red 0 joint (most 7%), 0% by place | 85 pictures in 3 s, 26.4 ms each, 640x480 1991
+ok   fastest, File Eightmap light 0 joint at 0.1 s (most at once 61%), 0% by place | red 0 joint (most 6%), 0% by place | 111 pictures in 3 s, 17.9 ms each, 640x480 1991
+ok   fastest, File Kuwait light 0 joint at 0.1 s (most at once 63%), 0% by place | red 0 joint (most 6%), 0% by place | 88 pictures in 3 s, 25.8 ms each, 640x480 1991
+ok   fastest, File Music light 0 joint at 0.3 s (most at once 38%), 0% by place | red 0 joint (most 3%), 0% by place | 103 pictures in 3 s, 19.9 ms each, 640x480 1991
+ok   fastest, File Robots light 0 joint (most at once 24%), 0% by place | red 0 joint (most 2%), 0% by place | 119 pictures in 3 s, 16 ms each, 640x480 1991
+ok   fastest, File Trilobit light 1 joint at 0.3 s (most at once 79%), 0% by place | red 0 joint (most 3%), 0% by place | 128 pictures in 3 s, 14.1 ms each, 640x480 1991
+ok   fastest, Colouring Mono light 0 joint at 0.2 s (most at once 89%), 0% by place | red 0 joint (most 5%), 0% by place | 149 pictures in 3 s, 10.5 ms each, 640x480 1991
+ok   fastest, Colouring One Map light 0 joint at 0.2 s (most at once 100%), 0% by place | red 0 joint (most 3%), 0% by place | 163 pictures in 3 s, 8.4 ms each, 640x480 1991
+ok   fastest, Colouring Pile up light 1 joint at 0.3 s (most at once 77%), 0% by place | red 0 joint (most 11%), 0% by place | 98 pictures in 3 s, 21.8 ms each, 640x480 1991
+ok   fastest, Colouring Two Map light 0 joint at 0.1 s (most at once 61%), 0% by place | red 0 joint (most 24%), 0% by place | 90 pictures in 3 s, 24.4 ms each, 640x480 1991
+ok   fastest, Colouring Average light 0 joint at 0.2 s (most at once 84%), 0% by place | red 0 joint (most 10%), 0% by place | 110 pictures in 3 s, 17.7 ms each, 640x480 1991
+ok   fastest, Colouring Sum light 1 joint at 1.1 s (most at once 89%), 0% by place | red 0 joint (most 16%), 0% by place | 94 pictures in 3 s, 22.9 ms each, 640x480 1991
+ok   fastest, Colouring Overlay light 0 joint at 0.2 s (most at once 63%), 0% by place | red 0 joint (most 14%), 0% by place | 89 pictures in 3 s, 24.7 ms each, 640x480 1991
+ok   fastest, Colouring Three Sum light 0 joint at 0.1 s (most at once 67%), 0% by place | red 0 joint (most 13%), 0% by place | 134 pictures in 3 s, 12.9 ms each, 640x480 1991
+ok   fastest, Colouring Product light 1 joint at 0.4 s (most at once 78%), 0% by place | red 0 joint (most 21%), 0% by place | 129 pictures in 3 s, 13.8 ms each, 640x480 1991
+ok   fastest, Flock Dots light 1 joint at 0.7 s (most at once 42%), 0% by place | red 0 joint (most 1%), 0% by place | 136 pictures in 3 s, 12.2 ms each, 640x480 1991
+ok   fastest, Flock Rectangle light 1 joint at 0.9 s (most at once 34%), 0% by place | red 0 joint (most 1%), 0% by place | 175 pictures in 3 s, 6.6 ms each, 640x480 1991
+ok   fastest, "Pause" held light 1 joint at 1 s (most at once 33%), 0% by place | red 0 joint (most 1%), 0% by place | 180 pictures in 3 s, 7.4 ms each, 640x480 1991
+ok   fastest, "One step" held light 0 joint at 0.1 s (most at once 32%), 0% by place | red 0 joint (most 0%), 0% by place | 181 pictures in 3 s, 5.9 ms each, 640x480 1991
+ok   fastest, "Trace" held light 0 joint (most at once 5%), 0% by place | red 0 joint (most 0%), 0% by place | 180 pictures in 3 s, 5.1 ms each, 640x480 1991
+ok   fastest, "Restart" held light 0 joint at 0.1 s (most at once 95%), 0% by place | red 0 joint (most 5%), 0% by place | 179 pictures in 3 s, 6 ms each, 640x480 1991 | 155 page errors: Cannot read properties of null (reading 'spin')
+ok   fastest, "Next colours" held light 1 joint at 0.6 s (most at once 37%), 0% by place | red 1 joint (most 28%), 0% by place | 179 pictures in 3 s, 6.6 ms each, 640x480 1991 | 6 page errors: Cannot read properties of null (reading 'spin')
+ok   fastest, "Random colours" held light 1 joint at 1 s (most at once 32%), 0% by place | red 0 joint (most 8%), 0% by place | 178 pictures in 3 s, 6.1 ms each, 640x480 1991
+ok   fastest, "Grey" held light 0 joint at 0.3 s (most at once 34%), 0% by place | red 0 joint (most 8%), 0% by place | 180 pictures in 3 s, 5.8 ms each, 640x480 1991
+ok   fastest, "One step forward" held light 0 joint at 0.8 s (most at once 27%), 0% by place | red 0 joint (most 0%), 0% by place | 178 pictures in 3 s, 6.6 ms each, 640x480 1991
+ok   fastest, "One step back" held light 0 joint at 0.1 s (most at once 29%), 0% by place | red 0 joint (most 0%), 0% by place | 154 pictures in 3 s, 9.6 ms each, 640x480 1991
+ok   fastest, "Original colours" held light 1 joint at 0.9 s (most at once 36%), 0% by place | red 0 joint (most 0%), 0% by place | 170 pictures in 3 s, 8 ms each, 640x480 1991
+ok   fastest, "Keep them moving" held light 0 joint at 0.2 s (most at once 27%), 0% by place | red 0 joint (most 0%), 0% by place | 171 pictures in 3 s, 8 ms each, 640x480 1991
+page errors ["Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')"]
+OVER two a second none
+copy app pendulum, mode91.js 0de7c7abd6, Jan 01 2027 07:17:47, load 11.7
+lists Layout: 15, Speed: 4, Force: 2, Method: 2, Friction law: 3, Trace: 5
+buttons Let go | Stop | One step | Reverse | Restart | Add a magnet at the club | Remove the magnet you ar | Next colours | Random colours | Grey | One step forward | One step back | Original colours
+ok   as it opens light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 240 pictures in 4 s, 8.9 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 239 pictures in 4 s, 9.2 ms each, 640x480 1991
+ok   fastest, Layout 1 light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 8.3 ms each, 640x480 1991
+ok   fastest, Layout 3 light 0 joint (most at once 2%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 6 ms each, 640x480 1991
+ok   fastest, Layout 5 light 0 joint (most at once 2%), 0% by place | red 0 joint (most 4%), 0% by place | 121 pictures in 2 s, 5.4 ms each, 640x480 1991
+ok   fastest, Layout 7 light 0 joint (most at once 1%), 0% by place | red 0 joint (most 4%), 0% by place | 121 pictures in 2 s, 7 ms each, 640x480 1991
+ok   fastest, Layout HIFRIC2 light 0 joint (most at once 4%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 6.5 ms each, 640x480 1991
+ok   fastest, Layout REAL light 0 joint (most at once 3%), 0% by place | red 0 joint (most 0%), 0% by place | 122 pictures in 2 s, 9 ms each, 640x480 1991
+ok   fastest, Layout SCRIBBLE light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 121 pictures in 2 s, 11 ms each, 640x480 1991
+ok   fastest, Layout URN light 0 joint (most at once 1%), 0% by place | red 0 joint (most 2%), 0% by place | 120 pictures in 2 s, 10.7 ms each, 640x480 1991
+ok   fastest, Force Inverse square light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 10.1 ms each, 640x480 1991
+ok   fastest, Force Inverse linear light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 8.5 ms each, 640x480 1991
+ok   fastest, Method Lively light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 8.6 ms each, 640x480 1991
+ok   fastest, Method Physical light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 7.4 ms each, 640x480 1991
+ok   fastest, Friction law None light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 8.9 ms each, 640x480 1991
+ok   fastest, Friction law Linear light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 10.4 ms each, 640x480 1991
+ok   fastest, Friction law Square light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 122 pictures in 2 s, 10.3 ms each, 640x480 1991
+ok   fastest, Trace None light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 7.3 ms each, 640x480 1991
+ok   fastest, Trace Lines light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 7.4 ms each, 640x480 1991
+ok   fastest, Trace Lines and bobs light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 7.4 ms each, 640x480 1991
+ok   fastest, Trace Fading lines light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 6.7 ms each, 640x480 1991
+ok   fastest, Trace Fading lines and bobs light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 7.2 ms each, 640x480 1991
+ok   fastest, "Let go" held light 0 joint (most at once 20%), 0% by place | red 0 joint (most 0%), 0% by place | 109 pictures in 2 s, 8.1 ms each, 640x480 1991
+ok   fastest, "Stop" held light 0 joint (most at once 14%), 0% by place | red 0 joint (most 2%), 0% by place | 120 pictures in 2 s, 8.3 ms each, 640x480 1991
+ok   fastest, "One step" held light 0 joint (most at once 14%), 0% by place | red 0 joint (most 2%), 0% by place | 120 pictures in 2 s, 8.2 ms each, 640x480 1991
+ok   fastest, "Reverse" held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 9.2 ms each, 640x480 1991
+ok   fastest, "Restart" held light 0 joint (most at once 18%), 0% by place | red 0 joint (most 0%), 0% by place | 120 pictures in 2 s, 8.6 ms each, 640x480 1991
+ok   fastest, "Add a magnet at the club" held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 8.4 ms each, 640x480 1991
+ok   fastest, "Remove the magnet you ar" held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 8.7 ms each, 640x480 1991
+ok   fastest, "Next colours" held light 0 joint at 0.2 s (most at once 42%), 0% by place | red 0 joint (most 46%), 0% by place | 120 pictures in 2 s, 7.4 ms each, 640x480 1991
+ok   fastest, "Random colours" held light 0 joint (most at once 12%), 0% by place | red 0 joint (most 2%), 0% by place | 121 pictures in 2 s, 6.8 ms each, 640x480 1991
+ok   fastest, "Grey" held light 0 joint at 2 s (most at once 52%), 0% by place | red 0 joint (most 45%), 0% by place | 117 pictures in 2 s, 11 ms each, 640x480 1991
+ok   fastest, "One step forward" held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 116 pictures in 2 s, 10.9 ms each, 640x480 1991
+ok   fastest, "One step back" held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 115 pictures in 2 s, 13.1 ms each, 640x480 1991
+ok   fastest, "Original colours" held light 0 joint (most at once 11%), 0% by place | red 0 joint (most 0%), 0% by place | 121 pictures in 2 s, 7.6 ms each, 640x480 1991
+page errors []
+OVER two a second none
+code 0

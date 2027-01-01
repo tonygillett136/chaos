@@ -1,6 +1,6 @@
 // The palettes and the colour cycling of the 1991 screens, without a browser. node tests/x1991/colours91.test.mjs ; PLANT=fast, wait or order plants a fault.
 // The main check: no colour number may go from light to dark and back more than twice in any second, whatever the palette and the speed.
-import { Colours91, Gate91, count } from '../../src/worlds/attractors/x1991/colours91.js';
+import { Shown91, Colours91, Gate91, count } from '../../src/worlds/attractors/x1991/colours91.js';
 import { PALETTE as ATTRACT } from '../../src/worlds/attractors/x1991/files91.js';
 import { PALETTE as MAGNETS } from '../../src/worlds/pendulum/x1991/data91.js';
 import { PALETTE as MANDEL } from '../../src/worlds/mandelbrot/x1991/mandel91.js';
@@ -68,5 +68,8 @@ for (const program in START) {
   ok(`${program}: at its own pace the cycling is even, and the limit never has to hold it back`, held === 0, `${held} pictures held; a step every ${Math.min(...pace)} to ${Math.max(...pace)} ms`);
   ok(`${program}: nothing moves until it is asked to`, c.spin === 0);
 }
-const EXPECT = 4 + 5 * 10; if (ran !== EXPECT) { bad++; console.log(`FAIL ${ran} checks ran, ${EXPECT} expected`); }
+// Keys in the page's own rule: a first press after a rest shows at once, a held one only once a second. PLANT=held takes that limit away.
+{ const press = (hold, spin) => { const c = new Colours91('mandelbrot', START.mandelbrot[0], seeded(3)), s = new Shown91(PLANT === 'held' ? 0 : 1000); let first = -1, changes = 0; c.spin = spin; for (let f = 0; f < 480; f++) { const was = s.now; if (f === 180 || hold && f > 180 && !(f % 2)) c.key('Alt+J'); s.at(c, false, f * 1000 / 60); if (f >= 180 && s.now !== was) { changes++; if (first < 0) first = f - 180; } } return [first, changes]; };
+  const [first] = press(false, 0), [, held] = press(true, 0); ok('a first press shows at once', first === 0, `after ${first} pictures`); ok('a held key changes the colours once a second', held >= 4 && held <= 6, `${held} changes in five seconds`); }
+const EXPECT = 4 + 5 * 10 + 2; if (ran !== EXPECT) { bad++; console.log(`FAIL ${ran} checks ran, ${EXPECT} expected`); }
 console.log(`${ran} checks, ${bad} failed`); process.exit(bad ? 1 : 0);

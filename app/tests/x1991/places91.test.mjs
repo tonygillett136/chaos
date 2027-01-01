@@ -1,47 +1,103 @@
-// Flashing, counted at every place of the picture, without a browser, with the real engines and the page's own rule for when a new picture is shown (slower91.js).
-// Limit: no joined patch of more than one hundredth of the picture in which every place flashes three times or more in a second. Light and dark, and strong red, are both counted.
-// node tests/x1991/places91.test.mjs            a choice, within two minutes
-// ALL=chaos|magnets|attractors node ...         every display, shape and layout at every speed
-// PLANT=off                                     shows every picture at once, as before: the fast settings must fail by name
-import { light } from '../../src/worlds/attractors/x1991/colours91.js'; import { Slower91 } from '../../src/worlds/attractors/x1991/slower91.js';
+// Flashing, counted at every place of the picture, without a browser: the real engines, the page's own rules for when a new picture (slower91.js) or new colours (colours91.js) are shown.
+// Two counts, after WCAG 2.2, "general flash and red flash thresholds" (w3.org/TR/WCAG22):
+//   light: from light to dark and back, by a tenth of full brightness or more;
+//   red: to or from a colour with R/(R+G+B) of 0.8 or more (linear values), by more than 0.2 in the CIE 1976 u'v' diagram, and back. Black has no place in that diagram; we give it that of white.
+// Our limit is stricter than theirs: no joined patch of more than one hundredth of the picture in which every place flashes three times or more in a second.
+// node tests/x1991/places91.test.mjs        a choice, within two minutes
+// ALL=chaos|magnets|attractors|mandelbrot|toy|forgeries node ...   every display, shape, layout, file and palette at every speed;  HZ=120: pictures in a second;  LIST=1: every line;  TSV=file: figures
+// PLANT=off: every picture at once, as before the limit;  PLANT=red: a picture that changes between dark red and blue, which the light count misses
+import { Colours91, Shown91, count as sets } from '../../src/worlds/attractors/x1991/colours91.js'; import { Slower91 } from '../../src/worlds/attractors/x1991/slower91.js';
 import { Dots91, PALETTE as DOTS, PRESETS, NAMES } from '../../src/worlds/chaosgame/x1991/dots91.js'; import { Magnets91 } from '../../src/worlds/pendulum/x1991/magnets91.js'; import { PALETTE as MAGS, FILES as MAGFILES } from '../../src/worlds/pendulum/x1991/data91.js';
-import { Attract91 } from '../../src/worlds/attractors/x1991/attract91.js'; import { PALETTE as ATTS, FILES as ATTFILES } from '../../src/worlds/attractors/x1991/files91.js'; import { pace, display } from '../../src/worlds/attractors/x1991/mode91.js';
-import { readFileSync } from 'node:fs';
-const OFF = process.env.PLANT === 'off', ALL = process.env.ALL || '', W = 640, H = 480, N = W * H, SECONDS = +process.env.SECONDS || 4, STEP = [0.1, 20 / 320]; let ran = 0, bad = 0, worst = [0, ''];
-const counted = f => [...readFileSync(new URL(`../../src/worlds/${f}`, import.meta.url), 'utf8').match(/(?:counted: |new Slower91\()(\[[^\]]*\])/)[1].matchAll(/'([^']*)'/g)].map(m => m[1]);
-const KEYS = { attractors: counted('attractors/x1991/mode91.js'), chaos: counted('chaosgame/x1991/mode91.js'), magnets: counted('pendulum/x1991/mode91.js') };
-function patch(over) {
-  let big = 0; const seen = new Uint8Array(N); for (let p = 0; p < N; p++) if (over[p] && !seen[p]) { const s = [p]; seen[p] = 1; let c = 0; while (s.length) { const q = s.pop(), x = q % W, y = q / W | 0; c++; for (let b = Math.max(0, y - 1); b <= Math.min(H - 1, y + 1); b++) for (let a = Math.max(0, x - 1); a <= Math.min(W - 1, x + 1); a++) { const r = b * W + a; if (over[r] && !seen[r]) { seen[r] = 1; s.push(r); } } } big = Math.max(big, c); } return big;
+import { Attract91 } from '../../src/worlds/attractors/x1991/attract91.js'; import { PALETTE as ATTS, FILES as ATTFILES } from '../../src/worlds/attractors/x1991/files91.js'; import { pace } from '../../src/worlds/attractors/x1991/mode91.js';
+import { Mandel91, PALETTE as MANDEL } from '../../src/worlds/mandelbrot/x1991/mandel91.js'; import { Slow91 } from '../../src/worlds/toy/x1991/mode91.js'; import { FILES as TOYFILES } from '../../src/worlds/toy/x1991/toy91.js';
+import { readFileSync, appendFileSync } from 'node:fs';
+const PLANT = process.env.PLANT || '', OFF = PLANT === 'off', ALL = process.env.ALL || '', HZ = +process.env.HZ || 60, SECONDS = +process.env.SECONDS || 4; let ran = 0, bad = 0; const worst = { light: [0, ''], red: [0, ''] };
+const SOON = ['attractors/x1991/shell91.js', 'pendulum/x1991/mode91.js'].every(f => /slower\.soon\(performance\.now\(\)\)/.test(readFileSync(new URL(`../../src/worlds/${f}`, import.meta.url), 'utf8').match(/const press = [^]*?\n[^]*?;/)[0]));      // does a colour key count as a key pressed soon after another?
+const MIXED = ['attractors/x1991/shell91.js', 'pendulum/x1991/mode91.js'].every(f => readFileSync(new URL(`../../src/worlds/${f}`, import.meta.url), 'utf8').includes('slower.mixed = '));      // are random and shifted colours slowed?
+let clock = 1e5; performance.now = () => clock;
+const keysOf = f => [...readFileSync(new URL(`../../src/worlds/${f}`, import.meta.url), 'utf8').match(/(?:counted: |new Slower91\()(\[[^\]]*\])/)[1].matchAll(/'([^']*)'/g)].map(m => m[1]);
+const KEYS = { attractors: keysOf('attractors/x1991/mode91.js'), chaosgame: keysOf('chaosgame/x1991/mode91.js'), magnets: keysOf('pendulum/x1991/mode91.js'), mandelbrot: 'all', toy: 'all' };
+
+// ----- colours: each gets a number, and a table says between which two numbers a change counts -----
+const ids = new Map(), look = [], far2 = new Float32Array(1 << 22), pairs = new Uint8Array(1 << 22), BIT = 11;      // up to 2,048 colours
+function number(css) {
+  if (ids.has(css)) return ids.get(css); const id = look.length; if (id >= 1 << BIT) throw Error('too many colours'); ids.set(css, id);
+  const [r, g, b] = [1, 3, 5].map(i => { const v = parseInt(css.slice(i, i + 2), 16) / 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }), X = 0.4124 * r + 0.3576 * g + 0.1805 * b, Y = 0.2126 * r + 0.7152 * g + 0.0722 * b, Z = 0.0193 * r + 0.1192 * g + 0.9505 * b, D = X + 15 * Y + 3 * Z;
+  const me = { Y, red: r + g + b > 0 && r / (r + g + b) >= 0.8, u: D ? 4 * X / D : 0.19784, v: D ? 9 * Y / D : 0.46834 }; look.push(me);
+  look.forEach((o, k) => { const d = Math.hypot(me.u - o.u, me.v - o.v), q = (me.red || o.red) && d > 0.2 ? 1 : 0; far2[id << BIT | k] = far2[k << BIT | id] = d; pairs[id << BIT | k] = pairs[k << BIT | id] = q; }); return id;
 }
-function count(what, name, program, { make, colours, go }, speed, keys = [], file = false) {
-  const g = make(), s = new Slower91(KEYS[program]); let ms = 1e5; s.begin(ms); ms += 5000; if (file) s.set(); for (const k of keys) { s.key(k, ms); g.key(k); if (program === 'magnets') g.loop(); ms += 1100; }
-  const L = colours.map(light), far = [0, 1].map(k => Float64Array.from(g.fb, c => L[c][k])), way = [0, 1].map(() => new Int8Array(N)), at = [0, 1].map(() => new Float64Array(6 * N).fill(-1e9)), n = [0, 1].map(() => new Uint16Array(N)), was = Uint8Array.from(g.fb), over = new Uint8Array(N); let b = 0, shown = 0;
-  for (let f = 0; f < SECONDS * 60; f++) {
-    ms += 1000 / 60; for (b += speed / 60; b >= go.each(g); b -= go.each(g)) go.turn(g);
-    if (s.holds(speed, ms) && !OFF) continue; shown++;
-    for (let p = 0; p < N; p++) { const c = g.fb[p]; if (c === was[p]) continue; was[p] = c; for (let k = 0; k < 2; k++) { const v = L[c][k], d = v - far[k][p]; if (way[k][p] * d > 0) far[k][p] = v; else if (Math.abs(d) >= STEP[k]) { way[k][p] = Math.sign(d); far[k][p] = v; const q = 6 * p + n[k][p]++ % 6; if (ms - at[k][q] < 1000) over[p] = 1; at[k][q] = ms; } } }
+class Count {                                                   // one palette on one picture
+  constructor(N) { this.N = N; this.first = true; this.last = new Uint16Array(N); this.ext = new Uint16Array(N); this.way = new Int8Array(N); this.rnow = new Uint16Array(N); this.rwas = new Uint16Array(N); this.at = [0, 1].map(() => new Float32Array(5 * N).fill(-1e9)); this.n = [0, 1].map(() => new Uint8Array(N)); this.over = [0, 1].map(() => new Uint8Array(N)); }
+  turn(k, p, ms) { const q = 5 * p + this.n[k][p]; this.n[k][p] = (this.n[k][p] + 1) % 5; if (ms - this.at[k][q] < 1000) this.over[k][p] = 1; this.at[k][q] = ms; }      // the sixth turn within a second is the third flash
+  show(fb, was, map, moved, ms) {
+    const { N, last, ext, way, rnow, rwas } = this;
+    for (let p = 0; p < N; p++) {
+      if (!moved && fb[p] === was[p] && !this.first) continue; const c = map[fb[p]]; if (this.first) { last[p] = ext[p] = rnow[p] = rwas[p] = c; continue; } if (c === last[p]) continue; last[p] = c;
+      const d = look[c].Y - look[ext[p]].Y; if (way[p] * d > 0) ext[p] = c; else if (Math.abs(d) >= 0.1) { way[p] = d > 0 ? 1 : -1; ext[p] = c; this.turn(0, p, ms); }
+      if (pairs[c << BIT | rnow[p]]) { rwas[p] = rnow[p]; rnow[p] = c; this.turn(1, p, ms); } else if (rwas[p] !== rnow[p] && far2[c << BIT | rwas[p]] > far2[rnow[p] << BIT | rwas[p]]) rnow[p] = c; else if (rwas[p] === rnow[p]) rwas[p] = rnow[p] = c;
+    }
+    this.first = false;
   }
-  const all = over.reduce((a, x) => a + x, 0), big = patch(over), good = big <= N / 100; ran++; if (!good) bad++; if (big > worst[0]) worst = [big, name]; if (what === 'quiet' && good) return;
-  console.log(`${good ? 'ok  ' : 'FAIL'} ${name}, speed x${speed}: largest patch ${(100 * big / N).toFixed(2)}%, all places ${(100 * all / N).toFixed(2)}%, ${shown} pictures in ${SECONDS} s${s.slow(speed) ? ', slowed' : ''}`);
 }
-const turn = each => ({ each, turn: g => g.turn() });
-const chaos = (i, file) => ({ make: () => { const g = new Dots91(); if (file) g.loadFile(file); else g.go(i); g.limit = 0; return g; }, colours: DOTS, go: turn(g => (g.real ? 0.0001 : 0.0000273) * (g.flock ? 2074 : 16)) });
-const magnets = (layout, seed = 5, file) => ({ make: () => { const g = new Magnets91({ seed }); for (let i = 1; i < layout; i++) { g.key('F3'); g.loop(); } if (file) g.loadFile(file); return g; }, colours: MAGS, go: { each: g => (0.65 + 0.052 * g.n) / 1000, turn: g => g.loop() } });
-const attract = (d, file) => ({ make: () => { const g = new Attract91(); if (file) g.loadFile(file); for (let i = 0; i < d; i++) g.key('d'); return g; }, colours: ATTS, go: turn(pace) });
+function patch(over, W) { const N = over.length, H = N / W; let big = 0; const seen = new Uint8Array(N); for (let p = 0; p < N; p++) if (over[p] && !seen[p]) { const s = [p]; seen[p] = 1; let c = 0; while (s.length) { const q = s.pop(), x = q % W, y = q / W | 0; c++; for (let b = Math.max(0, y - 1); b <= Math.min(H - 1, y + 1); b++) for (let a = Math.max(0, x - 1); a <= Math.min(W - 1, x + 1); a++) { const r = b * W + a; if (over[r] && !seen[r]) { seen[r] = 1; s.push(r); } } } big = Math.max(big, c); } return big; }
+
+// ----- one setting: the page's loop, with one count for each palette -----
+// m: { program, make, own(g) the picture's colours, each(g), turn(g), wide }.  how: { keys, file, palettes: 'own' | 'all' | 'moving' }
+function setting(name, m, speed, { keys = [], file = false, palettes = 'own', hold = null, secs = SECONDS } = {}) {
+  clock += 1e5; let g = m.make(); const s = new Slower91(KEYS[m.program] ?? null); s.begin(clock); clock += 5000; if (file) s.set(); for (const k of keys) { s.key(k, clock); m.key ? m.key(g, k) : g.key(k); clock += 1100; }
+  const N = g.fb.length, slow = s.slow(speed), was = new Uint8Array(N), list = [], dice = seed => () => (seed = seed * 16807 % 2147483647) / 2147483647, add = (title, prepare = () => {}, more = {}) => { const c = new Colours91(m.program, m.own(g), dice(7 + list.length)); prepare(c); list.push({ title, c, shown: new Shown91(m.apart ?? 1000), count: new Count(N), css: null, map: null, due: 0, ...more }); };
+  const held = spins => { for (const spin of spins) for (const [title, ...ks] of [['Next colours', 'Alt+A'], ['Random colours', 'Alt+B'], ['Grey', 'Alt+M'], ['One step forward', 'Alt+J'], ['One step back', 'Alt+K'], ['forward and back in turn', 'Alt+J', 'Alt+K'], ['Next and Original in turn', 'Alt+A', 'Alt+D'], ...(spin ? [['Alt Y', 'Alt+Y']] : [])]) add(`${title} held${spin ? ', colours moving ' + (spin === 1 ? 'on' : 'back') : ''}`, c => { c.spin = spin; }, { held: ks, s: SOON ? s.twin() : null }); };
+  const chance = i => add(`random colours ${i}`, c => c.key('Alt+B'), { s: MIXED ? s.twin() : null });
+  const A = k => c => { for (let i = 0; i < k; i++) c.key('Alt+A'); };
+  if (m.program === 'forgeries') list.push({ title: 'its own colours', count: new Count(N), css: null });
+  else if (palettes === 'moving') { for (let k = 0; k < sets(m.program); k++) for (const spin of [1, 2]) add(`colours ${k} moving ${spin === 1 ? 'on' : 'back'}`, c => { A(k)(c); c.spin = spin; }); for (let i = 0; i < 6; i++) add(`random colours ${i} moving`, c => { c.key('Alt+B'); c.spin = 1 + i % 2; }); add('grey moving', c => { c.key('Alt+M'); c.spin = 1; }); held([0, 1, 2]); }
+  else { add('original colours'); if (palettes === 'all' && !slow) { for (let k = 1; k < sets(m.program); k++) add(`colours ${k}`, A(k)); add('grey', c => c.key('Alt+M')); for (let i = 0; i < 3; i++) chance(i); held([0]); } }
+  const EVERY = Math.round(HZ / 30);                            // a held key comes 30 times a second
+  let b = 0, pictures = 0, base = m.own(g), f = 0; const t0 = clock;
+  for (; f < secs * HZ; f++) {
+    clock = t0 + f * 1000 / HZ;
+    if (hold && !(f % EVERY)) { const k = hold[f / EVERY % hold.length]; if (k === 'Restart') { s.begin(clock); g = m.make(); base = m.own(g); for (const v of list) if (v.c) v.c = new Colours91(m.program, base); } else { s.key(k, clock); m.key ? m.key(g, k) : g.key(k); if (g.stopped && m.program !== 'magnets') g.turn(); } }
+    if (!g.idle) { let n = 0; for (b += speed / HZ; b >= m.each(g) && n++ < 5000;) { b -= m.each(g); m.turn(g); } if (n >= 5000) b = 0; }
+    const wait = s.holds(speed, clock) && !OFF; if (!wait) pictures++; const own = wait && !list.some(v => v.s) ? base : m.own(g);
+    for (const v of list) {
+      if (v.s) { if (own !== base) v.c.begin(own); if (v.held && !(f % EVERY)) { v.c.key(v.held[f / EVERY % v.held.length]); v.s.soon(clock); } v.s.mixed = MIXED && !v.c.counted; if (v.s.holds(speed, clock) && !OFF) continue; } else if (wait) continue;
+      let css = own; if (v.c) { if (own !== base && !v.s) v.c.begin(own); if (v.held && !v.s && !(f % EVERY)) v.c.key(v.held[f / EVERY % v.held.length]); const turns = (f + 1) / HZ * (speed || 30) / m.each(g); if (v.shown.at(v.c, turns - v.due >= 8, clock, m.may && (() => m.may(g)))) v.due = turns; css = v.shown.now; if (OFF) css = v.c.css; }
+      const moved = css !== v.css; if (moved) { v.css = css; v.map = css.map(number); } v.count.show(g.fb, was, v.map, moved || !!v.s, clock);
+    }
+    base = own; if (!wait) was.set(g.fb);
+  }
+  const rows = []; for (const v of list) for (const k of [0, 1]) { const o = v.count.over[k], all = o.reduce((a, x) => a + x, 0), big = all ? patch(o, m.wide || 640) : 0, kind = k ? 'red' : 'light', title = `${name}, speed x${speed}, ${v.title}`; rows.push({ kind, title: v.title, all: all / N, big: big / N }); if (big / N > worst[kind][0]) worst[kind] = [big / N, title]; if (process.env.TSV) appendFileSync(process.env.TSV, [m.program, name, speed, HZ, v.title, kind, (100 * big / N).toFixed(3), (100 * all / N).toFixed(3), slow ? 'slowed' : 'smooth', g.steps ?? ''].join('\t') + '\n'); }
+  const wrong = rows.filter(r => r.big > 0.01), pc = x => (100 * x).toFixed(2) + '%', top = k => rows.filter(r => r.kind === k).reduce((a, r) => r.big > a.big ? r : a), l = top('light'), r = top('red'); ran++; if (wrong.length) bad++;
+  if (wrong.length || !ALL || process.env.LIST) console.log(`${wrong.length ? 'FAIL' : 'ok  '} ${name}, speed x${speed}: largest patch light ${pc(l.big)} (${l.title}), red ${pc(r.big)} (${r.title}); ${list.length} palettes, ${pictures} pictures in ${secs} s${slow ? ', slowed' : ''}`);
+  return rows;
+}
+const g1 = g => g.turn(), chaos = (i, file) => ({ program: 'chaosgame', own: () => DOTS, turn: g1, each: g => (g.real ? 0.0001 : 0.0000273) * (g.flock ? 2074 : 16), make: () => { const g = new Dots91(); if (file) g.loadFile(file); else g.go(i); g.limit = 0; return g; } });
+const magnets = (layout, seed = 5, file) => ({ program: 'magnets', own: () => MAGS, turn: g => g.loop(), key: (g, k) => { g.key(k); g.loop(); }, each: g => (0.65 + 0.052 * g.n) / 1000, make: () => { const g = new Magnets91({ seed }); for (let i = 1; i < layout; i++) { g.key('F3'); g.loop(); } if (file) g.loadFile(file); return g; } });
+const attract = (d, file) => ({ program: 'attractors', own: () => ATTS, turn: g1, each: pace, make: () => { const g = new Attract91(); if (file) g.loadFile(file); for (let i = 0; i < d; i++) g.key('d'); return g; } });
+const mandel = { program: 'mandelbrot', own: () => MANDEL, turn: g1, each: () => 0.00006, apart: /new Shown91\(spec\.colours && !spec\.colours\.may \? 1000 : 0\)/.test(readFileSync(new URL('../../src/worlds/attractors/x1991/shell91.js', import.meta.url), 'utf8')) ? 1000 : 0, make: () => new Mandel91() };
+const toy = (rule, file) => ({ program: 'toy', wide: 480, own: g => g.show(), may: g => g.may(), apart: 0, turn: g1, each: () => 0.1, make: () => { const g = new Slow91(); if (file) g.loadFile(file); else g.choose(rule); return g; } });
+const HOLD = { chaosgame: ['n', 'N', 'F3', ' ', 'f', 'r', 'j', 'J', 't', 'l', 'Restart'], attractors: [...'dDntwvxyzabcoulsfNTWVXYZABCOULSF ', 'alt+i', 'Restart'], mandelbrot: [...'mjernfsluvabxcdwLUVABW ', 'i', 'fewer', 'more', 'Insert', 'Delete', 'ArrowLeft', 'ArrowDown', 'Alt+C', 'Restart'],
+  toy: ['t', 'T', 'w', 'F5', ' ', 'Restart'], magnets: [...'vrs0123456789cCxXkKbBgGfFdD+-hijtTlLaeyunzZ ', 'Shift+Space', 'F3', 'Enter', 'Insert', 'Delete', 'Up', 'Left', 'Alt+R', 'Alt+V', 'Ctrl+Z', ',', '.'] };
+const holdAll = (name, m, v, keys = []) => { for (const k of HOLD[m.program]) setting(`${name}, ${k === ' ' ? 'Space' : k} held`, m, v, { keys, hold: [k] }); };
 const SPEEDS = [0.3, 1, 10, 60];        // the last one stands for "As fast as possible"
+if (PLANT === 'red') {      // a third of the picture changes between dark red and blue 20 times a second. By light alone nothing happens: .086 and .029
+  const fb = new Uint8Array(640 * 480); const rows = setting('planted red and blue', { program: 'chaosgame', own: () => ['#aa0000', '#0000aa'], each: () => 0.05, turn: g => g.fb.fill(++g.steps & 1, 0, 102400), make: () => ({ fb, steps: 0, key() {} }) }, 1); console.log(`light finds ${(100 * rows[0].big).toFixed(1)}%, red finds ${(100 * rows[1].big).toFixed(1)}%`); process.exit(rows[0].big === 0 && rows[1].big > 0.3 ? 1 : 2);
+}
 if (!ALL) {
-  for (const v of [1, 10]) { count('', 'chaos Manyleg', 'chaos', chaos(5), v); count('', 'chaos Sierpinski', 'chaos', chaos(2), v); count('', 'magnets layout 3', 'magnets', magnets(3), v, ['Enter']); }
-  count('', 'attractors, Lorenz', 'attractors', attract(0), 1); count('', 'attractors, Lorenz', 'attractors', attract(0), 10);
-  for (const d of [1, 2, 3]) { count('', `attractors display ${d + 1}`, 'attractors', attract(d), 1); count('', `attractors display ${d + 1}, Trails pressed`, 'attractors', attract(d), 1, ['t']); }
-} else {
-  const how = process.env.LIST ? '' : 'quiet';
-  for (const v of SPEEDS) {
-    if (ALL === 'chaos') { PRESETS.forEach((p, i) => { for (const f of [[], ['f']]) count(how, `chaos ${p.name}${f.length ? ', frame' : ''}`, 'chaos', chaos(i), v, f); }); for (const n of NAMES) count(how, `chaos file ${n}`, 'chaos', chaos(0, n), v, [], true); for (let c = 1; c < 9; c++) count(how, `chaos Fern, colouring +${c}`, 'chaos', chaos(1), v, Array(c).fill('J')); }
-    if (ALL === 'magnets') { for (let l = 1; l < 8; l++) for (const seed of l === 4 || l === 7 ? [5, 77, 4321, 60000] : [5]) for (const k of [['Enter'], ['F3', 'Enter']]) count(how, `magnets layout ${l}, number ${seed}, ${k}`, 'magnets', magnets(l, seed), v, k); for (const f of Object.keys(MAGFILES)) count(how, `magnets file ${f}`, 'magnets', magnets(1, 5, MAGFILES[f]?.name ?? f), v, ['Enter'], true); for (const k of 'TLFBGCDHIJAEYU') count(how, `magnets layout 3, key ${k}`, 'magnets', magnets(3), v, ['Enter', k]); }
-    if (ALL === 'attractors') { for (let d = 0; d < 15; d++) for (const k of [[], ['n'], ['n', 'n'], ['n', 'n', 'n'], ['n', 'n', 'n', 'n'], ['t'], ['t', 't'], ['v'], ['L'], ['l'], ['f'], ['A'], ['a']]) count(how, `attractors, D ${d} times${k.length ? ', then ' + k.join(' ') : ''}`, 'attractors', attract(d), v, k); for (const f of Object.keys(ATTFILES)) count(how, `attractors file ${f}`, 'attractors', attract(0, f), v, [], true); }
-  }
+  for (const v of [1, 10]) { setting('chaos Manyleg', chaos(5), v, { palettes: 'all' }); setting('chaos Sierpinski', chaos(2), v); setting('magnets layout 3', magnets(3), v, { keys: ['Enter'], palettes: 'all' }); setting('attractors, Lorenz', attract(0), v, { palettes: 'all' }); }
+  for (const d of [2, 3]) { setting(`attractors display ${d + 1}`, attract(d), 1, { palettes: 'all' }); setting(`attractors display ${d + 1}, Trails pressed`, attract(d), 1, { keys: ['t'] }); }
+  setting('mandelbrot', mandel, 1, { palettes: 'moving', secs: 6 });      // held colour keys among them: at 4 s the fault of 1 Jan did not show
+  setting('toy hodge', toy('hodge'), 10); setting('toy nluky', toy('nluky'), 10);
+} else for (const v of (process.env.SPEED ? [+process.env.SPEED] : SPEEDS)) {
+  const all = { palettes: 'all' };
+  if (ALL === 'chaos') { PRESETS.forEach((p, i) => { for (const keys of [[], ['f']]) setting(`chaos ${p.name}${keys.length ? ', frame' : ''}`, chaos(i), v, { keys, ...all }); }); for (const n of NAMES) setting(`chaos file ${n}`, chaos(0, n), v, { file: true }); for (let c = 1; c < 9; c++) setting(`chaos Fern, colouring +${c}`, chaos(1), v, { keys: Array(c).fill('J') }); setting('chaos Fern, Trace', chaos(1), v, { keys: ['t'] }); }
+  if (ALL === 'magnets') { for (let l = 1; l < 8; l++) for (const seed of l === 4 || l === 7 ? [5, 77, 4321, 60000] : [5]) for (const keys of [['Enter'], ['F3', 'Enter']]) setting(`magnets layout ${l}, number ${seed}, ${keys}`, magnets(l, seed), v, { keys, ...all }); for (const f of Object.keys(MAGFILES)) setting(`magnets file ${f}`, magnets(1, 5, f), v, { keys: ['Enter'], file: true }); for (const k of 'TLFBGCDHIJAEYU') setting(`magnets layout 3, key ${k}`, magnets(3), v, { keys: ['Enter', k] }); }
+  if (ALL === 'attractors') { for (let d = 0; d < 15; d++) for (const keys of [[], ['n'], ['n', 'n'], ['n', 'n', 'n'], ['n', 'n', 'n', 'n'], ['t'], ['t', 't'], ['v'], ['L'], ['l'], ['f'], ['A'], ['a']]) setting(`attractors, D ${d} times${keys.length ? ', then ' + keys.join(' ') : ''}`, attract(d), v, { keys, ...all }); for (const f of Object.keys(ATTFILES)) setting(`attractors file ${f}`, attract(0, f), v, { file: true }); }
+  if (ALL === 'keys') { holdAll('chaos Fern', chaos(1), v); holdAll('chaos Manyleg', chaos(5), v); holdAll('magnets layout 3', magnets(3), v, ['Enter']); for (const d of [0, 1, 2, 3, 4, 5, 6]) holdAll(`attractors display ${d + 1}`, attract(d), v); holdAll('mandelbrot', mandel, v); holdAll('toy hodge', toy('hodge'), v); holdAll('toy tube', toy('tube'), v); }
+  if (ALL === 'mandelbrot') for (const keys of [[], ['j'], ['e'], ['r'], ['n'], ['W'], ['w']]) setting(`mandelbrot${keys.length ? ', key ' + keys : ''}`, mandel, v, { keys, palettes: 'moving' });
+  if (ALL === 'toy') { for (const r of ['hodge', 'eat', 'nluky', 'tube']) setting(`toy ${r}`, toy(r), v, all); for (const f of TOYFILES) setting(`toy file ${f}`, toy('', f), v, all); }
 }
 // The rule by itself: keys pressed one after another, and a program that was never counted
 { const s = new Slower91('all'); s.begin(0); let t = 5000, shown = 0; for (let f = 0; f < 120; f++) { t += 1000 / 60; s.key('n', t); if (!s.holds(1, t) || OFF) shown++; } const good = shown <= 12; ran++; if (!good) bad++; console.log(`${good ? 'ok  ' : 'FAIL'} a key held down: ${shown} pictures in two seconds`); }
 { const good = new Slower91().slow(1) && !new Slower91(['d']).slow(1) && new Slower91(['d']).slow(0) && new Slower91(['d']).slow(10) && !new Slower91('all').slow(10); ran++; if (!good) bad++; console.log(`${good ? 'ok  ' : 'FAIL'} a program that was never counted is slowed, a counted one only at the faster speeds`); }
-if (!ALL && ran !== 16) { bad++; console.log('FAIL wrong count'); } console.log(`largest patch: ${(100 * worst[0] / N).toFixed(2)}% (${worst[1]})`); console.log(`${ran} checks, ${bad} failed`); process.exit(bad ? 1 : 0);
+if (!ALL && ran !== 17) { bad++; console.log('FAIL wrong count'); } for (const k in worst) console.log(`largest patch, ${k}: ${(100 * worst[k][0]).toFixed(2)}% (${worst[k][1]})`); console.log(`${ran} checks, ${bad} failed`); process.exit(bad ? 1 : 0);

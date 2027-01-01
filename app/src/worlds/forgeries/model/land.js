@@ -20,7 +20,12 @@ function dunes(out,n,p,g){const S=p/n,read=q=>{if(n===p)return(x,y)=>q[y*p+x];re
  for(let y=0;y<n;y++)for(let x=0;x<n;x++){const a=A(x,y),i=y*n+x;out[i]+=(g.dune??0)*(1-Math.sqrt(a*a+CREST*CREST));if(B)out[i]+=g.wind*wave((.35*x+.94*y)/n*RIPPLES+1.6*B(x,y))*Math.min(1,.35+.4*Math.abs(A(x,y)))}}
 export function ground(n,g){const out=new Float64Array(n*n);let p=1;while(p<n)p*=2;const L=g.relief?land(p,g.H,g.seed,p/2,g.low??0):null;
  for(let y=0;y<n;y++)for(let x=0;x<n;x++){let h=g.tilt*(1-(y+.5)/n);if(L)h+=g.relief*L[y*p+x];if(g.grit)h+=g.grit*(hash2(y*n+x,g.seed^0x6217)[0]/2147483648-1);out[y*n+x]=h}
- if(g.dune||g.wind)dunes(out,n,p,g);return out}
+ if(g.dune||g.wind)dunes(out,n,p,g);return g.move?shift(out,n,g.tilt,g.move):out}
+/** One hill pushed along by [dx, dy]: the land within r of (x, y) goes with it, less and less towards the rim, and nothing outside it changes. The tilt stays where it is. */
+export function shift(h,n,tilt,[X,Y,dx,dy,r]){const o=Float64Array.from(h),put=v=>Math.max(0,Math.min(n-1.001,v*n-.5)),f=(x,y)=>{x=put(x);y=put(y);const i=Math.floor(x),j=Math.floor(y),u=x-i,v=y-j,t=(a,b)=>h[b*n+a]-tilt*(1-(b+.5)/n);return(t(i,j)*(1-u)+t(i+1,j)*u)*(1-v)+(t(i,j+1)*(1-u)+t(i+1,j+1)*u)*v};
+ for(let j=0;j<n;j++)for(let i=0;i<n;i++){const x=(i+.5)/n,y=(j+.5)/n,q=((x-X)*(x-X)+(y-Y)*(y-Y))/(r*r);if(q>=1)continue;const w=(1-q)*(1-q);o[j*n+i]=f(x-dx*w,y-dy*w)+tilt*(1-y)}return o}
+/** Where the hill stands that is pushed: the highest place in the middle half of the dry land, the tilt taken out. */
+export function hillOf(h,n,tilt){let best=-9,at=0;for(let j=n>>2;j<n-(n>>2);j++)for(let i=n>>2;i<n-(n>>2);i++){const v=h[j*n+i]-tilt*(1-(j+.5)/n);if(v>best){best=v;at=j*n+i}}return[(at%n+.5)/n,(Math.floor(at/n)+.5)/n]}
 
 // ---------- measuring roughness
 /** Second differences h(x+r)-2h(x)+h(x-r) grow as r^H, and a tilt or a broad swell does not disturb them. dir: 0 along x, 1 along y, 2 and 3 diagonals.

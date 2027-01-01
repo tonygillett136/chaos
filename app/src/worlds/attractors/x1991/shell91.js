@@ -59,9 +59,9 @@ export function createShell91({ root, onClose = null, spec }) {
   const view = h('div', { className: 'x91-view' }, canvas), ctx = canvas.getContext('2d', { alpha: false }); let small = false,  img, px; const pal = new Uint32Array(256);
   const cut = () => { img = ctx.createImageData(W, H); px = new Uint32Array(img.data.buffer); }; cut();
   let g = null, raf = 0, last = 0, budget = 0, speed = 1, crop = 0, opener = null, said = '', named = null, colours = null, dead = false, turns = 0, delay = 0, drawn = 0;
-  const shown = new Shown91(spec.colours?.still && !spec.colours.may ? 1000 : 0); let paints = null, base = null; const slower = new Slower91(spec.counted), calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const shown = new Shown91(spec.colours && !spec.colours.may ? 1000 : 0); let paints = null, base = null; const slower = new Slower91(spec.counted), calm = matchMedia('(prefers-reduced-motion: reduce)');
 
-  const press = (key, shift = false) => { if (!g) return; if (paints && (key === 'Alt+Y' && (calm.matches || spec.colours.still) || paints.key(key))) return;
+  const press = (key, shift = false) => { if (!g || !paints && spec.colours && (/^Alt\+/.test(key) && key !== 'Alt+C' || spec.colours.drawn && /^l$/i.test(key))) return; if (paints && (key === 'Alt+Y' && (calm.matches || spec.colours.still) || paints.key(key))) { slower.soon(performance.now()); return; }
     if (spec.colours?.delay !== undefined && (key === ',' || key === '.')) { delay = key === '.' ? delay >> 1 : delay < 16384 ? delay * 2 || 1 : delay; return; }
     slower.key(key, performance.now()); g.key(key, shift); if (g.stopped) g.turn(); };
   const btn = (text, fn) => h('button', { type: 'button', onclick: fn }, text);
@@ -123,7 +123,7 @@ export function createShell91({ root, onClose = null, spec }) {
     return shown.now;
   }
   function paint(now) {
-    if (slower.holds(speed, now)) return;
+    slower.mixed = !!paints && !paints.counted; if (slower.holds(speed, now)) return;
     const [w, q] = g.size || spec.size; if (w !== W || q !== H) { W = w; H = q; cut(); fit(); }
     const p = tints(now);
     if (p !== colours) { colours = p; p.forEach((c, i) => { pal[i] = 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16); }); }
@@ -132,7 +132,7 @@ export function createShell91({ root, onClose = null, spec }) {
   }
   function sync() {
     const t = g.stopped ? 'Pause' : ''; if (stop.dataset.at !== t) { stop.dataset.at = t; stop.textContent = g.stopped ? 'Play' : 'Pause'; }
-    if (tint) { const m = MOVE[paints.spin]; if (moving.textContent !== m) moving.textContent = m; moving.hidden = calm.matches || !!spec.colours.still; }
+    if (tint && paints) { const m = MOVE[paints.spin]; if (moving.textContent !== m) moving.textContent = m; moving.hidden = calm.matches || !!spec.colours.still; }
     for (const l of lists) { const v = String(l.value(g)); if (l.s.value !== v && document.activeElement !== l.s || l.s.dataset.v !== v) { l.s.value = v; l.s.dataset.v = v; } }
     const f = spec.faults.find(q => q.near?.(g)) || null, s = spec.state(g) + (slower.slow(speed) ? ' ' + SLOWER : ''), id = f ? f.id : '';
     if (s === said && id === named) return;

@@ -2,6 +2,7 @@
 export default {
   "rivers": {
     "title": "Hills and rivers",
+    "first": "ridge",
     "parts": [
       {
         "head": "What you’re looking at",
@@ -33,7 +34,7 @@ export default {
           },
           {
             "title": "Change all the rain.",
-            "text": "Just as many drops fall, but in different places. Unlike leaving out a single drop, this moves many of the rivers to other places, and the page tells you how large a share.",
+            "text": "Just as many drops fall, but in different places. When only a single drop is left out, the rivers nearly always stay in place. This change moves many of the smaller streams and some of the large rivers, and the page tells you what share of the streams has moved.",
             "show": "rain"
           },
           {
@@ -67,6 +68,7 @@ export default {
   },
   "shore": {
     "title": "The length of a shore",
+    "first": "measure",
     "parts": [
       {
         "head": "What you’re looking at",

@@ -78,7 +78,7 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   let g = null, raf = 0, last = 0, budget = 0, speed = 1, clock = 0, crop = 0, opener = null, audio = null, lastState = '', pushedAt = -1e9, lastNote = null, dead = false;
 
   // ----- controls -----
-  const press = (key, big) => { if (g && key !== 'Alt+Y' && !paints.key(key)) { slower.key(key, performance.now()); g.key(key, big); if (key === 'Enter' && g.clubflag === 1) pushedAt = g.steps; } };
+  const press = (key, big) => { if (g && key !== 'Alt+Y') { if (paints.key(key)) return slower.soon(performance.now()); slower.key(key, performance.now()); g.key(key, big); if (key === 'Enter' && g.clubflag === 1) pushedAt = g.steps; } };
   const btn = (text, fn, props = {}) => h('button', { type: 'button', onclick: fn, ...props }, text);
   const pick = (label, list, fn) => { const s = h('select', { 'aria-label': label, onchange: () => fn(s.value) }, list.map(([t, v]) => h('option', { value: v }, t))); return { s, row: h('label', {}, label, s) }; };
   const layout = pick('Layout', [...[1, 2, 3, 4, 5, 6, 7].map(n => [String(n), n]), ...Object.keys(FILES).map(n => [n, n])], v => load(v));
@@ -215,7 +215,7 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   }
   function paint(now) {
     if (g.clubflag === 2) slower.set();       // a magnet was taken up, so the layout is no longer one that was counted
-    if (slower.holds(speed, now)) return;
+    slower.mixed = !paints.counted; if (slower.holds(speed, now)) return;
     shown.at(paints, false, now);       // in 1991 the colours could also move by themselves; with the bob running, some places would flash too often
     if (shown.now !== painted) { painted = shown.now; painted.forEach((c, i) => { pal[i] = 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16); }); }
     const fb = g.fb; for (let i = 0; i < px.length; i++) px[i] = pal[fb[i]]; ctx.putImageData(img, -crop, 0); }

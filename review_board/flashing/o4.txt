@@ -1,0 +1,39 @@
+[slot] waited 27 s
+copy app attractors, mode91.js 42b1e63e7a, Jan 01 2027 07:19:34, load 15.2
+lists Display: 7, File: 11, Speed: 4
+buttons Pause | One step | Next setting | Trails | Restart | Next colours | Random colours | Grey | One step forward | One step back | Original colours | Keep them moving
+ok   as it opens light 0 joint (most at once 4%), 0.8% by place | red 0 joint (most 0%), 0% by place | 357 pictures in 6 s, 6.1 ms each, 640x480 1991
+speed As fast as possible
+ok   fastest light 0 joint (most at once 5%), 0% by place | red 0 joint (most 1%), 0% by place | 357 pictures in 6 s, 6.3 ms each, 640x480 1991
+ok   fastest, Display Lorenz light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 181 pictures in 3 s, 5.6 ms each, 640x480 1991
+ok   fastest, Display Yorke light 0 joint at 0.3 s (most at once 29%), 0% by place | red 0 joint (most 8%), 0% by place | 176 pictures in 3 s, 7.5 ms each, 640x480 1991
+ok   fastest, Display Hénon light 0 joint at 0.1 s (most at once 68%), 0% by place | red 0 joint (most 18%), 0% by place | 180 pictures in 3 s, 6.7 ms each, 640x480 1991
+ok   fastest, Display Horseshoe light 0 joint at 0.1 s (most at once 44%), 0% by place | red 0 joint (most 4%), 0% by place | 179 pictures in 3 s, 6.7 ms each, 640x480 1991
+ok   fastest, Display Logistic map light 0 joint at 0.1 s (most at once 28%), 0% by place | red 0 joint (most 3%), 0% by place | 180 pictures in 3 s, 6.7 ms each, 640x480 1991
+ok   fastest, Display Pulse light 0 joint at 0.1 s (most at once 28%), 0% by place | red 0 joint (most 3%), 0% by place | 180 pictures in 3 s, 6.9 ms each, 640x480 1991
+ok   fastest, Display Hump light 1 joint at 0.8 s (most at once 100%), 0% by place | red 1 joint (most 25%), 0% by place | 181 pictures in 3 s, 7 ms each, 640x480 1991
+ok   fastest, File BIKESEAT light 0 joint at 0.1 s (most at once 91%), 0% by place | red 0 joint (most 12%), 0% by place | 181 pictures in 3 s, 7.2 ms each, 640x480 1991
+ok   fastest, File RINGS light 0 joint at 0.1 s (most at once 49%), 0% by place | red 0 joint (most 5%), 0% by place | 180 pictures in 3 s, 6.9 ms each, 640x480 1991
+ok   fastest, File TRUMPETS light 0 joint at 0.1 s (most at once 81%), 0% by place | red 0 joint (most 5%), 0% by place | 181 pictures in 3 s, 6.9 ms each, 640x480 1991
+ok   fastest, File YCURVES light 0 joint at 0.1 s (most at once 63%), 0% by place | red 0 joint (most 13%), 0% by place | 176 pictures in 3 s, 7.6 ms each, 640x480 1991
+ok   fastest, File LZCENT light 0 joint at 0.1 s (most at once 100%), 0% by place | red 0 joint (most 25%), 0% by place | 180 pictures in 3 s, 7.2 ms each, 640x480 1991
+ok   fastest, File HUMP5 light 0 joint (most at once 9%), 0% by place | red 0 joint (most 1%), 0% by place | 180 pictures in 3 s, 6.8 ms each, 640x480 1991
+ok   fastest, File LOG7 light 1 joint at 0.8 s (most at once 97%), 0% by place | red 0 joint (most 10%), 0% by place | 175 pictures in 3 s, 7.7 ms each, 640x480 1991
+ok   fastest, File LOGCLASH light 0 joint at 0.1 s (most at once 99%), 0% by place | red 0 joint (most 10%), 0% by place | 180 pictures in 3 s, 7.2 ms each, 640x480 1991
+ok   fastest, File LOGZOOM light 0 joint at 0.1 s (most at once 42%), 0% by place | red 0 joint (most 4%), 0% by place | 181 pictures in 3 s, 6.9 ms each, 640x480 1991
+ok   fastest, File LOGMOIRE light 0 joint at 0.1 s (most at once 96%), 0% by place | red 0 joint (most 10%), 0% by place | 181 pictures in 3 s, 7.2 ms each, 640x480 1991
+ok   fastest, "Pause" held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 179 pictures in 3 s, 6.8 ms each, 640x480 1991
+ok   fastest, "One step" held light 0 joint (most at once 1%), 0% by place | red 0 joint (most 0%), 0% by place | 181 pictures in 3 s, 9.3 ms each, 640x480 1991
+ok   fastest, "Next setting" held light 0 joint (most at once 0%), 0% by place | red 0 joint (most 0%), 0% by place | 181 pictures in 3 s, 9.9 ms each, 640x480 1991
+ok   fastest, "Trails" held light 0 joint (most at once 5%), 0% by place | red 0 joint (most 0%), 0% by place | 180 pictures in 3 s, 10.4 ms each, 640x480 1991
+ok   fastest, "Restart" held light 0 joint (most at once 5%), 0% by place | red 0 joint (most 1%), 0% by place | 141 pictures in 3 s, 11.2 ms each, 640x480 1991 | 118 page errors: Cannot read properties of null (reading 'spin')
+ok   fastest, "Next colours" held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 123 pictures in 3 s, 14.8 ms each, 640x480 1991
+ok   fastest, "Random colours" held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 1%), 0% by place | 158 pictures in 3 s, 8.5 ms each, 640x480 1991
+ok   fastest, "Grey" held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 2%), 0% by place | 178 pictures in 3 s, 6.2 ms each, 640x480 1991
+ok   fastest, "One step forward" held light 0 joint (most at once 2%), 0% by place | red 0 joint (most 1%), 0% by place | 179 pictures in 3 s, 6.9 ms each, 640x480 1991
+ok   fastest, "One step back" held light 0 joint (most at once 3%), 0% by place | red 0 joint (most 1%), 0% by place | 181 pictures in 3 s, 6.8 ms each, 640x480 1991
+ok   fastest, "Original colours" held light 0 joint (most at once 4%), 0% by place | red 0 joint (most 1%), 0% by place | 178 pictures in 3 s, 6.7 ms each, 640x480 1991
+ok   fastest, "Keep them moving" held light 0 joint (most at once 5%), 0% by place | red 0 joint (most 1%), 0% by place | 178 pictures in 3 s, 7.2 ms each, 640x480 1991
+page errors ["Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')","Cannot read properties of null (reading 'spin')"]
+OVER two a second none
+code 0

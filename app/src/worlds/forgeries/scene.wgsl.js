@@ -18,6 +18,8 @@ struct U {
   // skin 0, beds 1-4, laid-down sand 5, table 6, -. The others' w: picture moved right (1) and up (2) in half heights, how much of the land is painted over by a view (3), whether the land has an edge (4), how large the ball is (5), the table's tilt (6), the middle height (7)
   more: vec4f,      // how long ball and clouds have been moving, 1: clouds, -1: a ruler lies on the land, how far the land is bent into a ball (0..1), how far the ball is turned
   sea: vec4f,       // how high a sea stands on the land (-9: none), how much higher than their place the falling drops still are, how steep the sand stands, higher than any of it
+  kept: vec4f,      // how much is shown of what the rain has cut and laid down, and of its water: less than all while the valleys fill again
+  dug: vec4f,       // where the hand has rained: the middle of a round patch, its half width (0: nowhere), how steep the sand stands in it
 };
 @group(0) @binding(0) var<uniform> u: U;
 `;
@@ -33,7 +35,7 @@ export const LEVEL = n => UNI + /* wgsl */`
 @group(1) @binding(0) var<storage, read> b0: array<f32>; @group(1) @binding(1) var<storage, read> A: array<vec4f>; @group(1) @binding(2) var<storage, read_write> row: array<vec4f>; @group(1) @binding(3) var<storage, read> wet: array<vec4f>; @group(1) @binding(4) var<storage, read> swell: array<vec2f>;
 @compute @workgroup_size(64) fn main(@builtin(global_invocation_id) id: vec3u) {
   let y = i32(id.y); let x = i32(id.x); var e = 0.; var w = 0.; var most = 0.; var mean = 0.; var sum = 0.;
-  for (var k = -${REACH(n)}; k <= ${REACH(n)}; k++) { let i = y * ${n} + clamp(x + k, 1, ${n - 2}); let a = A[i]; let h = wet[i].z; let z = exp(-f32(k * k) * ${FALLS(n)}); let v = swell[i].x; most = max(most, v - ${AWAY(n)} * f32(abs(k))); mean += z * v; sum += z; if (h < .0021) { continue; } let m = z * smoothstep(.0021, .0048, h) * smoothstep(.0, .2, swell[i].y); e += m * (b0[i] + a.x + h); w += m; }
+  for (var k = -${REACH(n)}; k <= ${REACH(n)}; k++) { let i = y * ${n} + clamp(x + k, 1, ${n - 2}); let a = A[i] * u.kept.xyyy; let h = wet[i].z; let z = exp(-f32(k * k) * ${FALLS(n)}); let v = swell[i].x; most = max(most, v - ${AWAY(n)} * f32(abs(k))); mean += z * v; sum += z; if (h < .0021) { continue; } let m = z * smoothstep(.0021, .0048, h) * smoothstep(.0, .2, swell[i].y); e += m * (b0[i] + a.x + h); w += m; }
   row[y * ${n} + x] = vec4f(e, w, most, mean / sum);
 }`;
 /** The mark each drop leaves: small, soft at its edge, gone in a second and a half. The first few drops are large. */
@@ -51,13 +53,13 @@ const N = ${n}; const SLANT = array<f32, 5>(-1., -2., 0., 2., 1.); const EVEN = 
 fn at(c: vec2i) -> i32 { let q = clamp(c, vec2i(1), vec2i(N - 2)); return q.y * N + q.x; }
 @compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) id: vec3u) {
   let c = vec2i(id.xy); var g = 0.; var h = 0.; var q = vec2f(0.); var d = 0.; var lean = vec2f(0.); var flat5 = 0.; var joined = 0.; // lean: the slope of the evened ground, made here once so that the picture need not feel for it at every pixel
-  for (var y = -1; y <= 1; y++) { for (var x = -1; x <= 1; x++) { let i = at(c + vec2i(x, y)); let k = f32((2 - abs(x)) * (2 - abs(y))) * .0625; let a = A[i]; g += k * (b0[i] + a.x); h += k * a.y; d += k * a.x; q += k * F[i]; } }
-  for (var y = -2; y <= 2; y++) { for (var x = -2; x <= 2; x++) { let i = at(c + vec2i(x, y)); let v = b0[i] + A[i].x; joined = max(joined, swell[i].y); flat5 += v * f32((3 - abs(x)) * (3 - abs(y))) / 81.; let e = v * f32(N) * .03125; lean += e * vec2f(SLANT[x + 2] * EVEN[y + 2], SLANT[y + 2] * EVEN[x + 2]); } }
+  for (var y = -1; y <= 1; y++) { for (var x = -1; x <= 1; x++) { let i = at(c + vec2i(x, y)); let k = f32((2 - abs(x)) * (2 - abs(y))) * .0625; let a = A[i] * u.kept.xyyy; g += k * (b0[i] + a.x); h += k * a.y; d += k * a.x; q += k * F[i]; } }
+  for (var y = -2; y <= 2; y++) { for (var x = -2; x <= 2; x++) { let i = at(c + vec2i(x, y)); let v = b0[i] + A[i].x * u.kept.x; joined = max(joined, swell[i].y); flat5 += v * f32((3 - abs(x)) * (3 - abs(y))) / 81.; let e = v * f32(N) * .03125; lean += e * vec2f(SLANT[x + 2] * EVEN[y + 2], SLANT[y + 2] * EVEN[x + 2]); } }
   var e = 0.; var w = 0.; var most = 0.; var mean = 0.; var sum = 0.; for (var k = -${REACH(n)}; k <= ${REACH(n)}; k++) { let r = row[at(c + vec2i(0, k))]; let m = exp(-f32(k * k) * ${FALLS(n)}); e += m * r.x; w += m * r.y; most = max(most, r.z - ${AWAY(n)} * f32(abs(k))); mean += m * r.w; sum += m; }
   // A river that has filled its valley is drawn lower than the model has it: only its deepest part, so that it stays a thread with banks. Shallow streams keep their level.
   let sunk = u.time.w * max(mean / sum - .0105, 0.);
   // what is drawn is the water that lasts: a drop of the model lands as a wide thin patch that is gone again in a moment, and those are no pools
-  let i = at(c); let old = wet[i]; swell[i].x = max(select(0., old.z, old.z > .0021), most - .00004); let raw = h; h = max(select(mix(old.z, raw, 1. - exp(-u.time.z * 1.5 * u.pig[0].w)), raw, old.y == 0.), raw * smoothstep(.005, .010, raw));
+  let i = at(c); let old = wet[i]; swell[i].x = max(select(0., old.z, old.z > .0021), most - .00004); let raw = h; h = max(select(mix(old.z, raw, 1. - exp(-u.time.z * 1.5 * u.pig[0].w)), raw, old.y == 0. || u.kept.x < 1.), raw * smoothstep(.005, .010, raw));
   // Water that leads nowhere yet only darkens the sand. It is drawn as water once other water joins it to a river: the news runs along the wet cells, two at a time.
   joined = select(0., select(max(joined - .004, 0.), 1., h > .0052), h > .0019); swell[i].y = joined; let own = h * smoothstep(0., .2, joined);
   // the water's level goes on past the bank, under the sand, so that water and sand meet where the level cuts the grains, in one sharp line; but never far from real water
@@ -142,8 +144,10 @@ fn grain(p: vec2f) -> Grain {
 const WALK = /* wgsl */`
 // how steep the sand stands says how far a ray may safely go for a given gap to the ground. Smooth dunes and rained-on sand: about 1 in 1. Made rough land is much steeper before it slumps, and a block of rays that trusts too low a figure starts behind a ridge: that was the checkerboard
 fn walk(o: vec3f, d: vec3f, start: f32, far: f32, steps: i32, slack: f32, wet: bool) -> f32 {
-  var t = start; let safe = 1. / (u.sea.z * u.view.w * length(d.xz) + abs(d.y));
-  for (var i = 0; i < steps; i++) { let p = o + d * t; let e = out(p.xz); var h: f32; if (wet) { h = topAt(p.xz); } else { h = groundAt(p.xz); } h *= u.view.w; if (e > 0.) { h = max(fallen(p.xz, h, e), u.tgt.w); } let gap = p.y - h; if (gap < slack * t + .00002) { return t; } t += gap * safe; if (t > far || (d.y > 0. && p.y > u.sea.w * u.view.w)) { return 1e9; } }
+  // where the hand has rained the walls stand steeper: there the rays go on in shorter steps, and no step from outside leads further in than its edge. in, off: where this ray comes into the patch and leaves it
+  var t = start; let flat = length(d.xz); let safe = 1. / (u.sea.z * u.view.w * flat + abs(d.y)); let wary = 1. / (max(u.sea.z, u.dug.w) * u.view.w * flat + abs(d.y)); var into = 1e9; var off = -1.;
+  if (u.dug.z > 0.) { let q = o.xz - u.dug.xy; let a = max(flat * flat, 1e-8); let b = dot(q, d.xz); let w = b * b - a * (dot(q, q) - u.dug.z * u.dug.z); if (w > 0.) { let s = sqrt(w); into = (-b - s) / a; off = (s - b) / a; } }
+  for (var i = 0; i < steps; i++) { let p = o + d * t; let e = out(p.xz); var h: f32; if (wet) { h = topAt(p.xz); } else { h = groundAt(p.xz); } h *= u.view.w; if (e > 0.) { h = max(fallen(p.xz, h, e), u.tgt.w); } let gap = p.y - h; if (gap < slack * t + .00002) { return t; } if (t >= off) { t += gap * safe; } else if (t >= into) { t += gap * wary; } else { t += max(gap * wary, min(gap * safe, into - t + .00002)); } if (t > far || (d.y > 0. && p.y > u.sea.w * u.view.w)) { return 1e9; } }
   return t;
 }
 fn startOf(o: vec3f, d: vec3f) -> f32 { let top = u.sea.w * u.view.w; return select(0., (top - o.y) / d.y, o.y > top && d.y < 0.); }
@@ -152,7 +156,7 @@ export const AHEAD = (n, filtered) => UNI + GROUND(n, filtered, 4) + WALK + /* w
 @group(1) @binding(3) var made: texture_storage_2d<r32float, write>;
 @compute @workgroup_size(8, 8) fn main(@builtin(global_invocation_id) id: vec3u) {
   let R = u.view.xy; let xy = (vec2f(id.xy) * 8. + 4. - .5 * R) * vec2f(1., -1.) / (.5 * R.y) - moved(); let f = normalize(u.tgt.xyz - u.cam.xyz); let r = normalize(cross(vec3f(0., 1., 0.), f)); let d = normalize(f * u.cam.w + r * xy.x + cross(f, r) * xy.y);
-  var t = 1e9; if (d.y < .32) { t = walk(u.cam.xyz, d, max(startOf(u.cam.xyz, d) - .06, 0.), 7., 60 + i32(min(40. * (u.sea.z - 1.15), 160.)), 8. / (.5 * R.y * u.cam.w) * 1.8, true); }
+  var t = 1e9; if (d.y < .32) { t = walk(u.cam.xyz, d, max(startOf(u.cam.xyz, d) - .06, 0.), 7., 60 + i32(min(40. * (max(u.sea.z, u.dug.w) - 1.15), 160.)), 8. / (.5 * R.y * u.cam.w) * 1.8, true); }
   textureStore(made, id.xy, vec4f(min(t, 7.)));
 }`;
 /** What the hand points at (place on the map, -1: not the land), and how much water runs in the left, middle and right third of the map, for the ear. */
@@ -180,12 +184,12 @@ fn bent(X: vec3f) -> Bent {
 fn stands(p: vec2f) -> f32 { let e = out(p); var h = topAt(vec2f(p.x, max(p.y, -.496))) * u.view.w; if (e > 0.) { h = max(fallen(p, h, e), u.tgt.w); } return h - max(-.496 - p.y, 0.) * .5 * u.more.z; }
 fn bentWalk(o: vec3f, d: vec3f, start: f32, far: f32, steps: i32, slack: f32) -> f32 {
   let k = tall(); let sea = seaNow(); let R = girth(); let c = vec3f(0., -R, 0.); let q = o - c; let g = dot(q, d); let top = R + (u.sea.w + .02) * k; let w = g * g - dot(q, q) + top * top; if (w < -.02 * top) { return 1e9; } var t = max(start, -g - sqrt(max(w, 0.)) - .01); if (length(q) < top + .02) { t = start; }
-  for (var i = 0; i < steps; i++) { let B = bent(o + d * t); let gap = B.alt - max(stands(B.p), sea) * k; if (gap < slack * t + .00002) { return t; } let dn = dot(d, B.n); if (t > far || (dn > 0. && B.alt > (u.sea.w + .03) * k)) { return 1e9; } t += max(gap / ((u.sea.z + .1) * k + abs(dn)), slack * t * .5); }
+  for (var i = 0; i < steps; i++) { let B = bent(o + d * t); let gap = B.alt - max(stands(B.p), sea) * k; if (gap < slack * t + .00002) { return t; } let dn = dot(d, B.n); if (t > far || (dn > 0. && B.alt > (u.sea.w + .03) * k)) { return 1e9; } t += max(gap / ((max(u.sea.z, u.dug.w) + .1) * k + abs(dn)), slack * t * .5); }
   return t; }
 `;
 /** The scene's shader, or its first pass, made to walk over the bent land. */
 const bend = code => { const swap = (a, b) => { if (!code.includes(a)) throw Error('nothing to bend: ' + a); code = code.replace(a, b); }; swap('fn lamp() -> vec3f { return u.lamp.xyz; }', ''); swap('fn moved() ->', BEND + 'fn moved() ->'); return { swap, get code() { return code; } }; };
-export const AHEAD_BENT = (n, filtered) => { const c = bend(AHEAD(n, filtered)); c.swap('if (d.y < .32) { t = walk(u.cam.xyz, d, max(startOf(u.cam.xyz, d) - .06, 0.), 7., 60 + i32(min(40. * (u.sea.z - 1.15), 160.)), 8. / (.5 * R.y * u.cam.w) * 1.8, true); }', 't = bentWalk(u.cam.xyz, d, 0., 7., 60, 8. / (.5 * R.y * u.cam.w) * 1.8);'); return c.code; };
+export const AHEAD_BENT = (n, filtered) => { const c = bend(AHEAD(n, filtered)); c.swap('if (d.y < .32) { t = walk(u.cam.xyz, d, max(startOf(u.cam.xyz, d) - .06, 0.), 7., 60 + i32(min(40. * (max(u.sea.z, u.dug.w) - 1.15), 160.)), 8. / (.5 * R.y * u.cam.w) * 1.8, true); }', 't = bentWalk(u.cam.xyz, d, 0., 7., 60, 8. / (.5 * R.y * u.cam.w) * 1.8);'); return c.code; };
 export const SCENE_BENT = (n, filtered) => { const c = bend(SCENE(n, filtered)), i = (c.swap('let calm = smoothstep(.0005, .006, depth);', 'let calm = smoothstep(.0005, .006, depth) * (1. - .8 * u.more.z);'), c.swap('900.) * 14. * lit', 'mix(900., 260., u.more.z)) * mix(14., 3., u.more.z) * lit'), c.swap('pow(k, 60.) * 1.6 + smoothstep(.9965, .9985, k) * 30.)', 'pow(k, 60.) * mix(1.6, .25, u.more.z) + smoothstep(.9965, .9985, k) * mix(30., .4, u.more.z))'), c.code.indexOf('@fragment fn fs(')); /* from afar the lamp's image on a river breaks into beads, so on the ball it is wider and weaker */
   c.swap(c.code.slice(i), /* wgsl */`fn water(n: vec3f, east: vec3f, north: vec3f, d: vec3f, l: vec3f, depth: f32, p: vec2f) -> vec3f { let r = (vec2f(dust(p * 40.), dust(p * 40. + 31.)) - .5) * .030; let m = normalize(n + east * r.x + north * r.y); let hv = normalize(l - d); let day = smoothstep(-.04, .18, dot(n, l)); let fr = .03 + .6 * pow(1. - max(dot(-d, m), 0.), 5.);
   let body = mix(vec3f(.085, .150, .160), vec3f(.010, .028, .045), smoothstep(0., .06, depth)); return body * (WARM * u.lamp.w * .55 * max(dot(n, l), 0.) + COOL * u.tune.y * .35) + WARM * u.lamp.w * day * (.35 * pow(max(dot(m, hv), 0.), 420.) + .030 * pow(max(dot(n, hv), 0.), 18.)) + vec3f(.05, .055, .065) * fr; }
@@ -264,7 +268,7 @@ fn sand(at: vec3f, d: vec3f, px: f32) -> vec3f {
   // a bead's way: a groove with a soft bank, its floor dusted with the bead's own metal. trod: 0 outside, 1 along the middle
   let mine = textureSampleLevel(track, smp, uv(p.xz - G.off * picked.w * .3 * vis), 0.).xy * (1. - away) * (1. - u.pig[5].w) * step(max(abs(p.x), abs(p.z)), .5) * max(step(u.sea.x + .00005, L.x), step(u.more.y, -.5)) /* a way ends at the sea, a ruler's line does not */; let trod = max(mine.x, mine.y);  
   if (trod > .004) { let e = max(.0007, .7 * px); let g = vec2f(way(p.xz + vec2f(e, 0.)) - way(p.xz - vec2f(e, 0.)), way(p.xz + vec2f(0., e)) - way(p.xz - vec2f(0., e))) / (2. * e); let rise = g * mix(.0034, -.0030, smoothstep(.16, .40, trod)); broad = normalize(vec3f(broad.x / broad.y - rise.x, 1., broad.z / broad.y - rise.y)); }
-  let thick = (.05 + .5 * S.w) * (1. - away) * own; let big = loose(p.xz, thick); let on = big.w > 0.;
+  let thick = (.05 + .5 * S.w) * (1. - away) * own * (1. - u.pig[3].w); /* none on a painted view: they are sand-coloured, and those along the banks lay in rows on the blue sea */ let big = loose(p.xz, thick); let on = big.w > 0.;
   var n = normalize(broad + (vec3f(G.off.x, 0., G.off.y) * .95 + vec3f(r.x - .5, 0., r.y - .5) * .85) * vis); if (on) { n = normalize(broad * (sqrt(max(1. - dot(big.xy, big.xy), 0.)) + .15) + vec3f(big.x, 0., big.y)); }
   let table = o > .5 || (o > 0. && at.y < u.tgt.w + .0006); var alb = layer(p.xz, L.x * u.view.w - .72 * o, S.x - .72 * o, /* the side of the land shows its beds, as a cut does */ mix(.5, r2.x, vis), mix(.5, r.y, vis)); if (table) { alb = u.pig[6].rgb; }
   let over0 = u.pig[3].w * (1. - away); if (over0 > 0.) { let q = textureSampleLevel(painting, smp, uv(mid), 0.).rgb; var c = q * q;
@@ -302,14 +306,14 @@ struct Seen { @location(0) light: vec4f, @builtin(frag_depth) z: f32 };
 @fragment fn fs(@builtin(position) at: vec4f) -> Seen {
   let R = u.view.xy; let xy = vec2f(at.x - .5 * R.x, .5 * R.y - at.y) / (.5 * R.y) - moved(); let E = eye(); let o = E.o; let d = normalize(E.f * u.cam.w + E.r * xy.x + E.up * xy.y); let along = dot(d, E.f);
   let pxa = 1. / (.5 * R.y * u.cam.w); var best = 1e9; var hit = -1; for (var i = 0; i < 2; i++) { let b = bd[i]; if (b.w > 0.) { let h = sphere(o, d, b.xyz, b.w); if (h < best) { best = h; hit = i; } } }
-  var t = 1e9; if (d.y < .3) { let near = textureLoad(ahead, vec2i(at.xy) / 8, 0).r; if (near < 6.99) { t = walk(o, d, max(near * .998, startOf(o, d)), 7., 60 + i32(min(40. * (u.sea.z - 1.15), 160.)), pxa * .6, true); if (t < 7.) { let q = o + d * t; if (out(q.xz) <= 0.) { let s = textureSampleLevel(film, smp, on(q.xz), 0.); if (s.x <= 0.) { t += clamp((q.y - topAt(q.xz) * u.view.w) / max(u.view.w * dot(vec2f(s.z, -s.w), d.xz) - d.y, .08), 0., 6. * pxa * t); } } } } }
+  var t = 1e9; if (d.y < .3) { let near = textureLoad(ahead, vec2i(at.xy) / 8, 0).r; if (near < 6.99) { t = walk(o, d, max(near * .998, startOf(o, d)), 7., 60 + i32(min(40. * (max(u.sea.z, u.dug.w) - 1.15), 160.)), pxa * .6, true); if (t < 7.) { let q = o + d * t; if (out(q.xz) <= 0.) { let s = textureSampleLevel(film, smp, on(q.xz), 0.); if (s.x <= 0.) { t += clamp((q.y - topAt(q.xz) * u.view.w) / max(u.view.w * dot(vec2f(s.z, -s.w), d.xz) - d.y, .08), 0., 6. * pxa * t); } } } } }
   if (hit >= 0 && best < t) { let b = bd[hit]; let p = o + d * best; let n = normalize(p - b.xyz); let rd = reflect(d, n); let m = select(STEEL, BRASS, hit == 0); let fr = pow(1. - max(dot(-d, n), 0.), 5.); var c = room(rd); let h = walk(p, rd, .001, .7, 26, .004, false); if (h < .7) { c = plain(p + rd * h) * 1.3; } return Seen(vec4f(min(c * mix(m, vec3f(1.), fr), vec3f(30.)), best), depthOf(best * along)); }
   if (u.pig[5].w > .001) { let h = ballHit(o, d); if (h < t) { return Seen(vec4f(min(ball(o + d * h, d, h * pxa), vec3f(30.)), h), depthOf(h * along)); } }
   if (t > 6.9) { return Seen(vec4f(GLOOM, 6.), 0.); }
   // the last part of the way is over single grains: their domes are real, so they stand against each other at a low view
   let px = t * pxa; var p = o + d * t; let gw = u.look.x; let vis = clamp(gw / px * .62 - .55, 0., 1.); let L = landAt(p.xz);
   let near = smoothstep(.35, .6, vis); // only where a grain is wide enough for its height to show
-  if (near > 0. && L.z * u.view.w < .0022) { let thick = (.05 + .5 * textureSampleLevel(soil, smp, uv(p.xz), 0.).w * step(out(p.xz), 0.)) * vis; let amp = gw * vis * near; let heaped = thick > .08; let run = amp * u.look.y / max(-d.y, .12); let ny = high(p.xz); var n3: vec3f; if (out(p.xz) > 0.) { n3 = normalAt(p.xz, C); } else { n3 = sloped(p.xz); } let slope = -n3.xz / n3.y;
+  if (near > 0. && L.z * u.view.w < .0022) { let thick = (.05 + .5 * textureSampleLevel(soil, smp, uv(p.xz), 0.).w * step(out(p.xz), 0.)) * vis * (1. - u.pig[3].w); let amp = gw * vis * near; let heaped = thick > .08; let run = amp * u.look.y / max(-d.y, .12); let ny = high(p.xz); var n3: vec3f; if (out(p.xz) > 0.) { n3 = normalAt(p.xz, C); } else { n3 = sloped(p.xz); } let slope = -n3.xz / n3.y;
     var a = t - run; var was = 1.; for (var i = 0; i < 3; i++) { let q = o + d * a; let base = ny + dot(slope, q.xz - p.xz); let gap = q.y - base - max(grain(q.xz).dome * u.look.y, select(0., loose(q.xz, thick).w, heaped)) * amp; if (gap < 0.) { a -= run / 2.5 * clamp(-gap / max(was - gap, 1e-7), 0., 1.); break; } was = gap; a += run / 2.5; } t = min(a, t); p = o + d * t; }
   return Seen(vec4f(mix(min(sand(p, d, px), vec3f(30.)), GLOOM, max(smoothstep(.7, 4., t) * step(.5, out(p.xz)), (1. - u.pig[4].w) * smoothstep(1.3, 3., t))), t), depthOf(t * along));
 }`;

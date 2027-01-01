@@ -1,0 +1,14 @@
+[slot] waited 804 s
+app_cg4 show, 5 s {"stopped, no loss [mean, % far off]":{"first":[0,0],"31st":[0,0]},"after the loss":{"first":[0,0],"31st":[0,0]},"errs":[]}
+app_cg4 fern turning into the next shape, 102.5 s {"stopped, no loss [mean, % far off]":{"first":[0,0],"31st":[0,0]},"after the loss":{"first":[13.36,13.1],"31st":[0,0]},"errs":[]}
+app_cg4 later round, 192 s {"stopped, no loss [mean, % far off]":{"first":[0,0],"31st":[0,0]},"after the loss":{"first":[0,0],"31st":[0,0]},"errs":[]}
+app_cg4 triangle chosen {"stopped, no loss [mean, % far off]":{"first":[1.48,0.8],"31st":[2.26,1.4]},"after the loss":{"first":[0.05,0],"31st":[0.98,0.5]},"errs":[]}
+app_cg4 one grain {"stopped, no loss [mean, % far off]":{"first":[0.41,0.1],"31st":[0.54,0.1]},"after the loss":{"first":[0,0],"31st":[0.04,0]},"errs":[]}
+app_cg4 inside a leaf {"stopped, no loss [mean, % far off]":{"first":[5.23,2.7],"31st":[7.21,4.3]},"after the loss":{"first":[0.24,0.1],"31st":[3.7,1.6]},"errs":[]}
+app_cg5 show, 5 s {"stopped, no loss [mean, % far off]":{"first":[0,0],"31st":[0,0]},"after the loss":{"first":[0,0],"31st":[0,0]},"errs":[]}
+app_cg5 fern turning into the next shape, 102.5 s {"stopped, no loss [mean, % far off]":{"first":[0,0],"31st":[0,0]},"after the loss":{"first":[0,0],"31st":[0,0]},"errs":[]}
+app_cg5 later round, 192 s {"stopped, no loss [mean, % far off]":{"first":[0,0],"31st":[0,0]},"after the loss":{"first":[0,0],"31st":[0,0]},"errs":[]}
+app_cg5 triangle chosen {"stopped, no loss [mean, % far off]":{"first":[1.48,0.8],"31st":[2.26,1.4]},"after the loss":{"first":[0.05,0],"31st":[0.97,0.5]},"errs":[]}
+app_cg5 one grain {"stopped, no loss [mean, % far off]":{"first":[0.41,0.1],"31st":[0.54,0.1]},"after the loss":{"first":[0,0],"31st":[0.04,0]},"errs":[]}
+app_cg5 inside a leaf {"stopped, no loss [mean, % far off]":{"first":[4.99,2.5],"31st":[7.09,4.3]},"after the loss":{"first":[0.26,0.1],"31st":[3.74,1.6]},"errs":[]}
+done
