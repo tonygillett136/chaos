@@ -1,0 +1,39 @@
+[slot] waited 581 s
+[slot] load at the start: 6.7 7.1 7.0
+ 3:23  up 51 days,  5:27, 32 users, load averages: 6.72 7.07 6.97
+load 6.7
+big opening {"pressed":0,"size":"2560x1440","scale":1,"frames":2700,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.8],"slowestScript":[[3.9,"pinch 10",10.22,"at 40.3"],[2.5,"pinch 10",11.33,"at 42.6"],[1,"pinch 10",11.67,"at 43.3"],[0.9,"pinch 10",11.36,"at 42.6"]],"errs":[]}
+   opening 2699 pictures in 2699 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.6 / 28.6 ms
+big crown {"pressed":4.2,"size":"2560x1440","scale":1,"frames":3121,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.4,0.9],"slowestScript":[[1.2,"pinch 11",2.21,"at 11.6"],[1.1,"pinch 11",0.83,"at 7.4"],[1,"pinch 11",-1,"at 2.2"],[1,"pinch 11",-1,"at 3.8"]],"errs":[]}
+   crown 3121 pictures in 3121 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.8 / 19.8 ms
+big typed {"pressed":1.9,"size":"2560x1440","scale":1,"frames":360,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,4.5],"slowestScript":[[4.6,"pinch 11",12.76,"at 0.3"],[4.5,"pinch 11",12.68,"at 0"],[4.5,"pinch 11",12.69,"at 0.1"],[4.5,"pinch 11",12.71,"at 0.2"]],"errs":[]}
+   typed 360 pictures in 360 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13.2 / 18.2 ms
+big drag {"pressed":0.2,"size":"2560x1440","scale":1,"frames":240,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,4.3],"slowestScript":[[4.6,"pinch 11",15.22,"at 2.8"],[4.4,"pinch 11",15.2,"at 2.7"],[4.3,"pinch 11",15.2,"at 2.7"],[4.3,"pinch 11",15.2,"at 2.7"]],"errs":[]}
+   drag 240 pictures in 240 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13.5 / 17.8 ms
+big back {"pressed":3,"size":"2560x1440","scale":1,"frames":840,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.4],"slowestScript":[[4.7,"pinch 11",15.52,"at 0"],[4.4,"pinch 11",15.52,"at 0"],[4.4,"pinch 11",15.53,"at 0.1"],[4.3,"pinch 11",15.53,"at 0.1"]],"errs":[]}
+   back 840 pictures in 840 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.1 / 18 ms
+big again {"pressed":2.8,"size":"2560x1440","scale":1,"frames":480,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.4,0.9],"slowestScript":[[1,"pinch 11",19.18,"at 2.2"],[0.9,"pinch 11",20.03,"at 4.1"],[0.9,"pinch 11",20.05,"at 4.2"],[0.9,"pinch 11",20.13,"at 4.3"]],"errs":[]}
+   again 480 pictures in 480 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13 / 17.6 ms
+big back2 {"pressed":1.9,"size":"2560x1440","scale":1,"frames":600,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.3,1.2],"slowestScript":[[1.9,"pinch 12",-1,"at 0.7"],[1.7,"pinch 12",-1,"at 2.1"],[1.6,"pinch 12",-1,"at 2.3"],[1.5,"pinch 12",-1,"at 2.3"]],"errs":[]}
+   back2 600 pictures in 600 frames (0.0% left out), 0 late, longest picture 17 ms, chip 13.1 / 15.6 ms
+big same {"pressed":5.1,"size":"2560x1440","scale":1,"frames":1200,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.5],"slowestScript":[[1.6,"pinch 13",-1,"at 0"],[1,"pinch 13",-1,"at 16.6"],[0.8,"pinch 13",-1,"at 0"],[0.8,"pinch 13",-1,"at 8.5"]],"errs":[]}
+   same 1200 pictures in 1200 frames (0.0% left out), 0 late, longest picture 17 ms, chip 6.9 / 16.5 ms
+big enter {"pressed":0.1,"size":"2560x1440","scale":1,"frames":240,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.4],"slowestScript":[[0.4,"pinch 13",-1,"at 0.2"],[0.4,"pinch 13",-1,"at 0.7"],[0.4,"pinch 13",-1,"at 2.9"],[0.4,"pinch 13",-1,"at 3.9"]],"errs":[]}
+   enter 240 pictures in 240 frames (0.0% left out), 0 late, longest picture 17 ms, chip 6.9 / 10.2 ms
+big henon {"pressed":16.2,"size":"2560x1440","scale":1,"frames":961,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.6],"slowestScript":[[1.1,"pinch 14",-1,"at 0"],[0.7,"pinch 14",-1,"at 0"],[0.7,"pinch 14",-1,"at 0.6"],[0.7,"pinch 14",-1,"at 1.6"]],"errs":[]}
+   henon 961 pictures in 961 frames (0.0% left out), 0 late, longest picture 17 ms, chip 8 / 18 ms
+page errors []
+ 3:26  up 51 days,  5:30, 32 users, load averages: 6.14 6.61 6.79
+load 6.1
+phone opening {"pressed":0,"size":"1170x2532","scale":1,"frames":2700,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.9],"slowestScript":[[3.8,"pinch 10",10.22,"at 40.3"],[2.4,"pinch 10",11.33,"at 42.6"],[1.1,"pinch 10",11.64,"at 43.2"],[1,"pinch 10",11.34,"at 42.6"]],"errs":[]}
+   opening 2699 pictures in 2699 frames (0.0% left out), 0 late, longest picture 17 ms, chip 9.8 / 21.4 ms
+phone crown {"pressed":4.1,"size":"1170x2532","scale":1,"frames":3121,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.4,0.9],"slowestScript":[[1.2,"pinch 11",3.88,"at 17.2"],[1.1,"pinch 11",-1,"at 2.7"],[1.1,"pinch 11",0.76,"at 7.2"],[1.1,"pinch 11",3.91,"at 17.3"]],"errs":[]}
+   crown 3121 pictures in 3121 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12 / 16.3 ms
+phone back {"pressed":2.3,"size":"1170x2532","scale":1,"frames":841,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.8],"slowestScript":[[1,"pinch 12",-1,"at 0.4"],[1,"pinch 12",-1,"at 0.4"],[0.9,"pinch 12",-1,"at 2.2"],[0.9,"pinch 12",-1,"at 2.3"]],"errs":[]}
+   back 841 pictures in 841 frames (0.0% left out), 0 late, longest picture 17 ms, chip 8.9 / 17 ms
+phone same {"pressed":2.4,"size":"1170x2532","scale":1,"frames":1200,"late":0,"longest":17,"lateAt":[],"script 50/99%":[0.2,0.4],"slowestScript":[[1.1,"pinch 13",-1,"at 15.6"],[1,"pinch 13",-1,"at 7.5"],[0.7,"pinch 13",-1,"at 0"],[0.5,"pinch 13",-1,"at 2.3"]],"errs":[]}
+   same 1200 pictures in 1200 frames (0.0% left out), 0 late, longest picture 17 ms, chip 6.4 / 13.4 ms
+page errors []
+ 3:28  up 51 days,  5:32, 32 users, load averages: 5.18 6.16 6.58
+[slot] load at the end: 5.2 6.2 6.6
+done

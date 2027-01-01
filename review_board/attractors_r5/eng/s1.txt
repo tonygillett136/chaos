@@ -1,0 +1,3 @@
+[slot] waited 424 s
+zsh:1: = not found
+done

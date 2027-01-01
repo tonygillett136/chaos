@@ -25,6 +25,7 @@ On the picture, "rho" is not used. It stands only in the labels and in The maths
 | Answer after "At ${v}:", a loop | the path repeats, with ${times}. | the path repeats, and its turns reach ${times}. |
 | The same, almost a loop | the path almost repeats, with ${times}. | the path almost repeats, and its turns reach ${times}. |
 | The same, two heights that are almost one | the path repeats, with two heights that are almost the same. | the path repeats, and its turns reach two heights that are almost the same. |
+| The opening, first line, .9 to 5.9 s | This small cloud of sand is half gold and half green. | The flying sand started as one small cloud, half gold and half green. |
 | Labels of the slider and the field | Heating (rho) | unchanged |
 
 ## After round 4 (replaces the present lines)
