@@ -1,0 +1,6 @@
+[slot] waited 8 s
+mandelbrot load 12.6
+131514_mandelbrot_wheel_fast.gz | 1202 differ from the one before | 1203 pictures | of them not drawn 0 | real time 20.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_wheel_middle.gz | 1203 differ from the one before | 1204 pictures | of them not drawn 0 | real time 20.3 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
