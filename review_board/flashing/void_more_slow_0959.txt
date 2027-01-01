@@ -1,0 +1,7 @@
+[slot] waited 103 s
+Warning: Detected unsettled top-level await at file:///Volumes/SSD1/code/research/chaos/review_board/flashing/more.mjs:4
+const b=await launch();try{for(const w of worlds){const errs=[],SUM={};const p=await(await b.newContext({viewport:{width:1280,height:720},deviceScaleFactor:1})).newPage();p.on('pageerror',e=>errs.push(e.message.slice(0,140)));p.on('response',async q=>{const m=new URL(q.url()).pathname.match(/src\/((worlds\/\w+|engine)\/[\w/]+\.js)$/);if(m&&q.ok()&&!/x1991/.test(m[1]))try{SUM[m[1]]=createHash('sha1').update(await q.body()).digest('hex').slice(0,12)}catch{}});
+                                                                               ^
+
+
+

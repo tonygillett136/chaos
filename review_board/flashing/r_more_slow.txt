@@ -1,0 +1,28 @@
+[slot] waited 166 s
+opening the browser 10:07:50
+10:08:05
+
+== attractors {"more":{"text":"More","panel":"sa-more 22% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 19.9
+100750_slow_attractors_0 | nothing pressed | 601 pictures 1280x720 14.6 ms | 0 presses, panel opened or shut 0 times
+100750_slow_attractors_1 | more, button every .5 s | 1205 pictures 1280x720 14.5 ms | 41 presses, panel opened or shut 40 times
+100750_slow_attractors_2 | ask, button every .5 s | 1202 pictures 1280x720 13.4 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a55, engine/explain.js de1d42ebf819, attractors/world.js 44daedea390e, attractors/words.js e3e12256f3ec, attractors/show.js 5a8a282dec97, attractors/tour.js f196973078d0, attractors/picture.js be2169ccf3cf, attractors/threads.js 7acb4f70e4fe, attractors/sound.js 1868790fe57a, attractors/gauge.js 386dac647353, attractors/model/find.js 0b9d9f86720b, attractors/model/clock.js 4f394be1e3e6, attractors/model/lorenz.js dd0708a37dc1, attractors/model/best.js 66ba0754a834, attractors/style.js c63dac557693, attractors/bench.js dba23a84c714, attractors/stage.js 842ae2fcd9a7, attractors/map.js 9dd56ffe66c8, attractors/model/copies.js 4fba82f8e260, attractors/model/humps.js 766b6271963b, attractors/model/reading.js 054793729601, attractors/model/state.js de5747cc96f9, attractors/model/kinds.js 1bc87b1a5d5e, attractors/model/crown.js 29aa48e31b17, attractors/number.js 96931e893a43, attractors/model/pinches.js cc058258db17, attractors/borrowed.js d2e112491654, attractors/model/dust.js 6e217811d95e, attractors/shaders.js df3bd3192382, attractors/pipes.js 0615ba1c7547, attractors/model/old1991.js 0cdb49e28766, attractors/model/stir.js a39f03c50846, attractors/model/repeats.js 1b8a5ee0746d, attractors/explain.js c23c8b149a8c
+10:09:28
+
+== forgeries {"more":{"text":"More","panel":"fg-more fg-paper 20% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 17.4
+100750_slow_forgeries_0 | nothing pressed | 601 pictures 1126x634 14.2 ms | 0 presses, panel opened or shut 0 times
+100750_slow_forgeries_1 | more, button every .5 s | 1203 pictures 1126x634 11.2 ms | 41 presses, panel opened or shut 40 times
+100750_slow_forgeries_2 | ask, button every .5 s | 1202 pictures 986x554 12.7 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/explain.js de1d42ebf819, engine/worlds.js 67ca948f4a55, forgeries/world.js 78c09e35e6ba, forgeries/chip.js 6d13d1187d3f, forgeries/borrowed.js 36ed3f7aaf11, forgeries/picture.js ec7fb2cde999, forgeries/model/water32.js f6bfd6ebba9b, forgeries/model/best.js 93ce8c73e81f, forgeries/model/state.js f6e83a33a3b1, forgeries/show.js ead58c4d0b15, forgeries/model/land.js 41fdfe2ec7f1, forgeries/sound.js 533d5d21bb04, forgeries/parting.js 515dd9016e4d, forgeries/words.js d1aab61e5c78, forgeries/ui.js 8d5adccfb465, forgeries/gpu_copy.js 860087dfa09b, forgeries/model/num.js 77aca88849f9, forgeries/model/water.js 3ff646ed7fee, forgeries/model/rivers.js d17f74dc251d, forgeries/model/almost.js d7d76b8ad42d, forgeries/model/coast.js de8c424fd32d, forgeries/paint.js 7589cf360e77, forgeries/model/forge91.js d3e8b6f8d63e, forgeries/explain.js 13d52818ff4c
+10:10:38
+
+== pendulum {"more":{"text":"More","panel":"mp-strip mp-paper 8% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 16.1
+100750_slow_pendulum_0 | nothing pressed | 602 pictures 2560x1440 14.4 ms | 0 presses, panel opened or shut 0 times
+100750_slow_pendulum_1 | more, button every .5 s | 1202 pictures 2560x1440 14.3 ms | 41 presses, panel opened or shut 40 times
+100750_slow_pendulum_2 | ask, button every .5 s | 1202 pictures 2560x1440 14.2 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a55, engine/explain.js de1d42ebf819, pendulum/world.js 3d6cc8972fbf, pendulum/model/store.js 2b5da1ceafd6, pendulum/model/sim.js ed0b83018ab8, pendulum/model/physics.js f6d8993cdc91, pendulum/model/experiments.js 51b9465d7d55, pendulum/show/show.js a56782553abc, pendulum/show/sound.js a8150d0111e5, pendulum/ui/ui.js 2a14cd4a6e27, pendulum/picture/picture.js 3a8a82436dcb, pendulum/model/questions.js 05086d8657cf, pendulum/show/words.js 28f1368974dd, pendulum/show/scenes.js b72c07e54503, pendulum/show/frame.js 3d9e643110e7, pendulum/show/travel.js d6b15c290ed5, pendulum/ui/gestures.js 7e30c41075a4, pendulum/ui/strip.js 4080395c3d27, pendulum/ui/names.js 88e86770ef61, pendulum/ui/view.js 2f9304cc0737, pendulum/ui/lines.js 421a8b7f427f, pendulum/picture/pigments.js 99dcfe01c178, pendulum/picture/wgsl/common.js cd8b88ac1772, pendulum/picture/wgsl/ground.js b66d39f46ae5, pendulum/picture/wgsl/scene.js 793226dd23b1, pendulum/picture/wgsl/swing.js 4ea96bc64db6, pendulum/picture/sheet.js ab453dc53d90, pendulum/picture/wgsl/sheet.js ac8395504791, pendulum/picture/fall.js 2ccdb87db36d, pendulum/picture/marks.js dc51406b0356, pendulum/show/starts.js 8ee193727095, pendulum/ui/plots.js f0903e805465, pendulum/picture/swings.js 8738b04e8ea0, pendulum/explain.js 3fa5551a11c4
+10:12:20
+
+== chaosgame {"more":{"text":"More","panel":"mp-strip mp-paper 22% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 16.9
+100750_slow_chaosgame_0 | nothing pressed | 603 pictures 1280x720 14.1 ms | 0 presses, panel opened or shut 0 times
+100750_slow_chaosgame_1 | more, button every .5 s | 1202 pictures 1280x720 13.0 ms | 41 presses, panel opened or shut 40 times

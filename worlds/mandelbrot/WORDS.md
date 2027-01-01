@@ -31,7 +31,8 @@ Not on the page yet. These lines replace the present ones when that set is insta
 | Note on the count, limit chosen by the page, above 50,000 | The page tries at most ${n} iterations for each point. | unchanged (app_man3 has it without "at most") |
 | Note on the count, number typed by the visitor | The page tries at most ${n} iterations for each point. | unchanged |
 | Zoomed into the black with the wheel, all black | There is only black here. Try a place nearer the edge. | There is only black here. Zoom out and try a place nearer the edge. |
-| The same, a little of the picture is not black | (none) | There is almost only black here. Zoom out and try a place nearer the edge. |
+| The wheel stops while an edge is still in the picture, because further in there is only black (decided by the lead, 1 January) | (none) | There is only black further in. Point at the edge and zoom in there instead. |
+| The same, with two fingers on a touch screen | (none) | There is only black further in. Zoom in at the edge instead. |
 | The wheel or two fingers stop because all that lies further in is black, but some of it only because its count ended (decided by the lead, 1 January) | (none) | Some of this black may not belong to the set. Zoom out and try a place nearer the edge. |
 | Any of the lines about "only black", while points are still being counted or are undecided | (same) | Do not show it. |
 

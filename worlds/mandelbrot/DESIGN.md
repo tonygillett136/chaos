@@ -253,3 +253,11 @@ After the freeze also: a rough picture first, sharpened while it is looked at.
 11. The explorer's smaller ones, not decided: "Click to drop a ball" over a Julia set so close that no ball can be seen; one Undo that went to an older place than the last, seen once after a long way out, a wheel turn and a press; what "One value of c", "size of the change" and "Find an edge" mean (editor); "-0,75" and "-3/4" refused; that saved pictures go when the page is closed.
 
 Not now: the whole outline at the start, other colours.
+
+### The stop, as it stands in app_man3 (1 January 2027)
+
+- Mouse wheel, trackpad and two fingers hold the place under them. The edge-seeking wheel above (`model/lead.js`) is not in this set for them; it comes in the next. + and − still seek the edge.
+- `model/ends.js`: 45 places spread over the picture, as it will be .45 halvings further in, are followed to the view's own number of steps. It stops when no edge is left among them, or when more than 80 % of them are black and nothing but black is found two halvings further in.
+- It is asked at the first notch and then all the while the view moves, at most 2 ms a frame. After a stop, further notches at the same place only repeat the sentence.
+- Checks: `stops.mjs` (200 falls and one exactly on the edge to 1e-22, no browser), `standstill.mjs`, `wheel.mjs`.
+- Panels: one `makeHold` for all that moves when a panel opens, `makeGate` for the presses on More (.3 s). Every passage through the dark (`dipTo`, `land`) asks `passage` in world.js: at most one begins in a second, and only the last wish waits. Check: `flash.mjs`.

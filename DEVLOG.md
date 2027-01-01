@@ -2758,3 +2758,58 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 
 - 01 Jan 09:47: **Engineer, the modern Toy's show on the real page:** red is real, 2.1 % (13 px) and 1.4 % (1 degree) joined at 64 to 66 s, in an almost black picture (red places at most 2.7 % of full light): the red maze runs through 350 generations while the picture is dimmed to about 3 %. Light is not over (0 %; the model said 6.2). Count slowed the page to 30 to 34 pictures a second, so probably too low (builder's own run on the real page 5.2 %, joint 2). Mend by the builder: quite black during that run.
 - 01 Jan 09:47: Round of the lead: all alive, 14 tickets in the line, longest wait 12 to 16 min; 25 GB free.
+
+- 01 Jan 09:47: Engineer: 1991 Toy clean (all keys, 24 cases of lists and buttons, longest 10 s; longer run to come). Modern Toy show again with an even clock of 60 a second, first in the line. 1991 Magnets layout 4 with 220 ms: 59 starts at 0 %, doors on the copy 45 clean, comparison with the original still running, then installs itself.
+
+- 01 Jan 09:48: Chaos Game, 'every press answers' on y31, 3 of 48 states: with Pause on, choosing a shape, throwing sand and Slower/Faster bring nothing and say nothing (all eight 'Show me' work). Full list in about 1.5 h. Browser suites green: referee, pulls, own, turns, deep, clumsy twice.
+
+- 01 Jan 09:49: **1991 Magnets, layout 4 mended in app/ 09:48:55** (220 ms rule; mode91.js 9c3d5c522c8e, places91.test.mjs 3dac76ae7825). Before the install: comparison with the original 175, page 38, short 23, doors on the copy 45, planted version caught; 59 starts at 0 %. Doors on app/ and the engineer's count to come.
+
+- 01 Jan 09:49: **Forgeries round 3, rival: PASS.** To the next set: a drag on the planet flattens it and makes it rain (should turn it), 'Measure' leaves an old sentence over the shore, second answer cut off at the left, marks of moved rivers like loose dashes; wish: before and after of the visitor's own rain in gold and silver. Now 2 PASS, 1 NOT YET, three to come.
+
+- 01 Jan 09:51: **Modern Toy show, second count with an even clock (replaces the first):** red joined 3.3 and 4.7 % (13 px), 1.04 % (1 degree) at 64 and 65 s; rest of the show at most .5 %; light .02 %; joint 1. Brighter state about .4 % of full light; with black set at .01 instead of .003 the red is .98 %. One spot of two seconds; 'after' run follows the mend.
+
+- 01 Jan 09:52: Forgeries' working copy has the referee's, explorer's and rival's points (so far run without a browser only). 'With the same ruler, the shore is longer on rougher sand' 14 of 14 lands at the button's roughness, count goes to 50; the old sentence held in 5 of 14. More untrue cases found by the builder: 'rougher' said when it became smoother, a moved hill silently put back. Set closes after the last three verdicts.
+
+- 01 Jan 09:52: Chaos Game: the silent presses during Pause are the same in app/ and y31 (nine presses on both), so y31 stays closed and the brief names them. Mend written into DESIGN.md for the next set.
+
+- 01 Jan 09:53: **Modern Toy, second red line by model only:** 'More' opened and shut every .5 s slides the picture: blocks 23.6 %, joint 3; once: 0. To be counted on the chip (Toy by its builder, the other five worlds by the engineer). User warned. Show: cause confirmed (350 generations run at 3 % light), mend = quite black, model 32.9 to 0.0 %, chip count running, then install of stage.js. Model is too strict in light (6.2 against .02 % on the chip).
+
+- 01 Jan 09:53: Chaos Game: a shape chosen during Pause empties the glass until Play (seen in the browser, app/ and y31 alike; evidence/pause_choose.jpg). First in the next set, being prepared as a separate small change. Editor has settled the new Forgeries sentences (worlds/forgeries/WORDS.md).
+
+- 01 Jan 09:54: 1991 Magnets, layout 4: doors on app/ 45 clean at 09:53:56, user told it is free again. Layout 7: 107 of 200 starts, at most .29 %.
+
+- 01 Jan 09:55: **Modern Toy show mended in app/ 09:55:31** (stage.js f637fd4f327f; quite black while a scene runs to its beginning). Builder's chip count, whole show: red patch 5.2 to 0 %, light 0, joint 0 and 1, single places up to 2.2 % (moving camera over grain, limit still open); page at 43 pictures a second. Engineer's run with the even clock settles it. Panel being counted on the chip.
+
+- 01 Jan 09:58: **Modern Toy, 'More' in quick turn confirmed on the chip:** every .5 s Ripples 23.5 %, Hodge 32.2 %, joint 3 to 4; every .2 s 44.9 %, joint 5; once 0; Swimmers .4 %. Mend (60 px a second, waits for a second of stillness) in tests, then app/. Engineer: other five worlds first.
+
+- 01 Jan 10:01: **The computer was out of processes from about 09:54:50 to 10:00:** the Chaos Game's new test paused.mjs started itself 3,219 times (limit 4,000). Chain gone by itself when the lead came to end it; nothing of the user's was ended by us, page answers 200. All results of that time are void and repeated; rule in BUILD.md.
+- 01 Jan 10:01: **All six modern worlds slide the picture with a panel** (engineer, from the code; each with its own code; with 'calm' they jump). New: app/src/engine/hold.js, at most one move a second, 646 checks. Goes in where the chip's count is over 1 %; builders prepare it.
+
+- 01 Jan 10:01: 1991 Lorenz, correction by its builder: the step depends on the number of points, so +40 ms is 50.8 ms (9 points), 47.2 (D seven times, 6 points), 72.4 (N, 27 points); app/ now (+20) is 27.2 ms in D seven times, probably somewhat over the 1.46 % reported (inferred). Exact delays +20, +40, +50 over 40,000 steps queued; nothing installed before.
+
+- 01 Jan 10:03: Lead: the hold (at most one move a second) goes into the closed sets of Magnets, Attractors, Mandelbrot and Chaos Game now, without waiting for the chip's count, so that the last suites run once. Ready and tested without the chip: Magnets (26 checks), Forgeries (45; app/ today fails 12 of them; small mend for app/ prepared, waits for the count). Chaos Game may take its Pause mend along if ready within the hour.
+
+- 01 Jan 10:03: Magnets: hold in the final set (47 files; aside 26, hold 646, show 220 clean without the chip). Queued on the final copy: explain 390 and 1280, live run alone, twice with faults, look360, touch groups, faults 63 and 65, rest of the page suites; then it installs itself.
+
+- 01 Jan 10:03: 1991 Magnets, layout 7: all 200 starts at or under .40 % (red, start 9641), nothing to change. Not at 120 a second yet; two worst starts longer, later.
+
+- 01 Jan 10:04: **Attractors: hold in the set (37 checks).** 'Every press answers', first run: 254 of 1,680 pairs broken, some the judge's own mistakes; real ones: most choices during Pause bring new words but not the picture (about 130), a press over .45 s on the tree is swallowed, 'Follow a grain' and 'Remove them' silent. Lead: all three go in before the install, about an hour, then closed. Pause rule for all worlds in BUILD.md. Rim at 1280 clean (13; .69 is now 0.00 with the same grains).
+
+- 01 Jan 10:04: Engineer read hold.js: no way round it by pressing; traps for builders: list changed in place, fresh list, milliseconds, two holds in one world. The lead closed the first two in the helper and added makeGate (.3 s between openings and shuttings, held keys do nothing), since the panel itself is light paper over about a third of the window; 664 checks, hold.js bd5bef85d253. 1991 Chaos Game keys (91 cases, none over) partly in the void minutes, run again.
+
+- 01 Jan 10:05: Gate for the shared explanation page goes into the explain.js of the Magnets set (newer than app/'s), and so into all worlds with that install.
+
+- 01 Jan 10:05: **Mandelbrot: wide picture of the stop passed by the lead.** 200 falls on the final rule: edge in the picture 200 of 200; over black 2 of 49 too early (2 allowed), elsewhere 0 of 151, on the edge never held up to 1e-10; repeated on a corrected test. Sentence changed by the lead ('almost only black' untrue with a quarter sand): 'Farther in, there is only black. Point at the edge and zoom in there instead.' 'Compare two shapes' gets a gate of a second. Phone picture of the stop, hold test, one planted fault that was missed: to come.
+
+- 01 Jan 10:07: Mandelbrot: editor's lines taken ('There is only black further in. Point at the edge and zoom in there instead.'; touch: 'Zoom in at the edge instead.'). Every way through the dark at most once a second, gated where the dark begins.
+
+- 01 Jan 10:07: **Magnets' set closed** with hold, gate for the explanation (engine/explain.js, for all worlds) and for its own More; aside 26, hold 664. Only the browser runs are left. Sums of hold.js: sha1 bd5bef85d253 = sha256 261e82e045e0, same file.
+
+- 01 Jan 10:08: **Forgeries round 3, referee final: NOT YET, three things**: the two sentences, and new: the three 'Show me' of the shore show no length on the picture (shows.mjs read the program's note, not the screen). Cost now fixed by the lead: at most 12 ms in the rain in the next set, 9 at release.
+
+- 01 Jan 10:08: Forgeries: small panel mend for app/ (hold and gate, world.js 7a84756a2100; 62 checks, app/ today passes 42) approved after one short browser check. Still of 'Move one hill' looked at: line good, but no hill to be seen inside it; another hill. 'Your rain has cut a new river' was untrue after 1.5 s of rain; now only where the sand changed.
+
+- 01 Jan 10:08: Mandelbrot: one gate for both ways through the dark (at most one begins a second, the last wish is kept), words closed; browser ticket queued on exactly these files.
+
+- 01 Jan 10:13: Mandelbrot: 200 falls repeated on the corrected test, passed (200 of 200 with an edge; 2 of 49 over black early, 2 allowed; 0 of 151 elsewhere; on the edge to 1e-22), three planted faults caught (8, 60 and 8 falls), 206 presses all end at something. Browser tickets left, then the quiet run.

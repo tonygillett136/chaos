@@ -42,7 +42,7 @@ export function createStage({calm=()=>false,on=()=>{}}){
   A.flow(dt,S.pace[0]?paceAt(S,t):S.pace);cam=seenIn(S,t)}
  /** On an upright screen the eye stands further back where the scene asks for it. */
  const seenIn=(S,t)=>{const{tall=1,...c}=showAt(S,t);c.far*=mix(1,tall,api.tall);return c};
- const dim=()=>mode==='show'?Math.min(seek?.04:1,.04+t/.55,.04+Math.max(0,S.long-t)/.55):1;
+ /* quite black while a scene runs to its beginning: even at .03 of its light the quick run flashed in red */const dim=()=>mode==='show'?rush||seek?0:Math.min(1,t/.55,Math.max(0,S.long-t)/.55):1;
  const place=(p,k)=>{const m=p.length-1,i=Math.min(m-1,Math.floor(k*m)),f=k*m-i;return p[i].map((v,j)=>v+(p[i+1][j]-v)*f)};
  // ---- the visitor. The first touch stops the show where it is: that bed, as it lies, is theirs.
  function adopt(){if(mode==='yours')return;rush=null;seek=false;forget();mode='yours';store=createStore(WORLD,{...WORLD.initial(),log:log.slice(),t:A.bed.t});later.length=0;last=null;twin=null;paused=false;on('yours')}

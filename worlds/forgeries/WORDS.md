@@ -123,7 +123,7 @@ A line is made of two sentences. The first says what was done, the second what c
 | Note | Here we left out 150 drops, one at a time. No river moved much. | We tried this with 150 drops, leaving out one at a time. No river moved much. |
 | Group | The shore and its ruler | How long is the shore? |
 | Buttons | Measure, Shorter, Longer | Measure, Shorter ruler, Longer ruler |
-| Note | With a third of the land drowned, this is its longest shore. It waits while you measure. | Imagine water covering about a third of the sand. The line is its longest shore. Everything stands still while you measure. |
+| Note | With a third of the land drowned, this is its longest shore. It waits while you measure. | Imagine water covering about a third of the sand. The line follows the longest shore. Everything stands still while you measure. |
 | Note | Ruler: 1/${n} of the land. The shore is ${l} lands long. | Measured with a ruler 1/${n} as long as the sand is wide, the shore is ${l} times that width. |
 | Note, with the longer ruler known | With twice the ruler: ${was}. | A ruler twice as long gave only ${was}, because it cuts across more of the bends. (Only if that figure is smaller. Otherwise: A ruler twice as long gave ${was}.) |
 | Group | Time | Speed |
@@ -174,9 +174,11 @@ R is the share of the rivers that moved, S the share of the smaller streams, in 
 |---|---|---|
 | under 0.05 | under 0.05 | The rivers and the smaller streams stayed where they were. |
 | under 0.05 | 0.05 to under 1 | The rivers stayed where they were, and less than 1% of the smaller streams moved. |
-| under 0.05 | 1 or more | The rivers stayed where they were, but about ${S}% of the smaller streams moved. |
+| under 0.05 | 1 to under 5 | The rivers stayed where they were, and only about ${S}% of the smaller streams moved. |
+| under 0.05 | 5 or more | The rivers stayed where they were, but about ${S}% of the smaller streams moved. |
 | up to 25 | under 1 | Most of the rivers and nearly all of the smaller streams stayed where they were. |
-| up to 25 | 1 or more | Most of the rivers stayed where they were, but about ${S}% of the smaller streams moved. |
+| up to 25 | 1 to under 5 | Most of the rivers stayed where they were, and only about ${S}% of the smaller streams moved. |
+| up to 25 | 5 or more | Most of the rivers stayed where they were, but about ${S}% of the smaller streams moved. |
 | over 25, under 50 | any | Some of the rivers moved, and so did about ${S}% of the smaller streams. |
 | 50 or more | any | Many of the rivers moved, and so did about ${S}% of the smaller streams. |
 
@@ -218,6 +220,24 @@ Not on the page yet. These lines replace the present ones only when the builder 
 | Note, dry, more than 2.50 asked for and at least 0.10 less measured | You asked for ${q}, and the dry sand measures ${a}. | You asked for ${q}, and the dry sand measures ${a}. Our way of measuring gives low values for very rough sand. |
 | Note, dry, all other cases | You asked for ${q}, and the dry sand measures ${a}. | unchanged |
 | Explanation page, about the roughness | The slider here goes up to 2.5. | The slider here goes up to 3. |
+
+## For the set after app_for3
+
+| Where and when | Present words | New words |
+|---|---|---|
+| The sand is made rougher and the hills stay | This sand is rougher, and it gets the same rain. | These are the same hills, now rougher, and they get the same rain. |
+| The same, smoother | (none) | These are the same hills, now smoother, and they get the same rain. |
+| Fourth press on "Move one hill", which puts the hill back | (none) | The hill is back where it was. |
+| "Show me" for rougher sand, when the sand is already exactly that rough | (none) | The sand is already this rough, and it gets the same rain again. |
+| 3 to 4 seconds after the visitor stops holding, if a new river was cut | (none) | Your rain has cut a new river. |
+| The same, if the sand was only cut deeper | (none) | Your rain has cut deeper into the sand. |
+| The same, if hardly anything changed | (none) | Your rain has hardly changed the sand. |
+| Under More, after one of those three, if both gold and silver lines are drawn (only what moved is drawn) | (none) | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
+| The same, if only silver lines are drawn | (none) | Silver marks rivers and streams that were not there before your rain. |
+| The same, if only gold lines are drawn | (none) | Gold marks rivers and streams that were there before your rain and are now gone. |
+| Button, while the sand is bent into a ball | (none) | Back to the sand |
+| Holding or tapping on the ball | (none) | You can make it rain on the sand, but not on the ball. Press “Back to the sand” first. |
+| "Measure", over the picture for 9 seconds | (none) | The same sentence as the note: Measured with a ruler 1/${n} as long as the sand is wide, the shore is ${l} times that width. |
 
 ## Questions for the builder
 1. `Drop two on a ridge`: if "a quarter apart or the best there is" gives a weak pair, the lines of `ended()` still hold.

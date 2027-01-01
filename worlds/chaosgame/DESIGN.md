@@ -427,3 +427,12 @@ The first step is what `deep_thin` calls a fault. If it is built, the check must
 **What would decide it.** One film with four presses on each screen: upper left and far right, fern and spiral. To be counted: seconds from the press to the first jump. Over about three I would rather keep a wide fence and the sentence than let people wait.
 
 **The checks are there.** `sight` 34 of 34 and the ordinary game at .80, as now; and in `press` no grain more than 24 pixels from the finger, 87 of 87, which then becomes a limit again.
+
+## Next set: presses during Pause
+
+Decided by the lead on 1 January, after "Every press answers" was run without the chip. Nothing is built yet.
+
+- **Seen in the test, in the installed world and in y31 alike:** during Pause a chosen shape (small pictures, the list, "Surprise me") never arrives, thrown sand never lands, and Slower and Faster say nothing. All of it without a word.
+- **Shapes and sand:** these presses let time go on, as "Show me" does already. The button says so at once and the sound comes back.
+- **Slower and Faster:** Pause stays. The page says "The new speed starts when you press Play." The button says Play during Pause, so the sentence uses its word.
+- **The check:** `app/tests/chaosgame/states_dry.mjs`, state `paused`. These presses are red today and must turn green. Speed in that list counts as answered only when time goes on or a line is said.

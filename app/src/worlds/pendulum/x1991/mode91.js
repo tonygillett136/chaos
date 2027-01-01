@@ -21,6 +21,8 @@ import { Colours91, Shown91, BUTTONS, ROWS, LEFT, isKey } from '../../attractors
 // Steps a second, measured from the real program at 20,000 DOSBox cycles (thought to be about a 33 MHz 486): each step cost
 // 0.65 ms and each magnet 0.052 ms more. A 1991 machine ran at its own speed; there was no right one.
 export const pace = magnets => 1000 / (0.65 + 0.052 * magnets);
+// Layout 4 puts sixteen magnets where the start number says. Of 200 start numbers drawn by chance, some flashed even at half the speed, so its picture is always slowed: see slower91.js.
+export const scattered = g => g.confignumber === 3 && !g.fileName;
 const PACES = [['A slow PC of 1991', 0.3], ['A fast PC of 1991', 1], ['Ten times faster', 10], ['As fast as possible', 0]];
 
 const CSS = `
@@ -215,7 +217,7 @@ export function createMode91({ root, onClose = null, seed = null } = {}) {
   }
   function paint(now) {
     if (g.clubflag === 2) slower.set();       // a magnet was taken up, so the layout is no longer one that was counted
-    slower.mixed = !paints.counted; if (slower.holds(speed, now)) return;
+    slower.mixed = !paints.counted || scattered(g); if (slower.holds(speed, now)) return;
     shown.at(paints, false, now);       // in 1991 the colours could also move by themselves; with the bob running, some places would flash too often
     if (shown.now !== painted) { painted = shown.now; painted.forEach((c, i) => { pal[i] = 0xff000000 | parseInt(c.slice(5, 7), 16) << 16 | parseInt(c.slice(3, 5), 16) << 8 | parseInt(c.slice(1, 3), 16); }); }
     const fb = g.fb; for (let i = 0; i < px.length; i++) px[i] = pal[fb[i]]; ctx.putImageData(img, -crop, 0); }
