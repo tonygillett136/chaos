@@ -153,3 +153,7 @@ A check of layout first asserts that the thing it measures is there: exactly the
 
 - **Count the darks too (1 January, from Forgeries):** the picture went dark eight times in 11 s after one press, and every flashing figure was inside its limits. So each count also lists when a dark begins. One press brings at most one dark; without a press at least 5 s lie between two. A page test holds this for every "Show me" and for the show.
   A held key, a wheel that goes on turning and a pinch each count as one press. The rule about darks is about comfort: an installed world inside the flash limits can be cleared with a plain word to Tony about its darks; the next set must keep the rule.
+
+- **Hand cases also from close in (1 January, from Toy):** fast drawing read 0 on a fresh page seen from far off and 15.6 % of a window after the wheel had brought the view in close. So each kind of hand movement is counted from the usual distance and once more from close in, and for everything that can be moved by itself (a Julia set, a leaf, a hill), not only for the whole view.
+
+- **Against flashing, in this order (1 January, after four refusals of the running-mean blur):** move more slowly and keep the sand sharp; hold the light together while the picture moves (`band.js`); a short dark; blur only as a stopgap in an installed world. Blur of sand looks like hair or knitting, already in reduced stills.
