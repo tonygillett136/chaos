@@ -306,3 +306,15 @@ After the install of set 4: the real page opened at 1280 and 390, as a whole and
 
 12. At 1280 the strip of worlds lies over the first line of the panel ("Choose a rule") when both are shown. Seen once in the whole page (worlds/progress/tmp_toy_in4/1280.jpg); not in toy.html, which has no strip.
 13. The 1991 screen changes model/rules1991.js (Eat's value behind the table, no copying of the edge without wrapping) and one line of world.js, and adds x1991/. Taken into work8. With it "Pause", "Speed" and "Close" stand twice on index.html: tests there must not look for a button by its word alone.
+
+## Set 5 (1 January 2027, in the scratch copy work8; not installed)
+
+- **What a cut did** is judged in `cuts.js`, which draws nothing. Long wave: the bed is compared with an uncut copy of the same age. "Watch what the two ends do" only if there is a real gap, or if both ends have held on beside another wave; "a small piece was left behind" only after the piece has been larger at two looks running. This comes 2 to 3 seconds after the stroke. Small waves: the two halves are followed every four steps. A piece that vanishes from under 12 cells has died, a larger one has joined the other; less than a quarter of the wave at the cut is a shaving, and gets "That did not cut the wave".
+  Found on the way: nearly all small waves that end as one do so because one half dwindles, not because the halves meet again.
+- **A rule chosen by name.** Flat sand (no raised cell): a new pattern at once, and "The sand was flat, so a new pattern has started." After a push in the last 1,000 steps, or where no spirals, small waves or changing cells were there, a copy of the old bed is run on under its old rule; only if that lives is the new rule said to have stopped anything. Until it is known, nothing is said.
+- **LIFE and the other 1991 rules:** a copy looks 800 steps ahead; if fewer than 400 cells change in a step (no fresh start of any rule goes under 900 in the 800 steps measured), a fresh start comes without a word. One Undo brings the old bed back. This happens often: 22 of 38 changes to LIFE tried.
+- **"Stop all waves"** is offered once two spirals have turned for two seconds (before: six loose ends).
+- **"Cut a wave"** has the show's line on the sand. **"Make the cut slightly to one side"** now uses the same clean wave: 8 s after the cut about half of the pattern is different, where the crowded bed gave 1 %.
+- **A long link** keeps its sentence, with a running percentage, until the page has caught up; it is read aloud once.
+- **The panel** ends below the strip of worlds (at least 74 px from the top). The cause was the height of this world's panel, not the engine.
+- **Tried and taken back:** letting the colours mix where two waves join, by a chance choice of the neighbour whose colour a cell takes. In the pictures from 42.5 to 46 s the line between the colours stays as hard as before. It is not cheap.

@@ -2330,3 +2330,28 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Mandelbrot, 01 Jan 01:34: neck on the last code 11/11 at normal speed and at 6 times slower, 10/11 at 3 times slower (brightness check cannot tell lit edges there; check changed after a result). Winding edge passed by the lead. Ends after 45.1, 63.4, 60.4 s.
 - 1991 Toy on the installed page: own check 29/29, touch 23/23; panel, claims, impatient visitor to come.
 - Engineer on app_toy4, interim: about 10,670 pictures, 0 late, none left out; 245 requests a pass, all inside the copy. Forgeries in app/ has no "What's going on here?" yet (comes with app_for3).
+
+- 01 Jan 01:35, lead's round: two red lines found in chains that run on past a failure. Attractors crown-check 8 of 9 (words against the dial, 01:24), Chaos Game y28 choose 13 of 14 (phone, fern hardly seen right after going in). Both sent back for the cause before any install. Pushed 4429ac8 (1991 Toy screen, board reports).
+
+- Attractors, 01 Jan 01:37 (reported): crown-check's red line was the test (expected six old sentences, app_att5 has five on purpose; all five true). Two more red lines: away 9/10 was the PAGE (first sentence of the tree gone after 4.6 s, needs 5.1; now 6.3), rain 4/5 the test (pairs may fly up to 20 s). Mended page: told, words, away, rain, left, sayings, crown-check, page to be repeated before the install.
+
+- **Toy, board round 4: art director PASS** (01 Jan 01:46), all three points mended. Wishes: maze opens on scraps (was a clean square spiral), the cut comes more than 8 s after the press (aim 3), "slightly to one side" in the old crowded picture, Small waves over a single ring gives one huge plate. So far 3 PASS (rival, explorer, art director), 1 NOT YET (referee, two sentences).
+- Chaos Game y28, live alone: 0 late, 2 left out of 15,603 (limit 2), at 0 and 179.7 s as on y22, cause unknown. Magnets: wonder 18/18, 2 of 2 faults; one button not still within 8 s in a fault run, being measured.
+
+- Toy set 5, 01 Jan 01:47: stills of the new cut sentence passed by the lead (1280, 390). Built: sentence by what the cut did, flat sand sentence, LIFE afresh (22 of 38), long link with percentage, caption and "Stop all waves" after Cut a wave, shifted cut on the clean wave (49 % different after 8 s, was about 1). Added from the art director: cut within 3 s, maze from a tidy moment, Small waves afresh over one or two waves. Suites running, not installed.
+
+- **Toy, board round 4: engineer PASS** (01 Jan 01:54): 10,669 pictures, 0 late, 0 left out. Wishes: on the phone with the explanation open two "Pause" buttons, and a caption against the gold piece. Now 4 PASS, 1 NOT YET (referee), passer-by to come.
+- 1991 Toy on the installed page: own 29/29, touch 23/23, panel 30/30, claims 5/6 (known LIFE), impatient visitor queued.
+
+- **Toy, board round 4 complete (01 Jan 01:56): passer-by PASS.** 5 PASS, 1 NOT YET (referee). Passer-by looks away at 50.5 to 52 s and leaves at 58 to 60 s: bare sand, no words. Lead puts this above all other wishes for set 5: yellow wave at about 49 s, mazes at about 56 s, no second without movement; "Cut a wave" cut within 3 s is a must too (named by two).
+
+- **1991 Toy screen finished** (01 Jan 02:02): impatient visitor 8/8 on the installed page; 30 files as installed. Four of six 1991 screens in app/. Toy set 5 must keep both changed files (rules1991.js, world.js; already in work8).
+- Two "Pause" on the phone with the explanation open: only Toy and Chaos Game; small engine change, set after World 1's present one.
+
+- Chaos Game y28, 01 Jan 02:04: the red line in choose is the test's yardstick (eye still drawing back in 1 of 4 runs of each set), not the new eye: 9.61 % in all eight runs; rows of stills seen by the lead. Check changed after a result: middle of five pictures, plus a fixed 7 % for the first. live_far still to run, then install.
+- Magnets, offers with the panel closed: 16 of 16 in time; test found no long-crossing weight (searched only part of the bed), mended, repeated.
+
+- Forgeries app_for3, **live run 1 of 3** (01 Jan 02:06, own log): 1 late, 0 left out of 10,485, 27/27, opening included. Keeps the limit of 2.
+- Mandelbrot: wheel 21/21 with 2 of 2 faults, neck's faults 3 of 3 caught.
+- Attractors, mended page: told 11/11, words 9/9, away 10/10, rain 6/6, left 7/7, sayings 10/10.
+- Toy set 5, row of stills 47 to 66 s: maze passed by the lead; the two waves not yet (four in the picture, striped, and the meeting cut away).

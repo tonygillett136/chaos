@@ -494,7 +494,7 @@ So the pinch stays under the lead's 3.9, and does not reach the wished-for 2: th
 
 **The opening is passed by the lead (31 December), both sizes, third try as it stands in the copy.** The shadow under the buttons at 1.5 and 1.9 s on the wide screen is left. A film of 0 to 8 s follows, for the movement itself.
 
-**For the brief:** `crown-check.mjs` accepts six sentences on the dial where the older words stand (the two heights are said twice), five where the newer ones do. All must be true either way.
+**For the brief:** `crown-check.mjs` accepts six sentences on the dial where the older words stand (the two heights are said twice), five where the newer ones do. All must be true either way. (1 January: it told old from new by whether the two-line sentence was the same in both places. Since the last change of words that is so in the new ones too, so it waited for a sixth sentence that is left out on purpose and failed, though all five were true. It now asks for the exact sentences in their exact order, for either copy.)
 
 **`src/worlds/attractors/x1991/shell91.js` is not ours and is in use:** Mandelbrot's 1991 screen loads it. An install of this world must neither touch nor remove it, and `after-install.mjs` opens that screen as well as our own page.
 
@@ -539,3 +539,8 @@ The new check judges what the lying sand's shadow *adds* to the same page withou
 Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to be run in its new form. **Caution:** this check sees only that shadow. Level stripes of any other origin need an eye.
 
 **"Try a tiny change" answers sooner (1 January).** Measured by the visitor's clock without stills, which hold the page up (they alone made the phone view look slow). Words and dotted line .01 s after the press, two grains 2.3 s, wide and on the phone. The line is drawn 1.8 times as strong until the grains start, because the old sand still falls across it. Pressed while another rule holds, the old sand has to fall first; it falls 1.4 times as fast then, and no other change of rule is touched: line 2.1 s, grains 2.9 s after 14, 99.96 and 350. Two tries before that did nothing: the haste sat on a path the button does not take, and then clearing the air took it back. The sentence speaks of the line before it is there, so `first-grain.mjs` asks that it stands 3 s longer (3.3 s at the least, after 350). Limits: words .3, line 1, grains 3 s; after a change of rule the line may take 2.5 s, agreed with the lead.
+
+**The tree's first sentence was cut short (1 January).** Found by `away.mjs`: in this set it ended with the dial at 60, 4.6 s after the press, 76 letters that need 5.1. What it says stays true all the way up, so the dial no longer ends it: 6.3 s, as in app_att4.
+
+**`rain.mjs` waits longer (1 January).** Changed after a result: two grains that start at any place fly until they part, and the test gave them 8.5 s. By the 64-bit model 13.5% of 3000 pairs fly longer, the longest 20 s; now they get 33. A planted pair that never parts has to be noticed.
+**A chain stops at its first red line (1 January).** Two failures (rain, away) had stood unread in the long chain while it went on. Each ticket now ends the chain when its code is not 0, and the copy's checksum is taken again before every ticket.

@@ -16,10 +16,14 @@ Not on the page yet. "Crowding" and "from front to back" are then no longer used
 | The show, the next small wave is in view | Your turn. Try to cut a small wave from front to back. | Your turn. Try to cut a small wave in two along its path. |
 | After "Watch the small waves travel." | These small waves travel on their own. Try cutting one from front to back. | These small waves travel on their own. Try cutting one in two along its path. |
 | The visitor cut a small wave | If you cut a small wave from front to back, both halves can survive. | If you cut a small wave in two along its path, both halves can survive. |
-| The show, after the strong push | All the sand has rested, so a new wave can cross it unbroken. | The sand is flat again, so a new wave can cross it unbroken. |
+| The show, after the strong push | All the sand has rested, so a new wave can cross it unbroken. | Two new waves move across the sand and disappear where they meet. |
 | Name of the number g | crowding | holding back |
 | Help for g | How much waves hold each other back. At high values only small waves survive. | How strongly raised sand holds back the sand around it. At high values only small waves survive. |
 | Help for "range" | How far crowding reaches. Higher values make the small waves larger. At crowding 0 it does nothing. | How far the holding back reaches. Higher values make the small waves larger. If holding back is 0, it does nothing. |
+| A rule chosen while the sand is flat | Everything stopped under this rule, so a new pattern has started. | The sand was flat, so a new pattern has started. |
+| Small waves chosen while only one or two long waves are on the sand | (none) | There were too few waves for this rule, so a new pattern has started. |
+| A long link, from one second on | (none) | Running the pattern again from the beginning. ${p}% done. |
+| "Cut a wave" from the explanation page | (none) | When a wave is cut, both ends curl up. |
 
 ### What a cut did (set 5, about two seconds after it)
 
@@ -33,6 +37,7 @@ These replace "If you cut a small wave in two along its path, both halves can su
 | Long wave, only while the gap is really open (a long gap stays open for some seconds, a straight cut by hand closes within about a second) | You cut a wave. Watch what the two ends do. |
 | Small wave, both halves survive | unchanged: Both halves have survived, so there are two small waves instead of one. |
 | Small wave, the halves grow together | The two halves have grown together again. Try another cut. |
+| Small wave, only shaved: less than a quarter came off and is gone | That did not cut the wave. Drag all the way across it. |
 | Small wave, one half is left | Only one of the two halves has survived. Try another cut. |
 | Small wave, neither is left | Neither half has survived. Try cutting another small wave. |
 
