@@ -2813,3 +2813,48 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 10:08: Mandelbrot: one gate for both ways through the dark (at most one begins a second, the last wish is kept), words closed; browser ticket queued on exactly these files.
 
 - 01 Jan 10:13: Mandelbrot: 200 falls repeated on the corrected test, passed (200 of 200 with an edge; 2 of 49 over black early, 2 allowed; 0 of 151 elsewhere; on the edge to 1e-22), three planted faults caught (8, 60 and 8 falls), 206 presses all end at something. Browser tickets left, then the quiet run.
+
+- 01 Jan 10:14: **1991 Lorenz: +40 ms is out** (D seven times, then T, 47.2 ms: 1.10 %, once in 31 min for .4 s); +50 ms is the candidate (same case .58 %, never over), remaining cases being counted, strip to the lead before the install. Tables over 40,000 steps done: 41 ms 1.19, 51 ms .77, 61 ms .69, 81 ms .31 %.
+
+- 01 Jan 10:15: 1991 Lorenz: lead has looked at the strips, +50 ms (16 to 17 steps a second against 93 and 139) accepted if all cases pass. Found while deciding: the program's Faster key would undo it; a floor at the clean delay is now a condition for the install, and the same question goes to the other five 1991 screens. Later: slow down by palette, if the original colours are clean at a faster pace.
+
+- 01 Jan 10:15: Magnets, final files in the browser: offers 8 of 8 (wait 15.1, 15, 15 s), touch group one 99 clean. Three findings of 'every press answers' decided for the next set (an earlier weight's sentence replaces the pair's; 'friction' and 'edge' silent 4.5 s after 'Show whole map'; Zoom out and Show all without effect).
+
+- 01 Jan 10:16: 1991 Lorenz, two corrections by its builder from the code: Faster cannot undo the delay (above 'A fast PC of 1991' the page shows at most one picture per 220 ms already), so no floor is built; T, L, F, V fall under the same rule. +40 ms still fails without T (47.2 ms, 1.10 %, once). app/ today, D seven times at 27.2 ms: 1.54 % after 10,000 steps, 2.3 s over in all.
+
+- 01 Jan 10:17: **Engineer, modern worlds, first 10 s with nothing pressed, and panels every .5 s** (light, 13 px / 1 degree / joint): **Mandelbrot 82.6 / 47.2 / 6 with nothing pressed (opening flight over ridges)**; Chaos Game 19.2 / 4.9 / 2 (panels 23.9 / 2.3 / 4); Attractors 2.3 / .5 / 0 (panels 14.5 / 4.5 / 1); Forgeries .02 / 0 / 0 (panels 36.3 / 13.5 / 4, old file); World 1 void (counter read before drawing). Forgeries' small mend in app/ since 10:15:24 (world.js 7a84756a2100).
+- 01 Jan 10:17: Lead: user warned off Mandelbrot and Chaos Game; Mandelbrot's flight to be stopped in app/ at once, then clean speeds measured, set 3 waits; Chaos Game's y31 waits for the cause; engineer counts World 1's show first. Limit under a moving camera fixed: joint 2, 1 % at 1 degree.
+
+- 01 Jan 10:18: 1991 Lorenz at +50 ms, so far .69 % (D seven times, 20,000 steps) and .42 % (opening, 10,000); Faster check 35 clean, planted caught. Faster elsewhere: Chaos Game, Forgeries, Magnets under the 220 ms rule or no such key; Mandelbrot's still colours and Toy need their own count at the faster speeds.
+
+- 01 Jan 10:18: **Modern Toy: the slide beside the panel mended in app/ 10:18:14** (stage.js b86d86999891): chip, eight cases of 30 s, picture only: joined patch 0, joint 0. Slide takes about 4 s on the desk. Gate for the paper itself in a separate copy, whole-page count comes. Set 5: one camera rule written; Swimmers pushed again and again 98 to 1.87 % at 60 px/s, not enough yet.
+
+- 01 Jan 10:18: Mandelbrot: standing page for app/ built (no flight in the show, presses, Zoom out and 'Show me' through the dark), check at the head of the line. Wheel, fingers, + and - not measured; page stays off limits after the install.
+
+- 01 Jan 10:19: **Modern Toy's show clean by the engineer** (whole show, even clock, stage.js f637fd4f327f): red 4.69 to 0 %, light .02 %, joint 1. Released to the user. Third limit under a moving camera, proposed by the engineer and taken: at 13 px, at most 25 % of any third-by-third window with three flashes in a second (nothing pressed: Mandelbrot 100 %, Chaos Game 93.6 %).
+
+- 01 Jan 10:19: Chaos Game: y34 = y31 + hold and gate (58 checks) + Pause mend (134); flash count with one cause held still at a time goes now with --safety (worst moment of app/ at about 4 s, falling sand suspected, inferred).
+
+- 01 Jan 10:20: Engineer: Attractors, nothing pressed, 10 s (from about 15 s after opening): joint 0, .52 % at 1 degree, fullest window 19.4 % (limit 25): within all three, whole show to come. Third limit backed by a source (Fisher 2022, searched not read whole): patterns over a quarter of the screen are restricted, to and fro is worse than gliding. REPORT.md begun.
+
+- 01 Jan 10:20: Magnets: touch groups one (99) and three (92) clean; group two red, the page's fault: 'Play' 12 px narrower than 'Pause', so a second press near the map button's edge let a weight go. Mended (one css rule), group two repeats. Install also waits for the engineer's flash count of the whole show.
+
+- 01 Jan 10:21: Attractors: hold, gate, Pause, slow press and grain buttons in the set, without a browser presses 50, hold 37, planted old behaviour caught. Small mend for app/ (bench.js c3c8680c8586, show.js 455502e5be05) approved after one browser check with the flash counter.
+
+- 01 Jan 10:25: Modern Toy, page with its paper (chip): 'e' every .2 s joint 3, .1 s 6, 'More' every .15 s 3, every .31 s 2 (the limit), held 0; gate being tested for app/. Set 5: Swimmers pushed again and again .02 % by model (eye waits 1.5 s while the sand falls), Push stays on; full list of pushes, keys and rules running.
+
+- 01 Jan 10:25: 1991 Lorenz, D seven times over 40,000 steps: app/ now (27.2 ms) 1.67 %, 11 times, 5.9 s in 18 min; +40 ms 1.10 % once; **+50 ms .69 %, never**. Opening display .42 % after 20,000; other Attractors displays at most .23 % so far.
+
+- 01 Jan 10:25: Mandelbrot, standing page: first check 5 of 8, not installed. Real old fault found: with 'calm' (reduced motion) Zoom out after a press went deeper (.0131 to 1.1e-8); mended there and in set 3. Repeat at the head of the line; flight speeds 1 to 1/8 halving a second after it.
+
+- 01 Jan 10:27: **Magnets' own show is over the limits too** (engineer, app/, 110 s, nothing pressed): 99 to 110 s, flight into the striped map, 19.8 % at 1 degree, joint 5, window 100 %; 64 to 67 s two weights over the map 1.9 % and 29 %; 7 s 1.04 %. User warned off the whole page. Flight comes out of app/ at once as a small mend; the new set waits. Shared mend to be measured for Magnets, Mandelbrot and Chaos Game: speed, camera blur over .2 to .4 s, stripes as their mean while they pass.
+
+- 01 Jan 10:31: Magnets: new set counted too, same flight, 14.4 to 20.1 % at 1 degree, joint 6: new ground changes nothing. Small mend for app/: all flights become jumps through the dark (lead: at most one a second, keys at most two jumps a second); counts over 150 s, a deep fall and + held before the install. The weight itself at 7 s (1.04 %) and two weights at 64 to 67 s (1.9 %, window 29 %) stay for now, inferred cause: the swinging weight seen close. Wheel and fingers still to be measured.
+
+- 01 Jan 10:31: Attractors, small mend, 'More' every .5 s: joint 1, .87 % at 1 degree, but fullest window 34.2 % (limit 25; app/ today 77): seconds 0, 1, 4, 5, perhaps the show's own flying sand (inferred). May go in when its page test is clean; then the whole show with nothing pressed is counted.
+
+- 01 Jan 10:31: Mandelbrot, standing page: repeat 7 of 8; Zoom out mended; .196 % of the dots tremble in the standing picture (own limit .1, not raised). Goes in if the flash counter is clean on 20 s of it.
+
+- 01 Jan 10:32: 1991 Lorenz at +50 ms: both displays done over 40,000 steps, .69 % each, never over. With N .15 and .13 % so far; other displays at most .23 % (46 settings). Engineer agrees to the install when the rest is through.
+
+- 01 Jan 10:33: **Modern Attractors, panel mend in app/ 10:32:48** (bench.js c3c8680c8586, show.js 455502e5be05): page test 9 of 9 with real mouse and keys; Enter held opens once (old page: 90 changes in 3 s). 'More' every .5 s still 34.2 % in the fullest window (limit 25). Whole show being counted, app/ by the engineer, the set by its builder.

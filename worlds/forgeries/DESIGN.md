@@ -395,3 +395,18 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **The same as a small mend** for `world.js` as it stands in `app/` lies ready, and goes in only on the lead's word.
 - **The gate** (lead, 1 January, 10:06): "More" opens or shuts at most every .3 s, by button or Escape, and a key held down does nothing more (`makeGate`). The test has 62 checks; planted: `flaps` (no gate) and `repeats` (held keys count). Both changes are in my copy and in the small mend.
 - **"A new river" was wrong in the first stills.** In a wide flat bed the way the water would take jumps from side to side without any change that matters: even 1.5 s of rain got "a new river", and lines lay in a valley where it had not rained. Now a line counts only where the sand has changed by more than .006 (by itself it changes .005 at most), and a silver one only where it has become lower. "Deeper" begins at .012.
+- **The small mend went into `app/` on 1 January at 10:15:24** (lead): `world.js` only, sum 7a84756a2100. Before it, 11 of 11 in a real browser with real keys. In the first try the picture set off twice when the explanation opened: my test had not waited until it was back in its place. The engineer counted the old behaviour at 10:08 to 10:10:38: "More" 19.8 % in blocks, the explanation 36.3 %.
+- **Length of the shore** (referee). With the explanation open nobody saw a figure, for it stood only under More. Now the sentence over the picture says it, with the length measured before, and stays as long as the line does. `shows.mjs` was green because it read the program's note. It now reads the line as a visitor can see it (`SCREEN` in `kit.mjs`: shown, inside the window, covered by nothing), and so does the list.
+- **"Measure a rougher shore" shows the visitor's own hills,** so its length can be compared with the one before.
+- **No hill stands by itself** on the opening's dry sand (`tops.mjs`, six pattern numbers): as the land lies, the tops lie almost all on the edges of the picture. But seen without the slope of the land, what is moved is a rounded rise on 48 of 60 pattern numbers of the smoothest sand and on 23 of 60 at slider 6 (`shape.mjs`). So neither "hill" nor "ridge" fits every land; the page says "one hilltop" (lead, 1 January; the words are closed with that), which fits both. The line of the old place is thinner and darker.
+- **Cost, fixed from now on** (lead, 1 January, in place of "1 ms more than the last copy"): at most 12 ms while it rains, 9 ms at release. Not yet timed on this copy.
+- **The 10 + 9 left-out pictures** of one live run before `app_for3` stay without a cause and are to be named in every brief until one is found.
+
+
+## Which place "hilltop" moves (1 January 2027, 10:39)
+
+- **Ordered by the lead, after the editor's remark:** the highest real top, higher than everything within the line's radius (.07) as the land lies. First in the middle half, then wider, up to .15 from the edge.
+- **Chosen here:** where no real top is in view, the place on a crest from which the sand falls most on the whole, the land's general slope taken out. A crest in view comes before a hidden top.
+- **Counted in the model, 60 pattern numbers each:** a real top on 31 of the smoothest sands, 54 at slider 6, 60 at slider 10. In view from the usual eye and lit at the top on all 180.
+- **The opening land has none,** even within half the radius: its dunes are crests that run on uphill. What is moved there is a piece of a crest. Whether the word stays "hilltop" is with the lead.
+- Not yet seen in a picture. It is in the working copy only.

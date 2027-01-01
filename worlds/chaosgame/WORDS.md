@@ -149,3 +149,4 @@ Words used throughout: **sand**, **grain**, **jump**, **rule**, **plant** (or **
 |---|---|---|
 | Game with another shape | A single grain again, this time for a different shape. | Now a single grain draws a different shape. |
 | A press where there is no part | There is no part here to zoom into. | You cannot zoom in here. |
+| Slower or Faster during Pause | (nothing) | The new speed starts when you press Play. |

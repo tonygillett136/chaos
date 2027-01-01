@@ -158,12 +158,12 @@ On the whole page a **river** is a channel that drains at least 1/20 of the land
 |---|---|
 | Before any second rain, while the valleys fill (about 2 s) | The river valleys are smoothed away. |
 | One drop left out, rain begins | The same rain falls again, but with one drop missing. |
-| "Move one hill", while the hill moves and the rain begins | One hill is moved a little, and then the same rain falls again. |
+| "Move one hilltop", while it moves and the rain begins | One hilltop is moved a little, and then the same rain falls again. |
 | The two lines that begin with "Calculating" | Delete. Nothing is calculated beforehand any more. |
 | Just as many drops elsewhere, rain begins | The same number of drops falls again, but in different places. |
 | Result, just as many drops elsewhere | Only the sentence from the next table. What was done has already been said when the rain began. |
 | Result, one drop left out | One drop of ${drops} was left out. (Or: A different drop was left out this time.) Then the sentence from the next table. |
-| Result, one hill moved | One hill was moved a little. Then the sentence from the next table. |
+| Result, one hilltop moved | One hilltop was moved a little. Then the sentence from the next table. |
 | After the result, if all rivers and streams of the earlier rain are drawn in gold and less than 1% moved | The gold lines are the rivers and streams of the earlier rain, and the few silver ones are new. (If nothing at all is drawn in silver: The gold lines are the rivers and streams of the earlier rain.) |
 | After the result, if only what differs is drawn | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
 | After the result, if nothing moved (the picture then shows the rivers and streams in gold) | The gold lines are the rivers and streams, which ran in the same places both times. |
@@ -197,8 +197,8 @@ R is the share of the rivers that moved, S the share of the smaller streams, in 
 | Its tooltip | The same number and dimension always give the same dry sand. | The same pattern number and fractal dimension always give the same hills before the rain. |
 | Button | Different sand | Different hills |
 | Caption after it | The sand has changed. The same rain falls on it. | These are different hills, and they get the same rain. |
-| Button | (none) | Move one hill |
-| Note, one hill moved | (none) | The hill was moved by about 2% of the width of the sand. |
+| Button | Move one hill | Move one hilltop |
+| Note, one hilltop moved | The hill was moved by about 2% of the width of the sand. | The hilltop was moved by about 2% of the width of the sand. |
 | Note, dry, 2.00 asked for | The dry sand is smooth. | unchanged |
 | Note, dry, 2.01 to 2.05 asked for (the page makes 2.00) | The dry sand is smooth. | You asked for ${q}, but the page makes smooth sand for any number below 2.06. |
 | Note, dry, 2.06 or more asked for, measured under 2 | The dry sand is smooth. | You asked for ${q}. The sand is a little rough, but too little for our way of measuring to show. |
@@ -227,7 +227,7 @@ Not on the page yet. These lines replace the present ones only when the builder 
 |---|---|---|
 | The sand is made rougher and the hills stay | This sand is rougher, and it gets the same rain. | These are the same hills, now rougher, and they get the same rain. |
 | The same, smoother | (none) | These are the same hills, now smoother, and they get the same rain. |
-| Fourth press on "Move one hill", which puts the hill back | (none) | The hill is back where it was. |
+| Fourth press on "Move one hilltop", which puts it back | The hill is back where it was. | The hilltop is back where it was. |
 | "Show me" for rougher sand, when the sand is already exactly that rough | (none) | The sand is already this rough, and it gets the same rain again. |
 | 3 to 4 seconds after the visitor stops holding, if a new river was cut | (none) | Your rain has cut a new river. |
 | The same, if the sand was only cut deeper | (none) | Your rain has cut deeper into the sand. |
@@ -237,7 +237,12 @@ Not on the page yet. These lines replace the present ones only when the builder 
 | The same, if only gold lines are drawn | (none) | Gold marks rivers and streams that were there before your rain and are now gone. |
 | Button, while the sand is bent into a ball | (none) | Back to the sand |
 | Holding or tapping on the ball | (none) | You can make it rain on the sand, but not on the ball. Press “Back to the sand” first. |
-| "Measure", over the picture for 9 seconds | (none) | The same sentence as the note: Measured with a ruler 1/${n} as long as the sand is wide, the shore is ${l} times that width. |
+| "Measure", over the picture as long as the white line is there, first measurement | (none) | The same sentence as the note: Measured with a ruler 1/${n} as long as the sand is wide, the shore is ${l} times that width. |
+| The same, a shorter ruler on the same sand | (none) | With this shorter ruler, the shore is ${l} times the width of the sand. The longer ruler gave ${was}. ("gives" if the visitor has not seen that figure.) |
+| The same, a longer ruler on the same sand | (none) | With this longer ruler, the shore is ${l} times the width of the sand. The shorter ruler gave ${was}. ("gives" if the visitor has not seen that figure.) |
+| The same ruler, the same hills made rougher | (none) | On this rougher sand, the shore is ${l} times the width of the sand. Before, with the same ruler, it was ${was}. |
+| The same ruler, the same hills made smoother | (none) | On this smoother sand, the shore is ${l} times the width of the sand. Before, with the same ruler, it was ${was}. |
+| The shortest ruler, when nothing that can be compared was measured before | (none) | With this ruler, the shore is ${l} times the width of the sand. A ruler twice as long gives ${was}. |
 
 ## Questions for the builder
 1. `Drop two on a ridge`: if "a quarter apart or the best there is" gives a weak pair, the lines of `ended()` still hold.

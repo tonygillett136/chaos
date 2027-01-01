@@ -1,0 +1,39 @@
+attractors | nothing pressed | 0 presses, 0 changes of the panel in 10 s
+   picture alone: most: light 13 px 2.33 at, joint 6 at, joint 0 | light 40 px 0.52 at, joint 9 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: no panel
+attractors | more, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 14.51 at, joint 9 at, joint 0 | light 40 px 3.65 at, joint 1 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 14.47 at, joint 9 at, joint 1 | light 40 px 3.65 at, joint 1 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+attractors | ask, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 13.62 at, joint 13 at, joint 1 | light 40 px 4.51 at, joint 19 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 13.62 at, joint 13 at, joint 1 | light 40 px 4.51 at, joint 19 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+chaosgame | nothing pressed | 0 presses, 0 changes of the panel in 10 s
+   picture alone: most: light 13 px 19.16 at, joint 4 at, joint 2 | light 40 px 4.86 at, joint 4 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: no panel
+chaosgame | more, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 22.24 at, joint 14 at, joint 3 | light 40 px 1.39 at, joint 14 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 19.08 at, joint 15 at, joint 3 | light 40 px 1.39 at, joint 14 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+chaosgame | ask, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 23.88 at, joint 3 at, joint 4 | light 40 px 2.26 at, joint 11 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 20.16 at, joint 4 at, joint 3 | light 40 px 1.04 at, joint 11 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+forgeries | nothing pressed | 0 presses, 0 changes of the panel in 10 s
+   picture alone: most: light 13 px 0.02 at, joint 9 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: no panel
+forgeries | more, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 19.81 at, joint 1 at, joint 3 | light 40 px 11.98 at, joint 1 at, joint 3 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 13.97 at, joint 1 at, joint 3 | light 40 px 6.94 at, joint 1 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+forgeries | ask, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 36.25 at, joint 1 at, joint 4 | light 40 px 13.54 at, joint 1 at, joint 3 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 29.17 at, joint 1 at, joint 3 | light 40 px 7.29 at, joint 1 at, joint 3 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+mandelbrot | nothing pressed | 0 presses, 0 changes of the panel in 10 s
+   picture alone: most: light 13 px 82.56 at, joint 8 at, joint 6 | light 40 px 47.22 at, joint 8 at, joint 6 | red 13 px 0.12 at, joint 2 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: no panel
+pendulum | nothing pressed | 0 presses, 0 changes of the panel in 10 s
+   picture alone: most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: no panel
+pendulum | more, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+pendulum | ask, button every .5 s | 41 presses, 40 changes of the panel in 20 s
+   picture alone: most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 
+   with the panels: most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0 

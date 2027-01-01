@@ -26,3 +26,21 @@ page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a
 == chaosgame {"more":{"text":"More","panel":"mp-strip mp-paper 22% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 16.9
 100750_slow_chaosgame_0 | nothing pressed | 603 pictures 1280x720 14.1 ms | 0 presses, panel opened or shut 0 times
 100750_slow_chaosgame_1 | more, button every .5 s | 1202 pictures 1280x720 13.0 ms | 41 presses, panel opened or shut 40 times
+100750_slow_chaosgame_2 | ask, button every .5 s | 1203 pictures 1280x720 13.6 ms | 41 presses, panel opened or shut 40 times
+page errors [] | served engine/host.js 9088c5ea3772, engine/worlds.js 67ca948f4a55, engine/explain.js de1d42ebf819, chaosgame/world.js d18b219acbd8, chaosgame/model/state.js e1f6296bfbd4, chaosgame/picture.js bc9543927251, chaosgame/sound.js c0074b6672c9, chaosgame/words.js a2b5c9e1b3bd, chaosgame/gauge.js d0990d51ad7d, chaosgame/show.js bb8a2173a865, chaosgame/become.js 39e239485608, chaosgame/ui.js b5e5940eaead, chaosgame/stage.js a9287c38fb0d, chaosgame/borrowed.js ba4cc2fdd422, chaosgame/model/presets.js d92dbbad2a73, chaosgame/lift.js 592df205cf88, chaosgame/model/winds.js 7026957c825d, chaosgame/model/rules.js 7cfc63c29d81, chaosgame/shaders.js ff422df42573, chaosgame/model/address.js 71d748d54204, chaosgame/model/affine.js 842b01a49712, chaosgame/model/hold.js b7a4cae9a577, chaosgame/model/presets1991.js acad740d6617, chaosgame/screen91.js b5d18838cc4c, chaosgame/build.js 3a68f039ff55, chaosgame/model/game91.js b361bc8ca950, chaosgame/thumb.js a76c492a3d62, chaosgame/game.js 361a8074b373, chaosgame/style.js f7da7888214e, chaosgame/into.js 715717f2ff04, chaosgame/gpu.js 860087dfa09b, chaosgame/explain.js 32164829ebfa
+10:13:55
+
+== mandelbrot {"more":{"text":"More","panel":"md-panel md-paper 20% of the page","shut":true},"ask":{"text":"What’s going on here?","panel":"xp 22% of the page","shut":true}} load 16.3
+100750_slow_mandelbrot_0 | nothing pressed | 601 pictures 1280x720 14.1 ms | 0 presses, panel opened or shut 0 times
+[slot] stopped after 390 s
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at /Volumes/SSD1/code/research/chaos/review_board/flashing/more.mjs:11:317 {
+  log: []
+}
+
+Node.js v22.17.1
+code 124

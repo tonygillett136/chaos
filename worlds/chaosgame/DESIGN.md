@@ -428,11 +428,11 @@ The first step is what `deep_thin` calls a fault. If it is built, the check must
 
 **The checks are there.** `sight` 34 of 34 and the ordinary game at .80, as now; and in `press` no grain more than 24 pixels from the finger, 87 of 87, which then becomes a limit again.
 
-## Next set: presses during Pause
+## Presses during Pause, and panels opened in quick turn (1 January, y34)
 
-Decided by the lead on 1 January, after "Every press answers" was run without the chip. Nothing is built yet.
-
-- **Seen in the test, in the installed world and in y31 alike:** during Pause a chosen shape (small pictures, the list, "Surprise me") never arrives, thrown sand never lands, and Slower and Faster say nothing. All of it without a word.
-- **Shapes and sand:** these presses let time go on, as "Show me" does already. The button says so at once and the sound comes back.
-- **Slower and Faster:** Pause stays. The page says "The new speed starts when you press Play." The button says Play during Pause, so the sentence uses its word.
-- **The check:** `app/tests/chaosgame/states_dry.mjs`, state `paused`. These presses are red today and must turn green. Speed in that list counts as answered only when time goes on or a line is said.
+- **Seen:** a shape chosen during Pause left an empty glass without a word, in the installed world too (`evidence/pause_choose.jpg`). **Cause:** new sand was poured while time stood still.
+- **Mend:** whatever pours sand lets time go on, in one place (`pour` in `stage.js`), and so does throwing sand. That also covers an Undo, a saved shape or a link that brings a shape with another number of rules.
+- **Slower and Faster** keep the pause and say "The new speed starts when you press Play."
+- **One hold** (`engine/hold.js`): side, foot, and the room for words and dice while one grain plays wait together, so the picture sets off at most once a second. The seconds are those of the page's own pictures, not of the stage, because the arrow keys ask the stage for pictures of their own.
+- **A gate** on More and the 1991 screen: a press sooner than .3 s after the last one that counted does nothing, and a key held down counts once.
+- **Checks:** `paused.mjs` and `slide.mjs`, each with the old behaviour planted piece by piece.

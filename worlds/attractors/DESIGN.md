@@ -578,3 +578,12 @@ Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to
 
 **Size:** the bead and the marks exist already (the dots are drawn from the same list), so nothing new is asked of the chip. To be shown to the lead as stills before it is finished.
 
+## 1 January, 10:05 to 10:30: panels, Pause, slow presses, the grain buttons
+
+- **One hold, one gate** (lead). What covers the picture at the side and at the foot goes as one list through the shared `engine/hold.js`; "More" asks `makeGate` at every press and at Escape, a held key does nothing. When the page of explanation opens, "More" still goes at once, or two panels would lie over each other. The gate goes by the time the press itself carries. Tests: `hold.mjs` (37), `presses.mjs` (50). The same two changes alone, on the page as it stands in `app/`, lie ready as a small mend.
+- **Pause.** Every change of the state goes through one place in `bench.js`. There it is asked whether anything needs time; if so Pause ends before the change is shown. Three presses change no state and ask the same function themselves: a number while it is being moved, Enter on the sand, and a "Show me" (it did so before). Left alone: light, words, panels, sound, speed, a kept moment, a link, a picture, a turn of the view, "Remove them", "One step", and a press into the box of a number.
+- **A slow press** is a grain only in the flying sand. Everywhere else it counts on letting go, however long, if the finger has not moved.
+- **The grain buttons** are there only in the flying sand without a pair, "Remove them" only with a grain. No new sentence.
+- **Planted:** `pause`, `slow`, `offer`, `gate`, each caught by the check that is meant.
+- **The judge of the press list had a fault of its own** (found by reading one raw case by hand for each correction): "the tree is there" was true at the press, because the pen jumps to the edge of the new view at once. Now a tenth of the view must be poured.
+- **For the set after:** Enter does nothing outside the flying sand; a press on Hénon's sand does nothing and says nothing; "Show the small copy" within about two seconds of the simpler tree has no line for ten; an arrow on a number and then another picture within half a second: the number comes to rest afterwards and takes the page back to the sand.

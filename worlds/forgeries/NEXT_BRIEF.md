@@ -29,3 +29,5 @@ Begun 1 January 2027, 09:35. Nothing here is in `app/`; it goes in only after th
 - The rain's cost: second act timed by pass, then coarser search and light in quarters (see DESIGN.md).
 - On a phone the explanation's own Pause button follows up to .7 s late; shared file, next set of its builder.
 - On a slow machine a storm that falls again is now held to about 28 s: a live run must show that this costs no pictures where the chip keeps up.
+- **Unexplained, to be named until a cause is found:** in one of the live runs before `app_for3` 10 pictures were late and 9 left out (16 of the 19 after "Move one hill", 3 with the pit by hand).
+- **Cost limit, fixed by the lead on 1 January:** 12 ms while it rains, 9 ms at release. It no longer moves with the last copy.
