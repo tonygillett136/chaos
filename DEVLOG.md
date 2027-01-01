@@ -2937,3 +2937,51 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 11:27: Engineer: with 'calm' on, panels every .5 s clean in five worlds (Toy to come). His 1991 runs give way to the builders' blur work; 'after' counts stay first. review_board/flashing/busy.sh tells whether app/ is being counted.
 
 - 01 Jan 11:29: **Mandelbrot's second mend in app/ 11:29:44** (world.js 6262d6c6d0, bench.js d372237c8c, held.mjs 7e711851aa): wheel, fingers, + and - held, wheel over a Julia set, both panels every .5 s all within the limits in the copy (joint 2 for + and -, exactly at the limit; window at most 6.6). Same count on the installed page and the engineer's own to come; 'Two Julia sets' pressed in quick turn not counted.
+
+- 01 Jan 11:34: **Mandelbrot set 3, real page, `seconds` .3: also clean at 3.2 halvings a second** (wheel 31.8 halvings in and out 1 / 0 / 2.4, short turns 1 / 0 / 5.4; panels every .5 s 1 / 0 / 0 with the picture still sliding). 3.2 taken for the visitor's hands, opening stays at .5; whole list once more on the final files at 3.2 (- held was not really counted).
+
+- 01 Jan 11:34: Forgeries round 3, passer-by: NOT YET, narrowly: 'Drop two on a ridge' pressed in the explanation during the first rain gave no answer and no word (desktop); two long waits near the end; three odd sentences. To the builder and the editor.
+
+- 01 Jan 11:34: **Toy's band is clean on the real chip in the six hardest cases** (1 degree at most .52, all of it red; window at most 4.2; joint at most 2): light pressed into .096 round a mean that is held still.
+- **Forgeries round 3, art director: PASS, but no to the blurred flight** (sand like hair, a regular weave, sharp lines on smeared ground): lead's approval of the look withdrawn; band, softer band with little blur, and slower alone to be compared and counted; art director chooses among the clean ones. Round 3 so far: PASS explorer, rival, art director; NOT YET referee, passer-by.
+- Engineer, real held keys in app/: Mandelbrot before its mend 5.9 / 73 / joint 6; Forgeries' panels go over in the first two seconds of a single opening (1.74 / 77); Attractors M held 3.13 / 37, perhaps the show itself.
+
+- 01 Jan 11:35: Magnets: panel with gate and hold 0 / .52 / 37.7 (before 3 / 3.8 / 93), rest is the single slide, now 1.7 s with a gentle start and stop (estimate 7.3); recount and six worlds, then app/. Fingers clean in app_w3 (1 / 0 / 0). Forgeries: rivers ran dry because a hold speeds the water's clock from 14 to 170 steps a second; land now dries at a tenth while the visitor's rain falls.
+
+- 01 Jan 11:38: **Magnets' weights: eye farther off chosen (1.1 times at 7 s, 1.3 at 64 to 67 s)**, real page of app_w1, 69 s: 0 / .52 / 13.5 and 0 / .69 / 12.7 (as now 1.04 / 17.7 and 1.91 / 29.0). The running mean was cleaner (0 / 3.8) but turns the weights to glass. Two show checks follow the new view (same limit .24; hills a tenth of the window instead of a ninth, smallest .104), each to be shown failing on a planted fault. Not yet in app/.
+
+- 01 Jan 11:39: Chaos Game's small mend (shared blur, slower uncurl), real page of its copy, 24 s: 0 / 0 / 17.4; blur test 8 of 8, four of five planted faults caught (the fifth changed nothing visible; a better one is written, untried). Six worlds and two suites still out, then app/. A fine weave shows in the fast leaf at 15.5 s enlarged four times: accepted for the mend, art director to judge y35 at 2560x1440.
+
+- 01 Jan 11:41: **Fine stripes flash under a slow hand as well** (Toy, no effect, real chip: Tube 150 px/s 2 / 1.9 / 81, JAZZ 150 px/s 3 / 1.9 / 100, Ripples clean to 250). The stopgap in app/ since 11:25:57 was counted on Ripples only: JAZZ and Tube are being counted now. New rule in BUILD.md: count slowly too, and on the finest pattern.
+
+- 01 Jan 11:42: **Mandelbrot in app/ (world.js 6262d6c6d0), builder's counts: clean wherever they stand** (wheel 0 / 0 / 6.1, fingers 0 / 0 / 6.6, + and - held 2 / 0 / 0, panels 0 / 0 / 0, Two Julia sets 1 / 0 / 0, six Show me 2 / .69 / 7.8), **but not cleared:** Undo every .25 s drew one picture in 20 s (void), because the darkening is a style on the canvas that the counter does not see; + and - and all passages through the dark to be counted again with it. Wheel was counted only near the whole set: slow and fast at five finer places queued. Jump beside the panel accepted by the lead.
+
+- 01 Jan 11:43: 1991 screens: counts in blocks at 120 pictures a second clean so far: Chaos Game x1 .35 %, Magnets x1 .48 %, Toy x1/x10/x60 0, Mandelbrot with still colours x1 (60) and x60 (120) 0. **Forgeries' block count never ran** (the counter took only 16 colours and two scripts always wrote 'exit 0'; 18 logs checked again, it was the only bad one): 1991 Forgeries counts as unproven until the new count is in (planted fault: 100 % in blocks, .35 % in single places).
+
+- 01 Jan 11:45: Engineer: hand.mjs and show.mjs did not see a filter on the canvas; mended (every page frame recorded, drawn or not, with brightness and opacity; planted blink 4 a second must show), syntax checked only, not yet run. Only Mandelbrot sets a filter on its main canvas, 1991 screens included. None of the engineer's earlier Mandelbrot counts is void (filter only on undrawn frames; those runs drew every frame but for one gap of 167 ms in a passage already over). Undo was never counted. Order: Toy's panels, hand, show, Push; JAZZ and Tube; then Mandelbrot with the new scripts and a check by whole-page screenshots.
+
+- 01 Jan 11:45: **Attractors' trail, seconds 22 to 32: `seconds` .16 chosen for app/** (joint within 2, 1 degree .17, window 8.2; .1 gives .87 / 14.2). Lead looked at stills from the films: gold stands well, but dense sand becomes fibre and the trail shows as lashes and rows of dots. Accepted as a stopgap only; for set 6 quick grains drawn as short strokes, art director asked. 150 s count next.
+
+- 01 Jan 11:46: Art director on Attractors' trail (single frames, not motion): .16 right as a stopgap, not for the final set; lashes stand still in the bow over six frames; strokes wanted: unbroken, at most three grains long, bright head, random lengths, slow sand stays grains. Passed to Attractors and the Chaos Game.
+
+- 01 Jan 11:47: Magnets' flight, stills of four ways: 'path' .2 s best (straight streaks, no weave), fading mean shows a weave of dots, Toy's band turns the pale sand olive and the colours flat: out for this flight. Art director asked: 'path' or stay with the passage through the dark. A count over the stripes decides whether 'path' is possible at all.
+
+- 01 Jan 11:48: Magnets: both changed show checks fail on planted faults (eye 1.6 times as far; hills to one side; hills too small at 2.1 times), and the first now also wants the hills as large as approved within a tenth. explain.js, show.js, show.mjs go in together once the panel count and the whole show are clean. Flight over the stripes with 'path' in line.
+
+- 01 Jan 11:48: **Magnets' flight, art director: 'path' yes** (slower, about half the streak, soft start and landing, colour brought back), the dark only as fallback and for calm pages; on condition that it passes the count over the most striped flight; film before the set.
+
+- 01 Jan 11:48: **Mandelbrot set 3 copy, 3.2 halvings a second with `seconds` .3: nine cases clean on the real page** (worst: joint 1, 1 degree .17, window 4.9; opening 45 s 0 / 0 / 0). Canvas only: passages through the dark to be repeated with the page's darkening; slow hands and drags queued. One press of + went half a halving instead of one: mended, so the last list runs again on the final files.
+
+- 01 Jan 11:52: **First blur in app/: the Chaos Game's small mend installed 11:51:26** (engine/blur.js 125160e55780, engine/gpu/gpu.js 625f30acf68a, chaosgame gpu, picture, show, stage, world; tests faults.mjs, blur.mjs). Sums of the two shared files confirmed by the lead. Checks on the real app/ running; then the engineer's independent count.
+
+- 01 Jan 11:52: Magnets' panel with the 1.7 s slide: window 30.6 in second 1 (reckoned 7.3), not installed; 3.5 s in count; if that is over, the picture jumps to its new place as in Mandelbrot. Wheel at middle speed clean in app_w3. Streaks keep the patch's colour, only single dots fade. Slower flight written in app_w4, 36 of 220 show checks red there, cause open.
+
+- 01 Jan 11:52: Engineer, independent, app/: **Toy's panels clean** (both, every .5 s, 20 s, with and without calm: 0 in all three limits, joint at most 1 with the paper counted in; 11:49 to 11:51). Magnets' 'What's going on here?' with a held key .52 / 37 in the first two seconds; 'More' and M clean. Chaos Game's panels over until y35 (1.56 / 83 / joint 5, before the mend). Next: Chaos Game's show.
+
+- 01 Jan 11:53: **Forgeries' looks, real page, 67 s at the slower speeds (window / 1 degree):** no effect 98.3 / 4.17 (slower alone is not enough); band on every dot 0 / 0 but mud-coloured, out; **E, band on the relief only, each grain keeps its contrast: 63.4 / 0, over only at the ball.** C, D and a mended E queued. Visitor's fast turn 66.8 % and joint 4 even with the .3 s blur. For app/ at once: flights through the dark, panel in one step, turn by hand held to a clean speed.
+
+- 01 Jan 11:54: Magnets: arrows held clean in app_w3 (joint 2, 1 degree within 1, window 8.5). Red lines of the slower flights explained by reading: fixed waits and old speeds named in checks; but also real ones (opening's dive unfinished when its time is up, one scene 143 s against 80, landing too slow on the way out). Timetable first, and only if the striped flight passes its count. One-step panel ready as fallback.
+
+- 01 Jan 11:55: **Magnets' whole show with the farther eye is clean on the real page (app_w2, 150 s, show.js e09ff2504d9a):** joint at most 2, 1 degree at most .69 and window 13.2 (both at 64 to 67 s; no second worse), red 0. To be installed once the panel count is in and the Chaos Game's checks are through.
+
+- 01 Jan 11:58: Mandelbrot, installed page: eight slow-wheel runs void (notches under .004 halvings are dropped by the page, the view stood; trembling edges made every picture differ). Two fingers at .06 in two places and the slow wheel over a Julia set clean (0 / 0 / 0). Wheel queued again. Small fault for set 3: a very slow finger on a trackpad may move nothing.

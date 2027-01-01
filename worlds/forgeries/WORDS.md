@@ -14,7 +14,7 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | 13 s, channels form | The channels that draw more water grow. | The channels that collect more water grow into rivers. |
 | 20.5 s, valleys | Nobody drew these valleys. Water did. | The rain carved these river valleys. |
 | 31 s, two drops on a ridge | Two drops, let go side by side. | Two drops start side by side on top of a ridge. |
-| 40 s, the silver drop is still running; rivers and hill are known to be true | Almost the same start. Two different rivers. | The two drops started side by side and are now in different rivers, with a hill between them. |
+| 40 s, the silver drop is still running; rivers and hill are known to be true | Almost the same start. Two different rivers. | The two drops started side by side and are now on different sides of a hill. |
 | 40 s, only rivers is true | Almost the same start. Two different rivers. | The two drops started side by side and are now in different rivers. |
 | 40 s, the rivers test is not true or not known | (same) | The two drops started side by side and are now far apart. (Only if they are at least a quarter of the width apart. Otherwise no line.) |
 | 47 s, the sand becomes a ball | The same land, bent into a ball. | The same sand is bent into a ball, and a sea is added. |
@@ -36,13 +36,13 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | No other ridge was found, because the good ones have been used | (none) | There is no other ridge here that would send two drops different ways. Let it rain more, then try again. |
 | Slider or button gives rougher sand | Rougher sand, the same rule. | This sand is rougher. The same rain falls on it. |
 | "Different sand" | New sand. The same rain falls on it. | The sand has changed. The same rain falls on it. |
-| Pressed while it still rains | Let the rain finish first. | Please wait until the rain stops. |
+| Pressed while it still rains | Let the rain finish first. | The rain has to stop first. |
 | "Leave out one drop" pressed, until the rain starts | (none) | Calculating the same rain with one drop missing, which can take several seconds. |
 | "Different rain" pressed, until the rain starts | (none) | Calculating different rain, which can take several seconds. |
 | One drop left out, rain running again | The same rain again, without drop ${k}. | The same rain falls again, but with one drop missing. |
 | Same number of drops elsewhere, rain running | As many drops, each somewhere else. | Just as many drops fall, but in different places. |
 | After the comparison with one drop left out | Two drops on a ridge do. Press Nearest ridge. | Two drops on a ridge can end up far apart. To see it, press Drop two on a ridge. |
-| Offer at the end of a comparison | Two drops on a ridge? Press Nearest ridge. | To see where two neighbouring drops go, press Drop two on a ridge. |
+| Offer at the end of a comparison | Two drops on a ridge? Press Nearest ridge. | Press Drop two on a ridge and watch where the two drops go. |
 | Link opened, or a state is made again | Making this land again, step by step. | Running the rain again to bring these hills and rivers back. |
 | Undo, Redo | Undone. / Done again. | For screen readers only: Undone. / Redone. |
 | Saved | Kept. It is in the list. | Shared words: Saved to the list until you close the page. |
@@ -56,7 +56,7 @@ Use the topmost line whose condition is known to be true.
 
 | Condition | New words |
 |---|---|
-| `rivers` and `hill` are true | The two drops started side by side and ended up in different rivers, with a hill between them. |
+| `rivers` and `hill` are true | The two drops started side by side and ended up on different sides of a hill. |
 | `rivers` is true | The two drops started side by side and ended up in different rivers. |
 | Both followed the same river to the same place (known) | Both drops followed the same river to the same place. |
 | They parted, and exactly one stopped in a hollow | The two drops went different ways, and one of them stopped in a hollow. |
@@ -162,33 +162,35 @@ On the whole page a **river** is a channel that drains at least 1/20 of the land
 | The two lines that begin with "Calculating" | Delete. Nothing is calculated beforehand any more. |
 | Just as many drops elsewhere, rain begins | The same number of drops falls again, but in different places. |
 | Result, just as many drops elsewhere | Only the sentence from the next table. What was done has already been said when the rain began. |
-| Result, one drop left out | One drop of ${drops} was left out. (Or: A different drop was left out this time.) Then the sentence from the next table. |
+| Result, one drop left out | One drop of ${drops} was missing. (Or: A different drop was missing this time.) Then the sentence from the next table. |
 | Result, one crest moved | One crest was moved a little. Then the sentence from the next table. |
 | With the result (before it from the next set on), if all rivers and streams of the earlier rain are drawn in gold and less than 1% moved | The gold lines are the rivers and streams of the earlier rain, and the few silver ones are new. (If nothing at all is drawn in silver: The gold lines are the rivers and streams of the earlier rain.) |
-| With the result (before it from the next set on), if only what differs is drawn | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
-| With the result (before it from the next set on), if nothing moved (the picture then shows the rivers and streams in gold) | The gold lines are the rivers and streams, which ran in the same places both times. |
+| With the result (before it from the next set on), if only what differs is drawn | The earlier rain ran along the gold lines, and this rain along the silver ones. |
+| With the result (before it from the next set on), if nothing moved (the picture then shows the rivers and streams in gold) | The gold lines are the rivers and streams. |
 
-R is the share of the rivers that moved, S the share of the smaller streams, in percent. Take the first row that is true. ${S} is a whole number. If S is under 1 in the last two rows, say only "Some of the rivers moved." or "Many of the rivers moved."
+R is the share of the rivers that moved, S the share of the smaller streams, in percent. N is S rounded to a whole number. Take the first row that is true.
+
+${share} is, by N: 1 to 9 "about N in 100"; 10 to 44 and 55 to 94 "about n in 10", where n is N / 10 rounded; 45 to 54 "about half"; 95 or more "nearly all". If S is under 1 in the last two rows, say only "Some of the rivers moved." or "Many of the rivers moved."
 
 | R | S | New words |
 |---|---|---|
-| under 0.05 | under 0.05 | The rivers and the smaller streams stayed where they were. |
-| under 0.05 | 0.05 to under 1 | The rivers stayed where they were, and less than 1% of the smaller streams moved. |
-| under 0.05 | 1 to under 5 | The rivers stayed where they were, and only about ${S}% of the smaller streams moved. |
-| under 0.05 | 5 or more | The rivers stayed where they were, but about ${S}% of the smaller streams moved. |
-| up to 25 | under 1 | Most of the rivers and nearly all of the smaller streams stayed where they were. |
-| up to 25 | 1 to under 5 | Most of the rivers stayed where they were, and only about ${S}% of the smaller streams moved. |
-| up to 25 | 5 or more | Most of the rivers stayed where they were, but about ${S}% of the smaller streams moved. |
-| over 25, under 50 | any | Some of the rivers moved, and so did about ${S}% of the smaller streams. |
-| 50 or more | any | Many of the rivers moved, and so did about ${S}% of the smaller streams. |
+| under 0.05 | under 0.05 | The rivers and the smaller streams stayed in place. |
+| under 0.05 | 0.05 to under 1 | The rivers stayed in place, and fewer than 1 in 100 of the smaller streams moved. |
+| under 0.05 | 1 or more, N up to 4 | The rivers stayed in place, and only ${share} of the smaller streams moved. |
+| under 0.05 | N 5 or more | The rivers stayed in place, but ${share} of the smaller streams moved. |
+| up to 25 | under 1 | Most of the rivers and nearly all of the smaller streams stayed in place. |
+| up to 25 | 1 or more, N up to 4 | Most of the rivers stayed in place, and only ${share} of the smaller streams moved. |
+| up to 25 | N 5 or more | Most of the rivers stayed in place, but ${share} of the smaller streams moved. |
+| over 25, under 50 | 1 or more | Some of the rivers moved, and so did ${share} of the smaller streams. |
+| 50 or more | 1 or more | Many of the rivers moved, and so did ${share} of the smaller streams. |
 
 ### Under More
 
 | Where | Present words | New words |
 |---|---|---|
-| Note, something moved | Gold lines show where the rivers ran before. Silver lines show where they ran this time. | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
+| Note, something moved | Gold lines show where the rivers ran before. Silver lines show where they ran this time. | The earlier rain ran along the gold lines, and this rain along the silver ones. |
 | Note, less than 1% moved, all of the earlier rain drawn in gold | (none) | The same sentence as the caption: The gold lines are the rivers and streams of the earlier rain, and the few silver ones are new. |
-| Note, nothing moved | The gold lines are the rivers, which ran in the same places both times. | The gold lines are the rivers and streams, which ran in the same places both times. |
+| Note, nothing moved | The gold lines are the rivers, which ran in the same places both times. | The gold lines are the rivers and streams. |
 | Marks on the scale | wanted, dry, close, far | asked for, measured dry, small details, large shapes |
 | Marks that meet | (none) | Joined with "and", in that order: asked for and measured dry / small details and large shapes. Three: measured dry, small details and large shapes. If the words do not fit, leave them out, because the note says it. |
 | Number field for the dimension | Set dimension | Fractal dimension |
@@ -232,7 +234,7 @@ Not on the page yet. These lines replace the present ones only when the builder 
 | 3 to 4 seconds after the visitor stops holding, if a new river was cut | (none) | Your rain has cut a new river. |
 | The same, if the sand was only cut deeper | (none) | Your rain has cut deeper into the sand. |
 | The same, if hardly anything changed | (none) | Your rain has hardly changed the sand. |
-| Under More, after one of those three, if both gold and silver lines are drawn (only what moved is drawn) | (none) | Only the rivers and streams that moved are marked, in gold for the earlier rain and in silver for this one. |
+| Under More, after one of those three, if both gold and silver lines are drawn (only what moved is drawn) | (none) | The earlier rain ran along the gold lines, and this rain along the silver ones. |
 | The same, if only silver lines are drawn | (none) | Silver marks rivers and streams that were not there before your rain. |
 | The same, if only gold lines are drawn | (none) | Gold marks rivers and streams that were there before your rain and are now gone. |
 | Button, while the sand is bent into a ball | (none) | Back to the sand |

@@ -138,4 +138,8 @@ export const FAULTS = {
   ref_pace: ['game.js', 'one = 2 + .15', 'one = 6 + .15', 'the first jumps are too fast to follow', 'referee', 'one grain'],
   line_catches_phone: ['style.js', '.mp-line{bottom:calc(var(--b) + 60px);font-size:19px}', '.mp-line{bottom:calc(var(--b) + 60px);font-size:19px;pointer-events:auto}', 'on a phone a press on the caption does nothing', 'hand', ''],
   hand_own: ['stage.js', ' && !game.byShow, stands', ', stands', 'Undo does not end a game shown while the page played its own', 'hands', ''],
+  blur_off: ['picture.js', 'seconds: BLUR }', 'seconds: 0 }', 'no blur while the sand flies', 'blur', 'softer'],
+  blur_calm: ['picture.js', '!calm && is !== was', 'is !== was', 'a calm page is blurred when it changes', 'blur', 'calm'],
+  blur_saved: ['world.js', 'sharp: true', 'now: performance.now() / 1000', 'a saved picture is blurred', 'blur', 'saved'],
+  blur_view: ['gpu.js', 'viewFormats: extra.viewFormats ?? []', 'viewFormats: []', 'the glass stands still and only the chip says so', 'blur', 'chip'],
 };

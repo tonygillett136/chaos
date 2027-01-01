@@ -39,7 +39,7 @@ export const world = {
     return {
       ready: Promise.resolve(), get picture() { return picture; },
       frame(dt) { if (gone || !picture) return; owed += dt; if (away < 2) fitCanvas(); /* a canvas that takes a new size is empty until it is drawn on: so only when this picture will be drawn */ const f = stage.frame(dt); // time and the hand never wait
-      picture.words(f); if (away < 2) { picture.show(f); if (wanted) { const done = wanted; wanted = null; canvas.toBlob(done, 'image/png'); } seen++; ease(owed); owed = 0; const mine = turn, back = () => { if (mine === turn) away--; }; away++; picture.done().then(back, back); } // never more than two pictures waiting for the chip
+      picture.words(f); if (away < 2) { if (wanted) { const done = wanted; wanted = null; picture.show({ ...f, sharp: true }); canvas.toBlob(done, 'image/png'); } /* a picture to keep is drawn sharp, and the one to be seen over it */ picture.show({ ...f, now: performance.now() / 1000, calm }); seen++; ease(owed); owed = 0; const mine = turn, back = () => { if (mine === turn) away--; }; away++; picture.done().then(back, back); } // never more than two pictures waiting for the chip
       speak(); ui.tick(); sound.tick(stage.hear); },
       quiet(v) { ui.mp.classList.toggle('dim', !!v); sound.veil('quiet', !!v); }, openLink(text) { return store.fromLink(text); }, furnish, leave() { sound.disable(); return null; },
       dispose() { if (gone) return; gone = true; scope.abort(); stage.dispose(); ui.dispose(); sound.dispose(); picture?.dispose(); picture = null; },

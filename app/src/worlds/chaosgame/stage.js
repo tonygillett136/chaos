@@ -95,7 +95,7 @@ export function createStage({ store, picture, size, calm = false, on = () => {} 
   function frame(dt) {
     { const [W, H] = size(), k = calm ? 1 : 1 - Math.exp(-5 * Math.min(.1, Math.max(0, dt))), a = Math.min(.5, inset[1] / H), c = Math.min(.66, (inset[0] + inset[2]) / W), e = (inset[0] - inset[2]) / W; raised += (a - raised) * k; head += (Math.min(.4, over / H) - head) * k; aside += (c - aside) * k; askew += (e - askew) * k; if (Math.abs(a - raised) + Math.abs(c - aside) + Math.abs(e - askew) < 1e-4) { raised = a; aside = c; askew = e; } }
     playItself(); stroll(); if (game && game.state !== 'melt') return hopping(Math.min(.1, Math.max(0, dt)));
-    dt = Math.min(.1, Math.max(0, dt)); const go = paused ? 0 : dt * speed; if (!calm) t += go;
+    dt = Math.min(.1, Math.max(0, dt)); const go = paused ? 0 : dt * speed; if (!calm) t += go * (mode === 'show' ? S.pace(t) : 1);
     if (grip) { const o = grip.g.to(grip.want()); shown = o.rule; grip.miss = o.miss; idle = 0; } else idle += go;
     if (after && t >= after.at) soon(); if (road.length !== store.state.into.length && !after && !trip && !next && !game && mode !== 'show') follow(true);
     if (pulled) { if (!grip) pulled = null; else { const k = S.ease(0, 1, (performance.now() - pulled.t) / 450), { a, b } = pulled; grip.at([a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]); if (k >= 1) { const { up } = pulled; pulled = null; if (up) api.up(true); } } }

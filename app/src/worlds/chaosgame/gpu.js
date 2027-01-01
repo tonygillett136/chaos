@@ -40,7 +40,7 @@ export function toolkit(device, errors) {
     },
     layout: (kinds, stage = 'draw') => device.createBindGroupLayout({ entries: kinds.map((k, i) => entry(k, i, stage)) }),
     group: (layout, items) => device.createBindGroup({ layout, entries: items.map((resource, binding) => ({ binding, resource: resource instanceof GPUBuffer ? { buffer: resource } : resource })) }),
-    texture: (width, height, format, usage, extra = {}) => device.createTexture({ size: [width, height, extra.layers ?? 1], mipLevelCount: extra.mips ?? 1, format, usage }),
+    texture: (width, height, format, usage, extra = {}) => device.createTexture({ size: [width, height, extra.layers ?? 1], mipLevelCount: extra.mips ?? 1, format, usage, viewFormats: extra.viewFormats ?? [] }),
     buffer: (size, usage) => device.createBuffer({ size, usage }),
     async compute(label, code, layouts, constants) {
       const module = await kit.shader(label, code);

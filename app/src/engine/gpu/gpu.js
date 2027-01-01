@@ -48,7 +48,7 @@ export function createScope(device, errors = []) {
     },
     layout: (kinds, stage = 'draw') => device.createBindGroupLayout({ entries: kinds.map((k, i) => entry(k, i, stage)) }),
     group: (layout, items) => device.createBindGroup({ layout, entries: items.map((resource, binding) => ({ binding, resource: resource instanceof GPUBuffer ? { buffer: resource } : resource })) }),
-    texture: (width, height, format, usage, extra = {}) => hold(() => device.createTexture({ size: [width, height, extra.layers ?? 1], mipLevelCount: extra.mips ?? 1, format, usage })),
+    texture: (width, height, format, usage, extra = {}) => hold(() => device.createTexture({ size: [width, height, extra.layers ?? 1], mipLevelCount: extra.mips ?? 1, format, usage, viewFormats: extra.viewFormats ?? [] })),
     buffer: (size, usage) => hold(() => device.createBuffer({ size, usage })),
     sampler: what => device.createSampler(what), queries: (type, count) => hold(() => device.createQuerySet({ type, count })),
     async compute(label, code, layouts, constants) {

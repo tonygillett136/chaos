@@ -53,6 +53,8 @@ export function look(t) {
 }
 /** The first grains are in the air already when the page opens. */
 export const HEAD = 1.35;
+/** How fast the show's own clock goes: two thirds as fast while the leaf uncurls, where its many small curls pass over each other. Words, eye and sand keep step, for they all read this clock. */
+export const pace = t => 1 - ease(14.35, 14.85, t) * ease(18.35, 17.85, t) / 3;
 export const moment = s => { const t = s + HEAD; return { rule: rule(t), lift: lift(t), grains: GRAINS, t, look: look(t) }; };
 /** What has been shaken off, lying about: thickest round the foot and thinning out; and a small mound where the stalk goes in. */
 export function drift(n = SPENT) {
