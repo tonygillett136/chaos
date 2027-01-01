@@ -1,4 +1,4 @@
-import { HASH, FULL, FINISH as END, SIFT as SIFTS, MELT as MELTS, BED_BLUR, GRAIN, JITTER } from './borrowed.js';
+import { IN_BAND } from '../../engine/band.js'; import { HASH, FULL, FINISH as END, SIFT as SIFTS, MELT as MELTS, TONE, BED_BLUR, GRAIN, JITTER } from './borrowed.js';
 // Lamp space: x and y across the light, z towards the lamp. GX boxes a side hold the dust; SN by SN texels hold its shadow.
 export const GX = 128, SN = 512, GROUP = 256, DRIFT = 768, RIPPLE = 1024, TILE = 2048, MOST = 2 ** 21 - 1;  // a grain's number has 21 bits, its depth 11
 const U = /* wgsl */`
@@ -15,7 +15,8 @@ struct U { pig: array<vec4f, 4>,  // red, blue, gold, bare
   pinch: vec4f, cut: vec4f,       // the present pinch: middle and size; the way its colours are cut, and how far it has come
   loose: vec4f, box: vec4f,
   sand: vec4f,                    // how far the bed is a table of sand (0 to 1); over how long a pinch is let go, model units; 1: the dust is drawn as a cord; the share of its grains that need be drawn
-  hand: vec4f, seat: vec4f, deck: vec4f };   // deck: how far the dust hangs to the right; how much deeper sand must lie before its height gives out; how much larger, less one, and how much higher a falling grain's place must be read since the shape was drawn at another size
+  hand: vec4f, seat: vec4f, deck: vec4f, hush: vec4f };   // deck: how far the dust hangs to the right; how much deeper sand must lie before its height gives out; how much larger, less one, and how much higher a falling grain's place must be read since the shape was drawn at another size
+     // hush: how far the light is held in a narrow band while a hand moves the picture quickly (engine/band.js)
      // seat: how far back the dust hangs; 1: threads and beads are placed in the room, not in the model; while the dial turns, a number that changes with each picture; how wide a breath moves a grain, model units
                   // the hand that smooths the bed: how far it has come, whether it is there; the share of a young pinch that is counted for its shadow; the share of the old dust that stays standing    // box: the middle of lamp space, and how many times denser its cells are counted than the widest box's
                  // places for threads and beads; how much of the resting dust may rise into the pinch; half the drift's width; how much of the old drift stays
@@ -218,4 +219,9 @@ fn shadowAt(q: vec3f) -> f32 { let c = toLamp(q); if (any(c.xy <= vec2f(.002)) |
   let col = alb * (SUN * fl * front * lit + SKY * u.lamp.w * open * (.6 + .4 * n.y) + WARM * open + vec3f(1., .72, .48) * .42 * open * max(.4 - n.y, 0.)) + mix(alb * alb, alb * .4, .5) * SUN * through;
   return vec4f(min(col, vec3f(30.)), t);
 }`;
-export const FINISH = U + FULL + END, SIFT = U + FULL + SIFTS, MELT = U + FULL + MELTS;
+// The mean light of the finished picture, for the band: taken from the boxes of SIFT, smoothed a little from picture to picture, and left standing while the band is on.
+export const MEAN = U + TONE + /* wgsl */`
+@group(0) @binding(1) var a: texture_2d<f32>; @group(0) @binding(2) var b: texture_2d<f32>; @group(0) @binding(3) var<storage, read_write> mean: array<f32>;
+@compute @workgroup_size(1) fn main() { let size = vec2f(textureDimensions(a)); var sum = 0.; for (var y = 0; y < 27; y++) { for (var x = 0; x < 48; x++) { let q = (vec2f(f32(x), f32(y)) + .5) / vec2f(48., 27.); let i = vec2i(q * size); sum += dot(shown(textureLoad(a, i, 0).rgb + textureLoad(b, i, 0).rgb, q), vec3f(.2126, .7152, .0722)); } }
+  let now = sum / 1296.; mean[0] = select(mix(mean[0], now, .12), now, mean[0] <= 0.); }`;
+export const FINISH = U + FULL + IN_BAND + END, SIFT = U + FULL + SIFTS, MELT = U + FULL + MELTS;

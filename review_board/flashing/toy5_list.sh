@@ -15,6 +15,8 @@ for q in Tube JAZZ Hodge; do go toy5_wipe_$q "DRAW=1 SECS=28 PATTERN=$q FAR=1,.3
 go toy5_wipe_real "export DRAW=1 REAL=1 READY=19 SECS=28 FAR=.35; for q in Tube JAZZ; do PATTERN=\$q $H 'wipe 15'; done"
 for q in Tube JAZZ Ripples; do go toy5_strokes_$q "DRAW=1 REAL=1 SECS=20 PATTERN=$q FAR=.35,1 $H strokes"; done
 for q in Tube JAZZ Ripples Hodge; do go toy5_draw_$q "DRAW=1 SECS=22 PATTERN=$q FAR=1,.35 $H 'draw 15'; DRAW=1 REAL=1 SECS=22 PATTERN=$q FAR=.35 $H 'draw 15'"; done
+for q in Ripples Tube; do go toy5_slowturns_$q "SLOW=1 SECS=12 PATTERN=$q FAR=1,.35 $H slow"; done
+go toy5_slowturns_real "SLOW=1 REAL=1 READY=19 SECS=12 PATTERN=Ripples FAR=1 $H 'arrows,notches,fingers,drag'; SLOW=1 REAL=1 READY=31 SECS=12 PATTERN=Ripples FAR=1 $H arrows"
 go toy5_show "COPY=app EVEN=1 GIVEUP=300 node show.mjs toy 120"
 go toy5_panels "node more.mjs slow toy"
 for q in Ripples Hodge Eat NLUKY Tube; do go toy5_showme_$q "SECS=20 CHOICES=ask PATTERN=$q $H"; done

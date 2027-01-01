@@ -38,9 +38,10 @@ struct Two { @location(0) a: vec4f, @location(1) b: vec4f };
   for (var y = -4; y <= 4; y++) { for (var x = -4; x <= 4; x++) { let d = length(vec2f(f32(x), f32(y))); if (d > 4.3) { continue; } let t = clamp(q + vec2i(x, y), vec2i(0), top); r += textureLoad(rest, t, 0) * exp(-d * d / 3.); let e = textureLoad(veil, t, 0); if (e.a <= 0.) { continue; }
     let h = textureLoad(how, t, 0); let wide = max(h.x * .25, .75); let k = (1. - smoothstep(.55, 1.15, d / wide)) / (2.27 * wide * wide); c += e * k; z += h.y * e.a * k; w += e.a * k; } }
   return Two(c, vec4f(r.rgb / max(r.a, 1e-4), select(99., z / max(w, 1e-5), w > 1e-5))); }`;
-export const FINISH = SOFT + /* wgsl */`
-@group(0) @binding(1) var a: texture_2d<f32>; @group(0) @binding(2) var veil: texture_2d<f32>; @group(0) @binding(3) var rest: texture_2d<f32>; @group(0) @binding(4) var s: sampler;
-fn tone(x: vec3f) -> vec3f { return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), vec3f(0), vec3f(1)); }
+export const TONE = /* wgsl */`fn tone(x: vec3f) -> vec3f { return clamp((x * (2.51 * x + .03)) / (x * (2.43 * x + .59) + .14), vec3f(0), vec3f(1)); }
+fn shown(c: vec3f, q: vec2f) -> vec3f { return tone(c * u.look.x * (1. - .32 * pow(length((q - vec2f(.46, .45)) * vec2f(1.1, 1.)), 2.2))); }`;
+export const FINISH = TONE + SOFT + /* wgsl */`
+@group(0) @binding(1) var a: texture_2d<f32>; @group(0) @binding(2) var veil: texture_2d<f32>; @group(0) @binding(3) var rest: texture_2d<f32>; @group(0) @binding(4) var s: sampler; @group(0) @binding(5) var<storage, read> mean: array<f32>;
 fn at(q: vec2i) -> vec4f { return textureLoad(a, clamp(q, vec2i(0), vec2i(u.view.xy) - 1), 0); }
 // a pixel softened over its own spot, pixel by pixel: this grows from nothing, as a lens does, where the veil cannot be thinner than its boxes. What is sharper than its distance from here stays out, and the weights are divided by their sum.
 fn near(i: vec2i, m: vec4f, c: vec3f) -> vec3f { let r = min(blurAt(m.a), 9. * u.view.y / 1440.); if (m.a <= 0. || r < .4) { return c; } var s = vec4f(c, 1.);
@@ -51,6 +52,6 @@ fn near(i: vec2i, m: vec4f, c: vec3f) -> vec3f { let r = min(blurAt(m.a), 9. * u
   if (u.look2.y > 0.) { c = near(i, m, c); let k4 = vec2f(textureDimensions(veil)) * 4.; let w = v.xy / k4; let f = textureSampleLevel(veil, s, w, 0.); let g = textureSampleLevel(rest, s, w, 0.); let k = share(m); let T = clamp(f.a * 1.06, 0., 1.); let v = f.rgb / max(f.a, 1e-4);
     // the sharp part of this pixel and the soft part of its own sheet make one whole; only what is wanting then is filled with what lies behind. What the veil has beyond that lies in front of it.
     let own = min(T, k); c = c * (1. - k) + v * own + g.rgb * (k - own); let front = select(1. - smoothstep(.04, .16, g.a - m.a), 1., m.a <= 0.); c = mix(c, v, (T - own) / max(1. - own, 1e-4) * front); }
-  c = tone(c * u.look.x * (1. - .32 * pow(length((q - vec2f(.46, .45)) * vec2f(1.1, 1.)), 2.2)));
+  c = shown(c, q); if (u.hush.x > 0.) { c = inBand(c, mean[0], u.hush.x); }
   let g = select(1.055 * pow(c, vec3f(1. / 2.4)) - .055, 12.92 * c, c < vec3f(.0031308)); return vec4f(g + (h2(vec2u(v.xy)).x - .5) / 255., 1);
 }`;

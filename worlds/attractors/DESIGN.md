@@ -587,3 +587,25 @@ Worked out on the kept pictures of the earlier run; `rim.mjs` itself is still to
 - **Planted:** `pause`, `slow`, `offer`, `gate`, each caught by the check that is meant.
 - **The judge of the press list had a fault of its own** (found by reading one raw case by hand for each correction): "the tree is there" was true at the press, because the pen jumps to the edge of the new view at once. Now a tenth of the view must be poured.
 - **For the set after:** Enter does nothing outside the flying sand; a press on Hénon's sand does nothing and says nothing; "Show the small copy" within about two seconds of the simpler tree has no line for ten; an arrow on a number and then another picture within half a second: the number comes to rest afterwards and takes the page back to the sand.
+
+## Flashing: the trail and the band (1 January, in app/ at 12:00:25 and 17:29:06)
+
+**What was wrong.** When the eye flies close over lying sand, bright and dark grains pass the same place several times a second. The limits are in `worlds/BUILD.md`. Figures below are: fullest window / share of 1 degree patches / joint count.
+
+**The trail** (`picture.js`, .16 in the shared blur, which is a time constant of .08 s). 150 s of the untouched show on an even clock, 9,010 pictures: 9.0 % / .17 % / 0, red 0. The patches of 13 px reached .98 % at second 20, close to their limit of 1 %, so runs on the real clock have to confirm it. The whole browser list had not been run before this install.
+
+**The trail alone did not cover the hand:** arrow held 96.7 % / 26.2 % / 4, fast drag 93.8 / 28.1 / 3, dial fast 92.2 / 16.8 / 3, middle drag 55.4 / 4.0 / 2. The other 18 cases were inside.
+
+**The band** (`engine/band.js`). While the picture moves fast under the hand, its light is drawn towards the mean of the whole picture, and it comes back by itself. Worst after it: even clock 13.0 / 0 / 1 (arrow held), 10.1 / .52 / 0 (keys, fast turn); real clock 9.7 / .17 / 2 (thin sheets, 250 px/s). Red 0. Single odd pictures, up to 5.6 % on the real clock, show a thin sheet edge on with the band nearly off. Not counted: the hand with "less motion".
+
+**Decision: a stopgap.** The sand pales under a fast hand. Set 6 is to keep it clear.
+
+**A speed limit must not swallow movement.** The first cap on the free turn (60 degrees a second) threw the rest of each step away: 20 quick presses turned 142 degrees instead of 615. Now the way still to go is kept (362). `reach.mjs` checks it against app_att5: 13 of 13; the version with the fault 7 of 13.
+
+**Strokes in place of grains: rejected by the art director.** The shorter ones also flashed more: 18.6 / 1.39 at .05.
+
+**`combos.mjs` changed after a result, for the brief.** It went red, 0 of 5, "More is not as set". It presses More quickly several times, and since 10:32 More takes no second press within .3 s. It now presses until More is as wanted: 5 of 5 on the band's copy and on app/ before the install. That the gate was the cause is read from the code; the old test was not run on app/.
+
+**Cost of the band.** The first three runs were red in one of three measures (last second of the closing look .34 ms dearer, limit .3). Rule fixed before measuring again: six more runs, half in the other order, all nine count. Middles: tree .02, last second .05, dearest second .06 ms dearer.
+
+**Set 6, decided with the art director:** no trail and no strokes. Sand and eye go slower first; then, if needed, less difference between neighbouring grains of the broad band, at most half. The gold bow, its loose grains and the band's edge keep their full contrast. Hues stay. If it loses what makes it special, pictures go to the lead instead of forcing it under the limit.

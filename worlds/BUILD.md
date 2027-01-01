@@ -176,3 +176,9 @@ For a small flash mend in app/ the order may be: before the install every test w
 **Open the page once first (1 January, 15:49).** Every script that waits for the chip first opens its page once: not ready within 15 s, it prints the error and stops. In Mandelbrot a page that never started (one name used twice, which the syntax check does not see) held a turn for 300 s.
 
 - 1 Jan 16:51: **Hand counts also with "less motion".** Every world counts its worst hand cases (drag, wheel, fingers, keys; close in and from the opening view) once more as a visitor who asks for less motion, on the frozen files. Reason: in The Chaos Game a pulled leaf flips between two shapes only there. What is cleared is cleared for ordinary motion unless the log says otherwise.
+
+- 1 Jan 17:29: **Imports first.** Before a copy is queued for the chip: `node tools/imports.mjs <root of the copy>` (no browser; exit 1 and the missing name). The syntax check does not see a name that another file no longer has; such a page never starts and has cost a place of 44 minutes.
+
+- 1 Jan 17:33: **Slow to and fro belongs to every hand list.** One turn every half second, about 100 to 130 px/s, over the same place: arrows, + and −, wheel one notch, two fingers, drag (and drawing where there is drawing). Found in Toy: the light was held only from 220 px/s, and our cases were either steady or quick. At least the arrows and the drag also on the real clock. Without it a hand is not cleared.
+
+- 1 Jan 17:34: **A hand case must show that it did something.** Every case logs how far the picture moved (or the view before and after); if nothing moved, it counts as not run, not as clean. And the list starts from what the page itself asks for (clicking, in Mandelbrot), not from a general list. Found in Mandelbrot: side arrows do nothing there, two clean counts were empty, and clicking was missing.

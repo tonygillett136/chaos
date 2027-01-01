@@ -3572,3 +3572,52 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 17:03: Toy set 5, frozen files: all 21 hand cases on Tube from the normal view clean (13 px at most .17, window 3.3, red 0, no darks). Close in and half way for Tube, JAZZ, Ripples in the line.
 
 - 01 Jan 17:06: **Mandelbrot app/, two fingers the same way again and again: clean in all six cases** (13 px at most .35, window 3.3; two cases outwards from the opening view prove nothing, view already widest). Before clearing: Julia set (separate name) and the deep busy place. Fault of feel: eight quick spreads in 4.3 s go only from 7.0 to 4.83 and stop with the fingers; to be mended in set 3.
+
+- 01 Jan 17:09: Lead on Forgeries' evening stills: **eye over the sand seen on the page** (without the cover flat blocks fill the picture, with it dunes and a river); 15.5 % light at 16 s accepted as light under the hand, but the gold goes olive: colour to be given back at the same luminance. Attractors' cost runs on the chip alone since about 17:08.
+
+- 01 Jan 17:09: Mandelbrot set 3 (world.js be6088562aa8) keeps what two fingers ask for and plays it out after the last lift, at most 8 halvings, under 3 s: eight quick spreads now reach as far as eight slow ones (.0274 wide). kept.mjs 13/13 without the chip; fingers.mjs for the page written, not run. Flash counts must include the time after the lift.
+
+- 01 Jan 17:12: Art director: Forgeries' gold at low light yes (half the shift in the shade if cheap), 15.5 % is the floor, eye over the sand yes; wants the gold once from the page, then the flash count with red.
+
+- 01 Jan 17:13: Forgeries' colour at low light accepted by art director (shade brown again) and lead, as a still worked out, not from the page. Open: by reckoning the still's view keeps 38.5 % in an ordinary drag, while the land at 16 s failed at 20 %; lead asks for the lamp's choice on the four red recordings before any count. Light after a fast drag back within about 3 s wanted (now about 4).
+
+- 01 Jan 17:15: **Forgeries' lamp checked on the four red recordings of 16 s:** it goes to 15.5 % in every second; redrawn window 8.9 / 7.6 / 10.2 / 9.2 at 150 / 220 / 300 / 500 px/s (recorded at 20 %: 74.7 / 77.1 / 72.9 / 59.4; control at 20 % gives the same figures). The still was the other side of the land (builder's mistake in the turn). Weak spot: very close at turn 0.00 the lamp reckons too low (31 to 33 % light). Reckoned, not counted; counts released, with that view and the land after the rain.
+
+- 01 Jan 17:16: Forgeries' evening colour open again (art director and lead): judged on the darker side; to be decided on the bright view at 15.5 % from the page.
+
+- 01 Jan 17:17: Magnets: 4 of 60 scenes counted, all clean (round two, four and unequal: joint 0, 1 degree .17, window 5.2, 13 px .56).
+
+- 01 Jan 17:21: Chaos Game y48 not frozen: with less motion a held g (single grain on and off) gives 1 degree 1.04 %, 13 px 1.49 to 1.89; everything else there 0. Mended in y50 (picture stands completely while changes come within .7 s), steady.mjs 26/26, six planted faults caught, one new check loosened after its first run. In the line: y50 with less motion and quick presses; stills and eight openings on y50.
+
+- 01 Jan 17:22: Mandelbrot app/, two fingers by turns inside a Julia set clean (13 px at most .06, rest 0, even and real clock), from the opening size only. Spreading inwards there added. Nothing cleared yet; next the deep busy place.
+
+- 01 Jan 17:23: Mandelbrot set 3, wheel-with-keys ticket void: page did not start (a renamed export missing in model/hand.js, unseen by the syntax check). Mended; import check without a browser now before every copy, to become tools/imports.mjs for all.
+
+- 01 Jan 17:23: **Toy set 5, first red on the frozen files, NO INSTALL:** Ripples, normal view, left and right arrow by turns every .5 s, real clock: 1 degree 1.04 % (limit 1), window 10.1, 13 px .89; only 519 of about 720 pictures drawn. Same kind of case on app/ was all 0 at 16:11 (engineer, 20 s, real clock); builder repeats his case on app/ three times first, arrows closed for Tony until then. Page suites: touch stopped after 16 of 23 checks (1 red), seen 22/23. Clean: show 100 s, twelve Show me, watching five patterns, nine other hand cases on Ripples.
+- 01 Jan 17:23: Forgeries: bright views are now rested 6 s before each case; light starts to rise in the last .5 s before the land stands (300 px/s 2.9 s, 500 3.2, 800 3.7 to full light, dry), to be counted apart; .98 % patch belonged to 500 px/s.
+
+- 01 Jan 17:23: Engineer, from Mandelbrot's code, not counted: with less motion the view inside a Julia set jumps to its goal in one picture without a speed limit; zooming there with less motion stays closed (his ticket at the end of the list, set 3's builder told). Julia set from close by: two tickets behind the deep busy place.
+
+- 01 Jan 17:24: Load 15 to 21 at 17:24 from another session on this computer (a different project, left alone); real-clock runs log the load from now on, Toy's arrow case on app/ and set 5 to be taken by turns in one ticket.
+
+- 01 Jan 17:25: Lead: engineer counts only the map of Mandelbrot on today's app/ (deep busy place, then one ticket wheel, arrow, + and - by turns); Julia sets and less motion stay closed there and are counted on set 3, whose view moves up to 25 times as fast and goes on after the lift, so nothing counted today carries over.
+
+- 01 Jan 17:25: If Mandelbrot's map is cleared on app/, to be left alone by name: 'Two Julia sets' (under the picture), 'Show its Julia set' and 'Compare two Julia sets' (More), all of 'Pictures from 1991', the 1991 screen; plus the three untrue sentences to be named. Read from the code by engineer and builder, buttons to be printed by the map ticket.
+
+- 01 Jan 17:29: **Attractors installed 17:29:06** (band.js ed7050234cb9 new in engine/; borrowed 51cf9da9419f, picture 0ebedaee1d34, pipes 1acc3fc9a2b2, shaders 0a9e4756a5e1, show 2810c4341de1, tour 4bb4b02915b0; served = disk checked by the lead). Cost over nine runs each: tree .02, closing look's last second .05, dearest .06 ms dearer (limit .3). NOT cleared; engineer's list next, page check and doors, real-clock counts to come.
+
+- 01 Jan 17:30: Magnets app_w7: touch 80/81 (+, -, zoom button and no keys green; the red is a new check of the builder's that looked too early, queued again), mounds six 27/27. Third recording of the 60 running.
+
+- 01 Jan 17:31: **Forgeries: evening colour on the bright view from the page accepted by the lead** (p16_red_155.png; art director to answer). **Ball turned by hand over the limit at 150 px/s: window 30.4** (100: 23.6, 200: 24.5, 250: 21.9, 500: 9.4, arrow 17.2; no dimming there until now). Ball to dim to 55 % under the hand (redrawn about 16 to 17), 50 % if not enough. app/ has the same ball, closed anyway.
+
+- 01 Jan 17:32: Art director on Forgeries' page stills: yes once the large lit slopes shift a little from olive to ochre and the pale bluish specks lower left are gone (guess: palest grains taken for water); both before the counts, one new still. Ball at 55 % yes if land, sea and room dim together, not under 40 % unseen.
+
+- 01 Jan 17:33: Toy's red arrow run: not the dropped pictures (red seconds had 60 each); one wave edge goes to and fro over the same column, six swings in a second; likely cause (not proven): in Ripples the light is held only from 220 px/s, here about 127. Trial: held from 70 px/s for 1.2 s after each turn. Lead added slow to and fro with drag, wheel and fingers, also on app/. Even clock on Ripples: ten cases under the limits.
+
+- 01 Jan 17:33: Tony asked to avoid slow to and fro with wheel and two fingers in Ripples too, until counted on app/ at that pace; engineer's clearance of arrows by turns suspended (they had counted 330 ms, the red case is 500 ms on the frozen set).
+
+- 01 Jan 17:33: Engineer: + and − by turns in Toy was only counted at .33 s, so suspended at the slow pace too. Gap in the method (no slow to and fro over one place): new rule in BUILD.md for all worlds; Attractors' list extended, Mandelbrot's map to get it before any clearance.
+
+- 01 Jan 17:34: Engineer: two Mandelbrot counts with side arrows were empty (the keys do nothing there), withdrawn; clicking, the first thing that page asks for, was never counted. Extra ticket after the map: slow + −, notches, fingers, clicks every .5 s, click and up arrow by turns (the last two on the real clock). Map not cleared before it. Rule in BUILD.md: a case must log that the picture moved.
+
+- 01 Jan 17:35: Round: all seven working, 20 measurements waiting for the chip, load 20, 12 GB free. Chaos Game's two y50 tickets running. Pushed after a scan.
