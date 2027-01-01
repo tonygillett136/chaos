@@ -3053,3 +3053,21 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 12:39: **Mandelbrot's mend: all three rounds clean** (round two on the real clock): two Julia sets 1/0/0, worst c = i 1/.17/3.0 in all three; explanation page in paper colour joint at most 2, else 0. Not installed: page tests and the run of all six Show me with a press every 7 s still wait.
 
 - 01 Jan 12:40: **Forgeries' flashing mend in app/ since 12:39:31** (world.js 40e7eb59e62f, show.js 0326c78866ec): page tests 26/26, 14/14, 79/79; panels every .5 and 1.2 s and Enter held 0; Planet, Map, Sand by turns .25, .5, 1.1 s 0, joint 1, blacks at least 1.00 s apart; highest hand case 7.6. Not counted: phone, arrows, + and -, flashing during Show me, the dark at 114 s. Mandelbrot and Toy next to the engineer.
+
+- 01 Jan 12:41: **Mandelbrot set 3, opening film judged by the lead:** the journey stays (far spirals, a small hole that turns out to be the whole set again), the .3 s blur does not: eight seconds of hair instead of sand, 3 to 11 s. Three looks to be counted after the mend of the installed page: A half speed with hardly any blur, B light held together without blur, C both at .35 halvings/s; clean ones to the art director.
+
+- 01 Jan 12:42: **Engineer, independent, Toy in app/ (read 12:41): clean so far.** Finger drawing fast 1/.52/15.6, middle 0/.17/6.9; wheel, pinch, keys 1/0/0; Tube normal and farthest 1/0/3.0 (provisional: not proven that the drags moved the view; camera now logged, JAZZ first). Planted blink seen in the real browser, joint 4. Left: JAZZ, show, Push, explanation page, fast drawing on the real clock. Then Chaos Game's hand, Forgeries, Attractors, World 1.
+
+- 01 Jan 12:42: **1991 screens: the builder's flash counts are complete, nothing over 1 %.** Worst joined patch: Attractors .69 (Lorenz), Magnets .58, Chaos Game .36, Forgeries .02, Mandelbrot and Toy 0. Files in app/ identical with those counted. Left: mended places91.test.mjs to install, report, doors of four worlds, the engineer's independent count.
+
+- 01 Jan 12:44: 1991, engineer's count on the real page against the builder's on the processor: agree where both have counted (Mandelbrot 0/0, Toy 0/0, Forgeries 0/.02, Chaos Game held keys 0, provisional). His joint reaches 2 in several cases, at the limit. Open on his side: Lorenz, Magnets, Chaos Game's shapes, after the modern worlds. places91.test.mjs mended and installed 12:43:40 (test only).
+
+- 01 Jan 12:44: Forgeries: the silent "Show me" of the passer-by reproduced on app_for3: the press was carried out 10.6 s later without a word; the next set's answer still to be tested on the real page. Queued for clearing app/: arrows, + and -, drags 100/150; each Show me alone and every 1.1 s; show 105 to 130 s; fast turn on the real clock.
+
+- 01 Jan 12:46: **Mandelbrot's mend clean in the run that found the fault** (six Show me, a press every 7 s: 1/0/0, before 2/1.22/18.9; + held and Two Julia sets every .7 s 0). Page tests' ticket of 12:14 thought lost, but it stood in the line all the time; queued again with --safety at 12:46.
+
+- 01 Jan 12:46: tools/slot.py: --safety now counts as 30 minutes of waiting instead of going ahead of everybody; seven --first tickets (Attractors, 1991 doors, Chaos Game, Forgeries, Mandelbrot's page tests) had stood 30 to 45 minutes without a turn. Tried with a line of its own.
+
+- 01 Jan 12:47: Toy app/: typed rule 39 and the eight worst typed rules on the chip, 9 of 9, nothing over; the rest of typed rules now in the ordinary line. Forgeries: six worlds open on app/ itself. Set 5 of Toy: JAZZ 7 of 19 by hand, keys and bench green.
+
+- 01 Jan 12:49: Forgeries app/: arrows, + and - held, drags 100/150: 0 in all, view proven to move. Left: each Show me alone and every 1.1 s, restart of the show, fast turn on the real clock. Chaos Game's --alone cost ticket put back until the art director has seen the blur; the line moves again.

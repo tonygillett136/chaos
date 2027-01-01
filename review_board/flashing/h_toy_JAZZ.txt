@@ -3,3 +3,51 @@ pattern JAZZ asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":1}
 toy load 10.8
 124021_toy_no_hand.gz | 843 differ from the one before | 844 pictures | of them not drawn 0 | real time 14.1 s, hand 1.00 times as fast as told, in the page's own time
     even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+124021_toy_pan_100.gz | 842 differ from the one before | 843 pictures | of them not drawn 0 | real time 14.1 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+124021_toy_pan_150.gz | 844 differ from the one before | 845 pictures | of them not drawn 0 | real time 14.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+124021_toy_pan_250.gz | 840 differ from the one before | 841 pictures | of them not drawn 0 | real time 14.0 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+124021_toy_pan_1000.gz | 840 differ from the one before | 841 pictures | of them not drawn 0 | real time 14.0 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+124021_toy_wheel_slow.gz | 840 differ from the one before | 841 pictures | of them not drawn 0 | real time 14.0 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+124021_toy_wheel_trickle.gz | 845 differ from the one before | 846 pictures | of them not drawn 0 | real time 14.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+   dark sheets 57 times, darkest 1 at 0.0 0.4 0.9 1.4 1.9 2.4 2.9 3.4 3.9 4.4 4.9 5.4 5.9 6.4 6.9 7.4 7.9 8.4 8.9 9.4 9.9 10.4 10.9 11.4 11.9 12.4 12.9 13.4 13.9 14.4 14.9 15.4 15.9 16.4 16.9 17.4 17.9 18.4 18.9 19.4
+124021_toy_PLANTED_brightness.gz | 555 differ from the one before | 1690 pictures | of them not drawn 845 | real time 14.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 0.0 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 171
+page errors [] | served engine/text.js b777570c700d, engine/host.js 9088c5ea3772, engine/ui/num.js 55d03cfdd4ce, engine/gpu/device.js 74a1a15cdaad, engine/gpu/keep.js df20ffe9af3b, engine/worlds.js 67ca948f4a55, engine/prepare.js 5d182a5cc272, engine/explain.js 71028b8d2677, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/picture.js 99d68485c314, toy/ui.js 15a5c9fe6557, toy/stage.js 6b677bd94700, toy/sound.js 0ed92bff9532, toy/words.js be5476b86f61, toy/replies.js b952959fb2b5, toy/style.js 527062f750d4, toy/acts.js db053714ee73, toy/model/excitable.js 5f4e187f4d43, toy/gpu.js b17b8a46b1dc, toy/borrowed.js 4bfbefec777d, toy/scene.js 29219a747ee9, toy/bench.js eb583476bee9, toy/store.js a270505949b9, toy/model/state.js 91c72e7c04ed, toy/model/rules.js fdfe3e33e426, toy/model/bed.js 8e64677c1daa, toy/model/rules1991.js 788a83e47358, toy/model/places.js 1b7941c36b1b, toy/model/measure.js a104f61c6bf0, toy/scenes.js 3addea8e1081, toy/table.js ceed54882fd2, toy/model/begin.js 7ca425482af4, engine/store.js 7851e362477e, toy/model/dice.js 812610e6a74a, toy/model/door.js 906a50485b3f, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/show/bus.js cf91632e312c, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/tiers.js 00c576c96fae, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/gpu/timing.js bcf455a43441, engine/show/travel.js f9a7011e6fbd, engine/show/camera.js 3e09c49eb788, engine/colour.js d50e428193d4, engine/wgsl/common.js cbc73f470737, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/field.js 66cba8c44422, engine/ui/plot.js a6517fd90a3e, engine/blur.js 125160e55780
+pattern JAZZ asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":1}
+farthest view, far 2.1990470841594214
+toy load 9.5
+    the hand sent the view 0 px in 14 s, far 2.20 to 2.20
+124259_toy_no_hand.gz | 841 differ from the one before | 842 pictures | of them not drawn 0 | real time 14.0 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 1543 px in 14 s, far 2.20 to 2.20
+124259_toy_pan_100.gz | 841 differ from the one before | 842 pictures | of them not drawn 0 | real time 14.0 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 2381 px in 14 s, far 2.20 to 2.20
+124259_toy_pan_150.gz | 844 differ from the one before | 845 pictures | of them not drawn 0 | real time 14.2 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 3869 px in 14 s, far 2.20 to 2.20
+124259_toy_pan_250.gz | 844 differ from the one before | 845 pictures | of them not drawn 0 | real time 14.2 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 15039 px in 14 s, far 2.20 to 2.20
+124259_toy_pan_1000.gz | 841 differ from the one before | 842 pictures | of them not drawn 0 | real time 14.5 s, hand 1.03 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 0 px in 16 s, far 1.45 to 2.20
+124259_toy_wheel_slow.gz | 843 differ from the one before | 844 pictures | of them not drawn 0 | real time 15.8 s, hand 1.13 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 0 px in 14 s, far 1.14 to 1.45
+124259_toy_wheel_trickle.gz | 845 differ from the one before | 846 pictures | of them not drawn 0 | real time 14.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    the hand sent the view 0 px in 14 s, far 1.22 to 1.22
+   dark sheets 56 times, darkest 1 at 0.2 0.7 1.2 1.7 2.2 2.7 3.2 3.7 4.2 4.7 5.2 5.7 6.2 6.7 7.2 7.7 8.2 8.7 9.2 9.7 10.2 10.7 11.2 11.7 12.2 12.7 13.2 13.7 14.2 14.7 15.2 15.7 16.2 16.7 17.2 17.7 18.2 18.7 19.2 19.7
+124259_toy_PLANTED_brightness.gz | 509 differ from the one before | 1690 pictures | of them not drawn 845 | real time 14.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 0.0 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 171
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/gpu/keep.js df20ffe9af3b, engine/worlds.js 67ca948f4a55, engine/prepare.js 5d182a5cc272, engine/ui/num.js 55d03cfdd4ce, engine/explain.js 71028b8d2677, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js 71abc643213e, toy/sim.js da7bcba2e1e9, toy/picture.js 99d68485c314, toy/ui.js 15a5c9fe6557, toy/stage.js 6b677bd94700, toy/words.js be5476b86f61, toy/sound.js 0ed92bff9532, toy/replies.js b952959fb2b5, toy/style.js 527062f750d4, toy/acts.js db053714ee73, toy/gpu.js b17b8a46b1dc, toy/borrowed.js 4bfbefec777d, toy/model/excitable.js 5f4e187f4d43, toy/scene.js 29219a747ee9, toy/bench.js eb583476bee9, toy/model/state.js 91c72e7c04ed, toy/store.js a270505949b9, toy/model/bed.js 8e64677c1daa, toy/model/rules1991.js 788a83e47358, toy/model/measure.js a104f61c6bf0, toy/model/rules.js fdfe3e33e426, toy/table.js ceed54882fd2, toy/scenes.js 3addea8e1081, toy/model/places.js 1b7941c36b1b, toy/model/begin.js 7ca425482af4, engine/store.js 7851e362477e, toy/model/door.js 906a50485b3f, toy/model/dice.js 812610e6a74a, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/bus.js cf91632e312c, engine/show/hand.js 562e199c3652, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/timing.js bcf455a43441, engine/gpu/tiers.js 00c576c96fae, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/show/camera.js 3e09c49eb788, engine/show/travel.js f9a7011e6fbd, engine/colour.js d50e428193d4, engine/ui/view.js ecec831d8eb2, engine/wgsl/common.js cbc73f470737, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/smooth.js 3f24ea6abdc5, engine/ui/plot.js a6517fd90a3e, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/field.js 66cba8c44422, engine/blur.js 125160e55780
+code 0
