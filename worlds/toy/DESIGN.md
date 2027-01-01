@@ -442,3 +442,25 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 **Known weakness in set 5: a glider has no shape.** In LIFE and its kin, cells that touch stand as one heap. A glider set by hand on an empty bed can be seen to walk, as one small hill with a coloured top, but its five cells cannot be told apart. It was the same on set 4 (`worlds/progress/tmp_toy/glider_new.png`, `glider_old.png`).
 
 **Set 6, first item, design only.** For the rules with few live cells, heaps narrow enough that touching cells stand as separate tops. Before anything is built: one still of the glider's four shapes and one of LIFE's usual opening, both with the narrower heaps, and the flash count on them, because steeper sand brings the flashing back.
+
+### Drawing in the sand, close in (1 January, afternoon and evening)
+
+**What was red.** In `app/` (set 4) drawing with a finger close in counted a 13 px patch of 12.13 % on Tube and 11.65 % on JAZZ; the limit is 1. The sand was smoothed and sprang up again under the hand.
+
+**Strokes are written once** (`model/rub.js`). Where sand is swept again, the page remembers it from the log of what was done, so Undo, Redo and a link give the same bed: no cell differed on Tube, JAZZ, Hodge and NLUKY.
+
+- Slow patterns (Ripples, Swimmers): sand swept twice within .5 s is cut again every .03 s, in at most 20 pieces.
+- Fast patterns: a place where a cell changes .25 times a second or more, measured at the beginning of the stroke. It is a number and not a list of names. The swept place stays flat while the hand goes on and 1.2 s after it. Then each cell comes back in its own generation, the edges first, over about 3 s.
+- Where a rule runs like a clock (Tube, JAZZ, Hodge, NLUKY), a cell comes back in the state its own clock would have reached.
+
+**What did not work.** Waiting a fixed time before the sand comes back; cells in random states; smooth waves; a shifted clock; sand that grows in from the sides (way B, dropped by the lead); light held still under the hand.
+
+**Counted on the real page, close in and at the normal distance.** Ten seconds of wiping and 15 s without a hand, on Tube, JAZZ and Hodge: joint at most 1, 1 degree at most .17, window at most 2.1, 13 px at most .06, red 0. Of the whole picture, 31 % beats together after the wipe on Tube and 31 % without it; on JAZZ 33 and 45, on Hodge 23 and 8. So Hodge beats a little more in step after a wide wipe. Accepted by the lead. Stills: `worlds/progress/tmp_toy/trace_strip.png`. The art director saw no fault; for set 6 he would like rounder ends and a less straight edge.
+
+### Sentences that were not always true (1 January)
+
+- **"Would soon have stopped", after choosing Eat.** Eat asks one random neighbour, so a generation without a change may be a pause and not the end. Now a bed counts as stopped only when no cell has a neighbour that could still eat it. The search ahead has 6 ms of each picture (4 before: the sentence came after 1.1 s once, and the limit is 1 s). The test allows 2 s only when the machine's load is above 8, and then says so.
+- **A cut small wave.** While the sentence waited for the eye, the cut was judged again and could be called grown together. Now the first verdict is kept, and if it stops being true the page says nothing.
+- **"Closed again" was said too early.** It was judged after 60 generations, and some cuts come apart later. Now it waits for 240. The sentence is new: "The wave is still in one piece. Drag all the way across it." Of 144 cuts, one still came apart later, at 646.
+
+**The small waves are seen from 1.2 instead of .84**, so that they stay in the picture longer. They are smaller there. Stills: `small_waves_pair.png`.

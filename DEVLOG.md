@@ -3524,3 +3524,51 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 16:40: Attractors hc: real keys 9/9, six worlds 12/12, typed numbers 28/28, sayings 10/10, tree 9/9, explore 27/27, number 9/9, jolts clean; **combos 0 of 5** ('More is not as set'), suspected the check, which presses More faster than the .3 s it has been closed for since 10:32; corrected check queued on hc and on app/ in one ticket. Then cost, then install.
 
 - 01 Jan 16:43: **Toy set 5 frozen** (stage.js d6be9138a9e2, cuts.js fe41fac2e6b2, words.js 60af1ae19793, rub.js a1e5d0d3cfa5, band.js ed7050234cb9). Drawing close in on Hodge, NLUKY, Eat, FADERS clean on the frozen files (window at most 3.3, 13 px .14). Small waves seen from 1.2 instead of .84 accepted by the lead. Running: truth suite, hand list; then page suites, typed rules, cost, install.
+
+- 01 Jan 16:43: Engineer's list for Toy set 5 written (review_board/flashing/toy5_list.sh, about 26 tickets; new drawing cases not yet run on a page). Lead: two halves; drawing, both old reds, show, panels and Show me first, then Attractors and Mandelbrot's open parts, then slow hands and the hand on the four other patterns. Truth suite on the frozen files at 45 checks without a red, still running.
+
+- 01 Jan 16:44: Order of the engineer's counts on app/: Mandelbrot two fingers (3 tickets), Attractors, Toy first half (with the hand on Ripples), Mandelbrot's rest, Toy second half. **Condition for installing Toy set 5:** builder's counts on the frozen files must first cover everything open to Tony today, table to the lead, install only on the lead's word.
+
+- 01 Jan 16:45: **Chaos Game: light under the hand .14, standing, accepted by art director and lead from stills** (.12 looks painted). Window at .14 on y42, even clock, one run each: pan 8.7, wheel 6.3, Undo 7.6, leaf 14.2, triangle 0; **over: in and out by turns 33.7, wheel turning at every notch 32.8**; less motion with a pulled leaf 24.0 and 13 px 2.06. Two faults found and mended in y44: with less motion a leaf pulled close in flips between two shapes (also in app/), entry into a leaf ran at about 600 px/s (now near 200). steady.mjs 21/21, four planted faults caught, one limit loosened after the first run. New dusk accepted once the pale strip where the wall begins is gone.
+
+- 01 Jan 16:46: Mandelbrot app/, two fingers by turns after 14 presses: all 0 (even clock), but on a picture mostly of broad sand; lead added a deep case at a busy place before clearing by name. Next: repeated spreads, Julia set.
+
+- 01 Jan 16:47: **Forgeries, land at 16 s at 20 % light far over the limit** (even clock, usual distance: window 74.7 at 150 px/s, 77.1 at 220, 72.9 at 300, 59.4 at 500; 13 px up to 17.3). Not the speed but the brightness of the lit side. Reckoned from the same recordings: 17 % light 35 to 39, 16 % 18 to 21, 15 % 0 to 2. **Lead: the rule is now the seen brightness, not one lamp number;** floor 15 %, within a gesture only down, darker views keep up to 40 %. Stills before the counts. Eye over the sand: cover tested dry on the land after each rain, never under .052; + glides on over it; nearest view .109 instead of .097; show never nearer than .166 (time as a ball left out).
+
+- 01 Jan 16:48: Mandelbrot set 3 (world.js 13efd37850e2, not frozen): sentence after a flight would never have come with less motion, mended; eight planted faults no longer hit anything, re-aimed (all 92 find one place, catching not run yet); stands.mjs rewritten for reduced motion, 10 checks. Chip tickets cut to two at a time.
+
+- 01 Jan 16:48: **Magnets: mounds three 28 of 28 on app_w7** (16:43), the count of the 60 scenes has queued itself.
+
+- 01 Jan 16:50: Attractors cost of the band: tree 10.33 against 10.30 ms, closing look 10.87 against 10.86 in their dearest seconds (pass); last second of the closing look 10.85 against 10.51, .34 dearer with a limit of .3: red. Rule set before measuring again: six more runs of each, half in swapped order, all nine count, the middle one decides at the same limit; red means no install. combos still waiting.
+
+- 01 Jan 16:51: Chaos Game, opening with less motion: y36 shows a picture after .27 s at most and then in every picture, planted fault caught. Does not explain the engineer's 4 of 8 pages empty after 1.5 s in app/; builder to find the cause before the freeze. World stays closed as a whole.
+
+- 01 Jan 16:51: **Chaos Game y44 brings both reds under the limit** (fern close in, even clock, one run): in and out by turns 33.7 to 0, wheel turning at every notch 32.8 to 2.1, drag at 300 px/s 10.9, pulled leaf 0 with a bend that really moved (1.26). Restart from rest not needed. Lead asked how far the view still travels, so that it is not clean for standing still. Less motion, opening view, leaf, triangle, Undo still running.
+
+- 01 Jan 16:51: New rule in BUILD.md: worst hand cases also with less motion, in every world (gap found by Mandelbrot's builder).
+
+- 01 Jan 16:52: **Toy set 5: whole truth suite green on the frozen files, 140 of 140** (135 on the last trial copy; new: judged_again, halves, reach). Sentence on Eat after .8 s at most (load above 8). Still to run: ten more starts of it, page suites, hand list, what is open to Tony, less motion, cost.
+
+- 01 Jan 16:53: Attractors combos clean with the corrected check, 5/5 on hc and 5/5 on app/ (44 states at five widths); cause of the old red (the .3 s gate) still a reading of the code. Install ready, waits only for the six further cost runs.
+
+- 01 Jan 16:54: Forgeries: lamp by seen brightness built (from height of land, lamp direction and eye, ten times a second; 16 dry cases never rise in a gesture, lowest 19 %, numbers provisional until the brightness measurement). Eye over sand 29/29 dry, now with rough sand (.052) and the ball (.375). Two faults found: outermost row of the land jerked the eye (left out now); after holding - for 3 s full light came back only after 5.7 s (mend written, in test).
+
+- 01 Jan 16:54: **Chaos Game y44, ordinary motion: under .7 of the window limit everywhere** (highest 11.1, Undo close in). View still answers (key .03 s, wheel .08 s; 441 px of way in 5 s for in and out by turns, was 762). **New fault with less motion:** a held i cuts through 30 leaves in 5 s (window 51.2, 1 degree 4.17); mended in y48, changes at least .7 s apart, steady.mjs 24/24, page count queued. Pulled leaf with less motion now 0. Empty glass: app/ says ready before its first, dearest picture (from the code, not proven); new set says ready after it. y48 is to be frozen, not y44.
+
+- 01 Jan 16:57: Toy set 5: sentence on Eat never later than 1 s in ten starts (load up to 21); first seven hand cases on Tube without red or darks; page suite claims 6/6. Correction: judged_again is a planted fault, not a new check; which 5 checks are new against 135 not looked up.
+
+- 01 Jan 17:00: **Mandelbrot set 3, opening flights: all three landings without flashes** (all figures 0, three runs, one real clock; world.js 13efd37850e2), sentence after 3 s. One real fault: flight 3 dived into the black for 27 s after landing with the last sentence over it; dive removed, flights change in the dark. Slowing check was wrong, corrected (nine recordings pass, abrupt stop fails). world.js now d521737e89ad, not yet run.
+
+- 01 Jan 17:00: Lead accepts from stills: Chaos Game's softer wall (softpair.png, right column), Mandelbrot's landing at 12 and 14.5 s.
+
+- 01 Jan 17:01: Art director: dusk without the strip yes; the darker wall behind a visitor's plant unseen, stills before the freeze or freeze without it. **Mandelbrot's landing: lead's yes withdrawn.** Stills at 12 and 13.3 s are smeared and the flight rests at 14.9 s, the chosen one was sharp and landed at about 17; builder to say which flight was pictured and counted.
+
+- 01 Jan 17:01: **Magnets, first 2 of 60 scenes (four, unequal) well under the limits** (even clock, one run: joint 0, 1 degree 0, window 3.3, 13 px .37, red 0). Pace: 15 min a ticket with 3 min of running; lead: four scenes a ticket, from 23:00 two waiting.
+
+- 01 Jan 17:02: Magnets, the 60: three scenes in one recording (about 315 s a turn, reckoned), 19 tickets after the waiting one instead of 28; about 22:30 at today's waiting times.
+
+- 01 Jan 17:03: **Mandelbrot: blur had come back by mistake in all three opening flights;** switched off again, a check now compares each flight's sharpness with its landed picture. The three counts with 0 belong to the blurred flights and do not count; sharp first flight so far only as a try (13 px at most .42), second and third never. Timing was no fault (clock starts 2.4 s later). Counts and stills to be repeated; if over, slower, not blurred.
+
+- 01 Jan 17:03: Toy set 5, frozen files: all 21 hand cases on Tube from the normal view clean (13 px at most .17, window 3.3, red 0, no darks). Close in and half way for Tube, JAZZ, Ripples in the line.
+
+- 01 Jan 17:06: **Mandelbrot app/, two fingers the same way again and again: clean in all six cases** (13 px at most .35, window 3.3; two cases outwards from the opening view prove nothing, view already widest). Before clearing: Julia set (separate name) and the deep busy place. Fault of feel: eight quick spreads in 4.3 s go only from 7.0 to 4.83 and stop with the fingers; to be mended in set 3.

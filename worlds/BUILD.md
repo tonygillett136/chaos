@@ -174,3 +174,5 @@ For a small flash mend in app/ the order may be: before the install every test w
 **Waiting for another job (1 January, 15:00).** Never wait with `pgrep -f` or a search of the process list for the job's name: the waiting command finds itself and waits for ever (Attractors lost half an hour). Wait on the process number or on a last line in the job's log, and look in the line once after queueing: `ps` must show the ticket.
 
 **Open the page once first (1 January, 15:49).** Every script that waits for the chip first opens its page once: not ready within 15 s, it prints the error and stops. In Mandelbrot a page that never started (one name used twice, which the syntax check does not see) held a turn for 300 s.
+
+- 1 Jan 16:51: **Hand counts also with "less motion".** Every world counts its worst hand cases (drag, wheel, fingers, keys; close in and from the opening view) once more as a visitor who asks for less motion, on the frozen files. Reason: in The Chaos Game a pulled leaf flips between two shapes only there. What is cleared is cleared for ordinary motion unless the log says otherwise.
