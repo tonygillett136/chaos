@@ -1,0 +1,90 @@
+[slot] waited 351 s
+[slot] load at the start: 5.9 7.9 8.4
+ 5:53  up 51 days,  7:58, 32 users, load averages: 5.89 7.90 8.44
+     game 1: 0 late and 1 left out (at 0.1 s) of 730 in 12.2 s, worst 16.8 ms; 62696 jumps; the eye stood back in 578 pictures, lamp up to 91
+     game 2: 0 late and 0 left out of 730 in 12.2 s, worst 16.8 ms; 62689 jumps; the eye stood back in 578 pictures, lamp up to 91
+     game 3: 0 late and 0 left out of 729 in 12.2 s, worst 16.8 ms; 62697 jumps; the eye stood back in 578 pictures, lamp up to 91
+ok   the plant was the one meant, and the press fell on the sand true mp-ground, true mp-ground, true mp-ground
+ok   in three games the eye stood back for the grain, and came home 578 pictures, 62696 jumps; 578 pictures, 62689 jumps; 578 pictures, 62697 jumps
+ok   late and left out together, in all games: at most two 0 late and 1 left out of 2189, worst 16.8 ms
+ok   in full size 2560 x 1440, 2560 x 1440, 2560 x 1440
+ok   no errors 
+5 of 5 passed (5 expected)
+load 8.9
+from 176.5 {"size":"2560x1440","frames":541,"left":0,"late":0,"lateAt":[],"chip 50/99/most":[13.2,15.3,17.3],"long":[],"errs":[]}
+  frames with over 40 KB written 0
+  dearest hand-over to done 
+      8.998 185.65 drawn script 0.8 chip 17.3 KB 23  2,3,0.731 
+      2.665 179.32 drawn script 0.5 chip 16.6 KB 23  2,3,0 
+      8.298 184.95 drawn script 0.5 chip 15.6 KB 23  2,3,0.654 
+      6.515 183.17 drawn script 0.9 chip 15.4 KB 23  2,3,0.361 
+      7.131 183.78 drawn script 0.5 chip 15.4 KB 23  2,3,0.474 
+      2.147 178.8 drawn script 1.0 chip 15.3 KB 23  2,3,0 
+      2.131 178.78 drawn script 0.5 chip 15.2 KB 23  2,3,0 
+      7.348 184 drawn script 0.6 chip 15.2 KB 23  2,3,0.511 
+from 176.5 {"size":"2560x1440","frames":541,"left":0,"late":0,"lateAt":[],"chip 50/99/most":[12,14.5,15.6],"long":[],"errs":[]}
+  frames with over 40 KB written 0
+  dearest hand-over to done 
+      5.125 181.78 drawn script 0.9 chip 15.6 KB 23  2,3,0.113 
+      5.724 182.38 drawn script 0.7 chip 14.8 KB 23  2,3,0.216 
+      0.674 177.33 drawn script 0.5 chip 14.7 KB 23  2,3,0 
+      1.54 178.2 drawn script 0.9 chip 14.7 KB 23  2,3,0 
+      6.223 182.88 drawn script 0.6 chip 14.5 KB 23  2,3,0.308 
+      6.258 182.92 drawn script 1.0 chip 14.5 KB 23  2,3,0.314 
+      6.775 183.43 drawn script 0.6 chip 14.5 KB 23  2,3,0.411 
+      7.125 183.78 drawn script 0.6 chip 14.5 KB 23  2,3,0.474 
+from 176.5 {"size":"2560x1440","frames":541,"left":0,"late":0,"lateAt":[],"chip 50/99/most":[13.7,15.6,16.8],"long":[],"errs":[]}
+  frames with over 40 KB written 0
+  dearest hand-over to done 
+      4.345 181 drawn script 0.8 chip 16.8 KB 23  2,3,0 
+      1.76 178.42 drawn script 0.6 chip 16.2 KB 23  2,3,0 
+      3.479 180.13 drawn script 0.5 chip 16.2 KB 23  2,3,0 
+      3.879 180.53 drawn script 0.6 chip 16.2 KB 23  2,3,0 
+      4.294 180.95 drawn script 0.7 chip 15.7 KB 23  2,3,0 
+      1.812 178.47 drawn script 0.7 chip 15.6 KB 23  2,3,0 
+      5.279 181.93 drawn script 0.7 chip 15.6 KB 23  2,3,0.137 
+      6.729 183.38 drawn script 0.8 chip 15.4 KB 23  2,3,0.402 
+from 96.5 {"size":"2560x1440","frames":541,"left":0,"late":0,"lateAt":[],"chip 50/99/most":[13.8,16.1,17.4],"long":[],"errs":[]}
+  frames with over 40 KB written 0
+  dearest hand-over to done 
+      4.32 101 drawn script 0.7 chip 17.4 KB 23  0,1,0.33 
+      4.352 101.03 drawn script 0.9 chip 17.1 KB 23  0,1,0.336 
+      2.102 98.78 drawn script 0.9 chip 17.0 KB 1   
+      2.352 99.03 drawn script 1.5 chip 16.3 KB 23  0,1,0.004 
+      3.17 99.85 drawn script 0.7 chip 16.2 KB 23  0,1,0.123 
+      3.27 99.95 drawn script 0.9 chip 16.1 KB 23  0,1,0.14 
+      6.22 102.9 drawn script 0.9 chip 16.0 KB 23  0,1,0.647 
+      8.786 105.47 drawn script 0.5 chip 15.8 KB 23  0,1,0.86 
+from 150 {"size":"2560x1440","frames":541,"left":0,"late":0,"lateAt":[],"chip 50/99/most":[9.5,12.2,12.9],"long":[],"errs":[]}
+  frames with over 40 KB written 0
+  dearest hand-over to done 
+      1.437 151.6 drawn script 0.6 chip 12.9 KB 23  0,2,0.375 hop
+      0.537 150.7 drawn script 0.5 chip 12.7 KB 1   hop
+      0.486 150.65 drawn script 0.7 chip 12.6 KB 1   hop
+      0.521 150.68 drawn script 0.5 chip 12.4 KB 1   hop
+      0.903 151.07 drawn script 0.7 chip 12.4 KB 23  0,2,0.042 hop
+      0.952 151.12 drawn script 0.6 chip 12.2 KB 23  0,2,0.073 hop
+      0.504 150.67 drawn script 0.5 chip 12.2 KB 1   hop
+      0.92 151.08 drawn script 0.7 chip 12.2 KB 23  0,2,0.052 hop
+load 7.6
+load 7.6
+from 0 {"size":"2560x1440","frames":362,"left":1,"late":0,"lateAt":[],"chip 50/99/most":[13.3,16.8,37.3],"long":[],"errs":[]}
+  frames with over 40 KB written 0
+  around a picture left out 
+      0.001 1.42 drawn script 1.8 chip 37.3 KB 1   
+      0.013 1.43 LEFT script 0.7 chip - KB 0   
+      0.03 1.45 drawn script 1.0 chip 19.2 KB 1   
+      0.046 1.47 drawn script 1.1 chip 13.1 KB 1   
+      0.063 1.48 drawn script 0.5 chip 11.2 KB 1   
+  dearest hand-over to done 
+      0.001 1.42 drawn script 1.8 chip 37.3 KB 1   
+      2.214 3.63 drawn script 0.4 chip 20.7 KB 1   
+      0.03 1.45 drawn script 1.0 chip 19.2 KB 1   
+      2.23 3.65 drawn script 0.7 chip 16.8 KB 1   
+      1.846 3.27 drawn script 1.0 chip 16.7 KB 1   
+      5.014 6.43 drawn script 0.6 chip 15.7 KB 1   
+      4.947 6.37 drawn script 0.5 chip 15.6 KB 1   
+      5.413 6.83 drawn script 0.4 chip 15.5 KB 1   
+load 7.4
+[slot] load at the end: 7.4 8.1 8.5
+done

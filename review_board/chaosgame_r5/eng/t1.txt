@@ -2,3 +2,55 @@
 [slot] load at the start: 9.0 8.3 8.7
  5:42  up 51 days,  7:47, 32 users, load averages: 9.04 8.26 8.69
 load 9.0
+from 0 {"size":"2560x1440","frames":12303,"left":3,"late":0,"lateAt":[],"chip 50/99/most":[13.5,16.1,46.6],"long":[],"errs":[]}
+  frames with over 40 KB written 312
+  around a picture left out 
+      0.001 1.45 drawn script 1.5 chip 46.6 KB 1   
+      0.006 1.47 LEFT script 0.3 chip - KB 0   
+      0.023 1.48 LEFT script 0.4 chip - KB 0   
+      0.04 1.5 drawn script 2.2 chip 20.2 KB 1   
+      0.056 1.52 drawn script 1.2 chip 16.6 KB 1   
+  around a picture left out 
+      0.001 1.45 drawn script 1.5 chip 46.6 KB 1   
+      0.006 1.47 LEFT script 0.3 chip - KB 0   
+      0.023 1.48 LEFT script 0.4 chip - KB 0   
+      0.04 1.5 drawn script 2.2 chip 20.2 KB 1   
+      0.056 1.52 drawn script 1.2 chip 16.6 KB 1   
+      0.073 1.53 drawn script 0.6 chip 10.7 KB 1   
+  around a picture left out 
+      179.3 180.76 drawn script 0.8 chip 13.4 KB 23  2,3,0 
+      179.315 180.78 drawn script 0.5 chip 13.8 KB 23  2,3,0 
+      179.332 180.79 drawn script 0.6 chip 13.6 KB 23  2,3,0 
+      179.35 180.81 drawn script 0.6 chip 13.7 KB 23  2,3,0 
+      179.365 180.83 drawn script 1.1 chip 39.1 KB 23  2,3,0 
+      179.381 180.84 drawn script 0.6 chip 39.2 KB 23  2,3,0 
+      179.398 180.86 LEFT script 0.5 chip - KB 0  2,3,0 
+      179.415 180.88 drawn script 0.6 chip 17.9 KB 23  2,3,0 
+      179.431 180.89 drawn script 1.8 chip 12.8 KB 23  2,3,0 
+      179.45 180.91 drawn script 0.6 chip 11.8 KB 23  2,3,0 
+  dearest hand-over to done 
+      0.001 1.45 drawn script 1.5 chip 46.6 KB 1   
+      179.381 180.84 drawn script 0.6 chip 39.2 KB 23  2,3,0 
+      179.365 180.83 drawn script 1.1 chip 39.1 KB 23  2,3,0 
+      68.586 70.05 drawn script 1.5 chip 24.6 KB 1   hop
+      68.57 70.03 drawn script 11.0 chip 23.7 KB 1   hop
+      26.671 28.13 drawn script 2.0 chip 22.7 KB 1   
+      23.339 24.8 drawn script 0.4 chip 20.6 KB 1   
+      13.972 15.43 drawn script 0.4 chip 20.4 KB 1   
+load 7.6
+load 7.6
+big wait {"size":"2560x1440","level":0,"depth":0,"late":"0 of 60","longest":17,"at":[],"pictures drawn of frames":[60,61],"script 50/99%":[0.5,1.5],"slowestScript":[[1.5,1.5],[1.1,2],[1.1,1.6],[1.1,1.8]],"errs":[]}
+   wait 59 pictures in 60 frames (1.7% left out), 0 late, longest picture 17 ms, chip 11.4 / 21.9 ms
+big leaf {"size":"2560x1440","level":0,"depth":2,"late":"0 of 960","longest":17,"at":[],"pictures drawn of frames":[961,961],"script 50/99%":[0.5,1],"slowestScript":[[6.2,22.4],[1.9,21.9],[1.3,21.9],[1.2,14.9]],"errs":[]}
+   leaf 1500 pictures in 1500 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.5 / 29.5 ms
+big pull {"size":"2560x1440","level":0,"depth":2,"late":"0 of 481","longest":17,"at":[],"pictures drawn of frames":[482,482],"script 50/99%":[0.4,0.8],"slowestScript":[[1,27.5],[0.9,27.7],[0.9,28.6],[0.8,28.4]],"errs":[]}
+   pull 481 pictures in 481 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12 / 17 ms
+big twins {"size":"2560x1440","level":0,"depth":2,"late":"0 of 720","longest":17,"at":[],"pictures drawn of frames":[721,721],"script 50/99%":[0.6,1.2],"slowestScript":[[1.9,35.5],[1.8,41],[1.8,37.8],[1.4,35.5]],"errs":[]}
+   twins 720 pictures in 720 frames (0.0% left out), 0 late, longest picture 17 ms, chip 14.3 / 17.7 ms
+big near {"size":"2560x1440","level":0,"depth":2,"late":"0 of 360","longest":17,"at":[],"pictures drawn of frames":[361,361],"script 50/99%":[0.6,1.2],"slowestScript":[[1.5,51.4],[1.2,51.2],[1.2,48.8],[1.2,49]],"errs":[]}
+   near 360 pictures in 360 frames (0.0% left out), 0 late, longest picture 17 ms, chip 14.5 / 17.6 ms
+big grain {"size":"2560x1440","level":0,"depth":0,"late":"0 of 1920","longest":17,"at":[],"pictures drawn of frames":[1921,1921],"script 50/99%":[0.4,1],"slowestScript":[[3.7,53.5],[2.3,53.6],[1.3,53.5],[1.2,66.7]],"errs":[]}
+   grain 1920 pictures in 1920 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.3 / 24.5 ms
+page errors []
+[slot] load at the end: 6.0 7.7 8.4
+done

@@ -129,3 +129,26 @@ Toy Universes, in the line under the picture that always shows, after for exampl
 | Place | Present words | New words |
 |---|---|---|
 | Line under the picture | (none) | The speed is limited here to avoid rapid flashing. |
+
+## The 1991 screens: colours and keys
+
+| Place | New words |
+|---|---|
+| Note above "Colours": Toy Universes, Attractors | In the old program the colours could also keep moving by themselves. We left that out here, because together with this picture it would flash. |
+| Note above "Colours": Mandelbrot, Chaos Game, Magnets | The old program moved its colours as fast as the computer could. This page moves them more slowly, so that they do not flash. |
+| Buttons | Keep them moving. Move them the other way. Stop the colours. |
+| Buttons | Next colours. Random colours. Grey. One step forward. One step back. Original colours. Slower. Faster. |
+| Beside a key | Change to the next colours, to random colours, or back to the original colours. |
+| Beside a key | Move the colours one step forward or one step back. |
+| Beside a key | Keep the colours moving, change their direction, or stop them. |
+| Beside a key | Make the colours move slower or faster. |
+| Beside a key | Yorke: go to the next setting. With Shift, go back to the first one. |
+| Beside a key | Add a point at the arrow. Click or tap the picture first to move the arrow. In the logistic displays: start again from a random number. |
+| Beside a key | Lorenz: show or hide the trails of the aeroplanes. |
+| Beside a key | Use fewer steps for each dot. With Shift, use more. Dots already drawn stay as they are. |
+| Beside a key | Make the bands of colour wider. With Shift, make them narrower. |
+| Beside a key | Everything back to the numbers at the start. |
+| Beside a key | Cubic Mandelbrot: from the next picture on, centre the view on the point given by the two numbers that vary across the picture. Press again to switch this off. |
+| What is different from the old program | Shift W stops here at the narrowest bands the old program had numbers for. The old program went on beyond that and took its colours from another part of the memory. |
+| Beside a key | Use random colours each time the picture is cleared. Press again to switch this off. |
+| What is different from the old program | We left out the help pages, menus, the colour editor and picture files. Their buttons open the lists on this page instead. |
