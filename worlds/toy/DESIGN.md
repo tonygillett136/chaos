@@ -410,6 +410,25 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **New planted faults:** `push_jolt`, `eye_chase`, `eye_cuts`.
 
+### A hand that moves the picture (1 January, afternoon)
+
+**What the count showed.** Before the mend, 7 of 8 movements by hand in `app/` were far over the limits. Light and dark heaps pass each place of the screen, and fine patterns do it at low speeds: Tube and JAZZ were over at 150 px a second, Ripples first at 350.
+
+**In `app/` since 11:25:57: a stopgap.** The camera follows a hand at no more than 60 px a second, and far ways go through darkness. It is safe, but the sand slips away from under the finger. It is only there until set 5 is in. `tests/toy/panel.mjs` was changed with it: it now waits up to 9 s until the picture rests. Its limit of 14 cells is the same.
+
+**In set 5: the band (`engine/band.js`).** The camera follows drags and pinches at once, and the sand stays under the finger. While the picture moves quickly, the light of every dot is kept within .048 of the picture's mean, so the whole span is less than a tenth, which is the least change that counts as a flash. Careful drags leave the picture as it is. Wheel, keys and chases keep the 60 px a second.
+
+- The band begins at 70 px a second for rules with whole numbers (whole at 130), and at 220 for the fields (whole at 360), because fine stripes flash at lower speeds.
+- The mean is held from the beginning of a movement to its end. A mean that goes along wanders, and takes the whole band with it.
+- Red keeps at most .78 of a dot's light. The counter calls red saturated from .8 on.
+- **Changed after a red line of the new hand test (Ripples, light from .066 to .172).** Nearly black dots have no light to scale, so they stayed below the band. What is missing is now added as grey. Strong blue would have been cut off at the brightest the screen can do, and now goes towards grey instead.
+
+**Blur or not: no blur.** Both were filmed. The lead and the art director chose the band alone: the spirals stay spirals under the fastest hand, while with blur JAZZ was only streaks.
+
+**Colours in the band.** Yellow that loses light looks olive, and blue that gains light looks electric. So darkened yellow and cream go towards warm sand, and lightened blue loses some colour. Neither changes the light.
+
+**New test** `tests/toy/hand.mjs` (10 checks) and planted faults `band_off`, `band_wanders`, `band_red`, `band_late`, `drag_slips`.
+
 **Known weakness in set 5: a glider has no shape.** In LIFE and its kin, cells that touch stand as one heap. A glider set by hand on an empty bed can be seen to walk, as one small hill with a coloured top, but its five cells cannot be told apart. It was the same on set 4 (`worlds/progress/tmp_toy/glider_new.png`, `glider_old.png`).
 
 **Set 6, first item, design only.** For the rules with few live cells, heaps narrow enough that touching cells stand as separate tops. Before anything is built: one still of the glider's four shapes and one of LIFE's usual opening, both with the narrower heaps, and the flash count on them, because steeper sand brings the flashing back.

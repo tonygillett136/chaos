@@ -2985,3 +2985,53 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 11:55: **Magnets' whole show with the farther eye is clean on the real page (app_w2, 150 s, show.js e09ff2504d9a):** joint at most 2, 1 degree at most .69 and window 13.2 (both at 64 to 67 s; no second worse), red 0. To be installed once the panel count is in and the Chaos Game's checks are through.
 
 - 01 Jan 11:58: Mandelbrot, installed page: eight slow-wheel runs void (notches under .004 halvings are dropped by the page, the view stood; trembling edges made every picture differ). Two fingers at .06 in two places and the slow wheel over a Julia set clean (0 / 0 / 0). Wheel queued again. Small fault for set 3: a very slow finger on a trackpad may move nothing.
+
+- 01 Jan 11:58: **Toy in app/ on JAZZ: six hand movements clean** (held key, wheel, shake, fastest drag, pinch, drag 250 px/s: joint at most 1, 1 degree at most .17, window at most 11.6); read by the lead from hands_app_JAZZ.txt. Tube running next, then 100 and 150 px/s. Set 5 with the band on JAZZ: 13 movements, window at most 2.4.
+
+- 01 Jan 12:01: **Attractors' blurred trail installed in app/ 12:00:25** (picture.js ffe7a178e737, confirmed by the lead). Before it, 150 s on a copy with the same files: joint 0, 1 degree .17, window 9.0 (app/ before, engineer's count: 1 degree up to 2.26, window up to 39.8). Real page, 1991 doors, 22 hand cases, cost and the engineer's count still to come.
+
+- 01 Jan 12:02: **Toy, app/, builder's counts: all twelve Show me clean** (joint at most 1, 1 degree at most .17, window 0); JAZZ six hand movements clean. Tube, slow drags, named rules next, then the engineer. Set 5 with band.js: JAZZ and Tube 13 of 13; Ripples 11 of 13 (saturated red 2.6 and 1.22 in the fastest movements; red share now capped at .78 while the band is on, not yet counted).
+
+- 01 Jan 12:02: **1991 Forgeries proven in blocks:** 86 settings with held keys at 60 and 120, largest joined patch .02 %, both runs 102 checks, none failed. 20 minutes of program time: Chaos Game .36, Magnets layouts 1 and 3 .54, layout 7 .46 (30 s figure for start 12373 was .29). Mandelbrot still colours x10 at 120: 0. Left: long runs for Attractors and Toy, held keys in the other five with the block method, then BUILDER_1991.md and the engineer.
+
+- 01 Jan 12:03: **Magnets' panel clean with the 3.5 s slide** ('What's going on here?' every .5 s: 0 / .52 / 10.6, before 3 / 3.8 / 93; 'More' 0 / 0 / 3.5). Lead: install now with the farther eye (explain.js 71028b8d2677, show.js e09ff2504d9a, show.mjs a83abc35b86e), without waiting for the Chaos Game's checks; then the panel at one press every 1.2, 2 and 4 s.
+
+- 01 Jan 12:05: **Magnets installed in app/: farther eye and gentle panel** (12:04:06; explain.js, show.js, show.mjs as planned, sums confirmed by the lead).
+
+- 01 Jan 12:06: Toy set 5: red share capped at .78 while the band is on: Ripples' fast to and fro 2.6 to 0, fast pinch 1.22 to 0; each of 13 movements has now passed on all three rules (37 of them before the change for the red). band.js e35c3e5b3e78. app/: first nine named rules at top speed clean (0 / 0), nine queued; Tube and slow drags to come.
+
+- 01 Jan 12:07: **Engineer, independent, app/: the Chaos Game's show is clean with the shared blur: 120 s, joint 0, 1 degree 0, window 17.0, red 0** (before 4.9 / 94); 7,216 pictures, all but two different, no page errors. First full measurement of an installed blur passed. Open there: hand, cost at 2560x1440, panels until y35. New estimate to Tony: whole software before the final board's yes about Wednesday 6 January, range Tuesday to Friday (inferred from today's pace: a board round takes 4 hours and more on one chip; five worlds need one round at least, then the whole).
+
+- 01 Jan 12:09: **Toy set 5: the band is enough without blur** (8 of 8 on Ripples and JAZZ: joint at most 1, all else 0). Films with and without blur next, lead and art director choose. app/: on Tube held arrow, wheel and fast to and fro clean so far.
+
+- 01 Jan 12:09: Toy set 5, processor counts: pushes, keys, camera and Show me 54 of 54; named rules 54 of 54 at top and usual speed and with One step held (files from before today's work on the hand; drags and pinch count only on the chip). Typed rules, the long Swimmers run and planted camera faults running.
+
+- 01 Jan 12:10: **Toy in app/: the stopgap is clean on Tube too** (6 of 6: joint at most 1, 1 degree at most .17, window at most 14). So fast hands are clean on Ripples, JAZZ and Tube; left: slow drags and pinch, nine named rules, chases, Push on the chip, typed rules, the engineer.
+
+- 01 Jan 12:10: Chaos Game after the install: six worlds 12 of 12 (began 12:03:33, World 1's explain.js changed 12:04:06 during it: to be repeated behind the 1991 doors); blur test 7 of 8 at load 17, red: 'a calm page is never blurred', cause suspected in the test (a skipped picture), not proven, both versions queued with a busy chip imitated. y35: all suites without a browser green, tap limit back to .1 s from the finger going up, installer ready (35 files). Cost, art director's pictures, hand counts still queued.
+
+- 01 Jan 12:13: **Mandelbrot, installed page: one case over.** 'Show me' for the two Julia sets, about 3 s after the press: joint 2, 1 degree 1.22, window 18.9 (an earlier run .69: it varies). Cause: 2.6 s of the right-hand set crumbling grain by grain, and balls with their shadows hopping up to 4 changes a second. Mend: set stands finished, hops every .7 s; three counts of each picture with balls, worst one taken. All other presses through the dark clean with the darkening counted in (joint at most 1, else 0); method checked against 347 browser pictures (mean light 1.5 of 255 apart).
+
+- 01 Jan 12:14: Toy set 5, films of the hand with blur and with the band alone: lead for the band alone (stills: spirals stay readable at any speed, blur leaves streaks); cream turns olive in the band: one try to lead it towards warm sand. Art director's word awaited.
+
+- 01 Jan 12:15: **Forgeries' stopgap for app/ counted by its builder: show 112 s 0 / 0 / joint 1 (before up to 100 % of a window), 16 hand cases at most 6.4 %.** Lead: install once the page tests pass; panels counted right after.
+
+- 01 Jan 12:15: Engineer read Forgeries' stopgap (world.js 40e7eb59e62f, show.js 0326c78866ec): dark of .85 s at most once a second, view at most 60 px/s, panel in one step. Panel case counted before the install. Toy's hand run moved up; no count of any world on a phone yet, worlds are cleared for the desk first.
+
+- 01 Jan 12:15: **Toy set 5 decided: band alone, no blur** (art director and lead agree, both from stills). Conditions: yellow goes to warm ochre, never olive; palest grains and blue lose some colour; soft return; flash count with saturated red again after the colour change.
+
+- 01 Jan 12:16: Toy's list for clearing agreed with the engineer (desk first, phone counted separately). New rule: a case above 70 % of a limit is run three times, worst counts.
+
+- 01 Jan 12:16: **Magnets, app/: 'What's going on here?' clean at calm presses too** (every 1.2, 2, 4 s: joint 0, 1 degree .35, window at most 14.4, paper laid over). 'More' being read; then the engineer.
+
+- 01 Jan 12:17: Mandelbrot, app/, explanation page with the new explain.js, provisional (paper laid over in black): every .33 to 1.2 s, Escape, Enter held: joint at most 2, 1 degree 0, window 0. Repeated in the right colour on the mended copy.
+
+- 01 Jan 12:18: Magnets, app/: 'More' at 1.2, 2, 4 s clean too (joint 0, 1 degree .35, window at most 11.3; it does not move the picture there). The gentle slide stays, one-step version not needed. Opening view only; engineer's count of both panels queued.
+
+- 01 Jan 12:19: Forgeries' stopgap: four darks in 112 s, .85 s each (.12 s fully black), at least 8.2 s apart; panel in one step, 'More' counted 0; page tests void (folder lacked x1991), queued again. Looks, 67 s: **C (softer band, blur .1) 0 / 0; D (twice as slow, no effect) flights at most 16.8, over only at the ball (85.8)**; builder favours D; mended E in count, then the sheet.
+
+- 01 Jan 12:19: **1991 screens, held keys by the block method:** 367 cases in the other five screens at 60 and 120, each run 383 checks, none failed, largest patch .58 % (Magnets layout 3, Shift and Space held). Long runs: Attractors' second display .29 % after 19 minutes (30 s: .23). Still out: Attractors, Toy, Forgeries 20 minutes each; doors; report.
+
+- 01 Jan 12:21: **Mandelbrot's mend for the balls, round one of three clean:** two Julia sets 1 / 0 / 0 (before up to 1.22), worst of seven pictures c = i with .17 / 3.0; world.js b4bb2e9ed565, almost.js 33247b2982c5. Rounds two (real clock) and three (other start), panel count in paper colour and page tests before the install.
+
+- 01 Jan 12:22: Rule added: of three repeats one on the browser's real clock, each from another starting moment; every world's worst case once on the real clock before it is cleared.

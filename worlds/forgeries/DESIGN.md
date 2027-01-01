@@ -431,6 +431,8 @@ This replaces three points above: the settling rule for the drying film (dropped
 - **Order of two sentences turned round (lead), in the working copy:** as the marks appear, first what gold and silver mean, then, 7 s later (5 s if nothing moved), the result with the percentage.
 
 ## The flight is blurred, and slower (1 January 2027, 11:26, working copy)
+**Withdrawn for its look the same day:** in the blur sand turns to hair or carved wood. What was measured below stays true of that version; see "The flights, second attempt".
+
 Counted on the real page with nothing pressed, the land's lit and shaded ribs flashed by in four flights: to the ridge, back from it, as the land bends into the ball, and as it opens again. The fullest window reached 100 % of its places (limit 25), 1 degree 6.6 % (limit 1).
 - Each picture is mixed with those before it by the shared `engine/blur.js`, used as it is: kind `mean`, `seconds: .3`, so weights fall off by e^(-age / .15 s). It sets in when a place in view moves more than .08 half picture heights a second, and stops below .05. Kind `path` follows only the eye, and in two of the four flights it is the land that moves.
 - Drops, their ways and the lines carry a mark in the picture's fourth number (64 more than the distance) and are drawn once more, sharp, over the blurred land.
@@ -456,3 +458,21 @@ The place is chosen for its effect. Of 25 crests that are real tops, lit and in 
 So in this model the pit is dug by water that carries sand away, and not by slumping or creeping. Whether real rain would dig it that deep is not answered: nothing here was compared with a real slope. The run had no case without a hold, so it says nothing about heaps further off. A "Show me" could hold the rain on one slope for 5 s and then say what was cut, in the words the page already uses for a visitor's own rain.
 
 **Leave out 1, 10, 100 or 1,000 drops.** One of 192,000 changes nothing that can be seen, other places for all of them do. Between the two something must tip. Design: four small buttons, and after each rain the two percentages side by side. Before building: run each number with several choices of drops on the chip, because one run each could show a step that is only luck. If the share grows smoothly, the page must not speak of a tipping point.
+
+## The flights, second attempt (1 January 2027, 12:15; look not chosen yet)
+Counted on the real page with nothing pressed, each look on the first 67 s of the show (D, at half speed, until the ball had opened again). Limits: fullest window 25 %, 1 degree 1 %, joint 2.
+
+| look | fullest window | 1 degree | over the limit |
+|---|---|---|---|
+| A, blur of .3 s | 21.4 % | .35 % | nowhere |
+| B, every dot pressed into a narrow band of light | 0 | 0 | nowhere; the picture goes flat and grey |
+| C, softer band with a blur of .1 s | 0 | 0 | nowhere |
+| D, twice as slow, no effect on the picture | 85.8 % | .17 % | only the ball, as it bends and as it opens |
+| E, only the relief pressed, each grain keeps its contrast | 63.4 % | 0 | only the ball |
+
+E was mended after its count (room and rivers are left alone now); the mended one is still to be counted.
+
+**Mend for `app/`, counted, not installed at this time.** It does not wait for the look. Flights, ball and map go through the dark: .3 s to black, .1 s black, .45 s back, at most one a second. Beside a panel the picture takes its place in one step. By itself or by hand the picture moves at most .16 half picture heights a second, about 60 px on a page 1280 wide; what a hand asks for beyond that is let go. Whole show: fullest window 0, joint 1. Sixteen hand cases: at most 6.4 %, joint 1. Not counted: a phone.
+
+## Land does not dry while no new rain reaches it (1 January 2027, 12:15, working copy)
+After 8 s of rain by hand the two big rivers stood empty. Cause: the clock runs about twelve times faster under a hold (170 steps a second against 14), so the land away from the finger dried. Now it dries at a tenth of the pace for the first 400 steps after the last pour. The stills by hand are still to be made again.

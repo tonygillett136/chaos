@@ -436,3 +436,15 @@ The first step is what `deep_thin` calls a fault. If it is built, the check must
 - **One hold** (`engine/hold.js`): side, foot, and the room for words and dice while one grain plays wait together, so the picture sets off at most once a second. The seconds are those of the page's own pictures, not of the stage, because the arrow keys ask the stage for pictures of their own.
 - **A gate** on More and the 1991 screen: a press sooner than .3 s after the last one that counted does nothing, and a key held down counts once.
 - **Checks:** `paused.mjs` and `slide.mjs`, each with the old behaviour planted piece by piece.
+
+## Flashing, and a blur like a camera's (1 January; the mend is in `app/` since 11:51:27)
+- **Found:** while the eye moves, single grains pass over dark ground, and a place on the glass goes light and dark several times a second. Counted on the real page for 115 s with nothing pressed: 93.8 % of the fullest window (limit 25), 4.86 % of the picture in one joined patch at 1 degree (limit 1). Nothing was wrong with the plant as a whole: the joint count was 2, the limit.
+- **Slowing down alone does not help.** At a third of the speed between 13 and 20 s the patch was still 2.6 %, the window still 85.8 %.
+- **Blur:** the shared `engine/blur.js`, a fading mean of the last pictures in linear light, `seconds` .1 (time constant .05 s). Words, panels, saved pictures, Pause and a calm page stay sharp. Under Pause the picture is sharp after about .2 s, without a jump.
+- **Pace:** the leaf that unrolls goes at two thirds of its speed for three seconds of the show (14.85 to 17.85 s). The page is 1.5 to 1.7 s later from there on, and the sentences go with it. The lead approved both.
+- **Counted after:** 17.5 % of the window, 0 at 1 degree, joint 0 on the candidate; the engineer's own count of `app/` gave 17.0 %, 0 and 0. Each "Show me" comes to nearly nothing.
+- **Weakest:** the fast leaf shows a fine weave of dots when it is enlarged four times. Whether it is seen as a weave at full size is for the art director. If so, each fast grain becomes one short stroke along its way.
+
+## Two checks that were wrong, and not the page (1 January)
+- **A tap during Pause.** The limit had been raised from .1 to .25 s, because the finger itself is down for .06 s. That would have let a late answer through. The limit is .1 s again and counts from the finger's going up, which is the press: .03 s at full speed, .05 s on a slow machine. A tap answered .15 s late (`tap_late`) turns it red.
+- **"A calm page is never blurred"** went red once, at a load of about 17. The check compared the glass with the moment the stage had reached. While two pictures wait for a busy chip, the page leaves one out, and the stage is further on than the glass. It now compares with the picture last drawn.

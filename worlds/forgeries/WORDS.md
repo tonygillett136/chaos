@@ -37,6 +37,7 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | Slider or button gives rougher sand | Rougher sand, the same rule. | This sand is rougher. The same rain falls on it. |
 | "Different sand" | New sand. The same rain falls on it. | The sand has changed. The same rain falls on it. |
 | Pressed while it still rains | Let the rain finish first. | The rain has to stop first. |
+| Pressed while the old valleys are being smoothed away and no rain falls | (none) | The old valleys have to fill up first. |
 | "Leave out one drop" pressed, until the rain starts | (none) | Calculating the same rain with one drop missing, which can take several seconds. |
 | "Different rain" pressed, until the rain starts | (none) | Calculating different rain, which can take several seconds. |
 | One drop left out, rain running again | The same rain again, without drop ${k}. | The same rain falls again, but with one drop missing. |

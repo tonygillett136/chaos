@@ -1,0 +1,5 @@
+[slot] waited 193 s
+pattern Tube asked for | rule now {"name":"tube","e":4,"o":3,"a":3,"jazz":0}
+toy load 14.3
+122322_toy_no_hand.gz | 845 differ from the one before | 846 pictures | of them not drawn 0 | real time 14.1 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7

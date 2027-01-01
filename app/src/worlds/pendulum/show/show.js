@@ -4,7 +4,7 @@
 import { OPENING, DEMO, HEARD, CHOSEN, FALL } from './words.js';
 import { SCENES } from './scenes.js';
 import { createHand } from '../../../engine/show/hand.js';
-import { makeGate } from '../../../engine/hold.js';
+import { makeGate, makeHold } from '../../../engine/hold.js';
 import { createSim as realSim } from '../model/sim.js';
 import { SLICK } from '../model/questions.js';
 import { rulesKey, SPEED, defaultRules, run } from '../model/physics.js';
@@ -41,6 +41,7 @@ const spec = (view, rules, list, name = '') => ({ view, name, rules, must: [...h
 const HOME = defaultRules(), WIDE = goes([OPEN.first, OPEN.here, ...OPEN.split], HOME), high = (rules, more = []) => ({ view: HIGH, rules, name: more.length ? 'wide' : 'high', must: [...hillsOf(rules), ...WIDE, ...more] });
 const S_LOW = spec(LOW, HOME, OPEN.pair), S_MID = { ...high(HOME), view: MID }, S_HIGH = high(HOME), S_CLOSE = { view: CLOSE, name: 'close', rules: HOME, must: [...hillsOf(HOME), ...pathOf(OPEN.pair[0], HOME, 3.4)] }, S_SPLIT = spec(FORK, HOME, [...OPEN.split, at(-1.9, -0.1), at(1.9, -0.1)]), S_MEET = { ...spec(MEET, HOME, [...OPEN.meet, at(-0.6, -0.4), at(0.6, -0.4)]), rules: null };     // a close shot of the middle: here a sign may be cut. // with room for a visitor's bob let go beside a near hill
 S_LOW.must.push([OPEN.pair[0].x - 0.5, 0, OPEN.pair[0].y, 0.1]);   // and the first handful of colour
+S_LOW.back = 1.1; S_MEET.back = 1.3;   // a weight circling close to a magnet passes each place several times a second: from farther off it is too small to flash
 const PATH = [[0, S_CLOSE], [1.6, S_CLOSE], [4.9, S_LOW], [17, S_LOW], [26, S_MID], [36, S_HIGH], [41, S_HIGH], [50, S_MEET], [65, S_MEET], [73, S_SPLIT], [84, S_SPLIT], [92, S_HIGH]];
 
 const clamp = x => Math.min(1, Math.max(0, x)), ease = x => (x = clamp(x), x * x * (3 - 2 * x));
@@ -79,7 +80,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
 
   // ---------- camera: eased moves of six seconds or more; cuts when motion is to be reduced
   const window_ = () => film?.shape ?? shape?.() ?? (globalThis.innerWidth / globalThis.innerHeight || 16 / 9); const height_ = () => film ? 1080 : globalThis.innerHeight || 720; let wide = window_(), tall = height_(), aim = S_LOW, fits = new WeakMap();
-  const fitted = s => { let v = fits.get(s); if (!v) { const foot = film ? 0.05 : 0; v = inBounds(v = fit(s.view, s.must, wide, foot)) ? v : fit(HIGH, hillsOf(HOME), wide); const w = whole(v, s.must, s.rules ? signsOf(s.rules) : [], wide, CLEAR * 2 / tall, foot); if (w !== v && inBounds(w) && hillsOf(s.rules).every(h => across(w, h) >= LEAST * across(v, h))) v = w; fits.set(s, v); } return v; };      // every sign pressed round a magnet is whole too, unless a hill would have to be much smaller for it: then the sign is cut
+  const fitted = s => { let v = fits.get(s); if (!v) { const foot = film ? 0.05 : 0; v = inBounds(v = fit(s.view, s.must, wide, foot)) ? v : fit(HIGH, hillsOf(HOME), wide); const w = whole(v, s.must, s.rules ? signsOf(s.rules) : [], wide, CLEAR * 2 / tall, foot); if (w !== v && inBounds(w) && hillsOf(s.rules).every(h => across(w, h) >= LEAST * across(v, h))) v = w; if (s.back) { const b = [v[3] + (v[0] - v[3]) * s.back, v[1] * s.back, v[4] + (v[2] - v[4]) * s.back, v[3], v[4], v[5]]; if (inBounds(b)) v = b; } fits.set(s, v); } return v; };      // every sign pressed round a magnet is whole too, unless a hill would have to be much smaller for it: then the sign is cut
   const reshape = () => { const w = window_(), h = height_(); if (w === wide && h === tall || !(w > 0)) return; const turned = Math.abs(w / wide - 1) > 0.15; wide = w; tall = h; fits = new WeakMap(); if (move && !turned) move.to = fitted(aim); else { move = glide = null; base = fitted(aim); } };
   let base = fitted(S_LOW), move = null, glide = null, cam = null, speed = [0, 0, 0, 0, 0, 0];
   // A move may be tied to a place on the sand: that place then goes in a straight line across the screen, whatever else the camera does, so it cannot leave the picture on the way.
@@ -109,7 +110,9 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     if (!move && !glide && (aim.name === 'high' || aim.name === 'wide' || aim.name === 'fork') && all.every(q => holds(base, q, true)) && marks.every(m => holds(base, m)) && long(to) < 1.12 * long(base)) return;
     goto(next, carry(to, paths, 0, paces(rest - 0.3), marks, m), 0.5, m);
   }
-  let aside = [1, 0, 0], asideTo = aside, asideFor = null, asideKey = ''; const covered = { right: 0, bottom: 0 }, inset = c => { Object.assign(covered, c); };
+  let aside = [1, 0, 0], asideTo = aside, asideFor = null, asideKey = ''; const paper = [0, 0], inset = c => { paper[0] = c.right ?? paper[0]; paper[1] = c.bottom ?? paper[1]; }, hold = makeHold(paper);   // opened and shut in quick turn, the page of explanation must not send the picture to and fro: it sets off at most once a second
+  // The picture sets off gently and is there after about 3.5 s: a quicker slide drives the pattern past each place often enough to flash.
+  let drift = [0, 0, 0]; const slide = dt => { if (calm()) { aside = asideTo; drift = [0, 0, 0]; return; } const W = 1.35, e = Math.exp(-W * dt); aside = aside.map((v, i) => { const x = v - asideTo[i], t = (drift[i] + W * x) * dt; drift[i] = (drift[i] - W * t) * e; return asideTo[i] + (x + t) * e; }); };
   function camera(dt) {
     reshape(); const was = base;
     if (mode === 'opening') { const i = PATH.findLastIndex(k => k[0] <= T), a = PATH[i], b = PATH[i + 1]; aim = a[1]; base = b && !calm() ? mix(fitted(a[1]), fitted(b[1]), ease((T - a[0]) / (b[0] - a[0]))) : fitted(a[1]); }
@@ -121,7 +124,7 @@ export function createShow({ store, sim, picture, ui, sound, createSim = realSim
     const c = calm() ? base : lean(base, 1.146 * Math.sin(clock * 6.283 / 47));
     cam = { eye: [c[0], c[1], c[2]], tx: c[3], tz: c[4], lens: c[5] / Math.min(1, wide / PICTURE_WIDENS) };
     // Part of the window is covered by paper: what has to stay in the picture is held in the rest of it.
-    { const key = [covered.right, covered.bottom, globalThis.innerWidth, globalThis.innerHeight].join(); if (aim !== asideFor || key !== asideKey) { asideFor = aim; asideKey = key; asideTo = beside(fitted(aim), [...aim.must, ...signsOf(store.state.rules)], globalThis.innerWidth, globalThis.innerHeight, covered); } const k = calm() ? 1 : 1 - Math.exp(-dt / .25); aside = aside.map((v, i) => v + (asideTo[i] - v) * k); const [near, x, z] = aside; if (!film && Math.abs(near - 1) + Math.abs(x) + Math.abs(z) > 1e-4) cam = { eye: [cam.eye[0] + x, cam.eye[1], cam.eye[2] + z], tx: cam.tx + x, tz: cam.tz + z, lens: cam.lens * near }; }
+    { const [right, bottom] = hold(paper, performance.now() / 1000), key = [right, bottom, globalThis.innerWidth, globalThis.innerHeight].join(); if (aim !== asideFor || key !== asideKey) { asideFor = aim; asideKey = key; asideTo = beside(fitted(aim), [...aim.must, ...signsOf(store.state.rules)], globalThis.innerWidth, globalThis.innerHeight, { right, bottom }); } slide(dt); const [near, x, z] = aside; if (!film && Math.abs(near - 1) + Math.abs(x) + Math.abs(z) > 1e-4) cam = { eye: [cam.eye[0] + x, cam.eye[1], cam.eye[2] + z], tx: cam.tx + x, tz: cam.tz + z, lens: cam.lens * near }; }
     picture.setCamera(cam);
   }
 
