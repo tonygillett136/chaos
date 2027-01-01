@@ -476,3 +476,12 @@ E was mended after its count (room and rivers are left alone now) and counted ag
 
 ## Land does not dry while no new rain reaches it (1 January 2027, 12:15, working copy)
 After 8 s of rain by hand the two big rivers stood empty. Cause: the clock runs about twelve times faster under a hold (170 steps a second against 14), so the land away from the finger dried. Now it dries at a tenth of the pace for the first 400 steps after the last pour. The stills by hand are still to be made again.
+
+## The art director's choice for the flights and the ball (1 January 2027, 13:23; next set, not built yet)
+Judged from five sheets at reduced size, not in motion and not on a phone.
+- To the ridge: a short dark, up again already near the ridge, and only the last 4 to 5 s as a slow flight with sharp sand.
+- Back: the slow flight in full, sharp. No dark there, because in the wide view the drops are specks and the parting is lost.
+- The ball: the bending stays visible. First try: twice as slow as D, a milder pressing, no blur, up to about 5 s longer. Only the land is pressed, the room stays dark; pale sand turns to warm honey, not olive; the pressing comes and goes softly.
+- Until a ball like that passes the count, red included, the short dark stays there.
+- The blur of .3 s (A) is out everywhere.
+The lead's choice beside it: a visitor's drops keep the standing view close to the ridge.

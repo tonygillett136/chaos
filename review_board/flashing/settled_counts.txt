@@ -1,0 +1,1065 @@
+Figures of recordings deleted on 1 January 2027 after 13:20, by series.mjs and darks.mjs as they were then
+102052_show_pendulum.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 100.0 %, red 0.0 %; seconds over 25 %: 64 65 99 100 101 102 103 104 105 106 107 108 109 110 ; seconds over 1 % at 40 px: 7 64 65 66 67 100 101 102 103 104 105 106 107 108 109 110 ; joint over 2: 102 103 108 109 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 6 7 8 9 10 63 64 65 66 67 68 99 100 101 102 103 104 105 106 107 108 109 110
+most: light 13 px 74.9 at, joint 103 at, joint 5 | light 40 px 19.79 at, joint 108 at, joint 0 | red 13 px 0.04 at, joint 101 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+102052_show_pendulum | brightest mean 0.251 | 0 darks in 110 s 
+090610_rudy_008.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_008 | brightest mean 0.662 | 1 darks in 5 s | begin at 2.2
+085929_zoomout_010.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_010 | brightest mean 0.521 | 0 darks in 10 s 
+084025_before_drawing_009.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_009 | brightest mean 0.202 | 1 darks in 5 s | begin at 0.0
+085929_zoomout_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_004 | brightest mean 0.271 | 0 darks in 10 s 
+090941_mandelbrot_089.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_089 | brightest mean 0.732 | 4 darks in 10 s | begin at 0.9 3.2 5.6 7.9 | closest 2.3 s
+084759_before_drawing_009.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 3 at, joint 2 | light 40 px 0.17 at, joint 3 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_009 | brightest mean 0.554 | 1 darks in 6 s | begin at 0.0
+084759_before_drawing_018.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 23.3 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 0 1 ; joint over 2: 0 1 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 3.11 at, joint 0 at, joint 2 | light 40 px 3.47 at, joint 0 at, joint 3 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_018 | brightest mean 0.557 | 0 darks in 5 s 
+084025_before_drawing_008.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_008 | brightest mean 0.202 | 1 darks in 6 s | begin at 0.0
+085929_zoomout_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_005 | brightest mean 0.348 | 0 darks in 10 s 
+090941_mandelbrot_088.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_088 | brightest mean 0.732 | 4 darks in 10 s | begin at 1.6 4.0 6.3 8.6 | closest 2.3 s
+084759_before_drawing_008.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 2 3 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.14 at, joint 3 at, joint 2 | light 40 px 1.74 at, joint 2 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_008 | brightest mean 0.374 | 1 darks in 6 s | begin at 0.0
+094335_show_toy.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 37.8 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 64 65 66 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 64 65 66
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 2.1 at, joint 65 at, joint 1 | red 40 px 1.39 at, joint 64 at, joint 1  (patch %, second, most joint)
+094335_show_toy | brightest mean 0.151 | 3 darks in 112 s | begin at 63.6 81.5 101.7 | closest 17.8 s
+085929_zoomout_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+085929_zoomout_001 | brightest mean 0.309 | 0 darks in 10 s 
+090610_rudy_009.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_009 | brightest mean 0.642 | 1 darks in 5 s | begin at 2.0
+085929_zoomout_011.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_011 | brightest mean 0.521 | 0 darks in 10 s 
+090339_drawing_011.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_011 | brightest mean 0.550 | 1 darks in 6 s | begin at 0.0
+090941_mandelbrot_064.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_064 | brightest mean 0.139 | 0 darks in 1 s 
+090941_mandelbrot_035.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_035 | brightest mean 0.348 | 0 darks in 1 s 
+090941_mandelbrot_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_001 | brightest mean 0.167 | 0 darks in 3 s 
+090610_rudy_012.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_012 | brightest mean 0.225 | 0 darks in 5 s 
+090941_mandelbrot_050.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_050 | brightest mean 0.346 | 0 darks in 2 s 
+084025_before_drawing_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_007 | brightest mean 0.177 | 0 darks in 6 s 
+084759_before_drawing_017.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 1.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.04 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_017 | brightest mean 0.433 | 1 darks in 5 s | begin at 0.0
+084759_before_drawing_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 3.3 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.06 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_007 | brightest mean 0.522 | 0 darks in 6 s 
+101547_show_toy.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 66 at, joint 0 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+101547_show_toy | brightest mean 0.148 | 3 darks in 110 s | begin at 63.5 80.9 101.0 | closest 17.3 s
+085151_before_zoomout_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+085151_before_zoomout_002 | brightest mean 0.181 | 0 darks in 10 s 
+090941_mandelbrot_040.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_040 | brightest mean 0.072 | 0 darks in 2 s 
+090610_rudy_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090610_rudy_002 | brightest mean 0.504 | 2 darks in 5 s | begin at 1.1 3.4 (not back) | closest 2.3 s
+090941_mandelbrot_011.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_011 | brightest mean 0.325 | 0 darks in 2 s 
+084333_before_zoomout_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 1.7 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.04 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084333_before_zoomout_001 | brightest mean 0.292 | 1 darks in 10 s | begin at 0.0 (not back)
+090941_mandelbrot_087.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_087 | brightest mean 0.732 | 5 darks in 10 s | begin at 0.1 2.4 4.7 7.1 9.4 (not back) | closest 2.3 s
+090941_mandelbrot_025.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_025 | brightest mean 0.104 | 0 darks in 2 s 
+090941_mandelbrot_074.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_074 | brightest mean 0.618 | 0 darks in 10 s 
+090339_drawing_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_001 | brightest mean 0.522 | 0 darks in 14 s 
+090941_mandelbrot_054.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_054 | brightest mean 0.346 | 0 darks in 2 s 
+090610_rudy_016.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_016 | brightest mean 0.237 | 0 darks in 5 s 
+090941_mandelbrot_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_005 | brightest mean 0.309 | 0 darks in 1 s 
+090941_mandelbrot_031.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_031 | brightest mean 0.348 | 0 darks in 1 s 
+090339_drawing_015.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_015 | brightest mean 0.522 | 0 darks in 5 s 
+090941_mandelbrot_060.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_060 | brightest mean 0.651 | 0 darks in 10 s 
+084759_before_drawing_013.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 10.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.68 at, joint 1 at, joint 2 | light 40 px 0.17 at, joint 1 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_013 | brightest mean 0.522 | 0 darks in 5 s 
+084025_before_drawing_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_003 | brightest mean 0.026 | 0 darks in 14 s 
+085151_before_zoomout_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085151_before_zoomout_006 | brightest mean 0.315 | 0 darks in 10 s 
+084759_before_drawing_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_003 | brightest mean 0.175 | 0 darks in 14 s 
+090941_mandelbrot_083.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_083 | brightest mean 0.802 | 5 darks in 10 s | begin at 0.1 2.4 4.7 7.0 9.4 (not back) | closest 2.3 s
+090941_mandelbrot_070.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_070 | brightest mean 0.651 | 0 darks in 1 s 
+090339_drawing_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_005 | brightest mean 0.309 | 1 darks in 14 s | begin at 0.1 (not back)
+090941_mandelbrot_021.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_021 | brightest mean 0.245 | 1 darks in 2 s | begin at 0.0 (not back)
+090941_mandelbrot_015.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_015 | brightest mean 0.245 | 0 darks in 2 s 
+090610_rudy_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090610_rudy_006 | brightest mean 0.491 | 2 darks in 5 s | begin at 0.5 2.8 | closest 2.3 s
+090941_mandelbrot_044.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_044 | brightest mean 0.072 | 0 darks in 2 s 
+090941_mandelbrot_055.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_055 | brightest mean 0.346 | 0 darks in 10 s 
+090941_mandelbrot_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_004 | brightest mean 0.309 | 0 darks in 2 s 
+090610_rudy_017.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_017 | brightest mean 0.241 | 0 darks in 5 s 
+090941_mandelbrot_030.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_030 | brightest mean 0.148 | 0 darks in 2 s 
+090339_drawing_014.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_014 | brightest mean 0.557 | 0 darks in 5 s 
+090941_mandelbrot_061.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_061 | brightest mean 0.468 | 0 darks in 2 s 
+084759_before_drawing_012.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 3 4 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.12 at, joint 3 at, joint 2 | light 40 px 1.04 at, joint 3 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_012 | brightest mean 0.557 | 1 darks in 6 s | begin at 0.0
+084025_before_drawing_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_002 | brightest mean 0.035 | 0 darks in 14 s 
+085151_before_zoomout_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+085151_before_zoomout_007 | brightest mean 0.418 | 1 darks in 10 s | begin at 0.0 (not back)
+084025_before_drawing_012.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_012 | brightest mean 0.202 | 1 darks in 5 s | begin at 0.0
+084759_before_drawing_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_002 | brightest mean 0.374 | 1 darks in 14 s | begin at 0.0 (not back)
+090941_mandelbrot_082.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_082 | brightest mean 0.802 | 0 darks in 1 s 
+090941_mandelbrot_071.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_071 | brightest mean 0.468 | 1 darks in 1 s | begin at 0.1 (not back)
+090339_drawing_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_004 | brightest mean 0.522 | 0 darks in 14 s 
+090941_mandelbrot_020.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_020 | brightest mean 0.245 | 0 darks in 1 s 
+090610_rudy_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_007 | brightest mean 0.491 | 2 darks in 5 s | begin at 0.0 4.0 (not back) | closest 4.0 s
+090941_mandelbrot_014.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_014 | brightest mean 0.091 | 0 darks in 2 s 
+090941_mandelbrot_045.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_045 | brightest mean 0.072 | 0 darks in 2 s 
+090339_drawing_010.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_010 | brightest mean 0.313 | 1 darks in 6 s | begin at 0.0
+090941_mandelbrot_065.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_065 | brightest mean 0.139 | 0 darks in 1 s 
+090941_mandelbrot_034.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_034 | brightest mean 0.348 | 0 darks in 1 s 
+090610_rudy_013.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_013 | brightest mean 0.225 | 0 darks in 5 s 
+090941_mandelbrot_051.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_051 | brightest mean 0.346 | 0 darks in 2 s 
+084025_before_drawing_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_006 | brightest mean 0.202 | 1 darks in 6 s | begin at 0.0
+084759_before_drawing_016.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_016 | brightest mean 0.522 | 0 darks in 5 s 
+084759_before_drawing_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_006 | brightest mean 0.175 | 0 darks in 14 s 
+085151_before_zoomout_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085151_before_zoomout_003 | brightest mean 0.315 | 0 darks in 10 s 
+090941_mandelbrot_041.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_041 | brightest mean 0.206 | 0 darks in 1 s 
+090941_mandelbrot_010.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_010 | brightest mean 0.325 | 0 darks in 2 s 
+090610_rudy_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_003 | brightest mean 0.667 | 0 darks in 5 s 
+090941_mandelbrot_086.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_086 | brightest mean 0.732 | 4 darks in 10 s | begin at 0.8 3.1 5.5 7.8 | closest 2.3 s
+090941_mandelbrot_024.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_024 | brightest mean 0.103 | 0 darks in 2 s 
+090941_mandelbrot_075.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_075 | brightest mean 0.618 | 0 darks in 10 s 
+090941_mandelbrot_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_007 | brightest mean 0.309 | 0 darks in 2 s 
+090610_rudy_014.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_014 | brightest mean 0.236 | 0 darks in 5 s 
+090941_mandelbrot_056.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_056 | brightest mean 0.405 | 0 darks in 10 s 
+090941_mandelbrot_091.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_091 | brightest mean 0.372 | 1 darks in 8 s | begin at 1.7 (not back)
+090339_drawing_017.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_017 | brightest mean 0.557 | 0 darks in 5 s 
+090941_mandelbrot_062.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_062 | brightest mean 0.241 | 0 darks in 1 s 
+090941_mandelbrot_033.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_033 | brightest mean 0.348 | 0 darks in 2 s 
+084759_before_drawing_011.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 3 at, joint 2 | light 40 px 0.35 at, joint 3 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_011 | brightest mean 0.355 | 1 darks in 6 s | begin at 0.0
+102642_show_mandelbrot.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 100.0 %, red 3.8 %; seconds over 25 %: 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 95 96 97 ; seconds over 1 % at 40 px: 8 9 10 11 12 14 15 16 17 18 19 20 21 22 23 24 25 26 27 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 63 64 65 66 67 68 69 70 71 73 92 93 ; joint over 2: 15 16 17 20 21 22 23 24 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 92 93 94 95 96 97
+most: light 13 px 82.6 at, joint 22 at, joint 6 | light 40 px 47.22 at, joint 22 at, joint 6 | red 13 px 0.12 at, joint 16 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+102642_show_mandelbrot | brightest mean 0.251 | 1 darks in 110 s | begin at 92.5
+084025_before_drawing_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_001 | brightest mean 0.026 | 0 darks in 14 s 
+084025_before_drawing_011.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_011 | brightest mean 0.191 | 0 darks in 5 s 
+085151_before_zoomout_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085151_before_zoomout_004 | brightest mean 0.313 | 0 darks in 10 s 
+103530_show_attractors.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 39.8 %, red 0.0 %; seconds over 25 %: 25 26 28 29 30 70 71 102 103 ; seconds over 1 % at 40 px: 24 25 28 29 30 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 4 5 6 8 9 12 13 15 16 17 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 40 41 42 70 71 72 102 103 104 105
+most: light 13 px 7.89 at, joint 29 at, joint 0 | light 40 px 2.26 at, joint 29 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+103530_show_attractors | brightest mean 0.367 | 0 darks in 110 s 
+084759_before_drawing_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 3.5 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 7 8 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.39 at, joint 7 at, joint 2 | light 40 px 1.74 at, joint 7 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_001 | brightest mean 0.522 | 0 darks in 14 s 
+090941_mandelbrot_023.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_023 | brightest mean 0.068 | 0 darks in 2 s 
+090941_mandelbrot_072.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_072 | brightest mean 0.136 | 0 darks in 2 s 
+090339_drawing_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090339_drawing_007 | brightest mean 0.204 | 0 darks in 6 s 
+090941_mandelbrot_081.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_081 | brightest mean 0.802 | 4 darks in 10 s | begin at 2.3 4.6 7.0 9.3 (not back) | closest 2.3 s
+090941_mandelbrot_046.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_046 | brightest mean 0.072 | 0 darks in 2 s 
+090610_rudy_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_004 | brightest mean 0.504 | 2 darks in 5 s | begin at 1.4 3.8 (not back) | closest 2.3 s
+090941_mandelbrot_017.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_017 | brightest mean 0.245 | 0 darks in 1 s 
+085929_zoomout_008.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_008 | brightest mean 0.521 | 0 darks in 10 s 
+090941_mandelbrot_037.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_037 | brightest mean 0.348 | 0 darks in 2 s 
+090339_drawing_013.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_013 | brightest mean 0.522 | 0 darks in 5 s 
+090941_mandelbrot_066.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_066 | brightest mean 0.241 | 0 darks in 1 s 
+090941_mandelbrot_052.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_052 | brightest mean 0.346 | 0 darks in 2 s 
+090610_rudy_010.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090610_rudy_010 | brightest mean 0.493 | 0 darks in 5 s 
+090941_mandelbrot_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_003 | brightest mean 0.309 | 0 darks in 2 s 
+084025_before_drawing_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_005 | brightest mean 0.161 | 0 darks in 6 s 
+084759_before_drawing_015.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_015 | brightest mean 0.557 | 1 darks in 5 s | begin at 0.0
+104448_show_forgeries.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 100.0 %, red 0.0 %; seconds over 25 %: 26 27 28 29 30 34 35 36 37 38 39 40 48 49 50 62 63 64 65 ; seconds over 1 % at 40 px: 26 27 28 29 30 35 36 37 38 39 63 64 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 26 27 28 29 30 34 35 36 37 38 39 40 48 49 50 62 63 64 65
+most: light 13 px 31.85 at, joint 64 at, joint 1 | light 40 px 6.6 at, joint 38 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+104448_show_forgeries | brightest mean 0.324 | 0 darks in 110 s 
+084759_before_drawing_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_005 | brightest mean 0.210 | 1 darks in 14 s | begin at 0.0
+090941_mandelbrot_013.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_013 | brightest mean 0.091 | 0 darks in 2 s 
+084333_before_zoomout_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 69.4 %, red 0.0 %; seconds over 25 %: 0 1 2 ; seconds over 1 % at 40 px: 0 1 2 ; joint over 2: 0 1 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2
+most: light 13 px 14.53 at, joint 0 at, joint 3 | light 40 px 16.15 at, joint 0 at, joint 3 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084333_before_zoomout_003 | brightest mean 0.295 | 2 darks in 10 s | begin at 0.0 0.3 | closest 0.3 s
+090941_mandelbrot_042.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_042 | brightest mean 0.206 | 0 darks in 2 s 
+090941_mandelbrot_076.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_076 | brightest mean 0.618 | 0 darks in 10 s 
+090339_drawing_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_003 | brightest mean 0.174 | 0 darks in 14 s 
+090941_mandelbrot_027.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_027 | brightest mean 0.157 | 0 darks in 2 s 
+090941_mandelbrot_085.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_085 | brightest mean 0.327 | 0 darks in 2 s 
+085929_zoomout_009.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_009 | brightest mean 0.521 | 0 darks in 10 s 
+090941_mandelbrot_036.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_036 | brightest mean 0.348 | 0 darks in 1 s 
+090339_drawing_012.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_012 | brightest mean 0.522 | 0 darks in 5 s 
+090941_mandelbrot_067.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_067 | brightest mean 0.651 | 0 darks in 2 s 
+090941_mandelbrot_053.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_053 | brightest mean 0.346 | 0 darks in 1 s 
+090941_mandelbrot_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_002 | brightest mean 0.309 | 0 darks in 3 s 
+090610_rudy_011.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_011 | brightest mean 0.317 | 1 darks in 5 s | begin at 4.7 (not back)
+084025_before_drawing_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_004 | brightest mean 0.035 | 0 darks in 14 s 
+084759_before_drawing_014.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 0 at, joint 2 | light 40 px 0.17 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_014 | brightest mean 0.433 | 1 darks in 5 s | begin at 0.0
+084759_before_drawing_004.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 6 7 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 5 at, joint 2 | light 40 px 1.04 at, joint 6 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_004 | brightest mean 0.522 | 1 darks in 14 s | begin at 0.0
+085151_before_zoomout_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+085151_before_zoomout_001 | brightest mean 0.309 | 0 darks in 10 s 
+105433_show_pendulum.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 29.0 %, red 0.0 %; seconds over 25 %: 64 65 ; seconds over 1 % at 40 px: 7 64 65 66 67 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 6 7 8 9 10 63 64 65 66 67 68 140 141
+most: light 13 px 2.33 at, joint 64 at, joint 0 | light 40 px 1.91 at, joint 64 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+105433_show_pendulum | brightest mean 0.217 | 2 darks in 150 s | begin at 97.9 107.1 | closest 9.2 s
+090610_rudy_001.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_001 | brightest mean 0.631 | 1 darks in 5 s | begin at 0.3
+090941_mandelbrot_012.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_012 | brightest mean 0.084 | 0 darks in 2 s 
+084333_before_zoomout_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084333_before_zoomout_002 | brightest mean 0.148 | 0 darks in 10 s 
+090941_mandelbrot_043.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_043 | brightest mean 0.206 | 0 darks in 2 s 
+090941_mandelbrot_077.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_077 | brightest mean 0.467 | 2 darks in 2 s | begin at 0.1 0.8 (not back) | closest 0.7 s
+090339_drawing_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_002 | brightest mean 0.210 | 1 darks in 14 s | begin at 0.0
+090941_mandelbrot_026.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_026 | brightest mean 0.034 | 0 darks in 2 s 
+090941_mandelbrot_084.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_084 | brightest mean 0.329 | 1 darks in 2 s | begin at 0.0 (not back)
+090610_rudy_015.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_015 | brightest mean 0.236 | 0 darks in 5 s 
+090941_mandelbrot_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_006 | brightest mean 0.309 | 0 darks in 1 s 
+090941_mandelbrot_057.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_057 | brightest mean 0.148 | 0 darks in 1 s 
+090941_mandelbrot_090.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_090 | brightest mean 0.732 | 1 darks in 10 s | begin at 0.2 (not back)
+090339_drawing_016.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_016 | brightest mean 0.433 | 0 darks in 5 s 
+090941_mandelbrot_063.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_063 | brightest mean 0.139 | 0 darks in 1 s 
+090941_mandelbrot_032.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_032 | brightest mean 0.348 | 0 darks in 2 s 
+084759_before_drawing_010.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+084759_before_drawing_010 | brightest mean 0.522 | 1 darks in 6 s | begin at 0.0
+084025_before_drawing_010.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+084025_before_drawing_010 | brightest mean 0.202 | 1 darks in 5 s | begin at 0.0
+085151_before_zoomout_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+085151_before_zoomout_005 | brightest mean 0.309 | 0 darks in 10 s 
+090941_mandelbrot_022.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_022 | brightest mean 0.035 | 0 darks in 2 s 
+090941_mandelbrot_073.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_073 | brightest mean 0.533 | 0 darks in 1 s 
+090339_drawing_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_006 | brightest mean 0.175 | 0 darks in 14 s 
+090941_mandelbrot_080.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090941_mandelbrot_080 | brightest mean 0.802 | 4 darks in 10 s | begin at 0.8 3.1 5.4 7.8 | closest 2.3 s
+090941_mandelbrot_047.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_047 | brightest mean 0.072 | 0 darks in 2 s 
+090941_mandelbrot_016.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_016 | brightest mean 0.245 | 0 darks in 1 s 
+090610_rudy_005.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090610_rudy_005 | brightest mean 0.627 | 1 darks in 5 s | begin at 3.6
+090941_mandelbrot_068.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_068 | brightest mean 0.743 | 1 darks in 1 s | begin at 0.7
+090941_mandelbrot_039.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_039 | brightest mean 0.072 | 0 darks in 2 s 
+085929_zoomout_006.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_006 | brightest mean 0.240 | 0 darks in 10 s 
+090941_mandelbrot_029.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_029 | brightest mean 0.135 | 0 darks in 2 s 
+090941_mandelbrot_078.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_078 | brightest mean 0.157 | 0 darks in 2 s 
+085929_zoomout_002.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+085929_zoomout_002 | brightest mean 0.148 | 0 darks in 10 s 
+090941_mandelbrot_058.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_058 | brightest mean 0.345 | 0 darks in 2 s 
+090941_mandelbrot_009.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_009 | brightest mean 0.325 | 0 darks in 1 s 
+090941_mandelbrot_019.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_019 | brightest mean 0.245 | 0 darks in 1 s 
+090941_mandelbrot_048.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_048 | brightest mean 0.346 | 0 darks in 2 s 
+090339_drawing_009.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+090339_drawing_009 | brightest mean 0.522 | 0 darks in 6 s 
+085929_zoomout_003.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 2 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_003 | brightest mean 0.315 | 1 darks in 10 s | begin at 0.1
+104819_show_mandelbrot.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+104819_show_mandelbrot | brightest mean 0.238 | 0 darks in 110 s 
+090941_mandelbrot_059.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_059 | brightest mean 0.347 | 0 darks in 1 s 
+090941_mandelbrot_008.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_008 | brightest mean 0.139 | 0 darks in 2 s 
+103237_show_chaosgame.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.8 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 13 14 15 16 17 18 19 20 90 ; seconds over 1 % at 40 px: 5 6 15 16 18 19 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 13 14 15 16 17 18 19 20 26 27 28 37 38 39 45 46 47 50 51 83 84 89 90 91
+most: light 13 px 21.33 at, joint 5 at, joint 2 | light 40 px 4.86 at, joint 18 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+103237_show_chaosgame | brightest mean 0.155 | 0 darks in 110 s 
+090941_mandelbrot_018.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_018 | brightest mean 0.245 | 0 darks in 2 s 
+090941_mandelbrot_049.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_049 | brightest mean 0.346 | 0 darks in 1 s 
+090339_drawing_008.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090339_drawing_008 | brightest mean 0.225 | 1 darks in 6 s | begin at 0.0
+094826_show_toy.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 37.5 %; seconds over 25 %: none ; seconds over 1 % at 40 px: 64 65 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 64 65
+most: light 13 px 0.02 at, joint 66 at, joint 0 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 4.69 at, joint 65 at, joint 1 | red 40 px 1.04 at, joint 64 at, joint 0  (patch %, second, most joint)
+094826_show_toy | brightest mean 0.148 | 3 darks in 110 s | begin at 63.6 81.0 101.1 | closest 17.4 s
+090941_mandelbrot_069.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_069 | brightest mean 0.743 | 1 darks in 1 s | begin at 1.5 (not back)
+090941_mandelbrot_038.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_038 | brightest mean 0.072 | 0 darks in 1 s 
+085929_zoomout_007.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 1 | red 40 px 0 at, joint 0 at, joint 1  (patch %, second, most joint)
+085929_zoomout_007 | brightest mean 0.376 | 1 darks in 10 s | begin at 0.0
+090941_mandelbrot_028.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_028 | brightest mean 0.171 | 0 darks in 2 s 
+090941_mandelbrot_079.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+090941_mandelbrot_079 | brightest mean 0.255 | 0 darks in 2 s 
+hand/125725_toy_Push_every_500_ms.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 1 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+hand/125725_toy_Push_every_500_ms | brightest mean 0.081 | 0 darks in 20 s 
+hand/125725_toy_Push_every_200_ms.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+hand/125725_toy_Push_every_200_ms | brightest mean 0.113 | 0 darks in 20 s 
+more/113500_held_pendulum_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 12.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.93 at, joint 2 at, joint 0 | light 40 px 0.35 at, joint 2 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_pendulum_0 | brightest mean 0.170 | 0 darks in 10 s 
+more/111226_slowcalm_mandelbrot_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111226_slowcalm_mandelbrot_2 | brightest mean 0.238 | 0 darks in 20 s 
+more/105927_slow_attractors_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 19.8 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 1 2 3 5 6 7 8 9 10
+most: light 13 px 2.35 at, joint 6 at, joint 0 | light 40 px 0.52 at, joint 8 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_attractors_0 | brightest mean 0.186 | 0 darks in 10 s 
+more/111724_slowcalm_chaosgame_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_chaosgame_1 | brightest mean 0.093 | 0 darks in 20 s 
+more/100750_slow_forgeries_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 99.8 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 36.25 at, joint 1 at, joint 4 | light 40 px 13.54 at, joint 1 at, joint 3 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_forgeries_2 | brightest mean 0.160 | 0 darks in 20 s 
+more/112442_held_forgeries_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 9 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_forgeries_0 | brightest mean 0.173 | 0 darks in 10 s 
+more/100750_slow_attractors_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 78.1 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 ; seconds over 1 % at 40 px: 1 2 3 4 5 6 7 8 9 10 16 17 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+most: light 13 px 14.47 at, joint 9 at, joint 1 | light 40 px 3.65 at, joint 1 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_attractors_1_page | brightest mean 0.443 | 0 darks in 20 s 
+more/112442_held_attractors_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 14.2 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 3 4 13 14 17 19 20
+most: light 13 px 1.5 at, joint 20 at, joint 0 | light 40 px 0.17 at, joint 3 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_attractors_2 | brightest mean 0.363 | 0 darks in 20 s 
+more/110718_slow_mandelbrot_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 92.2 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 38.99 at, joint 1 at, joint 3 | light 40 px 6.25 at, joint 4 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/110718_slow_mandelbrot_1 | brightest mean 0.240 | 0 darks in 20 s 
+more/105927_slow_attractors_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 33.2 %, red 0.0 %; seconds over 25 %: 0 1 4 5 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 17 18 19
+most: light 13 px 3.61 at, joint 4 at, joint 1 | light 40 px 0.69 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_attractors_1_page | brightest mean 0.445 | 0 darks in 20 s 
+more/112442_held_forgeries_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 37.7 %, red 0.0 %; seconds over 25 %: 0 1 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 4.21 at, joint 1 at, joint 0 | light 40 px 0.35 at, joint 1 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_forgeries_1 | brightest mean 0.149 | 0 darks in 20 s 
+more/100750_slow_chaosgame_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.9 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 1 2 5 6 7 10 11 12 13 ; joint over 2: 1 2 3 8 9 11 12 13 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 23.88 at, joint 3 at, joint 4 | light 40 px 2.26 at, joint 11 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_chaosgame_2 | brightest mean 0.142 | 0 darks in 20 s 
+more/100750_slow_pendulum_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_pendulum_2_page | brightest mean 0.165 | 20 darks in 20 s | begin at 0.5 1.5 2.5 3.5 4.5 5.5 6.5 7.5 8.5 9.5 10.5 11.5 12.5 13.5 14.5 15.5 16.5 17.5 18.5 19.5 | closest 1.0 s
+more/100750_slow_chaosgame_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 90.6 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 14 15 ; joint over 2: 14 15 16 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 19.08 at, joint 15 at, joint 3 | light 40 px 1.39 at, joint 14 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_chaosgame_1_page | brightest mean 0.251 | 0 darks in 20 s 
+more/112442_held_attractors_3.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 37.2 %, red 0.0 %; seconds over 25 %: 1 2 3 4 5 6 8 9 10 ; seconds over 1 % at 40 px: 1 2 3 4 5 6 8 9 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 12 13 16 17 18 19
+most: light 13 px 5.88 at, joint 2 at, joint 0 | light 40 px 3.13 at, joint 2 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_attractors_3 | brightest mean 0.297 | 0 darks in 20 s 
+more/110718_slow_mandelbrot_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/110718_slow_mandelbrot_0 | brightest mean 0.237 | 0 darks in 10 s 
+more/100750_slow_attractors_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 77.1 %, red 0.0 %; seconds over 25 %: 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 5 6 11 12 13 14 15 16 17 18 19 20 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 13.62 at, joint 13 at, joint 1 | light 40 px 4.51 at, joint 19 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_attractors_2 | brightest mean 0.379 | 0 darks in 20 s 
+more/113500_held_pendulum_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 3.6 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.37 at, joint 19 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_pendulum_1 | brightest mean 0.167 | 0 darks in 20 s 
+more/105927_slow_attractors_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 33.2 %, red 0.0 %; seconds over 25 %: 0 1 4 5 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 17 18 19
+most: light 13 px 3.61 at, joint 4 at, joint 0 | light 40 px 0.69 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_attractors_1 | brightest mean 0.336 | 0 darks in 20 s 
+more/110718_slow_mandelbrot_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 90.8 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 37.73 at, joint 3 at, joint 4 | light 40 px 5.73 at, joint 3 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/110718_slow_mandelbrot_2_page | brightest mean 0.350 | 0 darks in 20 s 
+more/111724_slowcalm_chaosgame_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_chaosgame_0 | brightest mean 0.080 | 0 darks in 10 s 
+more/100750_slow_attractors_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 77.1 %, red 0.0 %; seconds over 25 %: 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 5 6 11 12 13 14 15 16 17 18 19 20 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 13.62 at, joint 13 at, joint 1 | light 40 px 4.51 at, joint 19 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_attractors_2_page | brightest mean 0.467 | 0 darks in 20 s 
+more/111724_slowcalm_pendulum_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 11.6 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.91 at, joint 2 at, joint 0 | light 40 px 0.52 at, joint 2 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_pendulum_0 | brightest mean 0.168 | 0 darks in 10 s 
+more/112442_held_mandelbrot_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 63.2 %, red 0.0 %; seconds over 25 %: 0 1 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 6.17 at, joint 0 at, joint 1 | light 40 px 0.17 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_mandelbrot_2 | brightest mean 0.239 | 0 darks in 20 s 
+more/105927_slow_pendulum_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.2 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 4 5 6 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 56.39 at, joint 3 at, joint 3 | light 40 px 3.82 at, joint 6 at, joint 0 | red 13 px 0.02 at, joint 2 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_pendulum_2 | brightest mean 0.159 | 0 darks in 20 s 
+more/113500_held_chaosgame_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 17.5 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.54 at, joint 4 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_chaosgame_2 | brightest mean 0.142 | 0 darks in 20 s 
+more/105927_slow_forgeries_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 37.2 %, red 0.0 %; seconds over 25 %: 0 1 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 4.11 at, joint 1 at, joint 0 | light 40 px 0.35 at, joint 1 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_forgeries_1 | brightest mean 0.149 | 0 darks in 20 s 
+more/110718_slow_mandelbrot_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 90.5 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 36.19 at, joint 4 at, joint 4 | light 40 px 6.08 at, joint 4 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/110718_slow_mandelbrot_1_page | brightest mean 0.342 | 0 darks in 20 s 
+more/113500_held_chaosgame_3.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 13.5 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 15 16
+most: light 13 px 1.33 at, joint 16 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_chaosgame_3 | brightest mean 0.155 | 0 darks in 20 s 
+more/105927_slow_forgeries_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_forgeries_0 | brightest mean 0.173 | 0 darks in 10 s 
+more/111226_slowcalm_forgeries_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111226_slowcalm_forgeries_2 | brightest mean 0.147 | 0 darks in 20 s 
+more/100750_slow_pendulum_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_pendulum_2 | brightest mean 0.000 | 0 darks in 20 s 
+more/100750_slow_pendulum_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_pendulum_1_page | brightest mean 0.058 | 20 darks in 20 s | begin at 0.5 1.5 2.5 3.5 4.5 5.5 6.5 7.5 8.5 9.5 10.5 11.5 12.5 13.5 14.5 15.5 16.5 17.5 18.5 19.5 | closest 1.0 s
+more/111724_slowcalm_pendulum_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 6.1 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.68 at, joint 9 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_pendulum_1 | brightest mean 0.166 | 0 darks in 20 s 
+more/105927_slow_attractors_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 19.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 3 4 5 18 19 20
+most: light 13 px 2.03 at, joint 3 at, joint 1 | light 40 px 0.35 at, joint 5 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_attractors_2_page | brightest mean 0.437 | 0 darks in 20 s 
+more/111724_slowcalm_attractors_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 3.8 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.27 at, joint 16 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_attractors_2 | brightest mean 0.189 | 0 darks in 20 s 
+more/112442_held_mandelbrot_3.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_mandelbrot_3 | brightest mean 0.237 | 0 darks in 20 s 
+more/100750_slow_chaosgame_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 86.1 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 11 12 ; joint over 2: 1 2 3 4 7 8 11 12 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 20.16 at, joint 4 at, joint 3 | light 40 px 1.04 at, joint 11 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_chaosgame_2_page | brightest mean 0.272 | 0 darks in 20 s 
+more/113500_held_chaosgame_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.9 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 ; seconds over 1 % at 40 px: 1 2 4 5 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6
+most: light 13 px 19.27 at, joint 4 at, joint 2 | light 40 px 4.86 at, joint 4 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_chaosgame_0 | brightest mean 0.106 | 0 darks in 10 s 
+more/105927_slow_pendulum_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 12.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.93 at, joint 5 at, joint 0 | light 40 px 0.35 at, joint 4 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_pendulum_0 | brightest mean 0.172 | 0 darks in 10 s 
+more/100750_slow_forgeries_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 72.4 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 13.97 at, joint 1 at, joint 3 | light 40 px 6.94 at, joint 1 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_forgeries_1_page | brightest mean 0.255 | 0 darks in 20 s 
+more/111226_slowcalm_forgeries_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111226_slowcalm_forgeries_1 | brightest mean 0.138 | 0 darks in 20 s 
+more/105927_slow_forgeries_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.04 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_forgeries_2_page | brightest mean 0.264 | 0 darks in 20 s 
+more/100750_slow_pendulum_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_pendulum_1 | brightest mean 0.000 | 0 darks in 20 s 
+more/112442_held_forgeries_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 51.0 %, red 0.0 %; seconds over 25 %: 0 1 ; seconds over 1 % at 40 px: 0 1 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 8.31 at, joint 1 at, joint 0 | light 40 px 1.39 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_forgeries_2_page | brightest mean 0.278 | 0 darks in 20 s 
+more/111724_slowcalm_pendulum_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 16.1 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.83 at, joint 18 at, joint 1 | light 40 px 0.35 at, joint 17 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_pendulum_2 | brightest mean 0.162 | 0 darks in 20 s 
+more/111724_slowcalm_attractors_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 5.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.42 at, joint 15 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_attractors_1 | brightest mean 0.163 | 0 darks in 20 s 
+more/112442_held_mandelbrot_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_mandelbrot_0 | brightest mean 0.237 | 0 darks in 10 s 
+more/100750_slow_pendulum_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_pendulum_0 | brightest mean 0.000 | 0 darks in 10 s 
+more/105927_slow_pendulum_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 3.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.27 at, joint 12 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_pendulum_1_page | brightest mean 0.213 | 0 darks in 20 s 
+more/111724_slowcalm_attractors_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.06 at, joint 5 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_attractors_0 | brightest mean 0.182 | 0 darks in 10 s 
+more/100750_slow_mandelbrot_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 100.0 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 ; joint over 2: 1 2 3 6 7 8 9 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10
+most: light 13 px 82.56 at, joint 8 at, joint 6 | light 40 px 47.22 at, joint 8 at, joint 6 | red 13 px 0.12 at, joint 2 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_mandelbrot_0 | brightest mean 0.180 | 0 darks in 10 s 
+more/112442_held_mandelbrot_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 73.1 %, red 0.0 %; seconds over 25 %: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 1 2 3 4 9 10 11 16 17 18 19 20 ; joint over 2: 1 2 9 10 11 16 17 18 19 20 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 18.17 at, joint 3 at, joint 6 | light 40 px 5.9 at, joint 2 at, joint 2 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_mandelbrot_1 | brightest mean 0.240 | 0 darks in 20 s 
+more/113500_held_chaosgame_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 83.2 %, red 0.0 %; seconds over 25 %: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 3 4 5 12 13 14 ; joint over 2: 13 14 15 16 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 20.93 at, joint 14 at, joint 5 | light 40 px 1.56 at, joint 12 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_chaosgame_1 | brightest mean 0.129 | 0 darks in 20 s 
+more/105927_slow_pendulum_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 3.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.27 at, joint 12 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_pendulum_1 | brightest mean 0.169 | 0 darks in 20 s 
+more/105927_slow_forgeries_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 11.3 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.85 at, joint 1 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_forgeries_2 | brightest mean 0.149 | 0 darks in 20 s 
+more/111226_slowcalm_forgeries_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111226_slowcalm_forgeries_0 | brightest mean 0.171 | 0 darks in 10 s 
+more/112442_held_forgeries_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 77.4 %, red 0.0 %; seconds over 25 %: 0 1 ; seconds over 1 % at 40 px: 0 1 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 13.95 at, joint 1 at, joint 0 | light 40 px 1.74 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_forgeries_2 | brightest mean 0.154 | 0 darks in 20 s 
+more/100750_slow_forgeries_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.02 at, joint 9 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_forgeries_0 | brightest mean 0.172 | 0 darks in 10 s 
+more/100750_slow_chaosgame_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 90.6 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 12 13 14 15 ; joint over 2: 14 15 16 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 22.24 at, joint 14 at, joint 3 | light 40 px 1.39 at, joint 14 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_chaosgame_1 | brightest mean 0.121 | 1 darks in 20 s | begin at 0.0
+more/112442_held_forgeries_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 18.9 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 1.56 at, joint 1 at, joint 0 | light 40 px 0.35 at, joint 1 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_forgeries_1_page | brightest mean 0.256 | 0 darks in 20 s 
+more/100750_slow_attractors_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 78.3 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 ; seconds over 1 % at 40 px: 1 2 3 4 5 6 7 8 9 10 16 17 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+most: light 13 px 14.51 at, joint 9 at, joint 0 | light 40 px 3.65 at, joint 1 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_attractors_1 | brightest mean 0.352 | 0 darks in 20 s 
+more/112442_held_attractors_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 19.8 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 1 2 3 5 6 7 8 9 10
+most: light 13 px 2.35 at, joint 6 at, joint 0 | light 40 px 0.52 at, joint 8 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_attractors_0 | brightest mean 0.186 | 0 darks in 10 s 
+more/113500_held_pendulum_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 37.3 %, red 0.0 %; seconds over 25 %: 0 1 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 2.51 at, joint 1 at, joint 0 | light 40 px 0.52 at, joint 19 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_pendulum_2 | brightest mean 0.157 | 0 darks in 20 s 
+more/100750_slow_forgeries_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 85.8 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 29.17 at, joint 1 at, joint 3 | light 40 px 7.29 at, joint 1 at, joint 3 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_forgeries_2_page | brightest mean 0.277 | 0 darks in 20 s 
+more/111226_slowcalm_mandelbrot_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111226_slowcalm_mandelbrot_0 | brightest mean 0.237 | 0 darks in 10 s 
+more/105927_slow_attractors_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 19.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 3 4 5 13 14 16 17 18 19 20
+most: light 13 px 2.22 at, joint 20 at, joint 0 | light 40 px 0.52 at, joint 19 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_attractors_2 | brightest mean 0.333 | 0 darks in 20 s 
+more/105927_slow_forgeries_1_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 21.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1
+most: light 13 px 2.2 at, joint 1 at, joint 1 | light 40 px 0.35 at, joint 1 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_forgeries_1_page | brightest mean 0.257 | 0 darks in 20 s 
+more/113500_held_pendulum_3.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 6.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0.71 at, joint 1 at, joint 0 | light 40 px 0.35 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/113500_held_pendulum_3 | brightest mean 0.166 | 0 darks in 20 s 
+more/111226_slowcalm_mandelbrot_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111226_slowcalm_mandelbrot_1 | brightest mean 0.238 | 0 darks in 20 s 
+more/111724_slowcalm_chaosgame_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 1 | light 40 px 0 at, joint 0 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/111724_slowcalm_chaosgame_2 | brightest mean 0.094 | 0 darks in 20 s 
+more/112442_held_forgeries_3.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 0.0 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): none
+most: light 13 px 0 at, joint 0 at, joint 0 | light 40 px 0 at, joint 0 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_forgeries_3 | brightest mean 0.152 | 0 darks in 20 s 
+more/100750_slow_forgeries_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.1 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 19.81 at, joint 1 at, joint 3 | light 40 px 11.98 at, joint 1 at, joint 3 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_forgeries_1 | brightest mean 0.149 | 0 darks in 20 s 
+more/100750_slow_chaosgame_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.6 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 ; seconds over 1 % at 40 px: 0 1 2 4 5 ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6
+most: light 13 px 19.16 at, joint 4 at, joint 2 | light 40 px 4.86 at, joint 4 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_chaosgame_0 | brightest mean 0.106 | 1 darks in 10 s | begin at 0.0
+more/110718_slow_mandelbrot_2.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 92.5 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; joint over 2: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 40.74 at, joint 4 at, joint 5 | light 40 px 6.08 at, joint 3 at, joint 1 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/110718_slow_mandelbrot_2 | brightest mean 0.240 | 0 darks in 20 s 
+more/100750_slow_attractors_0.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 19.4 %, red 0.0 %; seconds over 25 %: none ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 1 2 3 4 5 6 7 8 9 10
+most: light 13 px 2.33 at, joint 6 at, joint 0 | light 40 px 0.52 at, joint 9 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/100750_slow_attractors_0 | brightest mean 0.186 | 0 darks in 10 s 
+more/112442_held_attractors_1.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 36.8 %, red 0.0 %; seconds over 25 %: 0 1 4 5 ; seconds over 1 % at 40 px: none ; joint over 2: none ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 17 18 19
+most: light 13 px 3.61 at, joint 4 at, joint 0 | light 40 px 0.69 at, joint 1 at, joint 0 | red 13 px 0 at, joint 0 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/112442_held_attractors_1 | brightest mean 0.334 | 0 darks in 20 s 
+more/105927_slow_pendulum_2_page.gz
+fullest window of a third by a third, 13 px, places with three flashes in the same second: light 93.2 %, red 0.0 %; seconds over 25 %: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 ; seconds over 1 % at 40 px: 1 2 3 4 5 6 7 18 19 20 ; joint over 2: 4 5 6 19 ; seconds over 1 % at 13 px (the limit for a STANDING picture): 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+most: light 13 px 49.88 at, joint 3 at, joint 3 | light 40 px 3.3 at, joint 6 at, joint 2 | red 13 px 0.02 at, joint 2 at, joint 0 | red 40 px 0 at, joint 0 at, joint 0  (patch %, second, most joint)
+more/105927_slow_pendulum_2_page | brightest mean 0.290 | 0 darks in 20 s 

@@ -31,3 +31,10 @@ Begun 1 January 2027, 09:35. Nothing here is in `app/`; it goes in only after th
 - On a slow machine a storm that falls again is now held to about 28 s: a live run must show that this costs no pictures where the chip keeps up.
 - **Unexplained, to be named until a cause is found:** in one of the live runs before `app_for3` 10 pictures were late and 9 left out (16 of the 19 after "Move one hill", 3 with the pit by hand).
 - **Cost limit, fixed by the lead on 1 January:** 12 ms while it rains, 9 ms at release. It no longer moves with the last copy.
+
+## To take over into the next set (1 January, 13:23)
+- From `app/`: the dark for long ways, the top speed for the hand, the panel in one step (`world.js`, `show.js`).
+- The standing view of a visitor's drops (`CLOSE` in `show.js`): the lead chose it and wants it kept whatever flights the art director chooses.
+- `darks.mjs`: one press brings at most one dark, without a press at least 5 s between two.
+- The list of presses (3,007 of 3,007) ran without the real page's clock, and so never met the case the passer-by met: a press during the first rain, answered 10.6 s later without a word. `wish.mjs` plays that case on the real page; in the working copy the answer now stands within .04 s.
+

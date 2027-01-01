@@ -4,3 +4,26 @@ mandelbrot load 12.6
     even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
 131514_mandelbrot_wheel_middle.gz | 1203 differ from the one before | 1204 pictures | of them not drawn 0 | real time 20.3 s, hand 1.01 times as fast as told, in the page's own time
     even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_drag_fast.gz | 1182 differ from the one before | 1206 pictures | of them not drawn 22 | real time 20.3 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_drag_middle.gz | 1181 differ from the one before | 1204 pictures | of them not drawn 22 | real time 20.2 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_pinch_fast.gz | 1204 differ from the one before | 1205 pictures | of them not drawn 0 | real time 23.2 s, hand 1.16 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_pinch_middle.gz | 1205 differ from the one before | 1206 pictures | of them not drawn 0 | real time 22.9 s, hand 1.14 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+   dark sheets 2 times, darkest 1 at 0.3 2.4
+131514_mandelbrot_plus_held.gz | 1119 differ from the one before | 1204 pictures | of them not drawn 123 | real time 20.3 s, hand 1.01 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_minus_held.gz | 1202 differ from the one before | 1203 pictures | of them not drawn 0 | real time 21.5 s, hand 1.08 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_arrow_held.gz | 1209 differ from the one before | 1210 pictures | of them not drawn 0 | real time 23.2 s, hand 1.16 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+   dark sheets 8 times, darkest 1 at 0.3 2.6 5.1 7.4 9.9 12.7 15.1 17.6
+131514_mandelbrot_plus_and_minus_by_turns.gz | 981 differ from the one before | 1205 pictures | of them not drawn 375 | real time 22.2 s, hand 1.11 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+131514_mandelbrot_arrows_by_turns.gz | 1203 differ from the one before | 1204 pictures | of them not drawn 0 | real time 20.1 s, hand 1.00 times as fast as told, in the page's own time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 171
+page errors [] | served engine/text.js b777570c700d, engine/host.js 9088c5ea3772, engine/ui/num.js 55d03cfdd4ce, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/gpu/keep.js df20ffe9af3b, engine/prepare.js 5d182a5cc272, engine/gpu/gpu.js 625f30acf68a, engine/explain.js 71028b8d2677, engine/hold.js bd5bef85d253, mandelbrot/world.js b4bb2e9ed565, mandelbrot/model/decimal.js 819ed34f14ed, mandelbrot/path.js 96e1f3ddd68c, mandelbrot/picture.js c4d9f084c5a8, mandelbrot/way.js e45ea724cb9c, mandelbrot/sound.js bd8bdad0e9cc, mandelbrot/almost.js 33247b2982c5, mandelbrot/model/falls.js ccd71a45fe47, mandelbrot/gauge.js 622069bffcf6, mandelbrot/bench.js d372237c8c94, mandelbrot/words.js 38ad8fa184f9, mandelbrot/model/leaps.js 8cef9cbf3a7d, mandelbrot/model/state.js 57a498af6115, engine/store.js 7851e362477e, mandelbrot/model/pinch.js 8ccd6a2ee2f7, mandelbrot/model/field.js 32b25e921504, mandelbrot/model/nudge.js 1358489eb6d7, mandelbrot/borrowed.js 24e2334d6490, mandelbrot/model/deep.js 9c84b3816cee, mandelbrot/model/copies.js 2951705f4545, mandelbrot/wgsl.js 4778d7ff3e38, mandelbrot/model/julia.js c5cf0bc91226, mandelbrot/model/exact.js cfcadbdd644f, mandelbrot/model/presets91.js d6df00825643, mandelbrot/model/rules91.js fdd0fe65829e, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/show/bus.js cf91632e312c, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/tiers.js 00c576c96fae, engine/gpu/timing.js bcf455a43441, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/show/camera.js 3e09c49eb788, engine/wgsl/common.js cbc73f470737, engine/ui/view.js ecec831d8eb2, engine/colour.js d50e428193d4, engine/wgsl/scene.js 6c8c09308962, engine/show/travel.js f9a7011e6fbd, engine/wgsl/finish.js ebf0b5f5fee2, engine/wgsl/smooth.js 3f24ea6abdc5, engine/ui/field.js 66cba8c44422, engine/ui/plot.js a6517fd90a3e, engine/blur.js 125160e55780
+code 0
