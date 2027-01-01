@@ -15,7 +15,7 @@ Decided on 31 December 2026, from the rules in `design/WORDS.md`. A world that h
 | Downloads a picture | Save picture | Save a picture, Save this picture, Save the picture |
 | Downloads a film | Save film | Save the film |
 | Puts this world back as it was on arrival | Restart | Start again, From the start |
-| Opens the page that explains the picture | What's going on here? | (none) |
+| Opens the page that explains the picture | What’s going on here? | (none) |
 | Closes that page, or a panel | Close | Close |
 | Plays the opening show from its beginning | Restart the show | Back to the show |
 | Moves on by one step while paused | One step | Step |
@@ -35,7 +35,7 @@ Decided on 31 December 2026, from the rules in `design/WORDS.md`. A world that h
 | Something typed is not a number | Please type a number. |
 | A number outside the range | Please type a number from {a} to {b}. |
 | Name of the group with Undo, Save to list and Copy link | Save and share |
-| Names of a saved entry | Saved 1, Saved 2, and so on, or the world's own description |
+| Names of a saved entry | Saved 1, Saved 2, and so on, or the world’s own description |
 
 ## Shared text of the engine and the page
 

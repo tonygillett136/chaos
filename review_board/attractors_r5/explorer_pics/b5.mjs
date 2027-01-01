@@ -1,0 +1,4 @@
+import{go,num,line,clip}from'./kq.mjs';import{mk}from'./lib5.mjs';
+await go(async p=>{const{log,st,f}=mk(p,line);await p.w(2000);await p.btn('More');await p.w(500);await p.btn('One value');await p.w(1500);const G='Growth (r)';const runs=()=>p.evaluate(()=>{const m=T.world.parts;const find=o=>{for(const k in o)if(o[k]&&o[k].runs&&o[k].runs.length)return o[k];return null};const q=find(m)||find(m.show||{})||find(m.bench||{});return q?q.runs.length+' runs n '+q.runs[0].n+' gap '+q.gap:'no runs; parts '+Object.keys(m)});
+for(const[a,b]of[[2,3.9],[3.2,3.7],[0,3.7]]){await num(p,G,a);await f('r '+a,6500);log(await runs());await num(p,G,b);await f('then r '+b,9000);log(await runs());await p.sh('b5_'+a+'_'+b)}
+await p.btn('Lorenz\'s butterfly');await p.w(3000);await num(p,'heating (rho)',21);await f('rho 21',4000);await p.btn('Show the tree');await p.btn('Change one number');await f('tree',2500)});

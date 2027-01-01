@@ -10,9 +10,11 @@ On the picture, "rho" is not used. It stands only in the labels and in The maths
 
 | Where | Present words | New words |
 |---|---|---|
-| The heating is set to 14 / 350 | Rho, the heating in Lorenz's model, is now 14. / ... 350. | The heating in Lorenz's model is now 14. / ... 350. |
-| The butterfly draws its tree (both places) | As the heating rises, the sand records how high the turns of the path reach. | As the heating rises, sand falls from the top of the turns and draws a tree. |
+| The heating is set to 14 / 350 | Rho, the heating in Lorenz's model, is now 14. / ... 350. | The heating in Lorenz’s model is now 14. / ... 350. |
+| "Change one number" or the picture of the butterfly's tree, only if sigma was not 10 or beta was not 8/3; the next row follows | (none) | For this picture, the page has set sigma to 10 and beta to 8/3. |
+| The butterfly draws its tree (both places) | As the heating rises, the sand records how high the turns of the path reach. | As the heating rises, sand falls from the path’s high points and draws a tree. |
 | Few heights | Its turns reach only a few heights. | Now the sand falls along only a few lines. |
+| The heating rises from 148 to 166: eight lines at 148, four from 149, two from 155 (by the builder's count) | Now the sand falls along only a few lines. | The sand falls along eight lines, then four, then two. |
 | Two heights (both places) | Now its turns reach only two heights. | Now the sand falls along only two lines. |
 | Four heights | The path repeats again, at four heights. | The path repeats again and draws four lines of sand. |
 | Button under More | Logistic map | A simpler tree |
@@ -32,7 +34,7 @@ On the picture, "rho" is not used. It stands only in the labels and in The maths
 
 | When | Present words | New words |
 |---|---|---|
-| "Try a tiny change": from the moment the two grains and the dotted line appear until the grains separate | Two grains start in almost exactly the same place. Watch how long they stay together. / The two grains will probably separate somewhere along the dotted line. | Two grains start almost together and will probably separate on the dotted line. |
+| "Try a tiny change": from the moment the two grains and the dotted line appear until the grains separate | Two grains start in almost exactly the same place. Watch how long they stay together. / The two grains will probably separate somewhere along the dotted line. | Two grains side by side will probably separate somewhere along the dotted line. |
 | "Start them closer" | (its two texts, then the forecast) | unchanged; the forecast goes the moment the grains separate |
 | The butterfly's tree, rho about 105 to 142, while the gap near 100 is in view | For a moment, the path repeats itself. | The gap in the sand is where the path repeated itself for a short time. (If the gap cannot be made out: For a short time, the path repeated itself.) |
 
@@ -42,8 +44,8 @@ On the picture, "rho" is not used. It stands only in the labels and in The maths
 |---|---|---|
 | Button that leads from a lying picture (tree, logistic map, Hénon, Yorke) to the sand in the air | Show flying sand | Back to Lorenz |
 | Yorke's torus, shown repeated beyond its edges | This is Yorke's map on a torus. A point that leaves at one edge comes back at the opposite edge. | Left joins right and top joins bottom, so the picture repeats in every direction. |
-| Yorke's Klein bottle | This is Yorke's map on a Klein bottle. One pair of opposite edges is joined with a twist. | On Yorke's Klein bottle, one pair of edges is joined with a twist. |
-| Yorke's projective plane | This is Yorke's map on a projective plane. Both pairs of edges are joined with a twist. We chose the strength 2.5, because the 1991 program gave none. | On Yorke's projective plane, both pairs of edges are joined with a twist. |
+| Yorke's Klein bottle | This is Yorke's map on a Klein bottle. One pair of opposite edges is joined with a twist. | On Yorke’s Klein bottle, one pair of edges is joined with a twist. |
+| Yorke's projective plane | This is Yorke's map on a projective plane. Both pairs of edges are joined with a twist. We chose the strength 2.5, because the 1991 program gave none. | On Yorke’s projective plane, both pairs of edges are joined with a twist. |
 | The same, note under More | (none) | We chose the strength 2.5, because the 1991 program gave none. |
 
 ## The Hénon picture (on the page since 31 December)
@@ -54,7 +56,8 @@ On the picture, "rho" is not used. It stands only in the labels and in The maths
 | When the ten slow steps are over, once | From here on, you see only every ${nth} step. (nth in words: second, third, fourth, fifth, sixth, seventh, eighth, ninth, tenth, eleventh, twelfth.) |
 | The same, when every step is still shown | No line. |
 | Later, once the spiral can be seen, if the middle winds up by more than one whole turn and nearly all the sand along all four sides goes (rotation 0.8 to 2.2 in the model) | The middle winds up into a spiral, and the edges are torn away. |
-| The same, if the middle winds up but only parts of the edges go (3.1 and 3.4 in the model) | The middle winds up into a spiral, and much of the sand further out is torn away. |
+| The same, if the middle winds up and at least half of the outer sand goes, but not nearly all of it along all four sides | The middle winds up into a spiral, and much of the sand further out is torn away. |
+| The same, if the middle winds up but less than half of the outer sand goes (rotation about 3.2 to 3.7, by the builder's count) | The middle winds into a spiral, and the sand further out stretches into thin streaks. |
 | The same, if the middle does not wind up (0.4, 2.5, 2.7 and 3.8 in the model) | No second caption. |
 
 The builder tried 16 settings in the model. For the settings between them, the page works out which case is true.
@@ -73,9 +76,9 @@ Not said: that the sand gets mixed, or anything about single grains near the edg
 | Rho 14, still moving | Every grain is winding in. | Every grain is spiralling in towards a point where it will rest. |
 | Rho 14, settled | Nearly every grain is at rest. | Nearly all the grains have come to rest. |
 | Rho 350 | The dust has found one loop. | The sand now runs along a single loop. |
-| Rho set to 28 | The butterfly again. | This is Lorenz's butterfly again. |
-| Rho set to 14 | A lower dial. | Rho, the heating in Lorenz's model, is now 14. |
-| Rho set to 350 | A much higher dial. | Rho, the heating in Lorenz's model, is now 350. |
+| Rho set to 28 | The butterfly again. | This is Lorenz’s butterfly again. |
+| Rho set to 14 | A lower dial. | Rho, the heating in Lorenz’s model, is now 14. |
+| Rho set to 350 | A much higher dial. | Rho, the heating in Lorenz’s model, is now 350. |
 
 ## After the visitor does something
 
@@ -111,8 +114,8 @@ Not said: that the sand gets mixed, or anything about single grains near the edg
 | When | Old words | New words |
 |---|---|---|
 | Button | One number | Change one number |
-| Opens; 28 to 60 | Sand marks the top of every swing. | Rho, the heating in Lorenz's model, rises to the right. The sand marks the height of each turn. |
-| The page opens it by itself after the first minute | (none) | Rho, the heating in Lorenz's model, rises slowly. The sand marks the height of each turn. |
+| Opens; 28 to 60 | Sand marks the top of every swing. | Rho, the heating in Lorenz’s model, rises to the right. The sand marks the height of each turn. |
+| The page opens it by itself after the first minute | (none) | Rho, the heating in Lorenz’s model, rises slowly. The sand marks the height of each turn. |
 | 105 | For a moment, the storm repeats itself. | For a moment, the path repeats itself. |
 | 147.5 | Order. Only a few heights are left. | The path repeats again, and reaches only a few heights. |
 | 156 | Now only two. | Only two heights are left. |
@@ -200,10 +203,10 @@ ${times} is "one height" or "two different heights". Numbers up to twelve are wr
 
 | When | Old words | New words |
 |---|---|---|
-| Hénon | Hénon's rule turns and bends the sheet: rings, islands, and chaos between. | Hénon's map turns and bends the plane at every step. It makes rings, islands, and chaotic areas between them. |
-| Torus | Yorke's rule, on a sheet whose edges are joined like a ring's. | This is Yorke's map on a torus. A point that leaves at one edge comes back at the opposite edge. |
-| Klein | Yorke's rule, where one pair of edges is joined with a twist. | This is Yorke's map on a Klein bottle. One pair of opposite edges is joined with a twist. |
-| Projective | Yorke's rule, with both pairs of edges twisted. The push of 2.5 is our choice; 1991 had none here. | This is Yorke's map on a projective plane. Both pairs of edges are joined with a twist. We chose the strength 2.5, because the 1991 program gave none. |
+| Hénon | Hénon's rule turns and bends the sheet: rings, islands, and chaos between. | Hénon’s map turns and bends the plane at every step. It makes rings, islands, and chaotic areas between them. |
+| Torus | Yorke's rule, on a sheet whose edges are joined like a ring's. | This is Yorke’s map on a torus. A point that leaves at one edge comes back at the opposite edge. |
+| Klein | Yorke's rule, where one pair of edges is joined with a twist. | This is Yorke’s map on a Klein bottle. One pair of opposite edges is joined with a twist. |
+| Projective | Yorke's rule, with both pairs of edges twisted. The push of 2.5 is our choice; 1991 had none here. | This is Yorke’s map on a projective plane. Both pairs of edges are joined with a twist. We chose the strength 2.5, because the 1991 program gave none. |
 | Slider name | The turn / The push | Rotation / Strength |
 | Press | Another point, from there. | Another point starts where you pressed. |
 
@@ -218,8 +221,8 @@ ${times} is "one height" or "two different heights". Numbers up to twelve are wr
 | Speed 2, 4 | Twice as fast. / Four times as fast. | Twice the normal speed. / Four times the normal speed. |
 | Speed, spoken value | ${speed} times | ${speed} times normal speed |
 | Group | Where to look | Choose a picture |
-| Pictures | The butterfly, Two still points, One loop | Lorenz's butterfly, Coming to rest, Single loop |
-| Pictures | Its tree, The simplest rule, One value | The butterfly's tree, Logistic map, One value |
+| Pictures | The butterfly, Two still points, One loop | Lorenz’s butterfly, Coming to rest, Single loop |
+| Pictures | Its tree, The simplest rule, One value | The butterfly’s tree, Logistic map, One value |
 | Field names | rho, the push / sigma / beta | heating (rho) / sigma / beta |
 | Not a number | That is not a number. | Please type a number. |
 | Out of range | It goes from ${a} to ${b}. | Please type a number from ${a} to ${b}. |

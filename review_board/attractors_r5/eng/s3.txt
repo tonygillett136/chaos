@@ -1,0 +1,19 @@
+[slot] waited 385 s
+     testing app_att5
+ok   flying sand, then the button: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   "Coming to rest", then the button: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   "Single loop", then the button: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   flying sand, then the picture of the tree: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   the picture of the tree, pressed at the dial: it opens at 28 and rises from 28.0 to 132.5, slider 28 to 132.48, 54115 cells of sand, 222 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   the other tree, then the picture of the tree: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52360 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   the other tree, flying sand, then the button: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52360 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   Hénon, then the picture of the tree: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   Hénon, flying sand, then the button: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   flying sand, then "Raise the heat slowly" from the text: it opens at 28 and rises from 28.0 to 127.0, slider 28 to 127.03, 52364 cells of sand, 210 columns; said: As the heating rises, sand falls from the top of the turns and draws a tree. | For a short time, the path repeated itself. 
+ok   flying sand, then Undo: the number stays, and is spoken of from 221.2 to 221.2, slider 221.15 to 221.15, 76445 cells of sand, 410 columns; said: At 221.15: the path repeats, and its turns reach four different heights. 
+ok   Hénon, then Undo: the number stays, and is spoken of from 221.2 to 221.2, slider 221.15 to 221.15, 76445 cells of sand, 410 columns; said: At 221.15: the path repeats, and its turns reach four different heights. 
+ok   the other tree, then Undo: the number stays, and is spoken of from 221.2 to 221.2, slider 221.15 to 221.15, 76433 cells of sand, 410 columns; said: At 221.15: the path repeats, and its turns reach four different heights. 
+ok   saved, flying sand, then the saved picture: the number stays, and is spoken of from 221.2 to 221.2, slider 221.15 to 221.15, 76445 cells of sand, 410 columns; said: At 221.15: the path repeats, and its turns reach four different heights. 
+ok   a link to it, opened afresh: the number stays, and is spoken of from 221.2 to 221.2, slider 221.15 to 221.15, 76462 cells of sand, 410 columns; said: At 221.15: the path repeats, and its turns reach four different heights. 
+15 of 15
+done

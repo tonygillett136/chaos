@@ -1,0 +1,9 @@
+[slot] waited 262 s
+     testing app_att5
+ok   390 wide: 44 states, buttons up to 151 px high, in two rows 64 times, the caption above them 176 times and beside them 0, sliders looked at 520 times; 0 faults 
+ok   710 wide: 44 states, buttons up to 48 px high, in two rows 0 times, the caption above them 176 times and beside them 0, sliders looked at 520 times; 0 faults 
+ok   740 wide: 44 states, buttons up to 48 px high, in two rows 0 times, the caption above them 176 times and beside them 0, sliders looked at 520 times; 0 faults 
+ok   900 wide: 44 states, buttons up to 48 px high, in two rows 0 times, the caption above them 176 times and beside them 0, sliders looked at 520 times; 0 faults 
+ok   1280 wide: 44 states, buttons up to 48 px high, in two rows 0 times, the caption above them 48 times and beside them 128, sliders looked at 520 times; 0 faults 
+5 of 5
+done

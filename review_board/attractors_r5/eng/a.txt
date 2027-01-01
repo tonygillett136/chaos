@@ -1,0 +1,11 @@
+[slot] waited 408 s
+load 5.4
+app_att4 desk eye, degrees a picture, 0 to 6 s [[2.14,2.06],[2.14,2.08],[2.1,2.09]]
+app_att4 phone eye, degrees a picture, 0 to 6 s [[1.93,2.95],[1.92,2.93],[1.92,2.96]]
+app_att5 desk eye, degrees a picture, 0 to 6 s [[0.74,1.98],[0.74,1.85],[0.5,2.28]]
+app_att5 phone eye, degrees a picture, 0 to 6 s [[0.27,3.78],[0.27,3.76],[0.27,3.75]]
+desk, tree, left alone [[0,"As the heating rises, sand falls from the top of the turns and draws a tree.",28],[6.3,"",82],[8.2,"For a short time, the path repeated itself.",105],[12.2,"",145],[12.8,"Now the sand falls along only a few lines.",148],[16.9,"",165],[17.3,"The path becomes chaotic again.",168],[20.8,"",205],[23.2,"The path repeats again and draws four lines of sand.",219],[26.9,"",229],[27,"Now the sand falls along only two lines.",230],[30.9,"",269],[37.1,"The path has settled into a single loop.",329]]
+desk, 160 typed after 1.5 s [[0,"As the heating rises, sand falls from the top of the turns and draws a tree.",160],[0.1,"At 160: the path repeats, and its turns reach two different heights.",160]]
+desk, back to the sand after 2 s [[0,"As the heating rises, sand falls from the top of the turns and draws a tree.",28],[2,"",28]]
+desk, simpler tree after 2 s [[0,"As the heating rises, sand falls from the top of the turns and draws a tree.",28],[2,"This tree comes from a much simpler rule, but it splits in a similar way.",28],[7.1,"One value splits into two.",28]]
+desk, stopped after 2 s [[0,"As the heating rises, sand falls from the top of the turns and draws a tree.",28],[6.3,"",28]]

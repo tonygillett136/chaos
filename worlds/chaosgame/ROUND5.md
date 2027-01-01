@@ -19,7 +19,7 @@ You last read `app_cg4`. Since then three sets went in, one after the other. Eve
 8. **After the graphics chip is lost,** the first picture is right too. Before, it was wrong in all six cases tried.
 9. **New texts in the explanation.** The 1991 screen had gone in by itself, on 31 December at 22:33; 37 checks of its dots, 0 failed, and the same again after the second set.
 
-**Third set: the eye follows a far-flung grain**
+**Third set (1 January, 03:57): the eye follows a far-flung grain**
 
 10. Pull a large leaf hard to one side, so that the plant becomes a spiral, and press "Watch one grain". The first hops swing far outside the finished shape. The eye now stands back in one still frame for the first ten or so hops, with the lamp opened and the grain drawn larger, and then comes home slowly.
 
@@ -56,7 +56,9 @@ For each: has the check been seen to fail on a planted fault since the change?
   - The fern chosen just after going in: 9.61% in all eight runs.
   - The yardstick, the fern outside a leaf: second set 10.21, 10.28, 10.31, **13.26**; third set 10.25, 10.31, 10.14, **12.55**. In the two high ones the eye was still drawing back. Three seconds later all eight agree.
   - The test draws nine seconds of pictures in under two, while a part of the eye's way goes by the real clock. By calculation the eye stands after two seconds if the clock goes with the pictures, as it does for a visitor. So the fault was the check's.
-  - Now the first picture is held against a fixed share (the fern on a phone: 7%, the lead's figure; the other shapes, and the wide screen: 70 in 100 of what each gave outside a leaf on the second set). Later the middle one of five pictures, a second apart, is held against the same outside a leaf, still 70 in 100. All these figures were set after the numbers. @@FAULT@@
+  - Now the first picture is held against a fixed share (the fern on a phone: 7%, the lead's figure; the other shapes, and the wide screen: 70 in 100 of what each gave outside a leaf on the second set). Later the middle one of five pictures, a second apart, is held against the same outside a leaf, still 70 in 100. All these figures were set after the numbers.
+  - Two new planted faults set the eye four times too far off after such a choice. `leaf_early`, only in the first eleven seconds: every first picture fails, for all five shapes in all four places (0.6 to 1.2%), and the later ones are as without it. `leaf_late`, only after that: the reverse (0.7 to 1.3%). The older fault, `leaf_kept`, touches neither share of sand; it fails only on "poured".
+  - **The new line found something, and it stays red: the Dragon.** Later on it covers 6.6 to 6.9% on a phone if chosen from inside a leaf, and 9.77% outside; on a wide screen 7.8 to 8.1% and 11.64%. Seven of the eight places are under 70 in 100. The second and the third set give the same figures to two decimals, so it is older than the new eye. The lead fixed the rule before the second set's figures were known: if they agree within half a point, install and name it. The limit was not changed. The eye for the Dragon goes to the next set. See `evidence/dragon.png`.
 - **The plant stays inside the phone's sides** (`sides`): new, and both limits were set after the numbers. Its two planted faults are caught. Yes.
 - **The live run** (`live`, `live_roll`): see below.
 - **The round** (`round`): some moments moved by one to two seconds with the new timetable, and the eye's approved way ends half a unit further left, clear of the buttons.
@@ -68,20 +70,21 @@ On the first set: 0 late, probably 2 left out of 11,401 in the first 190 s; the 
 - Second set, alone on the chip, 2560 x 1440: 1 late of 951 on the way into the Nautilus; 0 late and 2 left out of 15,603 in the long part. That is exactly the limit. The long part has 190 s of the show, 25 s with the eye near and 45 s drawing off.
 - Third set: 0 late and 0 left out of 951 on the way into the Nautilus; 0 late and 2 left out of 15,603 in the long part, again exactly the limit. **The two came at 0 and at 179.7 s, as on the second set,** so the page itself is probably the cause. Not looked into yet.
 - The same run with a hitch planted fails, 2 of 4 and 2 of 8. That run was not alone on the chip, so other work added to it.
-- The new eye has a live run of its own (`live_far`): the plant turned by 45 degrees, "Watch one grain", and a press on the sand at the upper left, followed past 1,000 jumps until the eye is home. Without that press the grain stays near and the eye does not stand back. Three such games. The limit was written down before the run: 2 late and left out together, in all games played. Result: @@FAR@@
+- The new eye has a live run of its own (`live_far`): the plant turned by 45 degrees, "Watch one grain", and a press on the sand at the upper left, followed past 1,000 jumps until the eye is home. Without that press the grain stays near and the eye does not stand back. Three such games. The limit was written down before the run: 2 late and left out together, in all games played. Result: 0 late and 1 left out of 2,187, at 0.1 s of the first game; other programs on the machine were busy. An earlier run alone gave 0 and 1 of 2,183.
+  - A check in it was changed after a result: "the press fell on the sand" failed in the first two runs although the eye stood back, for it asked for the canvas, and the page takes presses on a clear layer over it. Pressed on the dice instead, it fails, and so does "the eye stood back". With a hitch planted the limit fails (21 late, 1 left out). Yes.
 - "The eye was near indeed" used to compare two different moments of the show, so **earlier timings called "eye near" prove little.** It now compares the same moments with and without the wheel.
 
 ## Planted faults
 
-135 in all.
+137 in all.
 
 - Without a browser: 76. The 12 about the eye were run on the third set, all caught. The other 64 were run on the second set, all caught; they were not repeated on the third, where only `stage.js` differs.
-- With a browser: 59. The five new or changed ones (`one_pack`, `new_chip`, `ref_pace`, `phone_dice`, `phone_band`) were caught on the second set; `phone_dice` only after its check was mended.
+- With a browser: 61. `leaf_early` and `leaf_late` were caught on the third set. Five new or changed ones (`one_pack`, `new_chip`, `ref_pace`, `phone_dice`, `phone_band`) were caught on the second set; `phone_dice` only after its check was mended.
 - **The other 54 were not repeated, by the lead's decision.** When they last ran all were caught: 50 on the set you know as `app_cg4`, and 4 (`deep_thin`, `stem_unsaid`, `home_words`, `back_home`) on the first set. The page has changed since, so the claim is only that the checks could fail then.
 
 ## The suites on the third set
 
-Without a browser all pass. With one: band 12, told_seen 62, chip 9, whole 7, referee 53, guard 26, hand 20, pulls 11, clumsy 8 and 8, first 24, own 17. @@CHOOSE@@. The others with a browser (`back`, `labels`, `deep`, `turns`) ran on the second set and not again.
+Without a browser all pass. With one: band 12, told_seen 62, chip 9, whole 7, referee 53, guard 26, hand 20, pulls 11, clumsy 8 and 8, first 24, own 17. `choose` is red on seven lines, all of them the Dragon (see above); the other 23 pass. The others with a browser (`back`, `labels`, `deep`, `turns`) ran on the second set and not again.
 
 ## What the builder knows and leaves
 
