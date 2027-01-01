@@ -19,6 +19,8 @@ Write `review_board/toy_r4/<your name>.md`: PASS or NOT YET first; then the list
 
 **Before you report these, they are known and being worked on (next set):**
 - **After your own cut across the first wave the words are often wrong.** In 72 of 80 computed cuts the wave closes again within two seconds and leaves a small piece that grows; in 8 nothing is left, and in 2 of those the page still says "You cut a wave. Watch what the two ends do." The passer-by was right last time. The sentence will follow what the cut did.
+- At 1280 in the whole page the strip of worlds covers the first line under More, "Choose a rule" (found 00:55 by the builder; next set).
+- Two colours inside one ring at about 45 s: not changed in this set. By the builder's figures five pieces left by the push grow, meet and join, each keeping its own colour. (Left out of this brief by the lead until the rival reported it. Whether it looks like a fault is yours to judge.)
 - Undo beside "Show me" is off in this world until a test shows that it brings everything back.
 - Words come 5 to 9 s after some presses. A link to five minutes of small waves needs about 44 s to catch up, and its sentence goes after 5 s.
 - Plainer words for "crowding", "from front to back", "This rule from the 1991 program", "All the sand has rested". Hodge starts as a blue tangle. 50 to 62 s is thin. One cell by hand is not there. The 1991 screen of this world is finished and comes next.
@@ -45,7 +47,7 @@ Write `review_board/toy_r4/<your name>.md`: PASS or NOT YET first; then the list
 3. The test of "Cut a wave" expected 12 curls from the old crowded picture; it now expects 2.
 4. Random pressing allowed the eye to stand 2.3 away; the small waves open at 2.45 on an upright screen, in app_toy3 too. The limit is now 2.46, from the page's own numbers; an eye planted at 2.6 fails.
 
-**Not proven:** that the live test catches late pictures planted on purpose. The run shared the chip and had late ones of its own. Skipped pictures and a long darkness are caught.
+**Added later:** the live test, alone, caught exactly the six late pictures planted on purpose; skipped pictures and a long darkness too.
 
 **Engineer, please first:** the live run on your own script, old stories run again, and whether anything of the strip or the explanation still reaches outside `app_toy4`.
 

@@ -1,8 +1,9 @@
 // World 2, Toy Universes, as the engine sees it: engine/HOST.md.
 import{createSim,works as rule}from'./sim.js';import{createPicture,works as picture}from'./picture.js';import{createStage,SIZE,fit}from'./stage.js';import{createUI}from'./ui.js';import{createSound}from'./sound.js';import{YOURS,differs,refused}from'./words.js';import{createReplies}from'./replies.js';import{STYLE}from'./style.js';import{ACTS,storyOf}from'./acts.js';
+import{old1991}from'./x1991/mode91.js';
 // Slower machines give way in this order: fewer pixels, down to half each way. The bed, the rule and the number of grains never change, so a link shows the same thing.
 const LEVELS=[1,.8,.64,.5],MOST=3686400;
-export const world={name:'toy',title:'Toy Universes',needs:{features:[],limits:{maxStorageBuffersPerShaderStage:6}},
+export const world={name:'toy',title:'Toy Universes',old1991,needs:{features:[],limits:{maxStorageBuffersPerShaderStage:6}},
  /** The text behind "What's going on here?" */
  explain:()=>import('./explain.js'),
  /** For the page to build beforehand, one at a time, while another world plays. */

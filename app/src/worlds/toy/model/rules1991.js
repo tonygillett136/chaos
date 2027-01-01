@@ -31,9 +31,8 @@ let last=null,lastKey='';const tableOf=r=>{const k=JSON.stringify(r);if(k!==last
 export function border(g){const{W,H,P,wrap,c}=g;if(!wrap)return;c.copyWithin(0,H*P,(H+1)*P);c.copyWithin((H+1)*P,P,2*P);for(let y=0;y<H+2;y++){const o=y*P;c[o]=c[o+W];c[o+W+1]=c[o+1]}}
 /** n generations, all cells at once. The 1991 order of the eight neighbours is kept, because random Eat picks one by number. */
 export function step91(g,r,n=1){const{W,H,P}=g;for(let q=0;q<n;q++){border(g);const c=g.c,d=g.d;
- if(r.name==='eat'){const M=r.m,o=[-P-1,-P,-P+1,-1,1,P-1,P,P+1];for(let y=1;y<=H;y++)for(let i=y*P+1,e=i+W;i<e;i++){const C=c[i]%M,T=(c[i]+1)%M;let hit=false;if(r.every)hit=c[i+o[0]]===T||c[i+o[1]]===T||c[i+o[2]]===T||c[i+o[3]]===T||c[i+o[4]]===T||c[i+o[5]]===T||c[i+o[6]]===T||c[i+o[7]]===T;else hit=c[i+o[g.ring.next()&7]]===T;d[i]=hit?T:C}}
+ if(r.name==='eat'){const M=r.m,o=[-P-1,-P,-P+1,-1,1,P-1,P,P+1];for(let y=1;y<=H;y++)for(let i=y*P+1,e=i+W;i<e;i++){const C=c[i]%M,T=c[i]===255&&g.after255!==undefined?g.after255:(c[i]+1)%M;let hit=false;if(r.every)hit=c[i+o[0]]===T||c[i+o[1]]===T||c[i+o[2]]===T||c[i+o[3]]===T||c[i+o[4]]===T||c[i+o[5]]===T||c[i+o[6]]===T||c[i+o[7]]===T;else hit=c[i+o[g.ring.next()&7]]===T;d[i]=hit?T:C}}
  else{const t=tableOf(r),sum=r.name==='hodge';for(let y=1;y<=H;y++)for(let i=y*P+1,e=i+W;i<e;i++){const k=sum?c[i-P-1]+c[i-P]+c[i-P+1]+c[i-1]+c[i+1]+c[i+P-1]+c[i+P]+c[i+P+1]>>3:(c[i-P-1]&1)+(c[i-P]&1)+(c[i-P+1]&1)+(c[i-1]&1)+(c[i+1]&1)+(c[i+P-1]&1)+(c[i+P]&1)+(c[i+P+1]&1);d[i]=t[c[i]+256*k]}}
- if(!g.wrap){for(let x=0;x<P;x++){d[x]=c[x];d[(H+1)*P+x]=c[(H+1)*P+x]}for(let y=0;y<H+2;y++){d[y*P]=c[y*P];d[y*P+W+1]=c[y*P+W+1]}}
  g.c=d;g.d=c;g.gen++}return g}
 /** The colour number, 0 to 15, that 1991 showed for a state. */
 export const colour91=(s,name)=>(name==='nluky'&&s>2?(s>>1)+1:s)&15;

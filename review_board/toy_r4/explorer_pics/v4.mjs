@@ -1,0 +1,4 @@
+import{go}from'./kv.mjs';
+await go(async p=>{const f=async(t,ms)=>{let l='';const t0=Date.now();while(Date.now()-t0<ms){const q=await p.said();if(q!==l){console.log('   ',t,((Date.now()-t0)/1000).toFixed(1),q);l=q}await p.w(150)}};
+await p.w(3000);await p.more(true);await p.pick('Start with','static');await p.w(8000);await p.b('Stop all waves');await f('stop',7000);await p.more(false);await p.mouse.click(480,340);await f('first press',5200);await p.sh('v4_ring');await p.mouse.click(560,340);await f('second press beside, 5.2 s',7000);await p.sh('v4_twice');await p.drag([330,250],[650,420]);await f('cut',7000);await p.sh('v4_cut');await p.b('Try a tiny change');await f('tiny',11000);await p.sh('v4_tiny');await p.b('Stop comparing');
+await p.more(true);await p.b('Small waves');await f('small',6000);await p.sh('v4_small');let k=0;for(;k<12;k++){if(!await p.b('Undo'))break;await p.w(300)}p.log('undos',k,await p.said());await p.sh('v4_back')});

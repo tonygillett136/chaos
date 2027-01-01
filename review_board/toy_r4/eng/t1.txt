@@ -1,0 +1,35 @@
+[slot] waited 645 s
+[slot] load at the start: 5.1 7.5 7.5
+load 5.1
+big show 5999 pictures in 5999 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.8 / 20.9 ms
+   late in second 99:58
+   chip middle by second 9.1 9.6 9.1 9 9.8 9.1 9.9 10.1 11.5 11.5 11.6 10.1 11.7 11.7 11.7 11.8 10.2 10.1 9.9 10.1 9.8 10.2 10 10.4 10.1 10.4 10.3 10.4 10.3 10.2 10.6 10.2 11.3 10.7 11 12.6 12.5 12.4 12.5 12.2 12.2 12.1 11.9 12 12 11.9 12.2 12.5 11.8 11.7 11.7 11.7 11.6 11.5 11.6 11.6 11.6 11.5 11.6 11.6 11.7 11.7 11.5 11.5 10.5 12.5 13.1 12.6 12.2 12 11.7 12 12 11.9 12 11.9 11.9 11.9 11.9 11.8 11.9 10.6 12.2 12 12.1 12.3 12.3 12.1 12.2 12.1 12.1 12 12 12.1 12.1 12.1 12.1 12 12.1 12.1
+    {"script 50/99%":[0.4,2.1],"slowest":[[20.4,0],[10.1,0],[9.7,0],[9.5,0]],"level":0,"canvas":2560}
+big cut, two beds 538 pictures in 538 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.7 / 15.5 ms
+   late in second 8:57
+   chip middle by second 11.6 11.7 11.9 11.9 11.8 11.8 11.6 11.7 11.7
+    {"script 50/99%":[2.2,4.3],"slowest":[[5.8,18.6],[4.9,18.6],[4.4,18.6],[4.4,18.6]],"level":0,"canvas":2560}
+big Swimmers, four times the speed 718 pictures in 718 frames (0.0% left out), 0 late, longest picture 17 ms, chip 16.8 / 20.6 ms
+   late in second 11:57
+   chip middle by second 11.9 16.7 16.9 16.7 16.7 17 17 17 17.1 16.8 16.5 17.1
+    {"script 50/99%":[4.7,5.8],"slowest":[[8.3,18.6],[7.6,18.6],[6.2,18.6],[6,18.6]],"level":0,"canvas":2560}
+big Stop all waves 299 pictures in 299 frames (0.0% left out), 0 late, longest picture 17 ms, chip 16.8 / 20.2 ms
+   late in second 4:58
+   chip middle by second 16.8 16.8 17.2 16.6 16.9
+    {"script 50/99%":[4.7,5.8],"slowest":[[7.7,18.6],[7.6,18.6],[5.8,18.6],[5.8,18.6]],"level":0,"canvas":2560}
+page errors []
+memory [130.3,133.6,85]
+link {"ripples left running 5 minutes: caught up after s, longest gap ms":[5.1,20,false],"swimmers left running 5 minutes: caught up after s, longest gap ms":[40,20,true],"a finger set down meanwhile, page stops for ms":0,"Copy link meanwhile, swimmers, ms":5}
+undo {"story, steps":12006,"70 undos: slowest press ms":2,"were running again":11,"longest gap between frames":22,"last one caught up after ms":21}
+load 3.2
+Show me Cut a wave. 779 pictures in 779 frames (0.0% left out), 0 late, longest picture 17 ms, chip 11.8 / 16.7 ms
+   late in second 12:58
+Show me Make the cut slightly to one side. 778 pictures in 778 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12 / 13.3 ms
+   late in second 12:57
+Show me Watch the small waves travel. 779 pictures in 779 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.1 / 18.9 ms
+   late in second 12:58
+Show me Cut a small wave from front to back. 779 pictures in 779 frames (0.0% left out), 0 late, longest picture 17 ms, chip 12.2 / 20 ms
+   late in second 12:58
+errs []
+[slot] load at the end: 4.8 5.1 6.3
+done

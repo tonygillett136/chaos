@@ -1,0 +1,26 @@
+[slot] waited 338 s
+the strip ["Magnets","Toy Universes","Attractors","Mandelbrot","Chaos Game","Forgeries"]
+Toy Universes {"title":"Waves that turn into spirals","shows":["","The same cut was made again, slightly to one side. Gold marks what is different.","","Both halves have survived, so there are two small waves instead of one."],"Hodge":"Hodge, a rule from 1991","Eat":"Eat, a rule from 1991","NLUKY":"NLUKY, a rule from 1991","Tube":"Tube, a rule from 1991"}
+Magnets {"ms":372,"title":"A pendulum over three magnets","shows":["Two weights start together, one grain apart.","Two weights start together, one grain apart.","The weight stopped at the red magnet.","Each colour shows where a weight stops if it starts there.","Pale places stop sooner. Dark places take longer."]}
+Attractors {"ms":655,"title":"The butterfly in warm water","shows":["Two grains start in almost exactly the same place. Watch how long they stay together.","Rho, the heating in Lorenz's model, is now 14.","As the heating rises, the sand records how high the turns of the path reach."]}
+Mandelbrot {"ms":357,"title":"The Mandelbrot set","shows":["","",""]}
+Chaos Game {"ms":390,"title":"A fern from four rules","shows":["","A single grain jumps from place to place. Dice decide where it jumps next.","",""],"old":"1991 screen"}
+Forgeries {"ms":502,"stopped":"page.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.xp-ask')\u001b[22m\n\u001b[2m    - locator resolved to <button hidden=\"\" type=\"button\" class=\"xp-ask\" aria-controls=\"xp\" aria-expanded"}
+Toy Universes again {"ms":310}
+asked for 245
+outside app_toy4 []
+not found or refused []
+errors []
+the strip ["Magnets","Toy Universes","Attractors","Mandelbrot","Chaos Game","Forgeries"]
+Toy Universes {"title":"Waves that turn into spirals","shows":["","The same cut was made again, slightly to one side. Gold marks what is different.","","Both halves have survived, so there are two small waves instead of one."],"Hodge":"Hodge, a rule from 1991","Eat":"Eat, a rule from 1991","NLUKY":"NLUKY, a rule from 1991","Tube":"Tube, a rule from 1991"}
+Magnets {"ms":392,"title":"A pendulum over three magnets","shows":["Two weights start together, one grain apart.","Two weights start together, one grain apart.","The weight stopped at the red magnet.","Each colour shows where a weight stops if it starts there.","Pale places stop sooner. Dark places take longer."]}
+Attractors {"ms":490,"title":"The butterfly in warm water","shows":["Two grains start in almost exactly the same place. Watch how long they stay together.","Rho, the heating in Lorenz's model, is now 14.","As the heating rises, the sand records how high the turns of the path reach."]}
+Mandelbrot {"ms":451,"title":"The Mandelbrot set","shows":["","",""]}
+Chaos Game {"ms":381,"title":"A fern from four rules","shows":["","A single grain jumps from place to place. Dice decide where it jumps next.","",""],"old":"1991 screen"}
+Forgeries {"ms":488,"stopped":"page.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.xp-ask')\u001b[22m\n\u001b[2m    - locator resolved to <button hidden=\"\" type=\"button\" class=\"xp-ask\" aria-controls=\"xp\" aria-expanded"}
+Toy Universes {"stopped":"page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.worlds .which')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" class=\"which\" aria-expanded=\"false\">Worlds</butto"}
+asked for 245
+outside app_toy4 []
+not found or refused []
+errors []
+done

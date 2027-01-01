@@ -2301,3 +2301,32 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - **Mandelbrot's neck, cause, 00:44 (reported):** not the recentring but chip time: undecided 4/17 % now, 4/10 without it, 10/2 with the earlier counting, as others share the chip (12.3 to 21.3 millionths of a second a step). Seen grains now counted first; lead: go on to 30 s of chip time while seen grains are open.
 
 - 01 Jan 00:49: Toy and Chaos Game looked at by the lead on the installed page (1280, 390): no errors. app_toy4 sent to all six (toy_r4).
+
+- Magnets, spoken sentences on the real page, 01 Jan 00:52 (reported): 11 of 13; two lines fail because a known sentence stands in front of the ending (probably the test; two of five caught faults do not count). The ticket had come home as exit 0. Lead: front sentence to be checked for truth, not only stripped. Hills check in the page and sink 9/9 passed.
+
+- Toy set 4, 01 Jan 00:55: planted late pictures caught (6 of 6, alone); installed page clean at 1280 and 390; strip covers "Choose a rule" under More at 1280 (set 5). 1991 Toy screen free to go in. Exit codes of magnets' tickets with several tests came home from the last one only; mended; camera check for Forgeries missing (empty file), to run on the final copy.
+
+- Toy, 01 Jan 01:02 (reported): truth 75/75 with the 1991 files and the new explanation in work8; without wrapping 17 of 18 rules differ (Copier not), with wrapping none. Set 5 under way. Board round 4, rival so far: stale sentence, Cut a wave, maze act mended; two colours in one ring at 45 s look like a fault, small.
+
+- 01 Jan 01:04: Chaos Game's builder hung 00:32 to 01:05 on a shell shorthand that raises a permission question; stopped and resumed by the lead; chain28 restarts from batch B. y22 installed: whole 7/7, band 12/12, doors 29, dots 37, none failed. y28: sight 34/34 with 12 of 12 faults caught, batch A clean. Lead now has a check for open commands older than 11 minutes.
+- Engineer's live run of app_toy4, alone at 2560x1440 (own log, no verdict yet): 7,554 pictures in four runs, 0 late, 0 left out; chip middle 11.8 ms in the show, 16.8 in fast small waves (over the 9 ms aim: release list).
+
+- **1991 Toy screen installed 01:07 on 1 Jan** (30 files; browser check on the copy 29, 0 failed, three sizes; checks on the installed page queued). Not in app_toy4.
+
+- Mandelbrot's neck, 01 Jan 01:12: at normal speed whole, 2 % undecided, like 20:33 (passed by the lead's eye; 19.3 s of chip time, 60.6 s by the clock, 0 late). On a planted chip 3 times slower still broken, 14 %. Cause now: finer of two sheets counted first and drawn unfinished; coarser first from now on. Builder's estimate of the seen share was wrong (59 and 91 % measured, not 28 and 55). Open: brightness 49 at 36 places that should be black. Landing 0 late in three runs.
+
+- **Toy, board round 4: rival PASS** (01 Jan 01:14). For set 5: "Stop all waves" never offered after "Cut a wave" (needs six loose ends, the clean lesson has two), worse than app_toy3; caption for Cut a wave; "slightly to one side" on the clean wave; two-coloured ring; wish: a held finger presses harder.
+- Chaos Game: y28 chain from batch B; lead asks for one live spiral game before the install. Builder's text in worlds/chaosgame/ROUND5.md.
+
+- Forgeries, 01 Jan 01:17 (reported): cause of the bursts at 68.9 and 97.1 s: first three pictures of each rain lit the land and worked out its heights in the same picture (20 to 29 ms); now they take turns, seen difference at most 7 of 8,040 blocks. Opening: up to 4 pictures may wait on the chip in the first half second (second attempt, allowed). Next: three live runs under the rule set before them.
+
+- **Toy, board round 4: referee NOT YET** (01 Jan 01:18): after "Stop all waves" a choice of rule says "Everything stopped under this rule", false (7 of 9 rules, app_toy3 too); and the known words after a visitor's cut. True: Cut a wave, help about 0.34 (20 beds), 370 presses, 80 strokes. Both into set 5, so a round 5 is needed.
+- Chaos Game: the lead's own wording of the live spiral game would never have brought the far eye (0 of 12 in the model); builder changed it, run fails unless the eye stood back. guard 26/26, hand 20/20.
+
+- **Mandelbrot's neck passed by the lead's eye at three speeds** (01 Jan 01:23, worlds/progress/mandelbrot_0123_neck_three_speeds.jpg): whole after 14.6 s at normal speed, 34.9 s at 3 times slower; at 6 times slower 246,000 of 290,000 grains at 60 s, whole to the eye. Counted from the middle outwards, coarser sheet first. Brightness 49 explained: caption paper and lit edges; check changed after a result. Not installed yet.
+
+- **Toy, board round 4: explorer PASS** (01 Jan 01:28). Both old points mended, "Stop all waves" back .5 s after Undo. Wishes: "8% different" counts flat sand too; a second press that makes a spiral deserves its own sentence; "as many as before the push" hides that most are new.
+
+- Mandelbrot, 01 Jan 01:34: neck on the last code 11/11 at normal speed and at 6 times slower, 10/11 at 3 times slower (brightness check cannot tell lit edges there; check changed after a result). Winding edge passed by the lead. Ends after 45.1, 63.4, 60.4 s.
+- 1991 Toy on the installed page: own check 29/29, touch 23/23; panel, claims, impatient visitor to come.
+- Engineer on app_toy4, interim: about 10,670 pictures, 0 late, none left out; 245 requests a pass, all inside the copy. Forgeries in app/ has no "What's going on here?" yet (comes with app_for3).

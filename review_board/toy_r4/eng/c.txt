@@ -1,0 +1,28 @@
+[slot] waited 326 s
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: no Try a tiny change
+    at hit (eval at evaluate (:311:30), <anonymous>:2:389)
+    at eval (eval at evaluate (:311:30), <anonymous>:5:128)
+    at time (eval at evaluate (:311:30), <anonymous>:2:62)
+    at eval (eval at evaluate (:311:30), <anonymous>:5:99)
+    at async <anonymous>:337:30
+    at /Volumes/SSD1/code/research/chaos/review_board/toy_r4/eng/press.mjs:3:77 {
+  log: []
+}
+
+Node.js v22.17.1
+empty page [MB, objects, listeners] [0,0,14]
+ten ways to close [MB, objects, listeners, controls, sounds open] [["rest",0,0,14,0,0],["sound",0,0,14,0,0],["two beds",0,0,14,0,0],["link",0,0,14,0,0],["finger down",0,0,14,0,0],["reading back",0,0,14,0,0],["sound being switched on",0,0,14,0,0],["being mended",0,0,14,0,0],["no device",0,0,14,0,0],["my bed behind Undo",0,0,14,0,0]]
+heap before, after [[2,5.8],[2.8,5.9]]
+errs [[],[[],null]]
+left while opening 0
+real page, to Attractors and back ten times [first, second, tenth] [[[205.7,38,23],[58.9,19,25]],[[205.7,38,23],[58.9,19,25]],[[205.7,38,23],[58.9,19,25]],{"made":1,"lost":0},[],""]
+errs []
+toy.html {"heard, seen":0.02455,"hidden 2 to 5 s":0.00005,"hidden 13 to 16 s":0.00005,"context":"suspended","on":true,"show moved on by, 0.3 s after":0.37,"heard again":0.04529,"level":[0,0]}
+  errs []
+real page {"heard, seen":0.02526,"hidden 2 to 5 s":0.00004,"hidden 13 to 16 s":0.00004,"context":"suspended","on":true,"show moved on by, 0.3 s after":0.37,"heard again":0.04546,"level":[0,0]}
+  errs []
+done
