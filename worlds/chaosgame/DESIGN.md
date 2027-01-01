@@ -445,6 +445,6 @@ The first step is what `deep_thin` calls a fault. If it is built, the check must
 - **Counted after:** 17.5 % of the window, 0 at 1 degree, joint 0 on the candidate; the engineer's own count of `app/` gave 17.0 %, 0 and 0. Each "Show me" comes to nearly nothing.
 - **Weakest:** the fast leaf shows a fine weave of dots when it is enlarged four times. Whether it is seen as a weave at full size is for the art director. If so, each fast grain becomes one short stroke along its way.
 
-## Two checks that were wrong, and not the page (1 January)
+## Two checks looked at again (1 January)
 - **A tap during Pause.** The limit had been raised from .1 to .25 s, because the finger itself is down for .06 s. That would have let a late answer through. The limit is .1 s again and counts from the finger's going up, which is the press: .03 s at full speed, .05 s on a slow machine. A tap answered .15 s late (`tap_late`) turns it red.
-- **"A calm page is never blurred"** went red once, at a load of about 17. The check compared the glass with the moment the stage had reached. While two pictures wait for a busy chip, the page leaves one out, and the stage is further on than the glass. It now compares with the picture last drawn.
+- **"A calm page is never blurred": open.** The check goes red on some runs and not on others, at a load of 17 and at a load of 7. My first explanation, a picture left out while the chip is busy, was tried and is wrong: with two pictures of three left out the check stays green.

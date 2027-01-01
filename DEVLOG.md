@@ -3071,3 +3071,21 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 12:47: Toy app/: typed rule 39 and the eight worst typed rules on the chip, 9 of 9, nothing over; the rest of typed rules now in the ordinary line. Forgeries: six worlds open on app/ itself. Set 5 of Toy: JAZZ 7 of 19 by hand, keys and bench green.
 
 - 01 Jan 12:49: Forgeries app/: arrows, + and - held, drags 100/150: 0 in all, view proven to move. Left: each Show me alone and every 1.1 s, restart of the show, fast turn on the real clock. Chaos Game's --alone cost ticket put back until the art director has seen the blur; the line moves again.
+
+- 01 Jan 12:50: Pushed c2e5a63. Mandelbrot's page tests on the mend: facts/pair 8/8, ground 10/12 ("the grey comes little by little" red on desk and phone; probably the mend itself, builder to find out), undo running.
+
+- 01 Jan 12:51: Mandelbrot's mend, page tests: pair 8/8, undo 16/16, referee 9/9, opens 6/7 (red: the view does not fly by itself after 8 s; flying is switched off since the flashing was found; that it is red in app/ too is inferred, not run), ground 10/12 (old checks; new one being proven on the copy, the installed page and two planted faults). Then the install.
+
+- 01 Jan 12:54: **1991 doors on app/ clean for Magnets 45, Mandelbrot 51, Toy 39, Forgeries 31 checks, none failed** (12:52 to 12:54). Attractors and Chaos Game queued by their own builders. The 1991 builder has nothing left running; next after World 1's big set and Toy's set 5.
+
+- 01 Jan 12:55: Chaos Game: correction by its builder: the red check "a calm page is never blurred" does not come from a busy chip (imitated: 8/8; red at a load of only about 7). One picture on a calm page sometimes differs strongly from the same moment drawn again; unexplained; a run records which picture, how much, and its size. Until then open for clearing.
+
+- 01 Jan 12:56: **Magnets next set, flight over the finest stripes counted ('path' .2, half speed, 150 s):** way in 0/0/9.2 clean, way back out 1/6.25/30.4 over, the rest 0/.69/13.5; way out also shows a comb of sharp grains at the edges. Lead decides: way in keeps 'path' at .15 or .08 (slower), way out through the dark; film to the art director, and if he sees hair the way in goes through the dark too.
+
+- 01 Jan 12:58: **Look E (pressing only the relief) is out:** Forgeries' mended version counted up to 100 % window, 28.5 % over 1 degree, joint 6. Mandelbrot's own variant is counted all the same; otherwise Toy's band on every dot.
+
+- 01 Jan 13:02: **Forgeries is not to be cleared yet: after "Drop two on a ridge" the mend in app/ goes dark eight times in about 11 s** (figures inside the limits, window 0, joint 1; found by the builder in the 20 s count). Cause: the picture follows the drops faster than the speed limit and calls a dark again and again; probably the same with a drop by hand, untested. Mend written: picture stands at the start, one dark to the whole land. Three Show me under the shore story still uncounted. Next set: the passer-by's silent press mended on the real page (answer within .04 s). Rule added to BUILD.md: count the darks.
+
+- 01 Jan 13:05: **Toy in app/, engineer's reading of the darks: 13 in 20 s with an arrow held or the wheel kept turning (closest 1.4 s), 8 with a pinch; flash limits all hold.** Lead: app/ unchanged, clearing goes by the flash limits, Tony is told; held key, wheel and pinch count as one press. Set 5: no dark for the hand at all, the picture hurries after it in the band; stage.js and world.js changed, so the hand list (33 of 57, none over) starts again on the final files.
+
+- 01 Jan 13:06: **Mandelbrot's mend for the two Julia sets in app/ since 13:01:29** (world.js b4bb2e9ed565, almost.js 33247b2982c5; new ground check, planted faults turn it red). Six worlds 12/12 with it, Chaos Game's own 1991 doors 41/41. Open before clearing: engineer's count, slow wheel, darks. Shared blur: cause of the red calm-page check still unknown; World 1's builder wants it answered before the big set.

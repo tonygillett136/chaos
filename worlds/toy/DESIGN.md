@@ -416,7 +416,7 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **In `app/` since 11:25:57: a stopgap.** The camera follows a hand at no more than 60 px a second, and far ways go through darkness. It is safe, but the sand slips away from under the finger. It is only there until set 5 is in. `tests/toy/panel.mjs` was changed with it: it now waits up to 9 s until the picture rests. Its limit of 14 cells is the same.
 
-**In set 5: the band (`engine/band.js`).** The camera follows drags and pinches at once, and the sand stays under the finger. While the picture moves quickly, the light of every dot is kept within .048 of the picture's mean, so the whole span is less than a tenth, which is the least change that counts as a flash. Careful drags leave the picture as it is. Wheel, keys and chases keep the 60 px a second.
+**In set 5: the band (`engine/band.js`).** The camera follows drags and pinches at once, and the sand stays under the finger. While the picture moves quickly, the light of every dot is kept within .048 of the picture's mean, so the whole span is less than a tenth, which is the least change that counts as a flash. Careful drags leave the picture as it is. Chases, panels and single presses of an arrow keep the 60 px a second.
 
 - The band begins at 70 px a second for rules with whole numbers (whole at 130), and at 220 for the fields (whole at 360), because fine stripes flash at lower speeds.
 - The mean is held from the beginning of a movement to its end. A mean that goes along wanders, and takes the whole band with it.
@@ -431,7 +431,9 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **New test** `tests/toy/hand.mjs` (10 checks) and planted faults `band_off`, `band_wanders`, `band_red`, `band_late`, `band_black`, `drag_slips`: 6 of 6 noticed.
 
-**What keeps the cuts through darkness safe.** Going dark takes .35 s and coming back .5 s, so the picture cannot do it more than about once a second, even without the wait of 1.5 s between two cuts. The wait is a margin. The fault `eye_cuts` at first took away only the wait, and the count rightly found nothing. It now takes away the slow way in and out as well.
+**No more cuts through darkness for the hand (1 January, afternoon).** The engineer counted 13 darks in 20 s in `app/` with an arrow held or the wheel turned without a stop, and 8 with a pinch. All flash limits held. The lead's rule: a held key, a turning wheel and a pinch count as one press each, and one press may bring one dark at most. Set 5 had the same 13 for keys and wheel. Now the picture never goes dark for the hand. When a key or the wheel has run more than 65 px ahead, which is a little more than one press of an arrow, the picture hurries after it in the band, at 1500 px a second at most, the fastest drag that is counted. A second after the last notch it rests. A held arrow goes on by steps of a twentieth of the picture, a single press by a fifth. `app/` keeps its darks until set 5 is in.
+
+**The test for it.** `ONLY=darks` in `truth.mjs`: every "Show me" goes dark once at most, the show leaves 5 s between two darks, held keys and the wheel bring none, and nothing hurries faster or longer than above. Faults `eye_dark`, `act_dark`, and in the browser `eye_cuts`, `eye_bare`. The processor count knows the band since today (`held()` in `blocks.mjs`).
 
 **Typed rule 39 (Tube with 1, 2, 9, 1), One step held.** The processor copy filled 33.2 % of a window, the limit being 25. The chip gives 0, joint 0. The copy is too strict here as it is for the mazes, and the chip decides.
 

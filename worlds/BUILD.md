@@ -150,3 +150,6 @@ A check of layout first asserts that the thing it measures is there: exactly the
 - **One run is not enough near a limit (1 January, from Mandelbrot: .69 once, 1.22 the next time):** any case that comes out above 70 % of a limit is run three times, and the worst counts.
 - **Clearing a world for Tony:** builder's and engineer's lists clean on the same sums, for the desk first; the phone has its own count (390x844, fingers only) and its own word.
 - **Repeats must be able to differ (1 January, from Mandelbrot):** on the even clock a repeat can come out the same and prove nothing. Of three runs one goes on the browser's real clock, and each starts at another moment. The worst case of every world is also run once on the real clock before the world is cleared.
+
+- **Count the darks too (1 January, from Forgeries):** the picture went dark eight times in 11 s after one press, and every flashing figure was inside its limits. So each count also lists when a dark begins. One press brings at most one dark; without a press at least 5 s lie between two. A page test holds this for every "Show me" and for the show.
+  A held key, a wheel that goes on turning and a pinch each count as one press. The rule about darks is about comfort: an installed world inside the flash limits can be cleared with a plain word to Tony about its darks; the next set must keep the rule.

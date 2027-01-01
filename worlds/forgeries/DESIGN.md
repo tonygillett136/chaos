@@ -470,7 +470,7 @@ Counted on the real page with nothing pressed, each look on the first 67 s of th
 | D, twice as slow, no effect on the picture | 85.8 % | .17 % | only the ball, as it bends and as it opens |
 | E, only the relief pressed, each grain keeps its contrast | 63.4 % | 0 | only the ball |
 
-E was mended after its count (room and rivers are left alone now); the mended one is still to be counted.
+E was mended after its count (room and rivers are left alone now) and counted again, 12:53: 98.6 % of a window, joint 2, over at 38 to 40 s as well as at the ball. By hand 100 %, 28.5 % over 1 degree and joint 6 (fast turn). E is out.
 
 **Mend for `app/`, installed 1 January, 12:39:31 (`world.js` 40e7eb59e62f, `show.js` 0326c78866ec).** It does not wait for the look. Flights, ball and map go through the dark: .3 s to black, .1 s black, .45 s back, at most one a second. Beside a panel the picture takes its place in one step. By itself or by hand the picture moves at most .16 half picture heights a second, about 60 px on a page 1280 wide; what a hand asks for beyond that is let go. Whole show: fullest window 0, joint 1. Hand, views, both panels opened once, every .5 and 1.2 s, and with Enter held: at most 7.6 % (fast turn), 1 degree 0, joint 1. Planet, Map and Sand by turns every .25, .5 and 1.1 s: 0, joint 1, at least 1.00 s from one black to the next. Not counted: a phone, "Show me", arrow keys, + and -, and the dark at the end of the show at 114 s.
 

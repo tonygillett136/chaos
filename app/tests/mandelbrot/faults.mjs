@@ -7,6 +7,8 @@ export const FAULTS = [
   { name: 'closer by the wrong number', file: 'bench.js', from: 'const near = 3.4 / +v.w', to: 'const near = 4 / +v.w', at: ['facts', 'place'] },
   { name: 'wrong words in the fall', file: 'world.js', from: "OPENING.edge]", to: "OPENING.twice]", at: ['facts', 'words'] },
   { name: 'words in the wrong place', file: 'world.js', from: '[[1.4, 5.5,', to: '[[11.4, 15.5,', at: ['facts', 'words'] },
+  { name: 'the grey under the second set comes late', file: 'almost.js', from: 'dust: null, greyer', to: 'dust: [0, 0], greyer', at: ['ground'] },
+  { name: 'the second set changes before the eyes', file: 'almost.js', from: 'b: B, scale: SCALE', to: 'b: time < 1 ? A : B, scale: SCALE', at: ['ground'] },
   { name: 'wrong words over the pair', file: 'world.js', from: "PAIR.dust", to: "PAIR.both", at: ['facts', 'pair'] },
   { name: 'the two c’s changed round', file: 'world.js', from: 'e.style.left = at(mids[i])', to: 'e.style.left = at(mids[1 - i])', at: ['facts', 'pair'] },
   { name: 'a ball off its orbit', file: 'almost.js', from: '2 * z[0] * z[1] + c[1]]; let time', to: '1.9 * z[0] * z[1] + c[1]]; let time', at: ['facts', 'pair'] },
