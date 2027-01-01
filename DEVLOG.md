@@ -2376,3 +2376,10 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - Mandelbrot, deep place alone by turns, 01 Jan 02:33: 0 late in three visits of 660 frames, mine and installed. Laying a sheet again up to 22.5 ms (set after: in pieces). Cleared by the lead; 10 late frames after 9.5 s of the dive in a shared run to be judged in the quiet live run.
 
 - 01 Jan 02:37, lead's round. Attractors: all eight repeats clean on the mended page (told, words, away, rain, left, sayings, crown-check 9/9, page), live run queued. Chaos Game: choose red for the Dragon on y28 (68 to 70 %, limit 70), y22 next; rule set before its result. Magnets: hills for three magnets 28/28 (at least .016 each, faults caught).
+
+- 01 Jan 02:47: Mandelbrot's neck with the new clock 10 of 11 and 1 not tested at two speeds, ends after 58.8 s, 0 late of 3,519; finer sheet may stay out on a busy chip (accepted). Toy set 5: truth 106/106 without small waves; small waves 5/6 (one "only one half" in doubt, neighbour suspected). Chaos Game: the Dragon on the phone identical on y22 and y28, so not the new eye.
+
+- Mandelbrot, lead's wish for the set after: coarse and fine sheet at the neck can hardly be told apart, even twice as large (still seen 01 Jan 02:47). Ask whether the finer sheet is worth its chip time at such places, or may be left out.
+
+- **app_att5 installed 03:04:47 on 1 Jan** (43 files, builder's checksum bb76389f; explain.js 448d5d49 compared by the lead). Live alone: 32,043 pictures in 22 stretches, big and phone, 0 late, 0 left out. Stripes 0.00. Frozen as app_att5, brief attractors_r5; goes to the board after the lead's look at the installed page.
+- Magnets, hills for six: 27/27 (at least .049 at strengths 1 and 2.2, none at .35 as meant). Chaos Game: the Dragon wide identical on y22 and y28 too. Toy set 5: touch 23/23, small-wave check mended (neighbour counted), all 34 of two fault batches caught; three hand-made rings give large small waves (set 6).

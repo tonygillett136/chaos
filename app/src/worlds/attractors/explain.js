@@ -7,8 +7,8 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "This shape comes from a model by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. The model describes a shallow layer of fluid, such as water, heated from below, in which warm water rises on one side and cool water sinks on the other. Three numbers describe the water at any moment: one for how fast it turns, and two for how the warmth is spread. A grain of sand here is not a bit of the water. It stands for one possible state of all the water, and the three numbers say where the grain hangs in the air. The wing a grain is on tells you which way the water turns in that state.",
-          "Each new cloud of sand starts small, half gold and half green, so its grains stand for states that are almost the same. All the grains follow the same rule, and for a moment they travel together. Then the cloud is stretched and folded until it fills a shape with two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern."
+          "The flying sand draws a shape called Lorenz’s butterfly, and every grain follows the same rule. Each new cloud of sand starts small, half gold and half green, with all its grains in almost the same place. For a moment the grains travel together. Then the cloud is stretched and folded until it is spread over two wings. Each grain circles one wing for a while, crosses to the other, and never falls into a regular pattern.",
+          "The rule comes from a model of heated water by Edward Lorenz, an American meteorologist who studied why the weather is so hard to predict. In a shallow layer of water that is heated from below, warm water rises on one side and cool water sinks on the other, and so the water turns. The place of a grain in the air shows what all of this water is doing. While the grain is on one wing, the water turns one way, and while it is on the other wing, the water turns the other way."
         ]
       },
       {
@@ -23,17 +23,17 @@ export default {
         "tries": [
           {
             "title": "Compare two grains.",
-            "text": "Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Two grains that start a thousand times closer together typically stay together only about three times as long.",
+            "text": "Two grains start in almost the same place and draw their paths, which usually separate after about six seconds. Even two grains that start a thousand times closer together have usually separated within about twenty seconds.",
             "show": "two"
           },
           {
             "title": "Turn down the heat.",
-            "text": "The heating in Lorenz’s model is a number called rho. When it is lowered from 28 to 14, the grains spiral in towards one of two points and come to rest.",
+            "text": "When the heating in Lorenz’s model is halved, from 28 to 14, the grains spiral in towards one of two points and come to rest.",
             "show": "cool"
           },
           {
             "title": "Raise the heat slowly.",
-            "text": "The heating, rho, rises from 28 to 330, and the sand below records how high the path climbs on each turn. Where the sand is spread out, the heights keep changing. Where it makes one, two or four thin lines, the path repeats itself.",
+            "text": "The heating rises from 28 to 330. The page follows a few grains, and when one of them reaches the top of a turn round a wing, sand falls from there and draws a tree below. Where this sand is spread out, the turns keep changing in height. Where it makes one, two or four thin lines, the path repeats itself.",
             "show": "sweep"
           }
         ]
@@ -42,7 +42,7 @@ export default {
         "head": "The maths",
         "closed": true,
         "text": [
-          "The three numbers *x*, *y* and *z* change at these rates:",
+          "Three numbers describe the water at any moment, one for how fast it turns and two for how its temperature differs from place to place. The same three numbers say where the grain hangs in the air. They are called *x*, *y* and *z*, and they change at these rates:",
           {
             "formula": "d*x*/d*t* = σ(*y* − *x*)"
           },
@@ -55,7 +55,7 @@ export default {
           "Here *x* is the strength of the turning motion, *y* the temperature difference between the rising and the sinking water, and *z* how far the temperature from bottom to top departs from an even change. Lorenz used σ (sigma) = 10, ρ (rho) = 28 and β (beta) = 8/3. Rho stands for the heating. Above about 24.74 the steady turning motions of the model become unstable.",
           "These equations are a drastic simplification. Saltzman’s full model of a layer of fluid had 52 numbers, and the real weather needs far more.",
           "Two grains that start close together move apart roughly exponentially, so starting a thousand times closer adds a fixed stretch of time instead of multiplying it by a thousand. The computer moves every grain in small steps by the fourth-order Runge-Kutta method, with about sixteen digits for the two compared grains and about seven for the grains of the cloud.",
-          "CHAOS: The Software, the 1991 program by Autodesk on which this site is based, used the same equations with the three numbers fixed. Here you can change them under More."
+          "CHAOS: The Software, the 1991 program by Autodesk on which this site is based, used the same equations with σ, ρ and β fixed. Here you can change them."
         ],
         "read": [
           {
@@ -75,8 +75,8 @@ export default {
       {
         "head": "What you’re looking at",
         "text": [
-          "Think of a population of insects, written as a number between 0 (none) and 1 (as many as there could ever be). A simple rule turns this year’s number into next year’s, and the same rule is used again every year. The rule contains one number that you can choose, the growth rate, which says how fast the insects multiply. It is called *r*.",
-          "In the picture *r* rises from left to right, from 2.8 to 4. For each *r* the rule is repeated many times, and the sand piles up at the values that keep coming back, deepest where they come up most often. On the left there is one value, so the population stays the same every year. Further along the line splits into two, so good and bad years take turns, and then into four and eight. After that the values are mostly chaotic, with a few clear gaps where a regular pattern returns. (If you have just come from the diagram of the butterfly, you will notice that it splits the other way, from right to left.)"
+          "This picture shows what becomes of a population of insects in the long run, with slower growth on the left and faster growth on the right. Where there is one line, the population stays the same every year, and where there are two, good and bad years take turns. The size of the population is written as a number between 0 (none) and 1 (as many as there could ever be), and a simple rule turns this year’s number into next year’s. The rule contains one number that you can choose, the growth rate, which is called *r*.",
+          "In the picture *r* rises from left to right, from 2.8 to 4. For each *r* the rule is repeated many times, and the sand piles up at the values that keep coming back, deepest where they come up most often. The one line splits into two, and then into four and eight. After that the values are mostly chaotic, with a few clear gaps where a regular pattern returns. (If you have just come from the diagram of the butterfly, you will notice that it splits the other way, from right to left.)"
         ]
       },
       {
