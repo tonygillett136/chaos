@@ -4708,3 +4708,19 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 12:01: **Toy work28 frozen (4,067 files).** Patches: Eat 8, 10, 12 cells, NLUKY 12, 16, 20: none of 40 seeds at rest in 120 s (at 20 cells Eat 8 of 40, at 56 37). Ring in Small waves 100 s, final camera: 4 / .35, joint 0. Running: Small waves three more, patch starts for a minute, suites, comparison with set 5 by the model for everything else, live run and cost alone.
 
 - 02 Jan 12:10: **RED twice, Attractors, both mended in p31, being counted:** Change one number at twice the speed, third start, 1.83 / 16.7 (the eye came down at the chosen speed, 4.5 s; now always 9 s); wheel zoom on p28 .96, .52 at 1 degree, window 22.4 (picture swelled and shrank by a fifth with each step; now the eye goes in once and stays until the steps stop). Finger counts of p27 to be repeated. Clean: five pinches left alone 95 s at most .41, pours K1, K2 .17. Links 141 of 141, none of 66 sentences hidden by a panel.
+
+- 02 Jan 12:15: Pushed (2e36a7d). 48 GB free, load 15, 3 on the chip, 12 waiting, wait about 10 min a ticket. Forgeries has three of its deciding counts on set4_11 (views every 2 s, D fast, D held), all clean; quick taps waiting.
+
+- 02 Jan 12:19: **RED, Toy work28: Ring in Small waves, seed 3, 1.27 at 13 px at 4 s after the press, window 15.3, eye standing at .45;** the same seed gave .15 an hour earlier, seed 2 .35. Not the drawing back (begins at 18 s). Cause open; recordings to be compared picture by picture first, then three repeats. No install until understood.
+
+- 02 Jan 12:21: Toy, Ring at 4 s: single grains on the lit front of the wave crossing the middle at about 70 px/s, eye still; about 30 of 20,736 places change six times in a second, 14 in the clean run, so the scene sits near the limit and small differences decide. Mend: in Small waves nearer than 1.2 a quarter of the light band stays on (on the recording .20 gives .33 / 7.5, was 1.27 / 15.3). Lead: yes, from the strip hardly visible; Spirals to be looked at for the same; Ring three seeds, three runs each, worst under .7.
+
+- 02 Jan 12:23: **Magnets app_w22, strength .55, all cases three times: worst .50 / .77, red 0, within the goals; art director says yes (stills):** balls hard and polished again, a little like glass. Crossing of two weights settled. To come: stills of the third press lifting the oldest away, zoom key outwards, then freeze list.
+
+- 02 Jan 12:28: **Magnets, zoom key held outwards (.85 / 1.68): cause found:** bare dark ground shows for 50 ms to .2 s beyond the old view at each jump, and jumps come exactly a second apart. app_w23 keeps the old picture until the first new map is there (.25 s at most) and spaces jumps 1.1 s; dry .02 / .02. Suites green, 32 and 11 planted faults caught; counts in the page waiting.
+
+- 02 Jan 12:31: Magnets, film of the third press showed a fault no count could show: the weight drawn up left its pin in the sand, stretched across half the picture and gone in one go (there since the fourth press lifts a weight). Mended in app_w23: pin and shadow go up with it; 25 of 25, 36 planted faults caught; new film to come.
+
+- 02 Jan 12:35: **Magnets app_w23, zoom key held, in the page: outwards .04 / .06 and .02 / .06 (was .85 / 1.68), inwards .02 / .04.** Three more counts queued, then speed at 1.5 and 2 times.
+
+- 02 Jan 12:45: Toy, smaller patches in Eat and NLUKY counted for a minute at their smallest and largest sizes: at most .04 and moving in every quarter. Six Ring runs still out.
