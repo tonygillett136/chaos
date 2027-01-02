@@ -4,7 +4,8 @@
 import fs from 'node:fs';import zlib from 'node:zlib';import path from 'node:path';import {createHash} from 'node:crypto';
 const {launch}=await import('/Volumes/SSD1/code/research/chaos/app/tests/ui/lib.mjs');
 const [,,w,DIR]=process.argv,HOLD=+(process.env.HOLD??9),only=process.env.CASES?.split(','),nap=s=>new Promise(r=>setTimeout(r,s*1000)),url=`http://127.0.0.1:${process.env.PORT??8798}/${process.env.COPY??'app'}/index.html#${w}.`;
-const GO={toy:['More','Small waves'],pendulum:['Show whole map'],chaosgame:[],forgeries:[],attractors:['More','Show the tree'],mandelbrot:['*click']}[w];if(!GO)throw Error('no such world '+w);
+const GO={toy:['More','Small waves'],pendulum:['Show whole map|Show map'],chaosgame:[],forgeries:[],attractors:['More','Show the tree'],mandelbrot:['*click']}[w];if(!GO)throw Error('no such world '+w);
+/* a copy taken out of a queue that is already running: a file calm_skip_NAME beside this one */if(DIR&&fs.existsSync(new URL('calm_skip_'+path.basename(DIR),import.meta.url))){console.log(DIR,'left out');process.exit(0)}
 const b=await launch();let bad=0,ran=0;const errs=[];
 async function open(calm){const c=await b.newContext({viewport:{width:1280,height:720},reducedMotion:calm?'reduce':'no-preference'}),p=await c.newPage();
  if(DIR)await p.route(`**/src/worlds/${w}/**`,q=>{const f=path.join(DIR,new URL(q.request().url()).pathname.split(`/src/worlds/${w}/`)[1]);return fs.existsSync(f)?q.fulfill({path:f,contentType:/\.m?js$/.test(f)?'text/javascript':undefined}):q.continue()});
@@ -17,7 +18,7 @@ const raw=b=>{let i=8,W,H,c,z=[];while(i<b.length){const n=b.readUInt32BE(i),t=b
 const moves=async p=>{const h=[];for(let i=0;i<5;i++){h.push(raw(await p.screenshot({clip:{x:200,y:150,width:640,height:400}})));await nap(.7)}const t=[];for(let i=1;i<5;i++){let d=0;for(let k=0;k<h[i].length;k++)d+=Math.abs(h[i][k]-h[i-1][k]);t.push(d/h[i].length)}return t.sort((a,b)=>a-b)[1]};
 /* Worlds in which less motion means a still or a slower eye; the others are printed and not judged. */
 const LESS=['pendulum','chaosgame','forgeries','mandelbrot'],FALL=.6,CLEAR=.1;let plain=null;
-const press=(p,t)=>p.evaluate(t=>{const e=[...document.querySelectorAll('button')].find(e=>(e.textContent.trim()===t||e.textContent.trim().startsWith(t))&&!e.disabled&&e.checkVisibility());e?.click();return!!e},t);
+const press=(p,t)=>p.evaluate(t=>{const e=[...document.querySelectorAll('button')].find(e=>t.split('|').some(q=>e.textContent.trim().startsWith(q)||e.getAttribute('aria-label')?.startsWith(q))&&!e.disabled&&e.checkVisibility());e?.click();return!!e},t);
 async function there(p,name,from,still=false){const calm=from==='reduce'?'no-preference':'reduce',n0=errs.length,before=await moves(p),o=[];
  for(const m of still?[from,from]:[calm,from]){const a=await p.evaluate(()=>({...CS}));if(!still)await p.emulateMedia({reducedMotion:m});await nap(HOLD);const mv=await moves(p),z=await p.evaluate(()=>({...CS,is:matchMedia('(prefers-reduced-motion: reduce)').matches}));if(z.is!==(m==='reduce'))throw Error('the setting was not switched');o.push({m,n:z.n-a.n,bad:z.bad-a.bad,mv,last:z.last})}
  if(still)plain=o.map(x=>x.mv);const judged=name==='opening'&&LESS.includes(w),deaf=judged&&plain&&plain[0]>CLEAR&&o[0].mv>FALL*plain[0];const e=errs.slice(n0),fail=deaf||o.some(x=>x.bad||!x.n)||e.length>0||before&&!o[1].mv;ran++;bad+=fail;

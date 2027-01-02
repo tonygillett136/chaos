@@ -1,0 +1,9 @@
+[slot] waited 214 s
+pass forgeries opening without a switch: change before 26.56 | no switch: 795 pictures, 0 with an error, change 32.05 | no switch: 794 pictures, 0 with an error, change 12.07 | page errors 0
+pass forgeries opening: change before 26.71 | less motion: 802 pictures, 0 with an error, change 13.21 | normal: 796 pictures, 0 with an error, change 27.06 | page errors 0 | less motion against no switch at the same second: 0.41
+pass forgeries opening begun in less motion: change before 1.13 | normal: 813 pictures, 0 with an error, change 33.89 | less motion: 791 pictures, 0 with an error, change 3.29 | page errors 0
+pass forgeries flight: change before 10.82 | less motion: 793 pictures, 0 with an error, change 14.04 | normal: 785 pictures, 0 with an error, change 3.36 | page errors 0
+pass forgeries show me (Show me: Drop two on a ridge., 1 of 6): change before 17.86 | less motion: 782 pictures, 0 with an error, change 2.96 | normal: 786 pictures, 0 with an error, change 40.25 | page errors 0
+pass forgeries show me (Show me: Drop two on a ridge., 2 of 6): change before 15.91 | less motion: 794 pictures, 0 with an error, change 11.27 | normal: 789 pictures, 0 with an error, change 46.34 | page errors 0
+pass forgeries show me (Show me: Leave out one drop., 3 of 6): change before 13.34 | less motion: 796 pictures, 0 with an error, change 17.48 | normal: 792 pictures, 0 with an error, change 21.40 | page errors 0
+forgeries app: 7 cases ran, 0 bad

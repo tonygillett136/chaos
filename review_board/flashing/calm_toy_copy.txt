@@ -1,0 +1,9 @@
+[slot] waited 59 s
+pass toy opening without a switch: change before 23.00 | no switch: 795 pictures, 0 with an error, change 29.22 | no switch: 787 pictures, 0 with an error, change 33.74 | page errors 0
+pass toy opening: change before 22.98 | less motion: 790 pictures, 0 with an error, change 28.75 | normal: 718 pictures, 0 with an error, change 35.98 | page errors 0 | less motion against no switch at the same second: 0.98 (not judged)
+pass toy opening begun in less motion: change before 0.00 | normal: 790 pictures, 0 with an error, change 0.00 | less motion: 799 pictures, 0 with an error, change 0.00 | page errors 0
+pass toy flight: change before 9.90 | less motion: 786 pictures, 0 with an error, change 24.51 | normal: 788 pictures, 0 with an error, change 21.66 | page errors 0
+pass toy show me (Show me: Cut a wave., 1 of 5): change before 22.06 | less motion: 789 pictures, 0 with an error, change 33.03 | normal: 787 pictures, 0 with an error, change 37.43 | page errors 0
+pass toy show me (Show me: Cut a wave., 2 of 5): change before 21.85 | less motion: 788 pictures, 0 with an error, change 33.04 | normal: 790 pictures, 0 with an error, change 37.81 | page errors 0
+pass toy show me (Show me: Make the cut slightly to one side., 3 of 5): change before 25.64 | less motion: 796 pictures, 0 with an error, change 52.13 | normal: 796 pictures, 0 with an error, change 51.18 | page errors 0
+toy app: 7 cases ran, 0 bad

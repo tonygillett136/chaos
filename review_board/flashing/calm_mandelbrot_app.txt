@@ -1,0 +1,13 @@
+[slot] waited 209 s
+pass mandelbrot opening without a switch: change before 0.55 | no switch: 768 pictures, 0 with an error, change 0.67 | no switch: 791 pictures, 0 with an error, change 0.63 | page errors 0
+FAIL mandelbrot opening: change before 0.53 | less motion: 792 pictures, 0 with an error, change 0.53 | normal: 792 pictures, 0 with an error, change 0.70 | page errors 0 | less motion against no switch at the same second: 0.79
+   IT DOES NOT LISTEN: change must fall to 0.6 or less
+   
+FAIL mandelbrot opening begun in less motion: change before 0.00 | normal: 785 pictures, 0 with an error, change 0.00 | less motion: 788 pictures, 0 with an error, change 0.00 | page errors 0
+   
+pass mandelbrot flight: change before 1.67 | less motion: 786 pictures, 0 with an error, change 0.56 | normal: 792 pictures, 0 with an error, change 0.67 | page errors 0
+pass mandelbrot show me (Show me: Visit Seahorse Valley., 1 of 4): change before 0.79 | less motion: 788 pictures, 0 with an error, change 0.85 | normal: 780 pictures, 0 with an error, change 0.85 | page errors 0
+pass mandelbrot show me (Show me: Zoom in from the beginning., 2 of 4): change before 0.72 | less motion: 788 pictures, 0 with an error, change 0.53 | normal: 787 pictures, 0 with an error, change 0.56 | page errors 0
+FAIL mandelbrot show me (Show me: Find pi., 3 of 4): change before 0.11 | less motion: 788 pictures, 0 with an error, change 0.11 | normal: 787 pictures, 0 with an error, change 0.00 | page errors 0
+   
+mandelbrot app: 7 cases ran, 3 bad

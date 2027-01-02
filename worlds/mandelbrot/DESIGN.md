@@ -302,11 +302,42 @@ On 2 January the count of places found a Julia set flashing for as long as it st
 | Sand running down the walls: about 7 columns in 100, each a grain wide, 5 to 9 grains a second (`stone` in wgsl.js) | for as long as the picture stands, also at rest | app/ has it off. Counted only as part of the places of More, at most .04 |
 | The shift of each picture within a dot | every picture, 16 places | evens out in the mean; a standing map reads 0 to .04 |
 
+### Does camera, lamp or picture drift when nobody touches it? (2 January 2027, read in the code of set 3; the counts are not in yet)
+| What | Drifts by itself? | Where it says so |
+|---|---|---|
+| Lamp | no. Its place is a constant; no time goes into it. Only its strength answers to the speed of the view, and is whole again 2 s after the rest | `LOOK` in `picture.js` |
+| Camera, map at rest | no. It hangs on the place along the way, and that stands still 9 s after the landing | `cam()`; "nothing more happens: the clock may rest" in `world.js` |
+| Camera, Julia set and pair | no. Two fixed cameras | `PAIRCAM`, `TALLCAM` in `world.js` |
+| Camera, the opening | **yes.** Three flights with a dark between, home, 14 s of rest, and again from the start, without end | `travel()` in `world.js` |
+| Picture, map at rest | the black is counted on until it is done, then the picture is held. **The sand on the walls runs for as long as it stands**: each column at its own speed, 5 to 9 grains a second, so no common period; the clock starts anew after 3600 s | `picture.count`; `sift` in `world.js`, `stone` in `wgsl.js` |
+| Picture, Julia set | **yes.** A hop every 1.5 s. The traces grow to 30, which takes 45 s, and an orbit that does not close never repeats | `hops.js`, `FEET` |
+| Picture, pair | the same until a ball has flown away; the other goes on | `almost.step` |
+
+So 20 s is not enough for these: one minute each, left alone, is queued for the wall, the closest view, ESSES as opened, ESSES close in, and the pair. The recordings of the opening end in the dark after the third flight, so the way home, its rest and the new start are queued as well, 45 s.
+
 Rule for anything new here: no place of the glass may turn light and dark again within a second, and nothing may repeat for as long as the picture stands unless it has been counted standing.
 
 **A shorter rest was tried and left out.** A rest reckoned hop by hop (as short as .2 s where the next arc leads elsewhere) gave 1.24 to 1.45 s a hop on nearly every orbit against 1.5: beside the hollow where the ball lands it passes again on setting off, wherever it goes. So the rest is 1 s for all.
 
 **"Compare two shapes" begins ten rounds before a ball flies away** (`LAST` in almost.js), both at the same round of their true orbits, the earlier traces already in the sand. From nought on the right ball of the page's pair would take 26 rounds, 40 s; now its sentence comes after 15 s (reckoned). At that round the two are .08 apart, less than a ball's width.
+
+### The even pace under a hand (2 January 2027)
+Turning out from deep the view stood, went at 2.4 halvings a second, and stood again; going in it crawled and shot off. **Cause:** each sheet of sand takes .3 to 1.7 s to lay down there, and the view went at full speed until it needed the next one. On the way out it then stood dead, and it also stood for a finer sheet that was about to go out of sight anyway.
+
+**Now** the view goes at the pace that brings it there just when the next sheet lies (`pace` in `picture.js`), and on the way out the coarser sheet is laid first. Run without the chip (the page's own path, laying and hand, 60 pictures a second; the chip's time is reckoned by the page's own costs), 12 s in, then out:
+
+| Place | Pictures on the way out in which the view stood, before | now | Longest stop before | Way out, s, before | now |
+|---|---|---|---|---|---|
+| Spiral of Seahorse Valley | 150 | 3 | 44 pictures, .73 s | 10.2 | 9.8 |
+| .2925755 - .0149977i | 50 | 2 | 41 | 7.7 | 7.0 |
+| -1.7685 + .0012i | 117 | 1 | 73 | 7.5 | 5.5, from one halving less deep |
+| -.10109636 + .95628651i | 19 | 4 | 9 | 12.3 | 12.1 |
+| a spiral deep in Seahorse Valley (15 s in) | 56 | 3 | 39 | 10.3 | 9.9 |
+
+The single pictures left are where one piece of the way hands over to the next. In 12 s the way in now gets as deep as before at four of the five places (within .3 of a halving), and one halving less deep at -1.7685 + .0012i. Test: `even.mjs`, two planted faults. All counts of the hand on the map are to be made again on these files.
+
+### The opening with the explanation opened (2 January 2027)
+Speed of the ground at the very places that flash, from the page's own path: at least 76 points a second in every second (page of 2560), so the limits for a moving picture hold. The same seconds of the same flight without the panel: 15.6 and .58. With it 20.3 and 1.33, so the step aside adds to it. Most of that lies under the panel: what it leaves free reads 15.8 and 1.20.
 
 ### The safety mends of app/ against set 3, one by one (2 January 2027)
 Compared by the code, `app/` with the development copy of set 3; the count behind each is named where there is one (window / 13 px / 1 degree, one run each, 2560 by 1440 at density 2).

@@ -3,3 +3,9 @@ pass chaosgame opening without a switch: change before 27.04 | no switch: 797 pi
 FAIL chaosgame opening: change before 27.62 | less motion: 803 pictures, 0 with an error, change 37.90 | normal: 809 pictures, 0 with an error, change 25.72 | page errors 0 | less motion against no switch at the same second: 1.06
    IT DOES NOT LISTEN: change must fall to 0.6 or less
    
+pass chaosgame opening begun in less motion: change before 0.00 | normal: 786 pictures, 0 with an error, change 0.00 | less motion: 794 pictures, 0 with an error, change 0.00 | page errors 0
+pass chaosgame flight: change before 36.64 | less motion: 788 pictures, 0 with an error, change 33.84 | normal: 803 pictures, 0 with an error, change 40.51 | page errors 0
+pass chaosgame show me (Show me: Take away one rule., 1 of 5): change before 24.59 | less motion: 799 pictures, 0 with an error, change 13.27 | normal: 803 pictures, 0 with an error, change 24.92 | page errors 0
+pass chaosgame show me (Show me: Take away one rule., 2 of 5): change before 22.81 | less motion: 793 pictures, 0 with an error, change 13.00 | normal: 798 pictures, 0 with an error, change 25.44 | page errors 0
+pass chaosgame show me (Show me: Let one grain draw the fern., 3 of 5): change before 8.38 | less motion: 788 pictures, 0 with an error, change 26.06 | normal: 801 pictures, 0 with an error, change 15.50 | page errors 0
+chaosgame app: 7 cases ran, 1 bad

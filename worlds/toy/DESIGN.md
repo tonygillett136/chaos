@@ -502,3 +502,9 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 **How soft the edge of a stroke is was judged by eye, not measured.** Two probes for it failed: the first read the height aimed at and not the one shown, and the second disagreed with the picture. The limit of half a second was dropped with them. Ten pairs of stills were looked at instead. In Tube a small ridge still stands .5 s after the finger and is gone at .75 s.
 
 **Checks:** `ONLY=near` in `truth.mjs`, 6. Faults `near_wide`, `quick_start`, `swift_late`, `sink_none`, `press_hard`, all five noticed.
+
+**Set 6, the menu of starting patterns (2 January).** It is renewed or closed the moment the pattern changes: today three quick actions can lay a start of the pattern before.
+
+**Set 6, less motion switched on while the show runs (lead).** The show comes to the same calm stop as an opening begun that way, at the next quiet moment and at most two seconds later, with Play offered.
+
+**Set 6, One cell and Ring in Tube (art director, taken over by the lead).** The whole sheet swings from brown to gold every 1.85 s, and close in there is next to nothing else to see (`worlds/progress/tmp_toy/tube_swing.png`). Both leave Tube's menu "Start with" in the modern world, unless the look from farther out shows a clear pattern; then they open at that distance. They stay in the 1991 screen. Random cells, Random patches, Square and Diamond stay. The light is not held back, because the turn to gold shows the height. If set 5 has to be opened for another reason, the two go out then.

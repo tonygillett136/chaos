@@ -4578,3 +4578,65 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 10:03: **Magnets app_w19 (eye goes up with the first press), one run each: low stand inside the picture .68 / 1.29 (was 1.56), to the edges .66 / .71; opening row .33, .46, .58.** First case not safe (10 % smaller change 1.29). app_w20: climb at 1.2 and 1.35 times the pace, three cases each; the gentler one if both are safe.
 
 - 02 Jan 10:08: Date given to Tony on request: all six worlds open about 5 to 6 January, finished with the board about 9 to 14 January; to be checked against the day's results in the evening.
+
+- 02 Jan 10:08: Less-motion test on app/: Chaos Game fails as expected (setting read once at the start, mended in y86/y88); Magnets and Toy 7 of 7 without errors.
+
+- 02 Jan 10:10: **Chaos Game y88, light in the dark parts, stills before/after: fern median .237 to .333, nearly black 32.7 to 3.1 %; triangle .227 to .344, 25.8 to 0 % (builder's rebuilt measure). Lead likes it;** art director asked, counts decide (red too). Show bit for bit that of y85. Panel check changed after a red, since the move now eases in: over .02 after .5 s and .07 after 1.5 s (was .05 after .5 s); for the brief.
+
+- 02 Jan 10:10: Art director says yes to the lighter dark parts, on condition of the counts (own measure: fern .24 to .34, nearly black 32 to 6 %; triangle .23 to .35, 18 to .2 %). If a count fails, one step back in the lift, lamp untouched; then today's light. Also to show: no visible switching on when a leaf is taken or let go.
+
+- 02 Jan 10:10: Less motion in app/, figure against no switch (limit .6): Magnets .23 takes hold; Chaos Game 1.06 does not, in either direction. Magnets' flight by button not tested (name not found). Forgeries, Attractors and the working copies to come.
+
+- 02 Jan 10:12: **Chaos Game y85, two fingers at 36.75 coarse, three runs: 21.2, 21.4, 21.4, red 0;** none over 22.5, so the trial counts on y88 are queued (36.75 and 36.5 three times, slow drag both sizes, way in/hold/out, take and let go). Panel check catches both planted faults. Four 'paused' checks adapted to the quotation marks round Play, running again.
+
+- 02 Jan 10:14: **Mandelbrot set 3: no red open between page and test.** Less motion 8 of 8 (planted 0 of 8), only black 8 of 8 (planted 7 of 8, opposite mistake caught too), key 5 of 5, Undo/pair 27 of 27; planted runs for the key, the slide and the end of the Undo one still waiting. Before the freeze: two more finger runs, controls and quick successions, ball scenes with the lowered ball.
+
+- 02 Jan 10:14: **Toy frozen set 5, all 20 starts of the six cards and the late start from the press, nearest view, true size: none over.** Highest window Ring in Small waves 15.6 / .42 (peak at 12 of 15 s, counted again for 45 s), Hodge Diamond 7.6 / .44, Spirals 6.3, Tube 4.5, late start 2.4. Movement check still running. Left for the install: that one, two beds (Small waves, Tube by itself), live run, cost, engineer.
+
+- 02 Jan 10:16: Toy: movement check clean for all 20 starts and the late start. **Tube's whole sheet rises and sinks together after some starts: mean light .135 to .395 every 1.85 s (Ring, One cell), Random cells .135 to .262.** Within the limits, one swing in about two seconds, but unpleasant close in. Lead, from the strip of stills: no change in this set, Tube's other five starts stay closed to Tony, known fault in the brief; set 6 holds the mean light and opens Ring and One cell farther out. Normal distance still to be measured; art director asked.
+
+- 02 Jan 10:16: Art director on Tube's sheet: not a stop; One cell and Ring leave the modern menu in set 6 (or open farther out), light not held back, since the turn to gold shows the height. Lead takes this in place of holding the mean light; only those two stay closed to Tony after the install. They stay in the 1991 screen.
+
+- 02 Jan 10:18: Magnets, calmer metal beside full polish (two clips of one recording, scratchpad eng/film9/metal_two_clips.mp4): accepted by the lead from stills, art director to say. Seen there: two weights cut into each other where they meet; builder asked whether that is in the known points.
+
+- 02 Jan 10:18: Magnets, calmer metal: yes from the art director (brass against brass, stills); no calmer than this. Still wanted: film at normal speed of the polish coming back as the brass slows.
+
+- 02 Jan 10:18: Toy, two Tube beds running by themselves: 13.2 / .52, joint 1 (movement check to come). Small waves with two beds not counted again, the script cuts between the moving waves; a third failure does not hold the install, cutting there then stays closed.
+
+- 02 Jan 10:19: **RED, Toy frozen set 5: Ring in Small waves, nearest view, left alone: 42.2 in the window and 4.55 at 13 px at 39 s (joint, 1 degree, red 0), one run.** The 15 s count had read 15.6 / .42. The page's own camera moves in that run; cause not known yet. All rest counts of 15 s hold for 15 s only. **Install stopped**; cause first without the chip, then Ring, Small waves' start and Spirals' three for 60 s, then the other cards. What Tony has open on app/ is not touched by this: Hodge, Eat, NLUKY were watched 100 s each (.02 at most), the show three rounds. New rule in BUILD.md, How long is left alone.
+
+- 02 Jan 10:19: Magnets, metal finished for this set: art director saw the polish come back in small even steps (1.2 s stays); fading not faster than now. Someone watching the show once to be asked whether the brass changes colour by itself.
+
+- 02 Jan 10:20: Toy on app/ confirmed by the builder from logs and code: Hodge, Eat, NLUKY from the card left alone 102 s each, at most .02, joint at most 1; the eye goes to a fixed distance (1.70, 1.90, 1.15) and follows nothing there. Going in close and then leaving alone not covered (zoom is closed to Tony). Ring in Small waves, first finding: at 38 s one gold and one blue wave very near the eye, single grains large, camera drifting; no fronts meeting.
+
+- 02 Jan 10:20: **Engineer confirms Ring in Small waves: 42.2 / 4.55 at 39 s, 2.24 and 2.95 at 37 and 38 s; Toy not clear to install.** His table of how long each world must be left alone is in BUILD.md (Chaos Game 85 s, Attractors 90, Magnets and Toy 60, Forgeries 30).
+
+- 02 Jan 10:22: **Forgeries set4_09, way out at show 4: 16.0 / .69, 1 degree .35 (was 86.1 / 16.3 / 7.5), one run; the last big one.** Show 28 and the longest way out over the valleys (notches and key held): nothing. Highest 13 px on set4_09 so far .75. To come: rough land in new rain, left alone three ways, show 4 way in, longest ways in, film again (lost to the full disk).
+
+- 02 Jan 10:22: **Attractors p26, no red so far (true size, 13 px):** heaviest pour .15, slider .46 at most, Change one number .33 at 4x, .73 at 2x, .81 with the slider moved (three runs each), quick zoom by wheel .77 / .66, joint 2. Sweep 41.7 s one way: five runs of 95 s left alone queued. To come: third wheel zoom, fingers, pours, cards, pinches, repeats, real clock, browsers.
+
+- 02 Jan 10:22: **Magnets app_w20, climb at 1.35 times the pace: low stand inside .48 / .52, opening row .42 / .48: settled.** New: row right, left, foot with three weights to the edges 1.10 / 1.06, over at seconds 11 and 12 with the eye already at the usual height, so the limit of three weights is in question there. Counting three against two from the usual view and another order; masks on the recording first. Two at most in large windows agreed in principle if three is over and two clean.
+
+- 02 Jan 10:23: Disk was full for a second time at about 09:28 (Forgeries' film lost then; the fourth copy, removed about 09:45). Lead tested all 76 recordings and films written between 09:15 and 09:46: every one opens whole to its end. Forgeries' film repeated.
+
+- 02 Jan 10:23: Mandelbrot set 3: what drifts by itself (from the code): opening's camera, sand on the walls without end, orbits in Julia and the pair (marks fill over 45 s); five cases of 60 s queued, and the opening's way home and new start, never counted before. Nothing over so far; explanation over the opening 20.3 / 1.33 (speed at the places to be shown). Way out from deep stops and goes at 12 to 15 s: lead wants the cause now, mend before the freeze if small.
+
+- 02 Jan 10:25: Less motion in app/: Forgeries .41, no errors; Attractors half pace by its code, .61, not judged, no errors. Only Chaos Game ignores it so far; Mandelbrot in app/ and the working copies to come.
+
+- 02 Jan 10:26: Forgeries set4_09, rough land close by in new rain, 10 s: 0 / .02. Stills of the smaller drops, old beside new, made for the art director.
+
+- 02 Jan 10:29: **Magnets, edge row 1.10 taken apart: it is the metal of two weights (right and left) crossing in the middle;** without the metal .04, without either of the two .12 / .08, strings and shadows nothing. Two weights at most may not be enough; pair being counted alone. Lead's idea for that case, dry first: calm both metals only while they pass close. Crowd check for 1.35 18 of 18, planted 17 of 17.
+
+- 02 Jan 10:30: **Toy, Ring in Small waves: the page's own camera goes after the waves from 10 s on and never stops; ground near the eye 57 to 77 px/s, the cap of 60 is reckoned for the middle.** Strongly supported by the model, not proven. Second run of 60 s 17.7 / .83, so runs differ and 42.2 counts. Small waves' own start 60 s 3.1 / .15. Lead: yes to a trial (held against following, three runs each) and to: no following nearer than 1.2, page never chooses nearer than 1.2, and if the picture has been empty for 3 s the eye draws back calmly. With the set open again: One cell and Ring out of Tube's menu, menu renewed at once, less motion midway, each only if small.
+
+- 02 Jan 10:30: **Mandelbrot, stop-and-go on the way in and out: cause found (the view flew to the edge of the laid sand and stood until the next sheet lay), mended in about ten lines:** pictures standing on the way out 150 to 3, 117 to 1, 56 to 3, 50 to 2, 19 to 4; longest stop was 1.22 s. Without the chip so far; browser test even.mjs waits. All hand counts on the map to be repeated. Explanation over the opening: ground at the places 76 px/s or more; the eye's step aside adds 15.6 to 20.3, part of it under the panel.
+
+- 02 Jan 10:31: Mandelbrot: planted faults for the key (4 of 5), plain black (7 of 8) and the sliding eye (22 of 27) all caught; the mends for reds 2 to 5 are proven. Even pace next.
+
+- 02 Jan 10:32: Toy work28: camera follows nothing nearer than 1.2, draws back after 3 s of empty picture (20 s after the last touch), page never nearer than 1.2; starts menu renewed at once; less motion midway stops the show. Not run on the page yet. app/: Small waves left alone stays at 1.20 or farther by the model. Ring held against following on the chip now.
+
+- 02 Jan 10:32: **RED, Attractors p26, quick zoom of the tree by two fingers, third starting moment: 28.3 in the window, 2.14 at 13 px, joint 2.** Three faults in the code: each step began from nothing (picture snapped back, wheel too), the picture swelled and fell with each gesture, the frame jumped by a fifth. Mended in p27 (steps set out from where the picture is, .8 s apart, requests added up): largest jump in one picture .204 to .029, zooms.mjs 6 of 6, fails on p26. Not counted yet. Sand counts on p26 hold for p27.
+
+- 02 Jan 10:33: Magnets, calming only while two weights pass close (dry, on the recorded row): strength .7 from 3 diameters, .3 s in and out: 1.10 to .12 at 11 to 12 s, .21 / .42 at 15 to 16; seconds 8 to 9 stay .69 / .85 (the land while the eye moves). .55 is just enough from 2 diameters. Price: highlights mostly gone for about a second while passing; still to come for the art director. Pair alone being counted first.
+
+- 02 Jan 10:36: Toy, Tube from the normal distance: all six starts within the limits; mean light Random cells .120 to .233, Random patches .152 to .254, Square, Diamond, Ring, One cell about .128 to .37 to .39 every 1.8 s. Lead, from the strip: first two stay, other four leave the modern menu (1991 screen keeps them), art director may object. The jump given against a slower camera was an error in the measure.

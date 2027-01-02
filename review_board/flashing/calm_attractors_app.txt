@@ -1,0 +1,10 @@
+[slot] waited 135 s
+pass attractors opening without a switch: change before 8.93 | no switch: 796 pictures, 0 with an error, change 27.84 | no switch: 753 pictures, 0 with an error, change 34.62 | page errors 0
+pass attractors opening: change before 8.39 | less motion: 791 pictures, 0 with an error, change 16.99 | normal: 794 pictures, 0 with an error, change 26.70 | page errors 0 | less motion against no switch at the same second: 0.61 (not judged)
+pass attractors opening begun in less motion: change before 0.65 | normal: 778 pictures, 0 with an error, change 23.69 | less motion: 792 pictures, 0 with an error, change 20.55 | page errors 0
+   no button Show the tree
+pass attractors flight: change before 23.00 | less motion: 793 pictures, 0 with an error, change 20.00 | normal: 714 pictures, 0 with an error, change 20.21 | page errors 0
+pass attractors show me (Show me: Compare two grains., 1 of 4): change before 34.29 | less motion: 795 pictures, 0 with an error, change 0.79 | normal: 789 pictures, 0 with an error, change 5.29 | page errors 0
+pass attractors show me (Show me: Compare two grains., 2 of 4): change before 33.35 | less motion: 781 pictures, 0 with an error, change 0.86 | normal: 797 pictures, 0 with an error, change 5.20 | page errors 0
+pass attractors show me (Show me: Turn down the heat., 3 of 4): change before 39.31 | less motion: 797 pictures, 0 with an error, change 7.07 | normal: 800 pictures, 0 with an error, change 0.20 | page errors 0
+attractors app: 7 cases ran, 0 bad
