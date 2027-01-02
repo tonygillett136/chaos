@@ -4857,3 +4857,75 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 13:47: Attractors: fast spreading and closing from the second moment .12, clean; third finger run, wheel, one step at a time in and out still waiting. Magnets app_w24: all older suites green (imports 245 files, 0 faults); random visits at 3,000 to be repeated.
 
 - 02 Jan 13:48: Round: 46 GB free, load 9, 3 on the chip, 13 waiting, about 11 min a ticket, so some 16 tickets an hour for all worlds together: the chip sets the pace.
+
+- 02 Jan 13:48: Magnets app_w24, 2x chosen with two weights, three real runs .42, .68, .75 (.91 with the smaller change), 1 degree at most .52: inside the limit, a hair over the goal. Cause as in second 11: both circle one magnet, quick by turns, so the calming stays off. Trial app_w25: a weight counts as quick for half a second after it was; strength unchanged; film to the art director before adoption.
+
+- 02 Jan 13:48: **Chaos Game: engineer's recount of 13 y89 recordings through, all agree, red 0.** His yes for app_cg6 needs y90's six recordings, two 85 s runs, speeds at the coarse pinches 37 and 37.25 sent to him, less-motion switch on the final files.
+
+- 02 Jan 13:49: **Attractors, fingers in and out one step at a time: .15 / 1.7, 7 steps in and 6 out:** the busiest finger path so far, clean. Third deciding run, wheel and its repeat left; p34 likely to stay.
+
+- 02 Jan 13:50: Forgeries set4_11, way in at show 82 with +: 18.8 / .91, eye already standing in second 7: above the goals (17.5, .7), inside the limits. Likely the second rain's drops far off along the ridges. Second rain near decides; over 1 stops the lines. 8 tickets to the freeze.
+
+- 02 Jan 13:50: Attractors, heating slider thrown: .85 (10 s), .14 (14 s), .08 (20 s), three real runs; earliest is the highest, so four more around 8 to 12 s; over .9 the sand follows more slowly.
+
+- 02 Jan 13:51: **Attractors: two-finger zoom clean in all three deciding runs (.02 each); p34 stays, plain p35 not needed.** Wheel .08, .19. Known point: at the deepest view the table can be bare if no branch lies under the fingers. Film of app/ beside p34 to the art director.
+
+- 02 Jan 13:51: **Chaos Game: engineer repeats and confirms the speeds; all seconds over 1 % on y89 are allowed but the four y90 mends; y90 coarse three different films, clean.** First true-size recording of y90 void (page had drawn smaller), queued again. His yes waits for three true-size runs, 85 s twice, less-motion switch on the frozen files.
+
+- 02 Jan 13:52: Magnets app_w24, speed control works (2560 and phone: 2 takes, two weights 1.5; a link with 4 opens at 2); the first look had pressed before the row was open (1440 to be confirmed). Phone fault found: the line stood beyond the right edge; now two short lines under the numbers, not seen on a page yet. 2x with one weight measured 1.85: to be explained in the third look.
+
+- 02 Jan 13:52: **Mandelbrot, wheel at the spiral with the .25 s mean 0 / .02 / 0 (was 48.3 / 8.12 / 3.13): both deciding counts clean.** Big recount held until the colours on the way out are understood; if the mend takes over two hours, recount first and the colours go to set 4.
+
+- 02 Jan 13:53: Magnets app_w24, second 11, three real runs .83, .68, .58 (.95, .77, .69 with the smaller change): inside the limit, over the goal; trial app_w25 (calming lasts half a second longer, same strength) next with the same presses.
+
+- 02 Jan 13:53: **Toy: fault in the runner: eye moved after the press, so the calm band was on for the first 1.7 s: the clean figures of Small waves at .70, .90, 1.2 and the earlier Ring runs close in hold only from 1.7 s on.** Reds stay red. Same place reads 5.63 and .68 depending on what lay there before. Mended, runs again; decision on the nearest view waits; if .9 is not clearly clean, 1.2. Asked which other clean counts had the same order, the user's open cards first. Rule in BUILD.md.
+
+- 02 Jan 13:53: Checked by the lead in the logs: the engineer's counts of Hodge, Eat and NLUKY on app/ pressed More and the card like a visitor, nobody moved the eye afterwards; they stand.
+
+- 02 Jan 13:54: Toy, builder confirms from the script: the three open cards stand. Stand too: Faster, longest zooms, two beds, cards, Show me, Restart, show. Gap: sixty second starts and patches at .45 lack the first 3.5 s after the press, to be counted for Spirals, Tube, Hodge, Eat, NLUKY after Small waves. Small waves at .9 and 1.2 also on an empty bed, 3 s after another start and after the show's wave; if any at .9 is .5 or more, 1.2.
+
+- 02 Jan 13:55: **Forgeries, correction on show 82 with +: not the far drops** (fainter or spread, the count stays 18.8 / .91) but the lit hillside passing in the lower right corner; the ground moves there at 108 px/s or more, so the .91 is not under the standing limit; only the 17.5 goal is missed. Light is back at 95 % while the eye creeps the last stretch. Lead: no change in this set, set 5: light a fraction later for the keys. Second rain near next.
+
+- 02 Jan 13:55: Forgeries set4_11, longest way out with -: 0 in every figure. 7 tickets to the freeze.
+
+- 02 Jan 13:55: **Mandelbrot, colours on the way out: cause found.** On arrival at the whole figure an earlier stretch without length makes its colour limit leap from 2.47 to 1.00 in one picture while the 2 s blend still takes off 1.49: the limit falls to -.49, all ground cream. Mend: limits never leave the range between last seen and to come; traced: no leap, lowest 1.00. One line, in this build with the lower hop and sharp at rest after .4 s. Recount about 62 tickets, about 6 h; lead: 42 places first, then block 1, freeze, board, rest on the frozen files.
+
+- 02 Jan 13:57: Mandelbrot: eight presses of + a second go in by one halving on the page and then stand, 17 without the chip: recorder or a real fault, ticket with four ways of pressing waiting. Recount lanes stop at the first red (tried on old files).
+
+- 02 Jan 13:58: Forgeries set4_11, ridge pressed twice from afar 0 / .08 (9.7 / 1.04 on set4_07). 6 tickets to the freeze, second rain near next.
+
+- 02 Jan 13:58: Attractors p34: fingers one step at a time, second run .15; pour L3 .12; Hénon's dial 0. Gap found: sigma and beta thrown only from afar, four close throws queued. Same order as the others: block 1, freeze app_att6 and board, rest on the frozen files.
+
+- 02 Jan 13:59: Attractors: block 1 has 39 tickets by the builder's count, 18 of them browser suites (to be grouped), 2 running; block 2 waits for the freeze.
+
+- 02 Jan 14:02: **Attractors: candidate now p36** (slip in the slider mend: new sand obeyed the old rule for one picture at a change of rule; found by the suites without a browser). Eye's path and rule equal picture by picture over 200 s from five pinches, so the counts carry over. Heating slider, seven moments, at most .85; third wheel run .02. Ten suites clean. Planning check runs 600 s instead of 480, 1.6 to 2.1 ms (limit 3). Block 1: 30 tickets.
+
+- 02 Jan 14:03: **RED, Toy, Small waves at .45 with the eye in place before the press: 14.62 / 83.3 (with the runner's fault 5.63 / 39.8), one run: .45 is out for Small waves.** 1.2 counted first, .9 only if 1.2 has much room; Spirals and Tube at .45 in doubt until counted the same way; if red, one nearest view of 1.2 for all wave patterns.
+
+- 02 Jan 14:03: Mandelbrot, .25 s mean: sharp .38 s after the last movement, largest step 6.7 % (planted .2 s handover caught); after a wheel notch the first picture drawn already changes, a quarter of the change after 183 ms (133 before), half after 1,250 (1,117).
+
+- 02 Jan 14:03: **Magnets, trial app_w25 (calming lasts half a second longer, same strength): second 11 worst of three .52 / .54 (was .83 / .95); 2x with two weights .58 / .64 in two runs (was .75 / .91).** Film for the art director being made again, the first showed a stretch where nothing differs. Speed line mended at 1440 (ran 8 px over), next look at 16 widths. app_w26 = trial plus line; counts queued, void if the metal is refused.
+
+- 02 Jan 14:04: **Chaos Game y90: uncurling at true size .19 / 4.9 (first of three), left alone 85 s from the usual view .12 / 2.6, red 0.** 28 suites without a browser green, 67 planted faults caught. Lost grain on the phone in game 475 .18 s (1.63 on app/, limit .5), 483 games each running. Left: two true-size runs, 85 s in a leaf, less-motion switch.
+
+- 02 Jan 14:06: **Toy, Small waves from 1.2, eye in place first, worst direction: .37 / 3.5 and .58 / 5.6 (two places, one run each; highs at 10 to 11 s while the camera follows): under every limit, 1.2 is the nearest view, .9 dropped.** Mend prepared in its own copy; eight more runs (other beds, directions), then Spirals and Tube at .45.
+
+- 02 Jan 14:07: Attractors p36, first browser pack: 1 of 64 checks failed (Enter held on explain: two starts .01 s apart, same direction). Builder thinks a stutter and softened the check; lead: repeat with a trace and both rules before that counts.
+
+- 02 Jan 14:08: Toy, Small waves from 1.2, four of ten: .37, .58, .48 (bed of ring waves), .31 (after another start), window at most 6.6. Correction: the differing counts came probably from the calm band covering different parts of the first wave, not from what lay there before (a start clears the bed; not proven); BUILD.md changed. No empty bed exists in Small waves through a start (76 to 328 cells alight).
+
+- 02 Jan 14:10: **RED, Attractors, a visitor's own pour (L4, size 1.6) 1.52 / 11.6, 1 degree .69, at second 44, one run on p34.** Browser list out of the line; builder first to say whether the ground moves there and which sand it is. Toy: mend for Small waves written in its own copy, seven new checks running.
+
+- 02 Jan 14:12: Chaos Game y90, true size, second run of the uncurling .25, red 0. **Correction: the lost grain on the phone is not mended**, only moved to other games: 3 of 240 presses near the top (1.17, 1.90, .58 s; limit .5), 0 of 243 over the whole glass; app/ 0 of 240 and 0 of 243 with the same dice. Lead: freeze with the fault named and the three games listed as known failures; mend in the next set.
+
+- 02 Jan 14:12: Toy, mend for Small waves (own copy): first checks 27 of 29; two real gaps (an old link from nearer opened at about .6 and glided out; a demonstration started a little inside 1.2), both mended, 11 of 11 on the repeated groups; 15 planted faults being tried. Six runs at 1.2 and Spirals and Tube at .45 still wait for the chip.
+
+- 02 Jan 14:14: **Forgeries set4_11, second rain near, the deciding case: 7.6 / .29, red 0 (15.5 / .93 on set4_07): no mend, freeze as is if the last four tickets are clean.** Reservation: the eye stood in full light only for the last 2 s; lead: one run of 30 s standing near in that rain in block 1. Longest way out with two fingers 0. Chaos Game: games 73, 97, 465 listed as known failures in the suite.
+
+- 02 Jan 14:15: **Attractors, two true reds.** (1) Own pour L4: ground only 12 to 16 px/s there, so the standing limit holds; folds of the pour run up the right wing at about 400 px/s in the closest look; five other pours .19 or less. Mend: trail .27 s in the close look for own pours (worked out from the recording .19 / 2.8, control 1.52 reproduced). (2) Sigma thrown 10 to 30 close in: 2.53 / 20.1, 1 degree 1.39 (limit 1), one second after. Mend: one follow of 3.2 s for all three dials; if over .7, hold the shape until the eye is on its way out. Both approved; L4 three times, four new places, film to the art director.
+
+- 02 Jan 14:15: Magnets, speed control measured properly: 2x gives 1.993 to 2.000, 1x 1.000, two weights 1.500 at 1440, 2560 and phone; the 1.85 was a measurement of .7 s begun too early. Line about 1.5 inside the row at 15 of 16 widths, cut at 360 px; mended in app_w27 (one style file), look queued. Two press tickets ran nothing (joined name), queued again.
+
+- 02 Jan 14:17: **Magnets: the art director accepts the longer calming of two weights** (judged from ten stills a second). Small flaw: at 8.1 s the brass clears and pales again within .4 s; a slower letting go to be tried, taken if three counts with red pass, otherwise the filmed version goes in with the flaw named.
+
+- 02 Jan 14:19: Magnets app_w28: calm metal stays 1.6 s, then clears: clears and dulls again in 44 of 300 random pairs (283 with the filmed version), 27 checks, 41 planted faults caught. Five tickets on it; it becomes the copy for the freeze if clean.

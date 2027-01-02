@@ -165,9 +165,14 @@ Limits: window 25 (goal 17.5). 13 px: 1 (goal .7) where the eye stands, under 60
 | 131505 | touch 66 way in fingers | set4_11 | 7.1 / 0.68 / 0, darks 0 | no | holds |
 | 132506 | touch 4 way out after a rest | set4_11 | 14.2 / 1.25 / 0, darks 0 | no: the ground moves | ground moves at 436 or more points a second in second 4 (way in); the way out itself, with the light coming back while the eye still moves, shows nothing over the list's threshold |
 | 132611 | touch 82 way in notches | set4_11 | 5.6 / 0.35 / 0, darks 0 | no | holds |
-| 133202 | touch 66 way out after a rest | set4_11 | 9.2 / 0.87 / 0, darks 0 | above goal | holds |
+| 133202 | touch 66 way out after a rest | set4_11 | 9.2 / 0.87 / 0, darks 0 | above goal | holds; .87 in second 1, on the way in |
 | 133501 | touch 82 way in fingers | set4_11 | 7.1 / 0.27 / 0, darks 0 | no | holds |
 | 134119 | touch 66 longest out notches | set4_11 | 0.0 / 0 / 0, darks 0 | no | holds |
+| 134702 | touch 82 way in plus | set4_11 | 18.8 / 0.91 / 0, darks 0 | above goal | inside the limits, above our goal of 17.5: the lit hillside at the lower right goes by at 108 or more points a second in second 6; not the far drops (trial: no change) |
+| 135213 | touch 66 longest out minus | set4_11 | 0.0 / 0 / 0, darks 0 | no | holds |
+| 135523 | touch 66 ridge twice far | set4_11 | 0.0 / 0.08 / 0, darks 2 | no | holds |
+| 140652 | touch 66 longest out fingers | set4_11 | 0.0 / 0 / 0, darks 0 | no | holds |
+| 141127 | touch 82 second rain nearby | set4_11 | 7.6 / 0.29 / 0, darks 0 | no | holds |
 | 235737 | touch 20 planet left alone | before set4_01 (world 5bd16a68c1f1) | 7.3 / 0.12 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 21 planet left alone | before set4_01 (world 5bd16a68c1f1) | 11.6 / 0.17 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 22 planet left alone | before set4_01 (world 5bd16a68c1f1) | 13.7 / 0.37 / 0, darks 1 | no | ends: older copy |

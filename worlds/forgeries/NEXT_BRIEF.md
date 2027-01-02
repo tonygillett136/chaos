@@ -99,6 +99,7 @@ Figures come from `COUNTS.md`. [..] is filled in from the frozen files only.
 - The third rain was over the flash limit in two earlier forms. The recording of the second was deleted by mistake, so only the builder read it.
 - A zoom back in and out within seconds: the light stays low about 4 s after the last stroke. Meant so; two light-ups in quick turn would flash.
 - On the longest way out the picture is dim for most of the way, about 13 s (key held, set4_09).
+- Tight, inside the limits: coming in with "+" held during the second storm (show 82) reads 18.8 % in the fullest window (limit 25, our goal 17.5). The light is back while the lit hillside still goes by.
 - From the nearest view the falling drops are easy to miss [look again on the frozen files].
 - From the mountain to the map the colours fade first; the dark comes about .8 s after the press.
 - The far half of the ball is the near half mirrored.
