@@ -1,0 +1,69 @@
+[slot] waited 509 s
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+mandelbrot load 12.7
+    keyboard after Close on: BUTTON What’s going on here?
+    relief in 0.56 of the picture, the most at 1264 1072
+    relief in 0.56 of the picture, the most at 1136 1072
+    relief in 0.55 of the picture, the most at 1072 816
+    pointer at 1072 816 | widths on the way 0.0182 0.00910 0.00455
+    BUSY place 0.004548175784 wide, relief in 0.54 of the picture | 001851_busy_0.00455.png
+    distance: 2 presses of + from the opening view, the world's own number 0.004548175784
+    the page received: key 25 of 25 sent, 2.07 a second | pauses 25, the hand is 0.0 s behind its own times at the end
+    the hand pressed, clicked or turned the wheel 25 times, 2.08 a second of the page
+    canvas drawn 5120x2880 from 0.0 s | page 2560x1440 at density 2 | counting 14.5 ms a picture
+    width of the view at each second 0.00455 0.00227 0.00455 0.00455 0.00227 0.00455 0.00227 0.00227 0.00455 0.00227 0.00227 0.00455
+    sand drawn at this share of the canvas, from second: 0.8 from 0.0 
+    moved: width 0.00227 to 0.00455
+    distance after the case 0.002274087892
+   dark sheets 8 times, darkest 1 at 0.3 1.8 3.2 4.7 6.2 7.7 9.2 10.6
+001851_mandelbrot_slow_plus_and_minus_by_turns_far1.gz | 611 differ from the one before | 725 pictures | of them not drawn 274 | real time 41.2 s for 12 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    keyboard after Close on: BUTTON What’s going on here?
+    relief in 0.57 of the picture, the most at 1264 1072
+    relief in 0.56 of the picture, the most at 1136 1072
+    relief in 0.55 of the picture, the most at 1072 816
+    pointer at 1072 816 | widths on the way 0.0182 0.00910 0.00455
+    BUSY place 0.004548175784 wide, relief in 0.54 of the picture | 001851_busy_0.00455.png
+    distance: 2 presses of + from the opening view, the world's own number 0.004548175784
+    the page received: wheel 25 of 25 sent, 2.08 a second | one notch reaches the page as deltaY 100.0 | pauses 25, the hand is 0.0 s behind its own times at the end
+    the hand pressed, clicked or turned the wheel 25 times, 2.08 a second of the page
+    canvas drawn 5120x2880 from 0.0 s | page 2560x1440 at density 2 | counting 13.8 ms a picture
+    width of the view at each second 0.00455 0.00451 0.00451 0.00450 0.00450 0.00450 0.00449 0.00448 0.00448 0.00448 0.00448 0.00448 0.00448
+    sand drawn at this share of the canvas, from second: 0.8 from 0.0 
+    moved: width 0.00437 to 0.00455
+    distance after the case 0.004475851708976969
+001851_mandelbrot_slow_notches_by_turns_far1.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 62.7 s for 12 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    keyboard after Close on: BUTTON What’s going on here?
+    relief in 0.57 of the picture, the most at 1264 1072
+    relief in 0.56 of the picture, the most at 1136 1072
+    relief in 0.55 of the picture, the most at 1072 816
+    pointer at 1072 816 | widths on the way 0.0182 0.00910 0.00455
+    BUSY place 0.004548175784 wide, relief in 0.54 of the picture | 001851_busy_0.00455.png
+    distance: 2 presses of + from the opening view, the world's own number 0.004548175784
+    strokes of each finger: 23 , each 190 px at 339 px/s
+    the page received: touches 46, 3.82 a second | moves 548, in 26 % of the pictures | pauses 207, the hand is 0.4 s behind its own times at the end
+    canvas drawn 5120x2880 from 0.0 s | page 2560x1440 at density 2 | counting 13.6 ms a picture
+    width of the view at each second 0.00455 0.00444 0.00442 0.00436 0.00434 0.00430 0.00428 0.00429 0.00430 0.00432 0.00435 0.00436 0.00437
+    sand drawn at this share of the canvas, from second: 0.8 from 0.0 
+    moved: width 0.00425 to 0.00455
+    distance after the case 0.004298370484814981
+001851_mandelbrot_slow_fingers_by_turns_far1.gz | 722 differ from the one before | 723 pictures | of them not drawn 0 | real time 66.6 s for 12 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    keyboard after Close on: BUTTON What’s going on here?
+    relief in 0.57 of the picture, the most at 1264 1072
+[slot] stopped after 390 s
+    relief in 0.56 of the picture, the most at 1136 1072
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+mouse.move: Target page, context or browser has been closed
+    at tip (/Volumes/SSD1/code/research/chaos/review_board/flashing/hand.mjs:19:218)
+    at async goFar (/Volumes/SSD1/code/research/chaos/review_board/flashing/hand.mjs:21:22)
+    at async file:///Volumes/SSD1/code/research/chaos/review_board/flashing/hand.mjs:66:394 {
+  log: []
+}
+
+Node.js v22.17.1
+code 124

@@ -1,0 +1,15 @@
+33247b2982c52b4bbb772283143dd9eab4e5c0c2  ../../app/src/worlds/mandelbrot/almost.js
+1665e6e684099603d786e1b7bf3bcba6655d7c7c  ../../app/src/worlds/mandelbrot/bench.css.js
+d372237c8c94bcf7d69a01624c95d24c913f3081  ../../app/src/worlds/mandelbrot/bench.js
+24e2334d6490d5c63d43267c4725b951c715518b  ../../app/src/worlds/mandelbrot/borrowed.js
+68df5677cf8f9c345e2e0228dab59a3f71aac510  ../../app/src/worlds/mandelbrot/explain.js
+622069bffcf60a28f1b20658fc3aaad043aff169  ../../app/src/worlds/mandelbrot/gauge.js
+d759b75d38b43246339c6539ccb558108807972e  ../../app/src/worlds/mandelbrot/old.js
+96e1f3ddd68cb2671a57fc48c9f72af1b84edc09  ../../app/src/worlds/mandelbrot/path.js
+c4d9f084c5a8705b3742928dfcb0f828333e38c8  ../../app/src/worlds/mandelbrot/picture.js
+bd8bdad0e9cc6311ac79d1ef15a5fb862673b4f0  ../../app/src/worlds/mandelbrot/sound.js
+e8d8bb20389dcd5c4ab2a6bbfa0c49bd9bcded91  ../../app/src/worlds/mandelbrot/standin.js
+e45ea724cb9c8b0768258b7cea0b91d363c31bdf  ../../app/src/worlds/mandelbrot/way.js
+4778d7ff3e3871c322f43702bf02934818519312  ../../app/src/worlds/mandelbrot/wgsl.js
+38ad8fa184f96e42106a94671ad154810b82241e  ../../app/src/worlds/mandelbrot/words.js
+ee2579ae4d90ad45c9623d36b2a5f5b2d0735ba3  ../../app/src/worlds/mandelbrot/world.js

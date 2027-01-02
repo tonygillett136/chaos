@@ -4232,3 +4232,33 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 00:07: **Mandelbrot set 3, zooming by hand (top speed 2.8 halvings a second, sharp again .2 s after rest) under .7 of every limit at true size**, one run each: two fingers 6.8 / .17 (8.3 / .81 before), slow out 6.3 / .62, slow in 0 / .04, one notch 0, red 0. Slow out again from other starts on the frozen files. Next: Julia cases.
 
 - 02 Jan 00:07: Magnets: all eight uncaught faults explained; two true gaps in the tests closed, one fault off the list (unused code), 'always something moving' bites with both middle throws left out (2.5 s still, limit 2; .1 s without a fault). Seven run on app_w13 now; the whole list of 120 on the frozen copy.
+
+- 02 Jan 00:11: **Magnets, the milder balls, close-up press, one run each: by speed (200 to 500 points a second) .41 / .73 with the 10 % smaller change**, bright parts calmed .14, a quarter .64 / .85, a third .77 / .83; as it is 1.08 to 1.60. Spread of half a point between runs: two more runs, a variant full at 400, and the film of two swings are queued.
+
+- 02 Jan 00:12: Magnets: lead chose the ball evened out by speed from the sheet (quarter, third, half and dark glass dropped); a darker tone at full speed is counted beside it (.04 to .10 light: no change over blue sand, one a pass over pale sand, by measurement on stills). Film of two swings first.
+
+- 02 Jan 00:13: Toy: the probe for the stroke reads the shown sand after all, the threshold for a hill (.66) was wrong (shown hills reach .35 in Tube, .42 in JAZZ); now each cell against its own height at the press. Tube 'more nervous' on work26, first of three moments, 0 / .02 (22.9 to 25.2 on app/). Four, not five, wipe faults run so far.
+
+- 02 Jan 00:14: Magnets: the seven mended planted faults are all caught on app_w13 (7 of 7); faults of the large-window, follow and crowd tests running; whole list on the frozen files.
+
+- 02 Jan 00:14: Attractors p21 = p20 with 'Two grains start almost together ...' long enough to read (reading-time test 19 of 19, red on p20). Reckoner for the worst pour built (2.01 where the count was 1.50, but peak at 42 s instead of 35): tested on six known recordings before it chooses. By hand the amount is always 1.6; links allow .01 to 30, the heaviest to be counted.
+
+- 02 Jan 00:18: **Forgeries, third rain over: 40.1 / 3.59 at show second 116.5 to 119** (001243, first true-size count of this stretch, one run): smooth sand in full light while the camera swings round and back. Mend on the candidate: same swing at an even pace and a tenth shorter, top .090 rad/s for .134, soft at start, turn and end; reckoned 7.3 / .31 (kind). Count from page 147 to 181 s, then a film with the new beginning.
+
+- 02 Jan 00:20: Toy work26: truth suite 157 of 157 (before the last tightening of the wipe check; again on the frozen files); Tube 'more nervous' at three moments 0 / .02 each (25.2 on app/), started by script; once more with real clicks and the panel open.
+
+- 02 Jan 00:21: **Magnets, film and record of the ball evened out by speed: the metal comes and goes at the turning points** (strength .95, .41, .96, .11, .92), as the lead had feared. Mend: up in .15 s, down in 1.2 s (reckoned .96, .70, .96): the ball stays calm while it swings, steel returns as it settles. Accepted in principle, subject to the film. Turns for versions without the slow fall dropped. Planted faults follow 7/7, crowd 7/7, offer 3/3, large windows one true gap closed.
+
+- 02 Jan 00:22: Magnets, by speed without the slow fall, close-up press: today's tone .41 / .73 and .50 / .58, darker .31 / .52 (aim .5 / .7). Three runs of each tone with the slow fall, then the film, then rows of three.
+
+- 02 Jan 00:25: **Mandelbrot set 3, a fault found by the counts: 'Go back' from a Julia set went dark twice, with 1.4 s of a place nobody asked for between** (probably 'Stop comparing' too). Mended the way Undo goes: old picture stands, one dark; test and planted fault written, not run. Counts before the mend: leaving 8.2 / .39, opening from deep 8.2 / .39, leaving by Undo 7.8 / .37; first seven places at most .02.
+
+- 02 Jan 00:27: Attractors p20, true size: 'More' at 7.25, 7.40, 7.65 s .37, .21, .23 (.95 and .73 on p19 at the last two), but **at 7.90 s .85** (.14 on p19): the gentle step aside moved the worst moment, not cured. Four drags in the close look .08 / 0. Reckoner for pours failed its first full test (7 to 17 for true .10 to .31, sand in regular rows); one more try, else true-size counts choose.
+
+- 02 Jan 00:27: Chaos Game y74: close in during the first game 0 / .04; **wheel into a leaf at second 16, fern tightly curled, 19.1 / .35** (above the goal of 17.5, limit 25): 15.5, 16.5 and 17.5 s and a run on the real clock follow. Bare suites on the final y74 green so far ('told', 'luck', 'sides' included). Red case at 38 s running at both sizes.
+
+- 02 Jan 00:28: Mandelbrot, correction: of the first seven places two (BOZO, FEATHER) open the 1991 program, not the map: five map places clean. The quick run of six places is void (pressed on under that program) and runs again with map places only. Places 7 to 11: one dark each, flash figures not read yet. Mend for leaving the Julia set on the test server since 00:27, browser test queued.
+
+- 02 Jan 00:29: **Mandelbrot, RED: two Julia pictures under More flash without end while standing** (true size, set 3 copy): ESSES 43.9 / 5.75, 1 degree 5.56; the next 37.5 / 4.73 / 4.69; red 0. Cause: where the orbit goes between two places the bright ball flies the same arc every .36 s. Older than set 3, probably in app/ too (being checked). Mend: the ball rests before it flies an arc it has just flown, no place passed twice in a second. Julia sets were and stay closed.
+
+- 02 Jan 00:32: **Attractors: the long trail did not mend the poured sand** (p20 1.41 / 1 degree 1.04, p18 1.50; the trail was already long at second 35, so the builder's stated cause was wrong). The swings come just over three times a second; reckoned at .7 of the speed .02. 'More' at 7.90 s (.85) flashes 2.5 s after the press with the step aside 99 % done, so the lead's idea of waiting for the flight would not help either; sand 15 % slower reckons 0. p22: sand 35 % slower over a visitor's pour, up to 25 % slower while a panel is open, show alone unchanged. Reckoner dropped; five spread pours (not worst cases) and the heaviest by link to be counted. One dry test red: eye planning 8.3 ms against 3, under load.
