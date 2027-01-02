@@ -4724,3 +4724,41 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 12:35: **Magnets app_w23, zoom key held, in the page: outwards .04 / .06 and .02 / .06 (was .85 / 1.68), inwards .02 / .04.** Three more counts queued, then speed at 1.5 and 2 times.
 
 - 02 Jan 12:45: Toy, smaller patches in Eat and NLUKY counted for a minute at their smallest and largest sizes: at most .04 and moving in every quarter. Six Ring runs still out.
+
+- 02 Jan 12:46: Pushed (08453db). 47 GB free, load 18. **Forgeries results since 11:34 were unread again; read by the lead** (window / 13 px, one run each): set4_11 way out at show 4 15.5 / 1.62 in seconds 4 and 5, 1 degree .35 (view moving; inside the limits only if the ground moves 60 px/s or more at those places, to be shown); near drop 9.0 / .83 and 0 / .08; quick taps 0 / .02; views every .7 s 2.1 / .10, every 2 s 1.7 / .04; set4_09 ways in 5.0 / .56, 4.9 / .54, 4.0 / .37; left alone 0 / .02. Red 0 throughout. Builder asked to look himself every 30 minutes.
+- 02 Jan 12:46: Magnets, second film of the lift: weight, string and pin go up together, but the pin's tip hung in the picture after the ball was out and vanished. Mended (foot of the pin leaves too, still .6 s; crowd 20 of 20, 18 faults caught); shadow not yet clearly seen; third film waiting. Rows of three presses to be counted again on the final copy.
+
+- 02 Jan 12:47: **RED, Chaos Game y89, show at 46.4 to 47.5 s and 50 to 51 s: the fern's tip uncurls while the eye almost rests, 1.29 and 1.18 at 13 px (limit 1, standing picture; builder's count, engineer's recount running).** Engineer asked whether a moving plant may count as a moving picture; lead: no, rule stays. Mend: slower uncurling there, light at the tip only if needed. y89 is therefore not the final file. Pinches at true size clean by the builder's figures: at most 5.7 / .48.
+
+- 02 Jan 12:47: Forgeries' builder has read everything; nothing over. **Correction: the 1.62 is on the way IN (second 4, ground 432 to 726 px/s, so inside the limits), and the set4_11 run at show 4 ended at 12 s, before the light comes back: the earlier light on the way out is not tested yet** (17 s run next; 16.0 / .69 stands for set4_09 only). A pressed quickly 9.0 / .83, twice more. Words test called an old name, mended, runs again.
+- 02 Jan 12:47: Magnets app_w23 after the lift's mend: show 226 of 226, large windows 16 of 16. Speed: one and two weights at 1.5 and 2 times being counted, nothing built before the table.
+
+- 02 Jan 12:49: **Magnets app_w23, zoom key held: done, three runs each way, worst .04 / .06 outwards, .02 / .04 inwards, red 0.**
+
+- 02 Jan 12:50: Chaos Game: slower uncurling of the tip being built as y90 (only show.js changes); show counted afresh, one pinch repeated, the rest carries over. Builder's figures for the show's other bright seconds: view moves 81 px/s or more, or slow places cover .54 % at most.
+
+- 02 Jan 12:50: **Chaos Game y90: cause is the speed of the tip** (lit leaflets and dark gaps pass the same spot at 246 to 76 px/s, eye almost resting). Both stretches at .6 of the pace, eased; show 3.3 s longer, captions keep step (read in the code, sound not heard). Worked out .66 (was 1.49 on the coarse recording). Whole show coarse on y89: window 19.6, red .02; pinches 37 and 37.25 coarse 1.43 and 1.33, allowed, view moves. One coarse run, then two more and three at true size.
+
+- 02 Jan 12:54: Forgeries set4_11, way in at show 66 by wheel: 14.1 / 1.06 / 0, red 0, inside (ground moves at 160 of 162 flashing places, middle 235 px/s); one run. + and two fingers there next.
+
+- 02 Jan 12:58: Forgeries, longest way in over the roughest land (set4_09, way in unchanged since): 2.3 / .25, red 0; lower than over the valleys, so the extra rough set is left out. Next + at show 66, then the way out at show 4 with 17 s.
+
+- 02 Jan 13:00: **Magnets, the lift of the oldest weight on a third press: art director says yes** (stills): goes up clearly with its pin, no shadow left. Asked besides: one film and one count with the weight further left, where the shadow crosses the picture; if that costs too much, a slower lift (.8 to 1 s), not a faded shadow. Does not hold up the rest.
+
+- 02 Jan 13:02: **Chaos Game y90, slower uncurling, first coarse run: .62 at most (was 1.39), red 0.** View moving on afterwards 1.00 / 20.1, slow places .68 at most, inside; window above the 17.5 goal. Two more coarse, three true size; suites moved to y90. Fern taken over at 16.8 and 17 clean. Less motion 45 of 45, planted faults running.
+
+- 02 Jan 13:02: **Magnets app_w23, speed, one run each** (as counted / 10 % smaller / 1 degree): one weight 1.5x .19 / .19 / 0, 2x .31 / .39 / 0; two weights 1.5x .56 / .54 / .52, **2x 1.02 / 1.12 / .87, over**. A cap for two between 1.5x and 2x; 3x, 4x and close up to come, then the table to the lead before building.
+
+- 02 Jan 13:03: Magnets, long list of planted faults in the show (app_w21): 117 of 120 caught; one could no longer be planted, two slipped through 126 checks; all under those names again on app_w23, weak checks to be strengthened, needless lines to go.
+
+- 02 Jan 13:06: Forgeries set4_11, way in at show 66 with +: 13.4 / 1.23 / 0, red 0, inside (ground at least 135 px/s at nine of ten flashing places, 3 of 345 under 60); one run. Two fingers next, way out at show 4 (17 s) waiting.
+
+- 02 Jan 13:07: **Forgeries set4_11, way out at show 4, whole 17 s: 16.3 / 1.54 (on the way in, ground 437 px/s or more) / .35, red 0; way out itself at most about .64: inside.** Does not test the earlier light: after strokes close together the light waits 4 s. Case with a rest before the way out built for show 4 and 66; if either is over, the light goes back.
+
+- 02 Jan 13:10: Chaos Game: less motion 45 of 45, all 9 planted faults caught; panel suite 58 of 58 on y90; fern taken over at 17.2 0 / .04, in by key 11.8 / .46 (y89, true size, red 0). Out: y90's five runs of the uncurling, panels, throws, 85 s twice.
+
+- 02 Jan 13:11: **RED, Attractors p31, two fingers 1.08, 1.22, .95** (picture still gave under every pair of fingers); mended in p32, which also keeps later spreads (13 gestures had given about 6 steps), so zooming is faster: to be counted. Lead: if p32 is over, the plain version at once (no give, a step every 1.1 s at most), no fifth refinement. **Correction: pours L2 to L5 had been recorded at pinch 2's spot and are void**, in the line again; recorder now refuses such jobs. Clean: fast sand .41 in five of six moments, wheel .19 / 5.2 in two of three, pours K1 to K4 .19, three dials .15.
+
+- 02 Jan 13:16: **RED, Toy, Small waves from Ring at .45 with the quarter of the band: 5.63 / 39.8 between 1 and 2 s after the press**, eye over the wave that runs away from the viewer; other directions .12, .02, .02. All seeds lay the same ring; the place of the eye had differed between runs, which explains the scatter. Place: the back of the wave sinking low and close to the eye (80 steps a second); cause likely, not proven. Nine runs from the usual place at most .41. Lead: prefers a farther nearest view for Small waves (then no drawing back and no band needed), worst place to count from now on, same search in Spirals and Tube; first whether anything open in app/ has such a moment.
+
+- 02 Jan 13:17: 46 GB free, load 10, 3 on the chip, 13 waiting. Mandelbrot's film old beside new is there since 13:02.

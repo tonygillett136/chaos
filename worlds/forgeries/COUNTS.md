@@ -145,8 +145,23 @@ Limits: window 25 (goal 17.5). 13 px: 1 (goal .7) where the eye stands, under 60
 | 104202 | touch 66 left alone rough nearest | set4_09 | 0.0 / 0 / 0, darks 0 | no | holds |
 | 105638 | chg views each 2000 told | set4_11 | 1.2 / 0.1 / 0, darks 12 | no | holds |
 | 105819 | touch 66 left alone usual view | set4_09 | 0.0 / 0 / 0, darks 0 | no | holds |
-| 111321 | touch 66 D fast | set4_11 | 0.0 / 0.02 / 0, darks 4 | no | holds |
+| 111321 | touch 66 D fast | set4_11 | 0.0 / 0.02 / 0, darks 4 | no | holds: picture looked at, drops fell |
 | 113440 | touch 66 D held | set4_11 | 0.0 / 0 / 0, darks 1 | no | holds |
+| 114421 | touch 66 quick taps | set4_11 | 0.0 / 0 / 0, darks 6 | no | holds |
+| 115703 | touch 4 way out notches nearby | set4_11 | 15.5 / 1.62 / 0.35, darks 0 | no: the ground moves | ground moves at 432 to 726 points a second where 13 px is over 1, so window and 1 degree count; recording ended before the light came back, again with 16 s |
+| 120534 | touch 66 A fast | set4_11 | 9.0 / 0.83 / 0, darks 8 | above goal | holds; above 70 % of the limit: twice more |
+| 120610 | touch 66 left alone planet | set4_09 | 0.0 / 0.02 / 0, darks 1 | no | holds |
+| 120610 | touch 66 left alone usual view | set4_09 | 0.0 / 0 / 0, darks 0 | no | holds |
+| 121824 | touch 66 A held | set4_11 | 0.0 / 0.08 / 0, darks 1 | no | holds |
+| 122104 | touch 66 longest in notches | set4_09 | 5.0 / 0.56 / 0, darks 0 | no | holds |
+| 122902 | chg views each 700 | set4_11 | 2.1 / 0.1 / 0, darks 9 | no | holds |
+| 123038 | touch 66 longest in plus | set4_09 | 4.9 / 0.54 / 0, darks 0 | no | holds |
+| 124033 | chg views each 2000 other order | set4_11 | 1.7 / 0.04 / 0, darks 12 | no | holds |
+| 124228 | touch 66 longest in fingers | set4_09 | 4.0 / 0.37 / 0, darks 0 | no | holds |
+| 125152 | touch 66 way in notches | set4_11 | 14.1 / 1.06 / 0, darks 0 | no: the ground moves | ground moves at 123 to 893 points a second at 160 of 162 places; second 1, the quick first step |
+| 125430 | touch 66 longest in notches rough | set4_09 | 2.3 / 0.25 / 0, darks 0 | no | holds |
+| 130337 | touch 66 way in plus | set4_11 | 13.4 / 1.23 / 0, darks 0 | no: the ground moves | ground moves at 135 or more points a second at nine in ten of the flashing places (3 of 345 under 60); second 1, the quick first step |
+| 130559 | touch 4 way out notches nearby | set4_11 | 16.3 / 1.54 / 0.35, darks 0 | no: the ground moves | ground moves at 437 or more points a second in second 4; light comes back only after the eye stands (4 s rest after a row of strokes), so it does not test the earlier light |
 | 235737 | touch 20 planet left alone | before set4_01 (world 5bd16a68c1f1) | 7.3 / 0.12 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 21 planet left alone | before set4_01 (world 5bd16a68c1f1) | 11.6 / 0.17 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 22 planet left alone | before set4_01 (world 5bd16a68c1f1) | 13.7 / 0.37 / 0, darks 1 | no | ends: older copy |
