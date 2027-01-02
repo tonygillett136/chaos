@@ -6,8 +6,8 @@ cd "${0:A:h}"; R=/private/tmp/claude-501/s/596039168403/scratchpad; export COPY=
 same(){ (cd ../../$COPY && shasum -c $SUMS > /dev/null 2>&1); }; same || { echo "STOPPED: $COPY is not what the sums say"; exit 1; }
 go(){ out=e_$1.txt; python3 ../../tools/slot.py --max 390 -- /bin/zsh -c "set -e; export FINE=1 BIG=1; $2" > $out 2>&1 < /dev/null; c=$?; echo "code $c" >> $out
  L=(); for g in $(grep -ohE '^[0-9]{6}_[^ ]+' $out | sed 's/\.gz$//' | sort -u); do [[ -f $R/eng_flash/hand/$g.gz ]] && L+=(hand/$g.gz); done
- (( ${#L} )) && { for g in ${L/%.gz/.fine.gz}; do echo "$g $(timeout 90 node series.mjs $g < /dev/null | tail -2 | tr '\n' ' ')"; done; timeout 90 node darks.mjs $L; timeout 90 node odd.mjs $L; } > e_read_$1.txt 2>&1
- if [[ $c != 0 ]] || grep -qE "Uncaught|TypeError|ReferenceError|SyntaxError|NOT FOUND|VOID|no buttons of this kind" $out; then echo "STOPPED at $out, code $c, $(date +%T)"; else echo "$(date +%T) $1 done, ${#L} recordings, $(grep -c "NOT RUN" $out) not run"; fi
+ (( ${#L} )) && { for g in ${L/%.gz/.fine.gz}; do echo "$g $(timeout 90 node series.mjs $g < /dev/null | tail -2 | tr '\n' ' ')"; done; timeout 90 node darks.mjs $L; timeout 90 node odd.mjs $L; (cd $R/eng_flash && timeout 90 python3 $OLDPWD/alive.py $L) || echo "NOT FOUND: a recording in which nothing moves, VOID"; } > e_read_$1.txt 2>&1
+ if [[ $c != 0 ]] || grep -qE "Uncaught|TypeError|ReferenceError|SyntaxError|NOT FOUND|VOID|no buttons of this kind" $out e_read_$1.txt; then echo "STOPPED at $out, code $c, $(date +%T)"; else echo "$(date +%T) $1 done, ${#L} recordings, $(grep -c "NOT RUN" $out) not run"; fi
  python3 near.py e_read_$1.txt; same || { echo "CHANGED WHILE COUNTING: $COPY"; exit 1; }; }
 H="node hand.mjs toy"
 # 1. Tube pressed in the maze: over on app/ (1.16)

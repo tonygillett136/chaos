@@ -616,3 +616,11 @@ Lead's decision. Before this, a link could hold hills up to .1 high (the page ma
 ## 2 Jan 00:42: the third rain's swing
 
 The eye goes out in 8 s and home in 16 s (at most .088 and .044 rad/s), with a soft start, turn and stop. Two faster forms were over the flash limits. First count of this form (004314, one run): 13 px .14 %, window 3.0 %, red 0.
+
+## 2 Jan 01:27: sentences at the new beginning and in the last rains
+
+Art director's wishes, in the working copy. In every round after the first, "The show starts again..." stands until second 6.4 of the round (before: about 3 s, half of it in the dark), and "It starts to rain..." from 6.4 to 10.5. The first round is as it was. The button's name stands in quotation marks in the three sentences that tell people to press it. In the show "The same number of drops falls again..." goes after 8 s; the other "falls again" sentences end with the last drop. Checked by running the rule alone, outside the page; the times on the page are still to be read from a log.
+
+## 2 Jan 01:44: the rain aims lower
+
+One turn beside the older sets showed 14.0 ms a picture in the second rain (app_for2 14.2, app_for3 14.3). In app_for3 and here that is what the page aims at: it takes more steps of rain when the chip was done in under 14.5 ms and fewer over 15.5. By the lead's order the marks are now 12.5 and 13.5. Speeds above normal obey the same marks: 12 steps a picture is a ceiling, normal speed the floor. Not timed or counted yet. Speed 4 cannot be four times while rain falls, so the page says "Up to four times the normal speed."

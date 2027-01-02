@@ -42,8 +42,8 @@ Words used throughout: **sand**, **ridge**, **river**, **drop**. The two drops a
 | "Different rain" pressed, until the rain starts | (none) | Calculating different rain, which can take several seconds. |
 | One drop left out, rain running again | The same rain again, without drop ${k}. | The same rain falls again, but with one drop missing. |
 | Same number of drops elsewhere, rain running | As many drops, each somewhere else. | Just as many drops fall, but in different places. |
-| After the comparison with one drop left out | Two drops on a ridge do. Press Nearest ridge. | Two drops on a ridge can end up far apart. To see it, press Drop two on a ridge. |
-| Offer at the end of a comparison | Two drops on a ridge? Press Nearest ridge. | Press Drop two on a ridge and watch where the two drops go. |
+| After the comparison with one drop left out | Two drops on a ridge do. Press Nearest ridge. | Two drops on a ridge can end up far apart. To see it, press “Drop two on a ridge”. |
+| Offer at the end of a comparison | Two drops on a ridge? Press Nearest ridge. | Press “Drop two on a ridge” and watch where the drops go. |
 | Link opened, or a state is made again | Making this land again, step by step. | Running the rain again to bring these hills and rivers back. |
 | Undo, Redo | Undone. / Done again. | For screen readers only: Undone. / Redone. |
 | Saved | Kept. It is in the list. | Shared words: Saved to the list until you close the page. |
@@ -67,7 +67,7 @@ Use the topmost line whose condition is known to be true.
 | They did not part, at most 1% of the width apart | Both drops ended up in the same place. |
 | They did not part, more than 1% apart | Both drops ended up close together. |
 
-After "did not part" or "same river", and only there, add: To see two drops part, press Drop two on a ridge.
+After "did not part" or "same river", and only there, add: To see two drops part, press “Drop two on a ridge”.
 Under More, in the note of the drops, the exact figure: The two drops ended up ${p}% of the width of the sand apart.
 Fallback that needs no test at all: the last five lines.
 
@@ -129,7 +129,7 @@ A line is made of two sentences. The first says what was done, the second what c
 | Note, with the longer ruler known | With twice the ruler: ${was}. | A ruler twice as long gave only ${was}, because it cuts across more of the bends. (Only if that figure is smaller. Otherwise: A ruler twice as long gave ${was}.) |
 | Group | Time | Speed |
 | Buttons | Step, Slower, Faster | One step, Slower, Faster |
-| Note | ${n} times slower. / ${n} times faster. | Half speed. / Quarter speed. / Twice the normal speed. / Four times the normal speed. |
+| Note | ${n} times slower. / ${n} times faster. | Half speed. / Quarter speed. / Twice the normal speed. / Up to four times the normal speed. |
 | Group | Yours | Save and share |
 | Buttons | Keep, Copy a link | Save to list, Copy link |
 | Saved entries | Land ${n} | Saved ${n} |

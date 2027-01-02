@@ -23,7 +23,7 @@ Words used throughout: **sand**, **grain**, **jump**, **rule**, **plant** (or **
 | 24.4 s, a leaf is pulled | Take hold anywhere. The whole plant follows. | When one leaf is pulled, the whole plant changes. |
 | 31.8 s, sand falls elsewhere | Another handful, from the wrong side. | More sand falls in a different place. |
 | 35.4 s | It makes the same plant. | The sand still forms the same plant. |
-| 48 s | Your turn. Take hold of a leaf. | Your turn. Drag a leaf to bend the plant. |
+| 46 s | Your turn. Take hold of a leaf. | Your turn. Drag a leaf to bend the plant. |
 | 25.5 s of a later round, mark on the button | Press Play it. The dice are yours. | Press Start game to let a single grain draw this fern. |
 | 33 s, another shape forms | The same grains. Other rules. | The same sand now follows different rules. |
 | 51.5 s, back to the fern | And home. | The sand forms the fern again. |
@@ -150,3 +150,13 @@ Words used throughout: **sand**, **grain**, **jump**, **rule**, **plant** (or **
 | Game with another shape | A single grain again, this time for a different shape. | Now a single grain draws a different shape. |
 | A press where there is no part | There is no part here to zoom into. | You cannot zoom in here. |
 | Slower or Faster during Pause | (nothing) | The new speed starts when you press Play. |
+
+## Speed of the sand (2 January 2027; from y75, not installed as this is written)
+
+| Where | Before | Now |
+|---|---|---|
+| Button in More | Faster | Faster sand |
+| Faster sand, while nothing falls | (nothing) | New sand will fall faster. |
+| Slower, while nothing falls | (nothing) | New sand will fall more slowly. |
+| Faster sand with less motion, while no grain plays | (nothing) | A single grain will jump faster. |
+| Slower with less motion, while no grain plays | (nothing) | A single grain will jump more slowly. |
