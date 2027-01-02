@@ -1,6 +1,7 @@
 """Wait for a turn on the graphics chip, then run a command. At most three run at once, for everybody together.
    python3 tools/slot.py [--alone] [--max SECONDS] -- node tests/whole/smoke.mjs OUT
 --first goes ahead of the queue for two of the three turns: only for the world the lead has named (31 Dec); with --alone it takes the turns as they fall free, and nobody of the ordinary queue starts meanwhile.
+--frozen (with --first) goes ahead of --safety: only the counts of a frozen set, one ticket at a time per person, when the lead has said so (2 Jan: Toy).
 --alone waits until nobody else has a turn (for timings), and prints the load of the whole computer before and after: other programs still run. Killed after --max seconds (default 300) so that nobody holds a turn for ever.
 Runs with --max over 400 are "long": whoever wants to be alone waits for them outside the door. Better to split them.
 --first --safety counts as if it had waited 30 minutes already: only to mend something that can hurt a visitor (1 Jan: a flashing screen), and only when the lead says so. (Before 12:46 on 1 Jan it went ahead of everybody, and seven with --first waited 30 to 45 minutes without a turn.)"""
@@ -28,7 +29,7 @@ def older(me):
         except OSError:pass
     return False
 # a lock alone lets anybody in, not whoever came first (31 Dec: one waited 80 minutes while others passed); --first has a line of its own
-me=f'{t0-(1800 if "--safety" in o else 0):017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
+me=f'{t0-(5400 if "--frozen" in o else 1800 if "--safety" in o else 0):017.6f}-{os.getpid()}';tmp=os.path.join(D,'new-'+me);ticket=open(tmp,'w');fcntl.flock(ticket,fcntl.LOCK_EX);os.rename(tmp,os.path.join(T,me))
 while older(me):time.sleep(.05 if first else .3)
 def before():                                   # does somebody with --first wait?
     F=os.path.join(D,'tickets_first')

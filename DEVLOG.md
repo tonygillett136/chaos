@@ -4447,3 +4447,44 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 02:10: **Toy frozen set 5, engineer's own case 1 of 5: Tube pressed in the maze at 5.0, 5.6, 6.5 s: .25 .44 .58, window at most 12.8, red 0** (app/ 1.16). The reason Tube was the one closed press; on the frozen files it is clean. Cases 2 to 5 running.
 
 - 02 Jan 02:14: **Toy frozen set 5: truth suite 157 of 157; Faster in Ripples, nearest view, three starts: 17.7 / .35, 20.8 / .52, 8.3 / .19 (limits 25 and 1; highest counts).** Page suites keys 21, panel 30, claims 6, all pass. Nothing red. 106 planted faults running.
+
+- 02 Jan 02:18: **Attractors p25, slider at four times from the start: .08 / 0 / 0, red 0 (p24 4.51 / 1.91 / 40.3)**, one run, recounted by the engineer. The longer trail does it. Still to count: slider moved up while the eye is closest and at second 8; the still for the art director comes again (script had moved another slider).
+
+- 02 Jan 02:18: **Mandelbrot set 3, over: 'What's going on here?' pressed over the opening picture, 64.6 in the window, 9.66 at 13 px, 1 degree 1.74** (eye slid aside .6 s and the whole map with it; app/ steps aside in one picture and has no slide). Mended app/'s way, not counted yet. Show me: 'Zoom in from the beginning' 20.0 / 1.25 in flight (three runs to come), 'Find pi' and 'Visit Seahorse Valley' 0. Lead: the same case for every world; engineer reads the code for views that move aside over time.
+
+- 02 Jan 02:18: **Forgeries, far over: a quick zoom on dry land (show 66, 14 notches, .67 to .29 of a map width): window 99.5, 1 degree 14.4, 13 px 35.2, red 0.** The lit ribs of the valleys going by; earlier clean zooms began at half the distance; app_for3 has the same numbers for the way in, so app/ must be taken as no better. set4_05: slower from further off (about 7 s instead of 4.6), light at three quarters meanwhile; tried on the recording 9.5 and 0. BUILD.md: the longest quick way in and out for every world; engineer makes a table.
+- 02 Jan 02:18: Forgeries, price of the rain on a quiet machine (load 3.8 to 6.2), marks 13.5/14.5: both repeated rains 14.0 ms, slowest twentieth 14.8, 14.5 and 15.2 s long; app_for3 13.8, 14.0 s. Live run follows and decides.
+
+- 02 Jan 02:19: **Forgeries, first rain close by at normal speed is clean with the old drops: near .60 / 16.8, far .54 / 13.7** (set4_03, one run each); with More during the zoom 4.07 / 38.0, over, seconds 3 and 4 only. So the flicker came from the drawing running four times too fast. Lead: old drops back if the later rains are clean too; drops in the air keep their normal number and speed at every setting, only the carving runs faster, so that a faster chip cannot bring it back.
+
+- 02 Jan 02:21: The two new cases (longest quick way in and out; More and the explanation over the opening picture) were missing in Magnets, Attractors and Toy; tickets written in all three, in Toy before anything is opened to Tony. Toy frozen: touch 13 of 13, nothing red.
+
+- 02 Jan 02:21: Forgeries set4_07 (not counted): drops in the air keep normal number and speed at every setting, carried grains at most twice; 77 dry checks over five speeds and five chips, three planted faults found. More during a zoom: the view's step aside (one picture) now waits until the eye stands. More at show 13.2, 15.2, 16.2 clean (at most .46 / 12.3).
+
+- 02 Jan 02:22: Mandelbrot set 3, withdrawn: wheel, finger and key counts inside a Julia set had zoomed towards its black middle, so their zeros prove nothing; again on the final files, aimed at the edge. Longest way in and out (12 s each, wheel, fingers, keys, map and Julia set) and panels at the widest view written; some earlier hand cases were at most 1280x720; two fingers, slow wheel and the single notch on the map were at true size and stand. Engineer wants the worst repeated with real browser input. Attractors: two fingers pour the tree afresh without a wait; case Z3.
+
+- 02 Jan 02:23: **Chaos Game, far over: two fingers into a fern leaf at 37 and out again, 61.6 / 13.39 on the way out for three seconds (y80, one run; at 37.5 6.3 / .14); red there .02.** The eye flies back through the low arch and coarse grains sweep past the lens. Lead: grains shrink to nothing just before the lens, both directions; then slower only where grains are near; y82. Panels set off at 820 to 1,660 px a second in the first picture (without the chip): at most 600. Key at 160 0 / .02.
+
+- 02 Jan 02:23: **Magnets, eye variants (one run each): single press close up .19 / .33 with the smaller rise to 5.9 (today .79 / .91), larger .39 / .41. Opening row worse with both: 1.72 / 2.06 and 2.01 / 2.41 (today 1.50 / 2.31)**; three weights cross the middle together while the eye still climbs. Lead: smaller rise for the single press (two more runs); opening keeps today's eye and allows two of the visitor's weights until the climb is over, then three.
+
+- 02 Jan 02:23: tools/slot.py --frozen: counts of a frozen set go ahead of --safety, one ticket at a time each for Toy's builder and the engineer.
+
+- 02 Jan 02:24: Toy frozen set 5: Tube pressed in the maze at 4.6, 5.1, 5.6 s: 6.8 / .35, 7.8 / .58, 13.7 / .62; later presses follow. Ten runs of 'would soon have stopped' 4 of 4 each, rules 14 of 14.
+
+- 02 Jan 02:24: Magnets app_w17: opening at most two weights until the climb is over (4.11 s after the first press), then three; single press rises to 5.9; 14 of 14 dry. Held zoom key: today jumps of up to some 190,000 times once a second; lead: at most 4 times per jump (27 s to the deepest view), nothing runs on after letting go.
+
+- 02 Jan 02:29: **Chaos Game, cause at 37: not nearness (the lead's guess was wrong) but the plant one leaves, drawn up to 11 times as large, and light swinging just over .10;** on the recording light at .8 gives 0 (61.6 as it is). Way in over as well: y81 at 37.5, 1280x720, 31.3 / 2.84. y82 in two variants: a lamp down a fifth on the way through a leaf; b also ever finer grains on the plant one leaves. Lead: b if both are clean. Panels set off at 390 px a second at most (before 1,660).
+
+- 02 Jan 02:30: **Chaos Game y81: fern taken over at 17 still over, 26.9 / 2.35, at 16.8 16.5 / 1.04** (found by the engineer's recount); the quarter slower eye ordered by the lead gave nothing and comes out again. Next: the lamp a fifth lower tried on those recordings; otherwise the last part of the way in waits for the open fern.
+
+- 02 Jan 02:32: **Toy frozen set 5, engineer's case 2 of 5: 'more nervous' by a real click, three starts: window 0, at most .08, red 0** (app/ 25.2 and 22.9). Case 3 follows.
+
+- 02 Jan 02:33: Chaos Game: correction, the quarter slower eye had never run in the count (recorder takes over at show 18.3 to 18.5, slowing held to 18), so 23.4 and 26.9 are two runs of the same. Light a fifth lower on both recordings gives 0. y83: lamp down by up to a fifth while a visitor's view moves and the fern is still rolled up, by its curl; not counted. y82b equals y81 bit for bit in the show, 0 to 260 s.
+
+- 02 Jan 02:35: Toy frozen set 5, engineer's case 3: 20 strokes in one place in JAZZ 5.7 / .10, wiping 10 s without lifting 5.4 / .08, red 0; slow drawing did not run (script), queued again. Case 4 (wheel on Ripples) on the chip.
+
+- 02 Jan 02:37: Forgeries, roughness slider to both ends: clean (far 1.6 / .04); the quick zoom in before it over again on set4_04 (99.5 / 35.0), mended from set4_05, not counted yet. Gap: rough sand from close by; asked for by the engineer.
+
+- 02 Jan 02:39: Magnets app_w17: held zoom key at most 4 times per jump, drops the rest on release, 14 of 14 and 10 of 10 planted faults (dry), not counted. Film of three presses void: the eye was the same in both, which turned up a fault in the opening rule (page went on believing it was in the opening: two weights, no rising path later); mended, suites being rerun. Counted rows did have the path (checked on two). Open: after a small press at 1.5 s the eye stays low and climbs very slowly (not new).
+
+- 02 Jan 02:39: Toy frozen set 5, engineer's case 4: fast wheel from nearest to widest and back, twice, over the show's red spirals: 0 / 0; but meant over the bright three-colour Spirals card (page name; 'Ripples' is the file's name), so again, with slow drawing in JAZZ and Faster in Spirals. Chaos Game: no place above .141 of light after the first 3 s, so the lamp alone swings at most .028 (.077 once on taking over), under the .10 step (engineer, reran the builder's reckoning).
