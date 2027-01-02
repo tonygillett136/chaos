@@ -50,6 +50,7 @@ while not first:
     gate.close();time.sleep(2)
 shut=take('shut',fcntl.LOCK_EX,True) if first and alone else None   # nobody of the ordinary queue starts while one with --first --alone waits: else they refill two turns while it waits for the third (31 Dec)
 if alone:held=[take(f'slot{k}',fcntl.LOCK_EX,True) for k in range(3)]
+if alone:held.append(take('alone',fcntl.LOCK_EX,True))   # tools/dry.py pauses the work without the chip while this is held (2 Jan)
 else:
     def queue():                                    # does somebody of the ordinary queue stand at the door?
         g=take('gate',fcntl.LOCK_SH)

@@ -1,11 +1,14 @@
-# Does the picture move in every quarter of each recording? One that stands still counts nothing, whatever its zero says (BUILD.md, 2 January). After close/alive.py by Mandelbrot's builder, which looks at the recording as a whole.
-import gzip,sys
+# is there a page that lives in each recording, second by second? One in which nothing changes counts nothing, whatever its zero says. SHOW=1 prints every second
+# A page that stands still has sand running and its dots shifting: some group changes by at least one step in every second. A 1991 screen, or a hung page, changes in none.
+import gzip,sys,os,re
 bad=0
 for f in sys.argv[1:]:
-    d=gzip.open(f).read(); Z=4+(192*108 if f.endswith('.fine.gz') else 96*54)*3; n=len(d)//Z
-    if n<300: print('TOO SHORT',f.split('/')[-1],n); bad=1; continue
-    for q in range(4):
-        a,b=5+(n-5)*q//4,5+(n-5)*(q+1)//4; p=[d[i*Z+5:(i+1)*Z:3] for i in range(a,b,max(1,(b-a)//20))]
-        most=max(sum(1 for s,t in zip(x,y) if abs(s-t)>2) for x,y in zip(p,p[1:]))
-        if most<20: print('NOTHING MOVES in quarter',q+1,'of',f.split('/')[-1],most); bad=1
+    d=gzip.open(f).read(); Z=4+(192*108 if '.fine.' in f else 96*54)*3; n=len(d)//Z; name=f.split('/')[-1]
+    if n<300: print('TOO SHORT',name,n); bad=1; continue
+    p=[d[i*Z+5:(i+1)*Z:3] for i in range(0,n,15)]
+    step=[sum(1 for a,b in zip(x,y) if a!=b) for x,y in zip(p,p[1:])]; sec=[max(step[i:i+4]) for i in range(0,len(step)-3,4)]; big=max(sum(1 for a,b in zip(x,y) if abs(a-b)>2) for x,y in zip(p,p[1:]))
+    if os.environ.get('SHOW'): print(name,'groups that change, each second:',*sec,'| most by more than 2:',big)
+    dead=[i for i,x in enumerate(sec) if x<50]
+    still=os.path.exists(re.sub(r'(\.fine)?\.gz(\.void)?$','.still',f))      # the page was paused, by its own button: it may stand dead still after it has changed
+    if big<20 or (len(dead)>1 and not still): print('NOTHING MOVES',name,'seconds',dead,'most',big); bad=1
 sys.exit(bad)

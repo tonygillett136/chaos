@@ -624,3 +624,9 @@ Art director's wishes, in the working copy. In every round after the first, "The
 ## 2 Jan 01:44: the rain aims lower
 
 One turn beside the older sets showed 14.0 ms a picture in the second rain (app_for2 14.2, app_for3 14.3). In app_for3 and here that is what the page aims at: it takes more steps of rain when the chip was done in under 14.5 ms and fewer over 15.5. By the lead's order the marks are now 12.5 and 13.5. Speeds above normal obey the same marks: 12 steps a picture is a ceiling, normal speed the floor. Not timed or counted yet. Speed 4 cannot be four times while rain falls, so the page says "Up to four times the normal speed."
+
+## 2 Jan 01:56: marks at 13.5 and 14.5
+
+With 12.5 and 13.5 the slowest twentieth fell from 16.2 to 15.0 ms, but the second rain took 27.7 s instead of 20.9 s (one turn, at a load of 44 at its start). Lead's decision: 13.5 and 14.5 now. The live run alone is the judge, with two late or left-out pictures at most. If it fails for lack of room: 12.5 and 13.5 with a swing of 30 s. Saving in the picture itself is for set 5 (goal for release: 9 ms).
+
+**2 Jan 2027, 02:00. Falling drops near the eye.** A count at true size with the eye close to the ground during the first rain read 15.4 % at 13 points and 66.5 % in the fullest window (limits 1 and 25). Nine in ten of the bright spells there last one or two pictures and are white: falling drops. Two changes, both in the working copy and not yet counted. (1) The drops in the air and the grains carried along are drawn only as fast as the rain really runs; at "four times" on a busy chip the picture used to run four times as fast as the rain. (2) Near the eye a drop grows no wider than about five points to each side, and is shorter and paler by the same measure; right before the eye it is gone. It goes by size on the glass, for every speed and for rain by hand as well. At the distances of the show during its first rain (.46 of a map width and more) nothing changes.

@@ -514,4 +514,12 @@ All figures at 2560x1440, double density. Window: fullest third by third of the 
 - **Tests:** `close` now has 13 checks and 12 planted faults. One new check was wrong at first: it took the whole way in for a single step.
 - **Not counted yet at true size as this is written:** all of the above.
 - **The search for movement now begins at second 0** after the last touch (y80, without the chip, 212 cases: moments of the show, 49 cards, pulled leaves, throws). Close in, the plant stands as soon as it is the visitor's. Four things still move. The show's wind goes on until the eye has arrived, when a visitor goes in by key. After a card the plant sways until the eye comes near, and the eye waits until the sand lies. A bent plant that was let go springs back over about 7 s. The lamp drifts by 1.8 % in 48 s, with less motion as well.
-- **For the next set: a leaf pulled farther than the plant can follow.** While it is held there, close in, the plant may skip to another bend within one picture (largest step .30 in a number of the rule on y80, .48 on y74). Let go, it is smooth (at most .013).
+
+## A held leaf that never leaps, and second 17 (2 January; draft y81, not installed as this is written)
+
+- **A leaf pulled farther than the plant can follow** made the plant leap from one bend to another. Close in, without the chip: up to 424 px in one picture on the fern, 418 on the triangle, 142 on the dragon (mean way of the sand, at 2560x1440). Under a still hand the fern trembled and the triangle leapt to and fro. The old set does this too (y74).
+- **The mend has three parts,** for a visitor's hand only. The solver goes a tenth of the way at each step. The plant moves no faster than .6 picture heights a second. At the end of its reach it follows softly (.1 s). On an ordinary pull close in, the leaf stays under the hand: 0 px behind in the middle case. Softness everywhere would have cost 20 px.
+- **The show is unchanged,** bit for bit, from 0 to 260 s, on the phone and with less motion as well. Its own pulled leaf keeps the old solver.
+- **Going in from the show at second 17** read a window of 27.4 on y80 (limit 25): the eye went in while the fern was unrolling. Now it waits until the fern is open.
+- **Taken over between 15.5 and 18,** the last part of the way in is a quarter slower (window of 23.4 on y80 at second 17).
+- **Tests:** new suite `held`, 8 checks and 7 planted faults, all caught. One fault was malformed at first and was missed; put right, it is caught.
