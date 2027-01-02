@@ -4995,3 +4995,53 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 14:49: **Toy, engineer's recount: 24 recordings and Hodge's 20 places agree with the builder, all clean, control 13.91 / 80.4. No yes yet: three Small waves cases reach their highest only in seconds 11 to 12 of 13, one Spirals case is at its highest when the recording ends.** Long runs (60 to 90 s) before the suites: Small waves twice, Spirals, worst places of Hodge, Eat, NLUKY.
 
 - 02 Jan 14:49: Toy, Hodge in the new set from .45: 20 places at most .04, window 0 (recounted by the engineer); keeps its nearest view. 16 to 22 tickets left.
+
+- 02 Jan 14:51: **Chaos Game y90, whole show at true size, first third: 15.5 / .83, red 0, 1 degree 0** (.83 at second 66 with the ground at 200 to 440 px/s, so not the standing limit).
+
+- 02 Jan 14:52: **Mandelbrot copy 4 proven on the chip: soft stop (largest loss of speed in one picture .34, planted 2.33), same colour limits before and after a trip (1.00 / 1.66).** 57 of 58; the red one was the new check itself (it judged the way in too), changed and passed, full run owed on the frozen files. **Search of 42 places void: 0 even at the red spiral, because the stills were taken in the colours of rest;** taken again in the colours of flight.
+
+- 02 Jan 14:52: **Magnets: two weights at 1.25 under double speed: .37, .44, .48 (10 % smaller .56 at most), red 0: app_w29 is the copy for the freeze.** Show with red, one run: first part .77 / .81 at 3 to 4 s in the opening (over the goal, under the limit; three more runs of the opening), second part .50 / .48; zoom key inwards .02. 3,000 visits on app_w28 without a fault, repeat on app_w29 running.
+
+- 02 Jan 14:53: Toy: lead looked at the stills of swim and halve from 1.2: both show clearly what they say. Mend goes in when the truth suite is green.
+
+- 02 Jan 14:53: **Attractors, two-finger zoom: art director yes to the way in, not yet to the way out**: the tree is swept away at 5 s, the table bare until 12 s, the rake passes about five times (once per pinch). To be mended before the freeze in the shortest form: one sweep, none on a bare table; cause and size first.
+
+- 02 Jan 14:53: Magnets, opening .77 at 3.62 s: the light on the weight's polished metal as it turns back beside the blue hill (with the ball's light held still .04; string, pin, shadow no effect); eye climbing then. Three more runs of the first 15 s on app_w29 queued; bounds .9, and 1 with a 10 % smaller change.
+
+- 02 Jan 14:56: **app_for4 frozen by the builder at 14:55** (set4_11 in app/; 13 of 13 tickets without a red; imports 244 files; world f33df0008a47, show e059dd2d4c57). Other rain near 9.7 / .91 (ground at 119 px/s or more). Block 1 begun. Lead: the page tests on the copy first, then five reviewers begin; the engineer when block 1 is in.
+
+- 02 Jan 14:57: Attractors, bare table on the way out: every step out ordered a new view and sent the rake back at once, by wheel, buttons, undo and fingers, and on app/ too (8 wheel steps, 8 sweeps). p40: the old tree stays and shrinks a little, one sweep after a pause of .9 s (7 wheel steps, 4 button steps, 4 pinches: one sweep each, without the chip). Film first, then counts.
+
+- 02 Jan 14:58: Attractors: art director accepts the .42 s trail while a dial leads the sand; wants its return to begin only once the dial rests, and two more runs plus one throw the other way (already planned).
+
+- 02 Jan 14:59: **Chaos Game y90, 85 s left alone close in the fullest leaf: .12 / 2.4, red 0, recounted by the engineer.** Two hand runs in the leaf left before the freeze.
+
+- 02 Jan 15:00: Attractors p40: way out by wheel, buttons and undo one sweep instead of 5, 4, 4; one step answers within .1 s (nothing moved before). Slow pinches 1.5 s apart still two sweeps for four. Film queued.
+
+- 02 Jan 15:01: Forgeries app_for4: builder's part of the brief ready; way out after a rest, second run 16.3 / 1.23 (ground at 440 px/s or more: not a red); show sentences 27 of 27 on the copy. Board gets it after page tests, the six presses and three shore lengths, and the show parts from 0, 37, 74 and 111 s. Openly in the brief: 51 cases counted only on earlier copies, no planted faults on this copy yet, 'Show me' in the opening answers at once but the wait is about 15 s.
+
+- 02 Jan 15:01: **RED, Magnets, the show itself: at the fork, 81 s, two weights let go together, 1.22 as counted, 1.35 with a 10 % smaller change (limit 1), red 0, one run on app_w28, holds for app_w29.** Cause: the brass weight's metal turning back beside the blue hill, eye almost still (light held still: .04). Freeze waits. Trial app_w30: the calming of two near weights acts on the show's own weights too, same strength; three runs queued; film of the fork to the art director at once. Last part .04.
+
+- 02 Jan 15:05: Attractors: own pour L4 at three moments .44 / 4.7 at most; **sigma thrown close in at 40 s .77 / 7.6, 1 degree .52 (at 43 s .10)**: inside the limit, over the goal; third moment and real clock to come. Flash about 1 s after the throw, at the crossing and right wing.
+
+- 02 Jan 15:06: **Toy, Small waves from 1.2, worst case left alone 90 s: .79 at second 52, window 7.6** (the 13 s runs had .58 at most); in bouts, 0 from second 84. Inside the limit, over the goal: two more different 90 s runs; fallback if over .9: a quarter of the calm band back. Eat from .45: 20 places at most .02, window 0. Truth suite 97 checks green, three of six parts.
+
+- 02 Jan 15:09: Toy, second 52: one single young wave the camera keeps in place; a strip of 47 of 20,736 places along its rim flickers (reading of the builder, not proven: the sand runs through a rim that stays put). Fallback written; **not free**: the quarter band would be on almost always at 1.2, so card, swim and halve would look a little flatter; art director to see a still first if it is ever needed.
+
+- 02 Jan 15:10: Chaos Game y90, show at true size, second third: 16.7 / 1.10 (at 147 s, eye flying, plant 190 px/s or more: not the standing limit), 1 degree 0, red 0.
+
+- 02 Jan 15:12: Magnets app_w29: page tests press 31, sink 9, care 27, marks 14, live 28, agree 21 green; **parity with the prototype 8 of 9** (5 s: mean .69, limit .5; blocks .58, limit .3), probably the metal calmed on purpose; same comparison with it switched off queued before anything is changed. Zoom key outwards .04; 3,000 visits on app_w29 without a fault.
+
+- 02 Jan 15:13: **Mandelbrot, search of 42 places now valid** (old blur: spiral red 25.3, about half of the 48.3 on the chip, west clean 7.5): with .25 s no place red, highest 10.1 / .89 at .36636 + .59153i and 8.5 / .62 at -1.16234 + .29237i. Both to be counted on the chip by all three hands, one at the pace of the peak. Spiral, first shifted run 0 / .02.
+
+- 02 Jan 15:13: Magnets, opening: four runs all .77 / .81 are one and the same film (the show starts by itself on the picture), so two runs with a real jump of the clock queued; same for the fork. Two rules added to worlds/BUILD.md: shows that start by themselves; length of a run.
+
+- 02 Jan 15:14: Mandelbrot: the shifted run at the spiral was the same film (a pause of the hand is caught up on the way in); two runs with the place moved by 2 millionths instead, compared before they count. Two worst places first by a slow even wheel at the pace of the peak, then full speed by three hands.
+
+- 02 Jan 15:14: Toy, truth suite on the copy with the mend 176 of 177: in one of 24 cuts 'Both halves have survived' was left out though true (never told wrongly). The check uses the real clock at load 16.5; repeated in both copies and with the processor slowed before the mend goes in.
+
+- 02 Jan 15:15: **Forgeries app_for4: page tests from its own folder 31 of 31.** A pressed fast, second different run .48 / 4.3 (first .83 / 9.0). Board starts after show parts from page seconds 0, 37, 111, 148 and the six presses. Next round of the show (other rain): beginning in block 1, three later parts in block 2, before the install. Chaos Game: three uncurling runs proven different.
+
+- 02 Jan 15:16: **Chaos Game y90, slow hand close in the fullest leaf .12 / 2.4, red .02.** Only the quick hand with keys there is left before app_cg6. For the next set: dragging close in is heavy (70 px of picture for 400 px of hand).
+
+- 02 Jan 15:20: **RED, Magnets app_w28: 'What's going on here?' opened over the show's opening: window 31.9 (limit 25), 2.95 in small patches (no limit there, ground at 170 px/s), red 0, one run.** With the show stopped .68: step aside and show together. Trials: app_w30 (calming on the show's weights), app_w32 (show eased to a quarter pace while the picture steps aside), last app_w31 (step aside in 8 s instead of 3.5).

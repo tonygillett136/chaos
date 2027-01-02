@@ -653,3 +653,11 @@ With 12.5 and 13.5 the slowest twentieth fell from 16.2 to 15.0 ms, but the seco
 - D fast 0/.02, D held and quick taps 0/0, A held 0/.08, A fast 9.0/.83. Views every 2 s: 12 darks for 12 presses, 1.2/.10.
 - The earlier light stays: way out at show 4 after a rest 14.2 in the fullest window, and on the way out itself almost nothing flashes. When the hand goes out within seconds of coming in, the light waits its 4 s as before.
 - Decided by the lead: when way in at 82, ridge twice, other rain, second rain near, way out at 66 and the longest ways out are in without a red, set4_11 is frozen as it is. Everything else is counted once on those files. Nothing more goes into this set unless it is red; wishes go to set 5.
+
+**2 Jan 2027, 14:55. Frozen: app_for4.** `src` of `app/` with set4_11 in place; the 35 files of this world are equal to set4_11 byte for byte, everything else in `src` is equal to `app/`. Imports: 6 pages, 244 files, 0 faults. The 13 counts asked for before the freeze are in without a red, one run each (COUNTS.md). Nothing is installed in `app/`. The page tests in the copy are the mended ones; they load from the copy itself.
+
+**2 Jan 2027, 15:02. Order of block 1 changed by the lead.** Page tests from the copy first, then the show in parts (opening, ball, second and third rain), one live run, then the rest. Once the page tests are green and those parts are in without a red, five reviewers begin; the engineer begins when block 1 is complete. Added by me before the parts: the six presses of the passer-by on the real clock and the three lengths of the shore, both on the frozen copy.
+
+**2 Jan 2027, 15:16. Repeats of the show.** New rule (BUILD.md): a repeat of a show that starts by itself is the same film. The count now lets the clock jump by a third or two thirds of a picture once the show has run 3 s, prints it, and calls the run void if it did not. Only parts over .7 of a limit are repeated. The show starts anew at about page second 198 with other rain; only its first 27 s are counted there.
+
+**2 Jan 2027, 15:2x, lead.** The three later parts of the next round of the show (page seconds 222, 259, 296) are counted in block 2. They decide the install, not the start of the board.
