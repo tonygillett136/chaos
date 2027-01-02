@@ -701,6 +701,10 @@ All figures below: 2560x1440, page clock of exactly 60 pictures a second, red 0,
 - Made up in the tests without a browser, and so not tested there: the chip, the picture, the layout.
 - `hold.js` came in. The sentence about the four lines is left out.
 
+**Which repeats are real (compared picture by picture, 2 January).** "Changing one number" with fast sand, seven runs: real, but the seconds before the press are the same pictures in all (8 or 9 of 46), and the highest figure, .41, lies there in two of them: one reading, not two. Pour at the failed spot, half a second and a second either side: real, no second in common. Zooms by fingers and by wheel: real, the seconds before the first gesture in common. Pinches: each counted once for 95 s; to start the same pinch again would draw the same pictures, so the repeats of the two highest begin with the slow turning elsewhere (39 and 20 degrees instead of 64). The heating slider: three runs at different moments, still to be compared.
+
+**The finger zoom is the youngest part.** On 2 January it was over the limit in four forms, each time for another reason: steps that began afresh, a frame that jumped, a swell with every step, a give under every pair of fingers. A plain version without any give and with steps 1.1 s apart stands ready and replaces it if one of its three runs is over .9 % or 17.5 % in the window.
+
 **Tests changed after a result:** combos, henon, henon-rest, ways (.4 s before Escape), rim (wall 3 to 1.8 s), alone (first act at most 56 s, was 48; the forecast sentence's exception removed), sayings ("late" only if a sentence stood longer than its reading time and .2 s), tour (one pinch at most 60 s, was 50; runs 1300 s), ride (150 s), the hold test (own clock), the planted `late` fault (planted anew). Corrected while being written, before any result was used: fast-words, links, zooms (time to come out again), the pace check in trail.
 **New tests:** trail, fast-words, zooms, links, under.
 

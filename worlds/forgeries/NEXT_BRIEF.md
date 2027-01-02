@@ -71,3 +71,41 @@ Order: lamp trial, the ball's second count, the speed without the lamp as a fall
 - **A recording was lost:** the fine recording of the second form of the third rain (002718, 1.83 % at 13 px, over) was deleted by mistake while clearing up, so only the builder read it. That form is no longer used.
 
 **A live run before the freeze (2 Jan, copy set4_02, one run, alone, load 9.4 to 5.5, 2560 wide).** 10,112 pictures, none late (over 21 ms), none left out. 168.5 s on a real clock, the show from its start to its second 134.7. Between seconds 33 and 52 the show's own clock is slowed on purpose, by 33.8 s in all. Both repeated rains: 14.3 ms a picture in the middle, slowest twentieth 15.7. To be replaced by the live runs on the final files.
+
+# DRAFT: what the builder says about app_for4 (begun 2 January, 13:28)
+Figures come from `COUNTS.md`. [..] is filled in from the frozen files only.
+
+**What is new to look at**
+- The third rain: out and home round the land, 105 to 145 s. Gold and silver lines are compared there.
+- The hand: dragging, two fingers, wheel and keys. A quick hand dims the picture; the light comes back when the land comes to rest.
+- "Show me" under "What's going on here?" answers at once, in the opening too.
+- Near the eye the falling drops are smaller, and drops do not depend on the speed setting.
+- D or "Drop two on a ridge" pressed again and again: one drop, or pair, in 1.5 s at most; the latest press counts.
+
+**The three NOT YETs of round 3** (referee, passer-by, engineer): [one line each, with how it was mended]
+
+**Flash counts**: [table from COUNTS.md: highest window, highest 13 px standing, red; number of cases, number of runs]
+- Two measures. Where the eye stands, at most 1 % at 13 px. Where the ground goes by at 60 points a second or more, the fullest window (25 %) and 1 degree (1 %) count. Several ways in and out read over 1 at 13 px with the ground moving; they are named in COUNTS.md with the speed.
+
+**Price of a picture in the repeated rains** (2560 wide, alone): app_for3 13.8 ms, set4_02 14.0 ms, this copy [..]. The lead's rule: above 14 is a fault, 9 is the aim for release. At four times the speed: 14.0 ms on set4_02, this copy [..].
+
+**Live runs**: [three on the frozen files, late + left out, load]
+
+**Known points**
+- The captions in app_for3 named things in the picture that were not there yet, or no longer. Mended; the list of 27 captions last passed on set4_05, [again on the frozen files].
+- A note beside the roughness number could stand for a number that had not been typed. Mended.
+- In one live run before app_for3, 10 pictures were late and 9 left out. Still unexplained.
+- Four light cases needed a longer wait in the test (7 s instead of 1.5). The cause is inferred, not traced.
+- The third rain was over the flash limit in two earlier forms. The recording of the second was deleted by mistake, so only the builder read it.
+- A zoom back in and out within seconds: the light stays low about 4 s after the last stroke. Meant so; two light-ups in quick turn would flash.
+- On the longest way out the picture is dim for most of the way, about 13 s (key held, set4_09).
+- From the nearest view the falling drops are easy to miss [look again on the frozen files].
+- From the mountain to the map the colours fade first; the dark comes about .8 s after the press.
+- The far half of the ball is the near half mirrored.
+- Clouds cannot be reached: the button was left out on 31 December, so "Use rougher sand" has no way in either.
+- D pressed fast was over the flash limit in every earlier copy that was counted (37.7 % in the window on set4_07). Whether app_for3 has it: not counted.
+
+**Changed in a test after a failure**
+- The words test called a function by its old name and stopped before its first check. Name mended, 12 of 12.
+- "Planet left alone" pressed a button that was still hidden. It now opens More first.
+- The case meant to judge the earlier light on the way out did not exercise it. A new case, after a rest of the hand, does.

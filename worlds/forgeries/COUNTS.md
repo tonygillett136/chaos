@@ -162,6 +162,12 @@ Limits: window 25 (goal 17.5). 13 px: 1 (goal .7) where the eye stands, under 60
 | 125430 | touch 66 longest in notches rough | set4_09 | 2.3 / 0.25 / 0, darks 0 | no | holds |
 | 130337 | touch 66 way in plus | set4_11 | 13.4 / 1.23 / 0, darks 0 | no: the ground moves | ground moves at 135 or more points a second at nine in ten of the flashing places (3 of 345 under 60); second 1, the quick first step |
 | 130559 | touch 4 way out notches nearby | set4_11 | 16.3 / 1.54 / 0.35, darks 0 | no: the ground moves | ground moves at 437 or more points a second in second 4; light comes back only after the eye stands (4 s rest after a row of strokes), so it does not test the earlier light |
+| 131505 | touch 66 way in fingers | set4_11 | 7.1 / 0.68 / 0, darks 0 | no | holds |
+| 132506 | touch 4 way out after a rest | set4_11 | 14.2 / 1.25 / 0, darks 0 | no: the ground moves | ground moves at 436 or more points a second in second 4 (way in); the way out itself, with the light coming back while the eye still moves, shows nothing over the list's threshold |
+| 132611 | touch 82 way in notches | set4_11 | 5.6 / 0.35 / 0, darks 0 | no | holds |
+| 133202 | touch 66 way out after a rest | set4_11 | 9.2 / 0.87 / 0, darks 0 | above goal | holds |
+| 133501 | touch 82 way in fingers | set4_11 | 7.1 / 0.27 / 0, darks 0 | no | holds |
+| 134119 | touch 66 longest out notches | set4_11 | 0.0 / 0 / 0, darks 0 | no | holds |
 | 235737 | touch 20 planet left alone | before set4_01 (world 5bd16a68c1f1) | 7.3 / 0.12 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 21 planet left alone | before set4_01 (world 5bd16a68c1f1) | 11.6 / 0.17 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 22 planet left alone | before set4_01 (world 5bd16a68c1f1) | 13.7 / 0.37 / 0, darks 1 | no | ends: older copy |

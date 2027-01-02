@@ -647,3 +647,9 @@ With 12.5 and 13.5 the slowest twentieth fell from 16.2 to 15.0 ms, but the seco
 - Falling drops near the eye (art director): halfway in length and width between the old needles and the slim ones of set4_04, no brighter. If the count fails, the largest drop that passes.
 - Way out (art director): the light begins to come back when the land would stand in 1 s, before in .5 s (SOONER). Show 4 decides; if it fails, back to .5 s.
 - Slower middle of both ways with a first step as quick as before (START): in the film of 14 notches the distance after half a second is 1.062 times, before 1.061; on the way in .902, before .901.
+
+**2 Jan 2027 13:28. First results on set4_11, and the freeze.** One run each, true size, even clock (figures in COUNTS.md).
+
+- D fast 0/.02, D held and quick taps 0/0, A held 0/.08, A fast 9.0/.83. Views every 2 s: 12 darks for 12 presses, 1.2/.10.
+- The earlier light stays: way out at show 4 after a rest 14.2 in the fullest window, and on the way out itself almost nothing flashes. When the hand goes out within seconds of coming in, the light waits its 4 s as before.
+- Decided by the lead: when way in at 82, ridge twice, other rain, second rain near, way out at 66 and the longest ways out are in without a red, set4_11 is frozen as it is. Everything else is counted once on those files. Nothing more goes into this set unless it is red; wishes go to set 5.

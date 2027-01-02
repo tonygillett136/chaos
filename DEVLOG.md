@@ -4762,3 +4762,98 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 13:16: **RED, Toy, Small waves from Ring at .45 with the quarter of the band: 5.63 / 39.8 between 1 and 2 s after the press**, eye over the wave that runs away from the viewer; other directions .12, .02, .02. All seeds lay the same ring; the place of the eye had differed between runs, which explains the scatter. Place: the back of the wave sinking low and close to the eye (80 steps a second); cause likely, not proven. Nine runs from the usual place at most .41. Lead: prefers a farther nearest view for Small waves (then no drawing back and no band needed), worst place to count from now on, same search in Spirals and Tube; first whether anything open in app/ has such a moment.
 
 - 02 Jan 13:17: 46 GB free, load 10, 3 on the chip, 13 waiting. Mandelbrot's film old beside new is there since 13:02.
+
+- 02 Jan 13:17: Pushed (65cf461). **RED, Mandelbrot set 3, two fingers at the far place, 44.4 / 8.35, 1 degree 3.82, seconds 7 to 12 (result of 12:06, unread until now, read by the lead);** keys there 0, wheel at the west place 2.3 / .17, all balls 0, four 1991 pictures 0. Builder to compare fingers with the wheel in those seconds and give all three ways in the same steady path. Film of the even zoom, old beside new: lead accepts (was sharp and smeared by turns, now even); art director to judge.
+- 02 Jan 13:17: Two builders in one day left results unread because no notice came: all now look after every second result, at least every 30 minutes.
+
+- 02 Jan 13:17: Correction: the wheel at that far place is red too (48.3 / 8.12, 1 degree 3.13, seconds 9 to 12); the keys went only 2.2 halvings there, so their 0 says nothing. It is the place at that depth, not the fingers. Cause first, then a mend that follows from the detail passing by.
+
+- 02 Jan 13:18: **Toy in app/, what the user has open: no moment like the red one.** Places changing light six times a second (bad place 253): Hodge, Eat, NLUKY at most 1 in 102 s from the usual view; show at most 26, at 110 s, .27 / 6.4; highest in the show .73 / 9.2. Nearest view (.30) of the three without a count of its own, being counted now; zoom is closed to the user anyway.
+
+- 02 Jan 13:18: Chaos Game y90, second coarse run .62 and 1.00 / 20.1, identical to the first; asked whether it really started at another moment. Builder's reader for new results goes to tools/results_watch.py for all worlds.
+
+- 02 Jan 13:18: **RED, Attractors, heating slider over the butterfly's tree thrown to its top end: 2.01 / 22.9, 1 degree 1.22** (heating 28 to 330 in one picture, flying sand over half the window); mended: sand follows in at most about 2.3 s, the slider stays under the hand; three recounts waiting. Fast sand clean in all six moments, .41. Fingers spread and closed in turn give three turns of the picture a second, never counted: recorded first. p34 (fingers as p32) and p35 (plain version, one turn a second) both ready with the slider mend.
+
+- 02 Jan 13:20: Toy: the quarter of the band in Spirals takes Faster from 20.8 / .52 to 13 / .15: stays there whatever happens in Small waves.
+
+- 02 Jan 13:21: Forgeries set4_11: page tests all green, 70 of 70; way in at show 66 by two fingers 7.1 / .68, so all three ways there inside (one run each). Next the way out after a rest at show 4 (decides the light), way in at show 82.
+
+- 02 Jan 13:21: **Chaos Game: runs 1 and 2 of y90 were the same pictures (even clock).** So y85's .41 rests on one run, y90's slower uncurling on one; y88's pinches are real repeats (21.0, 21.0, 20.1). From now on shifted by a third and two thirds of a picture. Rule in BUILD.md for all. tools/results_watch.py in place, three planted reds caught. y89 coarse: fern taken over at 17 0 / .02, in by key 12.3 / .35.
+
+- 02 Jan 13:21: **Magnets, lift of the oldest weight finished for the art director, shadow too; .6 s stays.** At most .31 around the lift, red 0, one count each. In the same recording .77 in second 11, weights near the top magnet, over the .7 goal; builder looking into it.
+
+- 02 Jan 13:22: Forgeries: repeats at show 4 and left alone compared picture by picture, no equal picture: real repeats. Coming ones shifted by a third and two thirds.
+
+- 02 Jan 13:22: **Magnets, speed from the usual view, single runs:** one weight 1.5x .19, 2x .31, 3x .71 / .98, **4x 1.12 / 1.47**; two weights .56, **1.02, 1.45, 2.01**. Lead leans to: control ends at 2x, 1.5x while two weights swing; close-up counts first. Repeats compared: all real but inwards A and B (one run). New: second 11 after three presses from the left .77 (film queued); some quick presses near the edge leave the eye too low in the opening (2.4 to 3.5), to be mended; two planted faults need checks of their own.
+
+- 02 Jan 13:23: Attractors: repeats are real (seconds after the press differ); pinches counted once each, the two highest to be repeated with the slow turning begun elsewhere. Heaviest pour by link at its true place .15 / 2.4. Cards, pours, pinches, heating recounts on p34; fingers on p32.
+
+- 02 Jan 13:23: Magnets, without 4x little is lost: no Show me and not the map use it; longest wait for a weight to rest at normal friction 14 s at 1x, 7 s at 2x; only at friction .02 or 0 32 s instead of 16. Links now take any speed up to 16: will end at 2 too. Eye too low in the opening goes into app_w24.
+
+- 02 Jan 13:24: Toy, repeats compared: Faster two real runs of three, Ring at most two distinct films a seed, drawing, quick Restart and Tube in the show real. Nearest view of Hodge, Eat, NLUKY and Small waves at .45 to 1.2 still waiting for the chip.
+
+- 02 Jan 13:24: **Toy, Small waves red place at half pace: 7.33 / 49.3 (full pace 5.63): the pace is not the cause as supposed, slowing is out.** Next quarter pace, then .7, .9, 1.2.
+
+- 02 Jan 13:24: **Mandelbrot, cause of the red at the spiral: rows of shaded hollows between its arms pass a point 2.3 to 2.7 times a second at the new even pace; a narrow peak** (at half, 3/4, 1.5 and 2 times the pace window at most 11.3). Lead: yes to a fading mean of .25 s instead of .15 for every movement (worked out: 0 / .02 wheel, 0 / .08 fingers; .20 would give 18); price a little less blue and edge in flight, seen in stills. Sharp at rest over about .4 s. First wheel and fingers at the spiral on the chip, then 40 places searched, then everything with a moving eye counted again. Explanation over the opening has one run on file, two owed.
+
+- 02 Jan 13:25: Mandelbrot, art director: yes to the even pace (old one stood still about ten times in 3 s) and to .25 s as the upper limit. Taken into the same build: ball's hop half as high, coarse speckle on the way back out, sharp .3 to .5 s after the hand stops. Chaos Game: panel What's going on here clean on y89, 0 / .02 in the opening and the widest view.
+
+- 02 Jan 13:25: Mandelbrot film, way back out to the whole figure: at the handover one speckled picture with a straight edge, then the ground all cream for about a second, then red and blue grow in again from outside (seen by the lead at three stills a second). Colour to be carried over from flight to rest.
+
+- 02 Jan 13:25: **Toy, Small waves red place seen from .70 at full pace: .02 / 0** (.45: 5.63). Farther nearest view likely the mend; worst place may move with the view, so eight runs each at .9 and 1.2, four directions, old and scaled place.
+
+- 02 Jan 13:26: **Magnets, speed decided: control and links end at 2x; while two weights swing at most 1.5x, eased over .5 s, with a plain line under the control.** Close up, one weight, single runs: 1x .75 / .83, 1.5x .12, 2x .31, 3x .58, 4x .29; 1x three shifted runs, .58 and .60 on app_w17. Built into app_w24 with the opening's mend.
+
+- 02 Jan 13:26: **RED in app/, Hodge zoomed right in (.30), left alone 40 s: 1.02 at 4 s (limit 1), window 20.5, one run.** Zoom has been closed to the user all along; usual view stays clean (at most .02 in 102 s). User told again. Eat and NLUKY from .30 running. Next set's nearest view .45: Hodge .19 / 1.9 over 60 s. Small waves .90 .04 / 0.
+
+- 02 Jan 13:26: **Forgeries set4_11, way out after a rest at show 4: 14.2 / 1.25 (on the way in, ground 436 px/s or more) / 0, red 0: the earlier light stays.** Freeze once way in at 82, ridge, other rain, second rain near, way out at 66 and longest ways out are in without a red; the rest on the frozen files.
+
+- 02 Jan 13:28: **Forgeries: 13 chip tickets to the freeze (about an hour), about 124 after it (about 11 h).** Lead: 26 of 34 clean cases with unchanged code not repeated unless the 8 tightest differ; planted faults only for changed files. Block 1 (never ran, whole show, show 4, A fast, live runs, price), then round 4 of the board while block 2 runs.
+
+- 02 Jan 13:29: Chaos Game y90, slower uncurling, second coarse run, this time really another one: .68 (first .62); moving on 1.04, slow places .64, window 19.4, red 0. Third coarse and three true size queued.
+
+- 02 Jan 13:29: Forgeries set4_11, way in at show 82 by wheel 5.6 / .35, red 0; 12 tickets to the freeze. The 26 cases not repeated run through changed files, so the brief gives a reading of the code, not a proof; eight spot checks are the evidence. Lines after the freeze stop by themselves at a red (tried on seven old results and a planted one).
+
+- 02 Jan 13:30: Toy in app/, zoomed right in (.30), one place each, 40 s: Hodge 1.02 / 20.5 (restless in 27 of 40 s, sand nearest the eye), Eat 0, NLUKY .19 / 9.7. Places not chosen as the worst, so zoom stays closed for all three.
+
+- 02 Jan 13:30: Attractors: fingers in and out in turn void (7 steps in, none out), new recorder gesture, twice, in front. Card Change one number at the opening 8.7 s .08, 9.1 s .73, 9.5 s .44, red 0.
+
+- 02 Jan 13:31: **Attractors, heating slider thrown to its end after the mend: .14 / 1.6 (was 2.01 / 22.9), first of three.** Dial of the single value .52 / 8.7. How many starting values: recorder moved the wrong dial, repeated.
+
+- 02 Jan 13:31: **Attractors p32, first of three finger runs: .02 / 0, red 0 (same moment 1.22 on p31, .73 on p27), 6 steps in and 9 out, all the way.** Two more, the wheel, and in and out in turn to come.
+
+- 02 Jan 13:32: Mandelbrot, mean of .25 s built, wheel at the spiral on the chip, fingers next. Full sharpness .4 s after the last movement (calculated). Hop half as high ready, goes out after the two counts. Colours lost on the way out: in the old version too, about 2 s in all; suspected the limits between the sand colours, blended over 2 s when one stretch of zoom takes over; trace waiting.
+
+- 02 Jan 13:32: Chaos Game y89: panel More clean too, 0 / .04 opening, 0 / .02 widest: both panels done. Next longest quick ways, throws, 85 s twice; y90's runs.
+
+- 02 Jan 13:32: **Toy: search by the speed of the sand thrown out** (half pace, 7.33 on the chip, ranked .01; Hodge at .30 ranked 0). New ranking by flicker itself: grain seen at a point, height, slope, lamp, three ups and downs in a second; first on ten known places. First of 16 runs in Small waves: .9 over the old red place, 14 s, 0.
+
+- 02 Jan 13:33: **Magnets app_w24: speed rule and opening's mend built** (speed 15 of 15 with 9 faults; opening 8 of 8 with 6; 10 of 158 places had left the eye half way). About 100 tickets to the freeze by the builder's estimate, 13 h, 60 of them single scenes. Lead: two or three scenes a ticket; freeze after about 25 tickets, board then, scenes on the frozen files meanwhile. Second 11 (.77): two weights circle at the top magnet, one quick and one slow, so the calming stays off.
+
+- 02 Jan 13:35: Forgeries set4_11, way out after a rest at show 66: 9.2 / .87 (on the way in) / 0, red 0: earlier light clean at both places. 11 tickets to the freeze.
+
+- 02 Jan 13:36: Magnets: correction, the 9 s and 14 s were until the magnet is decided, not until the weight lies still. Worst seconds with two weights come after that, circling the same magnet; harmless once the loops are .44 units wide. Chosen speed comes back 18 to 22 s after the press (six places). Close press at normal speed .75, .35, .50: spread, known tight case. 2x close up .31, .08, .08.
+
+- 02 Jan 13:36: **Toy: search by worked-out changes of light thrown out too** (clean places above the red one; Eat, counted 0, got 23 %). Instead the real picture searches: one recording for each of Spirals, Tube, Hodge, Eat, NLUKY at .45, 32 places, 3 s each, every stop judged by itself; valid only if the known red place in Small waves shows red; two worst then a full run. Limits: coarse net, rare moments missed. Small waves at .90, up and down, two places each: at most .04 / 0.
+
+- 02 Jan 13:36: **Chaos Game y90, slower uncurling, three real coarse runs .62, .68, .66: under the goal; moving on, slow places at most .68, window 20.1, red 0.** Three at true size next, then to the engineer. Mandelbrot: first wheel ticket void (a new function had the name of an old one; tools/shadow.py would have shown it), mended, both spiral counts in the line.
+
+- 02 Jan 13:37: Correction: tools/shadow.py would not have found Mandelbrot's double name; its builder's small check is now tools/own_names.py, rule in BUILD.md.
+
+- 02 Jan 13:38: Attractors: fingers in and out in turn as fast as possible .19 / 2.1 (gestures cancel, only 2 steps each way), so not the worst path; one step at a time in and out queued twice. Butterfly's tree then simpler tree .71 / 6.6.
+
+- 02 Jan 13:39: Attractors: second finger run .02 / 0 (6 steps in, 10 out). Heating slider thrown at 10 s .85 / 15.1, 1 degree .35: tightest case, inside; third recount decides whether the sand follows more slowly. How many starting values, both ends .39 / 11.3; all sliders counted but Hénon's rotation.
+
+- 02 Jan 13:39: Magnets app_w24: in the first look a click on 2x did not set the speed control; page or script, open. Suites follow, crowd, large pass; the show suite is reported with 126 checks, earlier today with 226: asked.
+
+- 02 Jan 13:41: **Mandelbrot, two fingers at the spiral with the .25 s mean, on the chip: 0 / .04 / 0 (was 44.4 / 8.35 / 3.82), as calculated.** Wheel next, then the big recount.
+
+- 02 Jan 13:43: Chaos Game: longest quick ways in and out (y89, true size) by key 6.6 / .33, by fingers 3.1 / .15, red 0. All suites green on y90, last planted faults running. Left: three true-size runs of the uncurling, whole show at true size, in and out by turns, throws, 85 s twice.
+
+- 02 Jan 13:44: Magnets: no checks lost; 126 was the short call (one model), full suite 226 of 226 on app_w24; short call now says so. Eleven of twelve suites fail when fewer checks run, the twelfth plays random visits.
+
+- 02 Jan 13:44: Forgeries set4_11: way in at show 82 by fingers 7.1 / .27 (10.1 / 1.08 on set4_07), longest way out by wheel 0 in every figure. 9 tickets to the freeze.
+
+- 02 Jan 13:47: Attractors: fast spreading and closing from the second moment .12, clean; third finger run, wheel, one step at a time in and out still waiting. Magnets app_w24: all older suites green (imports 245 files, 0 faults); random visits at 3,000 to be repeated.
+
+- 02 Jan 13:48: Round: 46 GB free, load 9, 3 on the chip, 13 waiting, about 11 min a ticket, so some 16 tickets an hour for all worlds together: the chip sets the pace.
