@@ -1,0 +1,6 @@
+// At four times the speed from the first picture on: no sentence still speaks of the small cloud, or of the cloud being stretched, when the sand is a butterfly long since.   PAGE=... node app/tests/attractors/fast-words.mjs
+import { open, made, slip } from './standin.mjs'; import { WORDS as W } from './where.mjs'; let n = 0, bad = 0; const ok = (t, v, m = '') => { n++; if (!v) bad++; console.log(v ? 'ok  ' : 'FAIL', t, m); };
+const P = open.parts, line = made.find(e => e.className === 'sa-line'), slider = made.find(e => e.tagName === 'INPUT' && e.type === 'range' && +e.max === 4 && +e.min === 0), said = new Set(); slider.value = 4; slider.dispatchEvent(new Event('input')); let late = 0;
+for (let i = 0; i < 60 * 30; i++) { open.frame(1 / 60); const w = line.classList.contains('on') ? line.textContent : ''; if (w) said.add(w); if ([W.cloud, W.wings].includes(w) && (P.tour.state.t > 3.6 || P.tour.state.t < 0)) late++; }
+ok('the slider is at four times', P.bench.speed === 4); ok('no sentence speaks of the small cloud beside a butterfly', late === 0, `${(late / 60).toFixed(1)} s`); ok('at least two of the others are said', [W.folded, W.rule, W.neighbours].filter(w => said.has(w)).length > 1, [...said].map(w => w.slice(0, 24)).join(' | ')); ok('nothing failed', !slip.length);
+console.log(`${n - bad} of ${n}`); process.exit(bad || n !== 4 ? 1 : 0);

@@ -1,0 +1,13 @@
+[slot] waited 290 s
+pass mandelbrot opening without a switch: change before 20.72 | no switch: 790 pictures, 0 with an error, change 45.98 | no switch: 797 pictures, 0 with an error, change 40.06 | page errors 0
+FAIL mandelbrot opening: change before 20.14 | less motion: 426 pictures, 6 with an error, change 0.00 | normal: 0 pictures, 0 with an error, change 0.00 | page errors 6 | less motion against no switch at the same second: 0.00
+   TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator)) at stills (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:97:124) at paint (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:203:282) at Object.frame (http://127.0.0.1:8889/app/src/world
+   console: TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator)) at stills (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:97:124) at paint (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:203:282) at Object.frame (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:181:26) at 
+pass mandelbrot opening begun in less motion: change before 0.55 | normal: 789 pictures, 0 with an error, change 52.28 | less motion: 787 pictures, 0 with an error, change 0.78 | page errors 0
+pass mandelbrot flight: change before 3.88 | less motion: 788 pictures, 0 with an error, change 0.18 | normal: 1000 pictures, 0 with an error, change 0.19 | page errors 0
+pass mandelbrot show me (Show me: Visit Seahorse Valley., 1 of 4): change before 1.51 | less motion: 802 pictures, 0 with an error, change 1.30 | normal: 784 pictures, 0 with an error, change 1.07 | page errors 0
+FAIL mandelbrot show me (Show me: Zoom in from the beginning., 2 of 4): change before 1.67 | less motion: 427 pictures, 6 with an error, change 0.00 | normal: 0 pictures, 0 with an error, change 0.00 | page errors 6
+   TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator)) at stills (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:97:124) at paint (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:203:282) at Object.frame (http://127.0.0.1:8889/app/src/world
+   console: TypeError: undefined is not iterable (cannot read property Symbol(Symbol.iterator)) at stills (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:97:124) at paint (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:203:282) at Object.frame (http://127.0.0.1:8889/app/src/worlds/mandelbrot/world.js:181:26) at 
+pass mandelbrot show me (Show me: Find pi., 3 of 4): change before 16.14 | less motion: 790 pictures, 0 with an error, change 0.09 | normal: 790 pictures, 0 with an error, change 0.12 | page errors 0
+mandelbrot app: 7 cases ran, 2 bad

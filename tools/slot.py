@@ -75,6 +75,12 @@ w=time.time()-t0
 if w>2:print(f'[slot] waited {w:.0f} s',file=sys.stderr)
 load=lambda t:print(f'[slot] load {t}: '+' '.join(f'{x:.1f}' for x in os.getloadavg()),file=sys.stderr)
 if alone:load('at the start')
+import shutil
+room=lambda:min(shutil.disk_usage(q).free for q in ('/',os.path.expanduser('~')))/1e9;low=float(os.environ.get('CHAOS_ROOM',6));w=0
+while room()<low:                                # 2 Jan: a test filled the system disk; no recording starts on a full one
+    if not w:print(f'[slot] only {room():.1f} GB free, waiting for {low:g}',file=sys.stderr,flush=True)
+    time.sleep(5);w+=5
+    if w>=600:sys.exit('[slot] NOT RUN: no room on the system disk')
 p=subprocess.Popen(cmd,start_new_session=True,env={**os.environ,'CHAOS_SLOT':'1'})   # a browser helper can ask whether it has a turn
 def stop(*_):
     for s in (signal.SIGTERM,signal.SIGKILL):

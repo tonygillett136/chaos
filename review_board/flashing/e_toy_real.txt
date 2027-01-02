@@ -1,0 +1,7 @@
+[slot] waited 159 s
+[slot] load at the start: 15.1 11.5 6.6
+pass real9 fast:Ripples: joint 1 | 1 degree 0 at 0 s | window 8.7 | 13 px 0.27 at 14 s | red 13 px 0 | pressed: Faster at 2.0, Faster at 4.0 | 1276 pictures, 22.0 of 22 s in 39 s | size 2560x1440 step 0 | load 12.6 to 11.2 | errors 0 
+   second:distance/speed 0:0.45/0 1:0.45/0 2:0.45/0 3:0.45/0 4:0.45/0 5:0.45/0 6:0.45/0 7:0.45/0 8:0.45/0 9:0.45/0 10:0.45/0 11:0.45/0 12:0.45/0 13:0.45/0 14:0.45/0 15:0.45/0 16:0.45/0 17:0.45/0 18:0.45/0 19:0.45/0 20:0.45/0 21:0.45/0
+   second:generations a second/speed chosen 0:39.6/1 1:40.0/1 2:78.9/2 3:80.0/2 4:160.4/4 5:159.6/4 6:160.0/4 7:160.0/4 8:159.6/4 9:159.6/4 10:160.4/4 11:159.6/4 12:160.0/4 13:160.4/4 14:160.4/4 15:160.0/4 16:160.0/4 17:160.4/4 18:160.4/4 19:160.4/4 20:159.6/4 21:159.6/4
+1 of 1 counted, 0 over or void
+[slot] load at the end: 11.2 10.9 6.7

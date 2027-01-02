@@ -1,0 +1,39 @@
+[slot] waited 55 s
+pattern Spirals asked for | rule now {"name":"ripples","b":0.06,"g":0,"r":18,"a":0.75,"e":0.02}
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 24.4
+    distance: far 0.462 asked for 0.45
+    the page received: wheel 29 of 29 sent, 2.06 a second | one notch reaches the page as deltaY 100.0 | pauses 29, the hand is 0.0 s behind its own times at the end
+    the hand pressed, clicked or turned the wheel 29 times, 2.07 a second of the page
+    canvas drawn 2560x1440 from 0.1 s | page 2560x1440 at density 2 | counting 14.4 ms a picture
+    moved: view sent 0 px, far 0.46 to 0.60
+    drawn far at each second 0.46 0.48 0.51 0.53 0.55 0.56 0.57 0.58 0.59 0.59 0.59 0.60 0.60 0.60 0.60 | 857 pictures, nearest 0.457 farthest 0.600
+    the hand sent the view 0 px in 26 s, DRAWN far 0.46 to 0.60
+024420_toy_slow_notches_by_turns_far0.45.gz | 843 differ from the one before | 844 pictures | of them not drawn 0 | real time 25.7 s for 14 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 174
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/gpu/keep.js df20ffe9af3b, engine/prepare.js 5d182a5cc272, engine/explain.js 71028b8d2677, engine/ui/num.js 55d03cfdd4ce, engine/hold.js bd5bef85d253, engine/gpu/gpu.js 625f30acf68a, toy/world.js fe88ca5e7bcb, toy/sim.js 8e72b09ee472, toy/ui.js cfb7d3bdbb82, toy/picture.js fd062fdfa824, toy/sound.js 0ed92bff9532, toy/words.js 60af1ae19793, toy/acts.js 6ee92d1405de, toy/style.js f8c102c15202, toy/replies.js 002d65580d51, toy/stage.js 2b933cd9a1c6, toy/gpu.js b17b8a46b1dc, toy/model/excitable.js 5f4e187f4d43, toy/model/begin.js 7ca425482af4, toy/scenes.js 5e235c1f3bdd, toy/borrowed.js 4bfbefec777d, toy/bench.js 924ee901a1d2, toy/store.js a270505949b9, toy/scene.js 695c791129b4, toy/model/rules.js fdfe3e33e426, engine/band.js ed7050234cb9, toy/model/measure.js a104f61c6bf0, toy/model/rules1991.js 788a83e47358, toy/model/state.js 5c32884889c0, toy/model/manner.js 2ede01e3858a, toy/cuts.js fe41fac2e6b2, toy/table.js 8fb6180cc860, toy/model/bed.js 64587d541da0, toy/model/places.js 54ae51f1f8a8, toy/model/door.js 906a50485b3f, toy/model/dice.js 812610e6a74a, toy/model/rub.js f076d08e5979, engine/store.js 7851e362477e, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/show/bus.js cf91632e312c, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/tiers.js 00c576c96fae, engine/gpu/timing.js bcf455a43441, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/show/camera.js 3e09c49eb788, engine/wgsl/common.js cbc73f470737, engine/show/travel.js f9a7011e6fbd, engine/colour.js d50e428193d4, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/plot.js a6517fd90a3e, engine/ui/field.js 66cba8c44422
+pattern Spirals asked for | rule now {"name":"ripples","b":0.06,"g":0,"r":18,"a":0.75,"e":0.02}
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 20.7
+    distance: far 0.462 asked for 0.45
+    the page received: wheel 174 of 174 sent, 12.38 a second | one notch reaches the page as deltaY 100.0
+    the hand pressed, clicked or turned the wheel 174 times, 12.43 a second of the page
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 14.3 ms a picture
+    moved: view sent 0 px, far 0.45 to 2.20
+    drawn far at each second 0.46 0.45 0.45 0.45 1.50 2.20 2.20 0.72 0.45 0.45 1.49 2.20 2.20 0.72 0.45 | 856 pictures, nearest 0.450 farthest 2.200
+    the hand sent the view 0 px in 31 s, DRAWN far 0.45 to 2.20
+024539_toy_wheel_fast_far0.45.gz | 843 differ from the one before | 844 pictures | of them not drawn 0 | real time 30.5 s for 14 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+    distance: far 0.999 asked for 1
+    the page received: wheel 171 of 172 sent, 12.14 a second | one notch reaches the page as deltaY 100.0
+    the hand pressed, clicked or turned the wheel 172 times, 12.29 a second of the page
+    canvas drawn 2560x1440 from 0.0 s | page 2560x1440 at density 2 | counting 14.3 ms a picture
+    moved: view sent 0 px, far 0.45 to 2.20
+    drawn far at each second 1.00 0.48 0.45 0.45 1.49 2.20 2.20 0.72 0.45 0.45 1.62 2.20 2.20 0.69 0.45 | 856 pictures, nearest 0.450 farthest 2.200
+    the hand sent the view 0 px in 27 s, DRAWN far 0.45 to 2.20
+024539_toy_wheel_fast_far1.gz | 845 differ from the one before | 846 pictures | of them not drawn 0 | real time 27.3 s for 14 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 174
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/gpu/keep.js df20ffe9af3b, engine/worlds.js 67ca948f4a55, engine/prepare.js 5d182a5cc272, engine/ui/num.js 55d03cfdd4ce, engine/explain.js 71028b8d2677, engine/gpu/gpu.js 625f30acf68a, engine/hold.js bd5bef85d253, toy/world.js fe88ca5e7bcb, toy/sim.js 8e72b09ee472, toy/stage.js 2b933cd9a1c6, toy/sound.js 0ed92bff9532, toy/picture.js fd062fdfa824, toy/ui.js cfb7d3bdbb82, toy/words.js 60af1ae19793, toy/replies.js 002d65580d51, toy/style.js f8c102c15202, toy/acts.js 6ee92d1405de, toy/gpu.js b17b8a46b1dc, toy/model/excitable.js 5f4e187f4d43, toy/store.js a270505949b9, engine/band.js ed7050234cb9, toy/model/state.js 5c32884889c0, toy/model/bed.js 64587d541da0, toy/model/rules1991.js 788a83e47358, toy/model/measure.js a104f61c6bf0, toy/model/rules.js fdfe3e33e426, toy/cuts.js fe41fac2e6b2, toy/model/manner.js 2ede01e3858a, toy/borrowed.js 4bfbefec777d, toy/table.js 8fb6180cc860, toy/scenes.js 5e235c1f3bdd, toy/scene.js 695c791129b4, toy/model/begin.js 7ca425482af4, toy/bench.js 924ee901a1d2, engine/store.js 7851e362477e, toy/model/dice.js 812610e6a74a, toy/model/places.js 54ae51f1f8a8, toy/model/rub.js f076d08e5979, toy/model/door.js 906a50485b3f, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/bus.js cf91632e312c, engine/show/hand.js 562e199c3652, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/tiers.js 00c576c96fae, engine/gpu/timing.js bcf455a43441, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/show/camera.js 3e09c49eb788, engine/show/travel.js f9a7011e6fbd, engine/colour.js d50e428193d4, engine/wgsl/common.js cbc73f470737, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/scene.js 6c8c09308962, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/plot.js a6517fd90a3e, engine/ui/field.js 66cba8c44422
+code 0

@@ -1,0 +1,18 @@
+[slot] waited 63 s
+pattern Spirals asked for | rule now {"name":"ripples","b":0.06,"g":0,"r":18,"a":0.75,"e":0.02}
+raster: FINE, 192 x 108 groups: the whole picture (NAME.gz) and by true size (NAME.fine.gz)
+toy load 12.4
+    distance: far 0.462 asked for 0.45
+    NOT FOUND: no button or line "Faster"
+    NOT FOUND: no button or line "Faster"
+    pressed: More at 1.0 s (then yours ripples far 0.46) | Faster at 2.1 s (then yours ripples far 0.46) | Faster at 2.5 s (then yours ripples far 0.46) | Faster at 3.1 s | Faster at 3.5 s
+    the page received: pauses 304, the hand is 0.0 s behind its own times at the end
+    canvas drawn 2560x1440 from 0.1 s | page 2560x1440 at density 2 | counting 13.9 ms a picture
+    moved: view sent 0 px, far 0.46 to 0.46
+    drawn far at each second 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 0.46 | 1340 pictures, nearest 0.462 farthest 0.462
+    the hand sent the view 0 px in 38 s, DRAWN far 0.46 to 0.46
+024853_toy_own_faster_far0.45.gz | 1323 differ from the one before | 1324 pictures | of them not drawn 0 | real time 38.4 s for 22 of the page, the hand keeps to the page's time
+    even clock | ms from picture to picture: middle 16.7 , one in ten over 16.7 , most 16.7
+served files that differ from the disk: none of 174
+page errors [] | served engine/host.js 9088c5ea3772, engine/text.js b777570c700d, engine/gpu/device.js 74a1a15cdaad, engine/worlds.js 67ca948f4a55, engine/gpu/keep.js df20ffe9af3b, engine/prepare.js 5d182a5cc272, engine/explain.js 71028b8d2677, engine/ui/num.js 55d03cfdd4ce, engine/hold.js bd5bef85d253, engine/gpu/gpu.js 625f30acf68a, toy/world.js fe88ca5e7bcb, toy/sim.js 8e72b09ee472, toy/picture.js fd062fdfa824, toy/stage.js 2b933cd9a1c6, toy/ui.js cfb7d3bdbb82, toy/sound.js 0ed92bff9532, toy/words.js 60af1ae19793, toy/style.js f8c102c15202, toy/replies.js 002d65580d51, toy/acts.js 6ee92d1405de, toy/borrowed.js 4bfbefec777d, toy/model/excitable.js 5f4e187f4d43, toy/gpu.js b17b8a46b1dc, engine/band.js ed7050234cb9, toy/scene.js 695c791129b4, toy/model/state.js 5c32884889c0, toy/model/bed.js 64587d541da0, toy/model/rules.js fdfe3e33e426, toy/store.js a270505949b9, toy/model/rules1991.js 788a83e47358, toy/model/measure.js a104f61c6bf0, toy/cuts.js fe41fac2e6b2, toy/model/manner.js 2ede01e3858a, toy/table.js 8fb6180cc860, toy/bench.js 924ee901a1d2, toy/scenes.js 5e235c1f3bdd, toy/model/begin.js 7ca425482af4, toy/model/places.js 54ae51f1f8a8, toy/model/door.js 906a50485b3f, toy/model/rub.js f076d08e5979, toy/model/dice.js 812610e6a74a, engine/store.js 7851e362477e, engine/show/clip.js b5ac339a7858, engine/jobs.js c1fd4f40b928, engine/ui/words.js 068f4f25f7f2, engine/ui/draft.js a131a6a07f06, engine/ui/films.js 5b05aab748e1, engine/bed/grains.js d0d3e3cf1d8f, engine/show/hand.js 562e199c3652, engine/show/bus.js cf91632e312c, engine/bed/bed.js a92cb3b4e8e9, engine/gpu/timing.js bcf455a43441, engine/gpu/tiers.js 00c576c96fae, engine/gpu/finish.js 8bdb3f2b77df, engine/ui/row.js 68ead39c047e, engine/ui/view.js ecec831d8eb2, engine/show/travel.js f9a7011e6fbd, engine/colour.js d50e428193d4, engine/wgsl/common.js cbc73f470737, engine/wgsl/scene.js 6c8c09308962, engine/show/camera.js 3e09c49eb788, engine/wgsl/smooth.js 3f24ea6abdc5, engine/wgsl/finish.js ebf0b5f5fee2, engine/ui/plot.js a6517fd90a3e, engine/ui/field.js 66cba8c44422
+code 0
