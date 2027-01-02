@@ -105,7 +105,7 @@ export default {
         "text": [
           "The rule is again *z* → *z*² + *c*, now with *c* fixed and a different first *z* for every grain. Strictly speaking, the black part is called the filled Julia set, and the Julia set is only its edge. When the set is dust the two are the same.",
           "Fatou and Julia proved that one number decides everything. If the values that start from 0 stay small, the Julia set is in one piece. If they run away, it is dust. The Mandelbrot set is the collection of all *c* for which the values from 0 stay small, so it is a map of the Julia sets that are in one piece.",
-          "In the comparison, the first *c* is −0.737 + 0.109i and the second is −0.755 + 0.117i. The part with the i is its position up and down in the Mandelbrot set. With the second *c*, the values that start from 0 have run away after 26 rounds of the sum. The ball that goes round three places uses −0.12 + 0.74i.",
+          "In the comparison, the first *c* is −0.737 + 0.109i and the second is −0.755 + 0.117i. The part with the i is its position up and down in the Mandelbrot set. With the second *c*, the values that start from 0 have run away after 26 rounds of the sum. Both balls start from 0. When the picture opens, their first 16 steps have already left their marks, and the balls have begun to move apart. The ball that goes round three places uses −0.12 + 0.74i.",
           "Real dust of this kind is too fine for any screen. The page draws crumbs instead, larger where the set is nearer, and their size and spacing are ours. CHAOS: The Software, the 1991 program by Autodesk on which this site is based, could also show the Julia set of any point."
         ],
         "read": [

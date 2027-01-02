@@ -4262,3 +4262,70 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 00:29: **Mandelbrot, RED: two Julia pictures under More flash without end while standing** (true size, set 3 copy): ESSES 43.9 / 5.75, 1 degree 5.56; the next 37.5 / 4.73 / 4.69; red 0. Cause: where the orbit goes between two places the bright ball flies the same arc every .36 s. Older than set 3, probably in app/ too (being checked). Mend: the ball rests before it flies an arc it has just flown, no place passed twice in a second. Julia sets were and stay closed.
 
 - 02 Jan 00:32: **Attractors: the long trail did not mend the poured sand** (p20 1.41 / 1 degree 1.04, p18 1.50; the trail was already long at second 35, so the builder's stated cause was wrong). The swings come just over three times a second; reckoned at .7 of the speed .02. 'More' at 7.90 s (.85) flashes 2.5 s after the press with the step aside 99 % done, so the lead's idea of waiting for the flight would not help either; sand 15 % slower reckons 0. p22: sand 35 % slower over a visitor's pour, up to 25 % slower while a panel is open, show alone unchanged. Reckoner dropped; five spread pours (not worst cases) and the heaviest by link to be counted. One dry test red: eye planning 8.3 ms against 3, under load.
+
+- 02 Jan 00:32: Forgeries, third rain after the first mend: 20.7 / 1.83 (002718, one run), still over (the slow camera falls under the standing limit of 1 % at 13 px); only the way back, over fresh grooves. Second mend: home in 16 s instead of 8 (.044 rad/s), reckoned 0 / .02. Film, count, then the new beginning (page 179 to 207), not yet counted. Lead: this stretch three times on the frozen files.
+- Attractors p22: lead's three conditions: soft in and out, 25 % tried too if there is room, sentences true at the slower speed.
+- Pushed d4131fe5.
+
+- 02 Jan 00:33: Chaos Game y74: the red case (two fingers in, second 38) at full size 3.1 / .17, red .17, one run; the .81 came from a void run that had dropped to 1280x720, that size is queued. Suites without a browser green so far (home 6, sight 34, sides 19, close 9). Weakest point: one wheel notch in at second 16, 19.1, three runs to come.
+
+- 02 Jan 00:34: **Magnets, one press from close up with the slow fall in today's tone: .37, .10, .12 (10 % smaller change .44, .14, .17), window at most 4.2, red 0; aim .5 / .7 met in all three runs** (as it is 1.08 to 1.60). One start point, trial file, not built in. Three quick presses with this metal queued since 00:34, starts A and B, both eye paths; film until rest running.
+
+- 02 Jan 00:35: Mandelbrot set 3, Julia ball: .5 s in the air, 1.0 s in the sand after every landing, all orbits; reckoned one pass a second everywhere for 17 cases but a thin rim (at most .12 of the ball's area, 5 cases), before up to 7; dry check 15 of 15, fails with the rest taken out. Not counted yet. app/ by its code hops every .7 s: 2 to 4 passes a second (ESSES 2), not .36 s as in set 3. Second find: set 3 still had the crumbling second set in Compare that app/ lost on 1 Jan for flashing; lead: out now, and every safety mend in app/ to be compared with set 3 before the freeze. Films: ESSES and one long orbit.
+
+- 02 Jan 00:36: Toy, the stroke: both probes of flatness failed (the second called places flat at .2 s where the picture shows a hill). Lead accepts the mended stroke by eye from the two sheets of pairs (hills sink instead of being punched into pits; a small ridge in Tube at .5 s, gone at .75), drops the limit at .5 s, both to be said in the brief; art director asked. Small waves at second 5: Spirals 0 / 0, Tube 0 / .08. Toy may freeze if nothing else comes up red.
+- Chaos Game y74: all 24 suites without a browser green, files the same before and after; 8 of 8 faults of 'close' caught.
+
+- 02 Jan 00:36: **Attractors: the speed slider (up to four times, also in the closest look) was never counted**, in app/ too; first in the queue on p23. p23: sand 25 % slower over a pour or while a panel is open, never both; long trail out; 17 of 17 dry checks. Lead: if over, cap the speed on the glass by nearness, slider stays. New rule in BUILD.md line 245, sliders at their ends.
+
+- 02 Jan 00:36: Toy, found with the two new rules: the speed control (up to four times, matters for eight patterns) never counted at true size, in set 5 or app/; nor two beds side by side left alone, nor Ripples from its other two starts. Eight patterns at four times the speed from .45 now, then the rest; if red, the control ends earlier for that pattern from close in. Visitors' own numbers again as a sample on the frozen files.
+
+- 02 Jan 00:36: **Magnets too: speed control 1/8 to 4 times (links to 16) never counted**, page app/ as well; every World 1 figure so far holds for normal speed only. One press and three quick presses at 2 and 4 times queued after the three presses. Lead told Chaos Game, Forgeries and Mandelbrot of both new rules and asked for lists of the controls on the page.
+- Toy, stroke: art director yes to the sand (better than before), but the effect comes up to half a second late, JAZZ the weaker case; condition: something gives way within 6 to 10 pictures. Film of JAZZ before the freeze.
+
+- 02 Jan 00:36: **Chaos Game too: 'Faster' (twice, four times) never counted**, app/ as well; whole show at four times next after the throw. So Toy, Attractors, Magnets and Chaos Game share the gap. Lead's common rule in BUILD.md line 246: control stays and shows the choice; eye, lamp and changes keep their pace; what moves on the glass is capped by nearness; links too.
+
+- 02 Jan 00:37: Forgeries, list of controls: speed (1/4 to 4 times: rain, rivers, cutting), four views left alone for 20 s, roughness and ruler at their ends, seven rarer changes not counted. Lead: links may carry only what the page itself can make, others brought to the nearest allowed value with a plain line; no count of wilder values.
+
+- 02 Jan 00:37: Editor's line for the speed cap, all worlds: 'Close up, this runs more slowly. Zoom out for the speed you chose.' (in BUILD.md line 246; width on a phone not measured).
+
+- 02 Jan 00:38: Attractors: no zoom on the butterfly, so the common line does not fit; the slider also sped up the eye (close in 4.5 s instead of 17.8). Lead: above normal speed the eye stays far off (if close up counts over), eye at normal pace in any case; own sentence if the wide view needs a cap: 'The sand runs more slowly here than the speed you chose.'
+
+- 02 Jan 00:38: Magnets: today's tone with the slow fall chosen by lead and builder from stills and 20 pictures of the near film; darker tone only as a reserve. Film of the steel's return needs the far view (6 s after a press from close up the page goes back to the visitor's own view). One clock for all weights, links included: the speed cap can sit there.
+- Chaos Game, list of controls: not counted are Faster, 48 of 49 cards left alone, one-grain game at four times, sand amounts, colour change; links narrowed without a count as in Forgeries. 'New sand will fall faster.' accepted.
+
+- 02 Jan 00:38: Mandelbrot, safety mends of app/ against set 3: two were missing (crumbling in Compare; grey ground under the second set), taken over, not counted; two differ and need a count (panel slides in .6 s; sand running down walls for good). Cost of the calm ball: in Compare the second ball flies away after about 40 s instead of 10 (reckoned). Lead: shorter rest, down to .2 s, where the next hop does not come back over a place just passed; sentence by about 15 s. Speed by link cannot push flight or ball past the counted pace, by the code.
+
+- 02 Jan 00:39: Magnets: with friction 0 a weight does not come to rest within 300 s, with magnets 5 and pull 3 it runs nearly three times as fast (model only, 6.2 against 2.2): typed rules add to the 4 times. Lead: cap by the real speed on the screen, steady over a whole swing, never acting at the page's own rules; worst case to count: friction 0, magnets 5, pull 3, 4 times, close up, 20 s.
+
+- 02 Jan 00:39: Magnets, speeds on the glass reckoned (2560 x 1440, points/s, eye left out): opening 1526, ten layouts 1014 to 1451, press close up 961 / 1901 / 3656 at 1, 2, 4 times, worst rules far off 3555 and 12439 at 4 times, close up 2363 and 8443. So the cap cannot go below about 1550 without slowing the opening, and the worst rules need it at normal speed already.
+
+- 02 Jan 00:40: Attractors p24: above normal speed the eye stays far off and breathes (2.61 to 2.75 in 18 s), eye at its show pace at every speed; 20 of 20 in the trail test, three new ones red on p23; at normal speed same as p23 over 130 s. Counting: slider at its top from three moments, failed pour, 'More' at four moments, pour with a panel, then the rest. Weakest: the fast opening at four times.
+
+- 02 Jan 00:40: Toy work26: nothing red so far at true size; Show me Tube, NLUKY maze and Game of Life 0 / .02 (NLUKY Game of Life 10.8 / .37 on app/). Queued: eight more Show me, a real click with the panel open, eight patterns at four times from .45, two beds, film of JAZZ. A hand-list check that would have looked for recordings under old names mended: a missing recording counts as red.
+
+- 02 Jan 00:42: Mandelbrot: a shorter rest gains nothing (1.24 to 1.45 s a hop against 1.5, Compare 36.9 s), since the ball passes beside its own hollow when it sets off; simple rest kept. Instead Compare joins both balls ten rounds before one flies away (round 16, .08 apart, earlier traces in the sand): sentence after 15.0 s, reckoned. Lead: the page must say that 16 steps are already played. Links narrowed, 22 of 22 dry, three faults caught. Quick successions all five at most 3.5 / .10. No ball count through yet.
+
+- 02 Jan 00:43: Forgeries: links brought within the page's own limits (hills at most .03, pushes at most three, hand's rain, eye), 1,208 dry checks, six planted faults caught, real page not opened with such a link yet; 2 million drops were never a danger (the page ignores rain rules in links). Rule for all worlds in BUILD.md line 247 with one common line.
+
+- 02 Jan 00:44: **Chaos Game, red at the coarser size (1280x720) .93** (9.5 / .41), two fingers in at second 38; full size .17, one run each. Repeats half a second either side; lead: if over 1 or all above .9, calm the red at that size only. y75 taken now: 'Faster sand' speeds up only falling sand and the single grain, plants, eye and lamp keep their pace (250 s dry, 11 of 11); links narrowed, 11 of 11, 8 of 8 faults. Counted at four times on y75 only.
+
+- 02 Jan 00:44: Forgeries, third rain: lead accepts the slow way home from 17 stills (picture drifts 10 to 22 px/s while the valleys grow); art director asked by the builder; count running. The sentence 'The same number of drops falls again ...' stands 28 s and may end when the last drop has fallen.
+
+- 02 Jan 00:45: Forgeries, third rain: art director yes to the swing (8 s out, 16 s home; from stills); sentence goes after about 8 s, the land alone after that; starting the gold and silver lines 3 s earlier is a wish for set 5. Count still to come.
+
+- 02 Jan 00:46: Chaos Game y74: throwing at true size clean, fern near 6.4 / .1, far 8.2 / .5, triangle near 0 / 0 (red .02), one run each. y75 is the candidate; at normal speed bit for bit the same as y74 so far in what is handed to the drawing (show, close in and out, throw, cards), rest of the comparison running.
+
+- 02 Jan 00:47: **Mandelbrot, Julia ball mended and counted: ESSES 0 / 0 / 0 (before 43.9 / 5.75 / 5.56), short hop 0, the opening set 0 (before 8.2 to 8.5 / .39)**; true size, one run each, ball seen flying and resting. Correction: Undo and Redo by turns 3.1 / .25, not 0. In one-piece sets the ball rests over the black, not in sand: look to be judged.
+
+- 02 Jan 00:47: Toy: eat Show me in Eat 0 / 0; the real click with the panel open failed in the script (toy.html has no explanation button), rewritten for the page with all worlds. No reds.
+
+- 02 Jan 00:47: **Magnets, three quick presses with the slow fall in today's tone (one run each): rising path of the eye A .56 / .71, B .37 / .50, window at most 5.4; today's path A .89 / .95, B .77 / 1.33** (before: up to 2.39). Metal built into app_w14, test 9 of 9, 10 faults caught; rising path separate. Three fresh runs each queued; lead: film of it now, then it goes in if the worst run is at most .7 and under 1 with the smaller change; four presses once.
+
+- 02 Jan 00:48: **Forgeries, third rain clean: 3.0 / .14, red 0, no dark** (show 106.5 to 150.5, one run, light unchanged; before 40.1 / 3.59, then 20.7 / 1.83). Turn read from the log: no jump, .6 s under a twentieth of the top speed. Next: the new beginning, 'More' over the valleys. Three runs on the frozen files.
+
+- 02 Jan 00:48: Chaos Game y75 against y74 at normal speed: what is handed to the drawing bit for bit the same in 9 of 9 cases (three phone cases running), so the y74 counts hold; again only Faster sand, links, typed numbers, browser suites, live run, and the whole show on the frozen set. An empty check found by a planted fault and replaced: 10 checks, nine faults caught.
+
+- 02 Jan 00:51: **Magnets at higher speeds (today's metal and eye, one run each): one press clean at 2 and 4 times (.29, .25), three presses over: 1.99 at 2 times (1 degree 1.74), 28.1 / 3.01 (2.08) at 4 times.** Lead: one trial of the fully evened ball at 2 times, else a cap by the number of weights moving fast; one weight keeps 4 times. Row in the opening's first second would reach 442 points/s with the rising path (reckoned): path only after the climb out of the low stand. Step into the next press smooth; show tests green with the path.
+
+- 02 Jan 00:58: **Magnets: art director says no to the calm metal at full strength** (enlarged stills: the fast ball reads as smoky amber glass, its window almost gone; rest and timing right) and probably yes to about half, drawn towards dark brass. Lead: three fresh runs and the speed trial taken out; strip of 50, 65, 80, 100 % in the dark tone; rows A and B with the path at 50 and 65 %; several weights at speed get the cap. Engineer's agent stuck in a command since 00:02.

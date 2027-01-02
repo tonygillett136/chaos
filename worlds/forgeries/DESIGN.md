@@ -608,3 +608,11 @@ The sway's rest and return (20:36; dry at 1440, not yet seen in a page): any pre
 - The ball's own sway takes 21.4 s to and fro instead of 15 (.7 of the speed), with the same reach, in the show and under More alike. Reason: a run at too small a picture size, void as a count, read 24.0 % in the window with the ball in full light and nobody touching it (limit 25, goal 17.5). The coordinator chose the slower sway rather than less light.
 - Counted with it, true size, even clock: the show's page seconds 82 to 122, window 1.2 %, 13 px .04 % (one run, recounted by the engineer); the ball left alone under More from second 2 to 24, window 0 in three runs (recount still to come). There is no true-size count of the old sway.
 - The coordinator and the art director accepted the show's look from a film and stills. It changes before the freeze only if a count forces it.
+
+## 2 Jan 00:42: a link carries only what the page can make
+
+Lead's decision. Before this, a link could hold hills up to .1 high (the page makes .03) and dunes up to .08 (the page makes .035). Now every number outside what the page makes is brought to the nearest one it does make: hills as the slider would make them, a hill pushed at most three times, the hand's rain at the page's own strength, the eye no nearer, lower or farther than a visitor can go. Something that is not a number, or a field nobody knows, is still refused. If anything was changed, the page says "This link asks for something this page cannot make, so you will see the nearest thing it can." The number of drops and the other rules of the rain in a link were never used by the page, before or now; they are only tidied. Dry test links_dry.mjs, 1,208 checks, six planted faults each caught. Not yet opened on the real page.
+
+## 2 Jan 00:42: the third rain's swing
+
+The eye goes out in 8 s and home in 16 s (at most .088 and .044 rad/s), with a soft start, turn and stop. Two faster forms were over the flash limits. First count of this form (004314, one run): 13 px .14 %, window 3.0 %, red 0.

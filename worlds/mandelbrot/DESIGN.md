@@ -286,3 +286,57 @@ The lead's idea: while the eye zooms, every grain keeps its place, size and own 
 **So the cheap test comes first:** record the same slow zoom without joining three times, with grains only (flat ground), with relief only (no grains), and with both. If relief alone is over the limits, the grain on the glass cannot be enough by itself, and the relief would have to sink while the eye moves and rise again at rest. If it is clean, build the trial. Then look for the risk the lead named: a picture seen through a sandy pane.
 
 **The art director's idea for the same test:** land and light move on sharply, without joining, and only the grains grow paler against each other the faster the eye goes, until the sand has an even colour; at rest they come back. The recording with relief only, above, is the end point of this idea, so it answers both: if relief alone is over the limits, neither way is enough by itself. Their judgement of the dissolve, from stills: a double exposure in the middle, a standing picture in between, "a slide show".
+
+## What repeats by itself while nobody touches the page (2 January 2027, for set 3)
+On 2 January the count of places found a Julia set flashing for as long as it stood: ESSES, 5.56 % of 1 degree against 1 allowed. The ball flew to and fro over the same arc every .36 s. So the same question was put to everything here that moves without a hand. "Counted" means at 2560 by 1440 with two dots to one.
+
+| What | How often | Where it stands |
+|---|---|---|
+| The ball of a Julia set | every .36 s before; now .5 s in the air and 1 s in the sand | reckoned for 17 cases: no place is passed twice in a second, but for a rim of at most .12 of the ball; count under way |
+| The two balls of "Compare two shapes" | the same clock, `model/hops.js` | count under way |
+| The traces in the sand | one new trace at each landing, the oldest fades | goes with the ball's count |
+| The second set of a pair, on its way | once, 2.6 s, not repeated | taken out on 2 January, as app/ had done on the 1st: it flashed (1.2 % of 1 degree). Both sets stand finished from the first picture |
+| The opening, flight by flight | one dark between two flights | flight 1 counted: 9.5 / .46 / 0. The others again on the final files |
+| Less motion: a row of still pictures | one dark every 8.5 s | by the code; at least 5 s is allowed |
+| Speed "twice" and more | made the ball two to sixteen times as fast | the balls no longer follow it upwards, only downwards and in steps |
+| Sand running down the walls: about 7 columns in 100, each a grain wide, 5 to 9 grains a second (`stone` in wgsl.js) | for as long as the picture stands, also at rest | app/ has it off. Counted only as part of the places of More, at most .04 |
+| The shift of each picture within a dot | every picture, 16 places | evens out in the mean; a standing map reads 0 to .04 |
+
+Rule for anything new here: no place of the glass may turn light and dark again within a second, and nothing may repeat for as long as the picture stands unless it has been counted standing.
+
+**A shorter rest was tried and left out.** A rest reckoned hop by hop (as short as .2 s where the next arc leads elsewhere) gave 1.24 to 1.45 s a hop on nearly every orbit against 1.5: beside the hollow where the ball lands it passes again on setting off, wherever it goes. So the rest is 1 s for all.
+
+**"Compare two shapes" begins ten rounds before a ball flies away** (`LAST` in almost.js), both at the same round of their true orbits, the earlier traces already in the sand. From nought on the right ball of the page's pair would take 26 rounds, 40 s; now its sentence comes after 15 s (reckoned). At that round the two are .08 apart, less than a ball's width.
+
+### The safety mends of app/ against set 3, one by one (2 January 2027)
+Compared by the code, `app/` with the development copy of set 3; the count behind each is named where there is one (window / 13 px / 1 degree, one run each, 2560 by 1440 at density 2).
+
+| Mend in app/ | In set 3 |
+|---|---|
+| Nothing flies (`FLIES = false`) | replaced: each flight has its own pace, `PACE`, and the light goes down to .85. Flights 1 to 3: 9.5 / .46, 7.5 / .46, 4.9 / .52 |
+| Wheel and fingers at .125 halvings a second | replaced: 2.8 with the fading mean. Two fingers 6.8 / .17, slow out 6.3 / .62 / .17, slow in 0 / .04 |
+| The view turns back twice a second at most (`SWING`) | there |
+| The goal lies nearer under two fingers (`reach`) | replaced by `leftFor`: the view rests within half a second of the hand |
+| + and - go through the dark and add up (`leap`) | replaced: a short flight with the mean. Single notch 0; the held key not counted at true size yet |
+| At most one dark a second (`passage`) | there, and stricter: none while one is under way, none before a second of full light |
+| The eye goes aside at once when a panel opens (`at1`) | **not there: it slides over about .6 s.** Count of the panels is in line |
+| Panels: one press in .3 s, no repeat of a held key | there, for Compare too |
+| The sand does not run down the walls while nothing flies | **not there: it runs, also while the picture stands.** The places of More stood with it running and read at most .04 at 13 px; the steepest view, a wall across the whole picture, is not counted by itself |
+| The ball hops every .7 s | replaced: .5 s in the air and 1 s of rest |
+| Both sets of a pair stand finished from the first picture | **was missing**; taken over on 2 January with its test and two planted faults |
+| The ground's grey is right from the first picture | **was missing**; taken over with it |
+| The view of a new path is counted from its own orbit (one false picture) | there |
+| Sound answers for .7 s over a standing picture (no flash mend) | there; its planted fault was missing and is back |
+
+### Controls a visitor has, and whether they are counted at both ends (2 January 2027)
+| Control | Ends | Counted at true size |
+|---|---|---|
+| Speed | menu .25 to 2; a link beyond that comes to the nearest | no. By the code every flight keeps its highest pace whatever the speed, and the balls never go faster than normal |
+| Iterations | 10 to 200,000 | no |
+| Width of the view | 8 to 5e-23, by a link too | only the places of More |
+| Place and c, typed or by a link | -4 to 4 | places of More in part; c in six Julia sets, in line |
+| Size of the change, then "Compare two Julia sets" | 1e-60 to 2 | no |
+| One step, pressed quickly | .25 s each | no |
+| Pause and Play, Sound | on, off | nothing brighter or faster by the code; not counted |
+| Less motion (the system's setting) | on, off | no; a row of still pictures |
+Cases for all the lines with "no" but the last two are written (`controls` in the script of changes) and go into the line after Julia and Compare.
