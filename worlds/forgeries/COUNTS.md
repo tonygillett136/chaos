@@ -173,6 +173,10 @@ Limits: window 25 (goal 17.5). 13 px: 1 (goal .7) where the eye stands, under 60
 | 135523 | touch 66 ridge twice far | set4_11 | 0.0 / 0.08 / 0, darks 2 | no | holds |
 | 140652 | touch 66 longest out fingers | set4_11 | 0.0 / 0 / 0, darks 0 | no | holds |
 | 141127 | touch 82 second rain nearby | set4_11 | 7.6 / 0.29 / 0, darks 0 | no | holds |
+| 141804 | touch 66 longest out notches rough | set4_11 | 0.0 / 0 / 0, darks 0 | no | holds |
+| 142020 | touch 66 ridge twice nearby | set4_11 | 10.6 / 0.93 / 0, darks 2 | no: the ground moves | ground moves; second 1, the quick first step of the way in, before the ridge is pressed |
+| 143511 | touch 30 ridge twice in the show | set4_11 | 0.0 / 0.12 / 0, darks 2 | no | holds |
+| 143750 | touch 72.5 second rain near for long | set4_11 | 12.8 / 0.29 / 0, darks 1 | no | holds |
 | 235737 | touch 20 planet left alone | before set4_01 (world 5bd16a68c1f1) | 7.3 / 0.12 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 21 planet left alone | before set4_01 (world 5bd16a68c1f1) | 11.6 / 0.17 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 22 planet left alone | before set4_01 (world 5bd16a68c1f1) | 13.7 / 0.37 / 0, darks 1 | no | ends: older copy |

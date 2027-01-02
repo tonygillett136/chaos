@@ -272,7 +272,7 @@ Counted at true size (2560x1440, density 2, even clock, one run each): fullest w
 | dissolve, up to one halving in .8 s | 4.3 / .35 / 0 | 3.1 / .14 / 0 | 30.9 / 2.47 / .35 | 0 / 0 / 0 |
 
 Reckoned from the sharp recordings, not counted: without joining even .1 halvings a second is over outwards (1 degree 1.22). Blurring the ground by speed passes outwards only with the picture's edge smeared over about a seventh of the screen.
-**Set 3 keeps the joined hand** (lead): one shape that grows, sharp at the pointer. Top speed now 2.8, sharp again .2 s after the zoom rests; to be counted on the frozen files. The dissolve is given up for this set: the big shape stands, doubles and is replaced, and depth is lost. Its red outwards, in the first two seconds, was mended in the trial but never counted again.
+**Set 3 keeps the joined hand** (lead): one shape that grows, sharp at the pointer. Top speed now 2.4 halvings a second, mean age .25 s, sharp again .4 s after the last movement (2 January, see "The mean is a quarter of a second" below). The dissolve is given up for this set: the big shape stands, doubles and is replaced, and depth is lost. Its red outwards, in the first two seconds, was mended in the trial but never counted again.
 
 ### Set 4, to be reckoned first, and only once set 3 is frozen: the grain stands still on the glass
 The lead's idea: while the eye zooms, every grain keeps its place, size and own light on the screen and takes only its colour and the slope's shade from the land under it, without joining. The shape grows through it. At rest the grain on the glass is exchanged for the true one over about half a second.
@@ -373,3 +373,16 @@ Compared by the code, `app/` with the development copy of set 3; the count behin
 | Pause and Play, Sound | on, off | nothing brighter or faster by the code; not counted |
 | Less motion (the system's setting) | on, off | no; a row of still pictures |
 Cases for all the lines with "no" but the last two are written (`controls` in the script of changes) and go into the line after Julia and Compare.
+
+### The mean is a quarter of a second (2 January 2027)
+The even pace brought out a red that the old stop and go had hidden. Beside the spiral at -0.74694 + 0.10722i, from about 2^-11 on, the way in goes at .6 to 1 halvings a second. Rows of shaded hollows between the arms, 100 to 138 points long, then pass at 2.3 to 2.7 a second. In the bare picture the light swings by .44 there; a mean of age .15 s left .22 of it. Counted by true size: wheel 48.3 % of the window / 8.12 % at 13 px / 3.13 % of a degree, fingers 44.4 / 8.35 / 3.82.
+- No pace is safe everywhere: hollows of another length have their peak at another pace. The mean works on the light of each place, by how often and how strongly it changes, so it knows no place and no way in.
+- Age .25 s, for every movement of the eye (the opening's own flights stay without a mean, as before). Same flights counted again, one run each: fingers 0 / .04 / 0, wheel 0 / .02 / 0. Calculated from the old recordings beforehand: 0 / .08 / 0 and 0 / .02 / 0. The art director: no longer than .25, at .30 the hollows run into stripes.
+- It lets go over .4 s after the last movement: sharp after .38 s, and no single picture brings more than 6.7 % of the change (rests.mjs, `handover`). Planted, .2 s: 10.9 %, caught.
+- The first picture after a notch changes at once, as before. A quarter of the whole change is there after 183 ms instead of 133, half after 1250 instead of 1117 (one run each, even clock; the dimming of the light is in these figures).
+
+### The colours on the way out (2 January 2027)
+At the end of a way out to the whole figure the ground was cream for two seconds before red and blue came back. The stretch of the path one returns to had no length: its own colour limits ran from 2.47 to 1.00 in one picture, while the blend of `hand()` still took off the old difference of 1.49, so they stood at -.49. Now the limits never leave the range between what was last seen and what is to come. rests.mjs, `colours`: largest leap 0.00, lowest 1.00; planted, the old way: 1.51 and -.47, caught. The coarse speckle and the straight edge at the border went with it.
+
+### The ball's hop (2 January 2027)
+Half as high (`FLAT` in model/hops.js): higher, its shadow fell beyond the hole and could pass for a dark streak of its own. Counted again with the ball flights. [COUNT NOT IN YET]

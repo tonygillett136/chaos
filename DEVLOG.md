@@ -4929,3 +4929,69 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 14:17: **Magnets: the art director accepts the longer calming of two weights** (judged from ten stills a second). Small flaw: at 8.1 s the brass clears and pales again within .4 s; a slower letting go to be tried, taken if three counts with red pass, otherwise the filmed version goes in with the flaw named.
 
 - 02 Jan 14:19: Magnets app_w28: calm metal stays 1.6 s, then clears: clears and dulls again in 44 of 300 random pairs (283 with the filmed version), 27 checks, 41 planted faults caught. Five tickets on it; it becomes the copy for the freeze if clean.
+
+- 02 Jan 14:20: Chaos Game: 85 s run close in a leaf void (eye at the usual distance; .12 / 2.4 there), again next. **Gap found: two cases named 'leaf' were the whole plant seen close; inside a leaf only quick finger zooms had been counted.** Two tickets with drags, arrows, + and - inside a leaf now before the freeze. press suite 10 of 10 with the three known games listed.
+
+- 02 Jan 14:20: **Mandelbrot copy 3, coming to rest 56 of 56 on the chip; colours on the way out: largest leap 0.00, lowest limit 1.00 (planted fault 1.51 / -.47, caught).** Film and + key with 42 places now really in the line (a waiting loop had found itself, 20 minutes lost).
+
+- 02 Jan 14:22: **Chaos Game y90: engineer's recount agrees, uncurling at true size .25 / 4.9 at most in three different runs, red 0: the fault in the show is mended.** Before the yes: whole plant left alone 85 s (engineer finds no such run; builder to check which it was), leaf close in 85 s, two hand runs in a leaf, less-motion switch. Closed on app/ until turns and throws are counted too.
+
+- 02 Jan 14:22: **Attractors p37 (both mends), not yet counted:** any dial thrown takes 3.2 s, largest jump in size in one picture 1.3 % (was 2.1 to 7.7), long trail over own pours; show equal picture by picture over 200 s from five pinches. Second step p38 ready. Correction: besides L4 only three places of own pours had been counted, not five. Enter on explain: ten traced holds, one target each, old rule back in force; the one failure unexplained. 36 tickets.
+
+- 02 Jan 14:22: Chaos Game y90: the 2.6 / .12 run **is** the whole plant left alone 87 s (engineer's correction, own recount): clean. Leaf at the usual distance 2.4 / .12 is the builder's figure only, recording deleted, to be repeated on the frozen files. Left: leaf close in 85 s, two hand runs in a leaf, still folder for the less-motion switch.
+
+- 02 Jan 14:23: Forgeries set4_11: longest way out over rough land 0; ridge twice from nearby 10.6 / .93 (in second 1 of the way in, ground at 115 px/s or more, so not the standing limit). 2 of 13 tickets left; block 1 begun in the free line.
+
+- 02 Jan 14:23: Magnets app_w28: speed control settled, line inside the row at all 16 widths from 360 to 2560, 2.0 and 1.5 on three screens. Four tickets left on the metal, lift and opening.
+
+- 02 Jan 14:24: **Toy, Small waves from 1.2: eight runs on four beds, worst direction, at most .58 / 7.1: 1.2 is settled** (other three directions queued). Spirals at .45, eye first: 20 places at most .19 / 4.2; that the sweep shows the known red place as red is still to be proven. Tube .04 / 2.8 at one place. Mend 11 of 11, one planted fault not yet caught.
+
+- 02 Jan 14:25: Toy: the sweep's control was not in; Spirals' and Tube's 20 places do not count until the known red place shows red in the same kind of run. Control queued before Hodge, Eat, NLUKY. All planted faults of the mend caught.
+
+- 02 Jan 14:29: **Attractors, sigma thrown close in, on p37 still red: 1.20 / 12.8 (was 2.53 / 20.1), five seconds after the throw, eye out and still**: under a dial the sand goes about six times as fast as in the show and its folds run past. Slower sand does not help (worked out .95 to 1.72); trail .42 s gives .02 (worked out). **p39: trail grows to .42 s while a dial leads the butterfly's sand.** Approved; R9 three times, each 20 s after the throw, film to the art director.
+
+- 02 Jan 14:29: Toy: Tube at .45, 20 places at most .06 / 2.1 (counts only once the control shows red); Small waves from 1.2 towards the viewer .27 / 2.8, ninth run.
+
+- 02 Jan 14:30: Attractors p39 in the line: R9 at 43, 40 and 45.5 s, at least 20 s after each throw. Pours on p37 stand for p39: 0 of 13,680 pictures differ in what the chip is given (control with a thrown dial: 6,480).
+
+- 02 Jan 14:31: **Magnets app_w28, second 11 with the slower clearing: three runs at most .56 / .66, red 0; adopted, the art director sees nothing wrong** (eight stills 7.5 to 11 s). Left before the freeze: 2x, pair, lift, opening, zoom key, panels, whole show with red, page tests, live run, price, phone still.
+
+- 02 Jan 14:32: Magnets app_w28: nine suites without a browser all green with full numbers (show 226 of 226); 3,000 visits and planted faults running at low priority.
+
+- 02 Jan 14:32: **Mandelbrot, way out mended on the chip: speckle, straight edge and cream ground gone, colours carry from flight to rest** (lead looked at 30 stills, ten a second). + key on the real page 16.5 halvings in 10 s: no fault of the page, the recorder's; older counts by keys to be checked for the same. Question: the flight stands within about .2 s at the widest view. Block 1 begun.
+
+- 02 Jan 14:33: Mandelbrot: art director accepts the way out. New question from them: the same view has other colours after the trip (cream ground, broad red band) than before (blue ground, thin red rim). Builder to say whether meant; set 3 if easy and no count is touched, otherwise set 4.
+
+- 02 Jan 14:34: Chaos Game y90: less-motion switch 7 of 7 (builder's run; the engineer repeats it on the frozen files with every Show me). Left for the yes: 85 s close in a leaf, two hand runs there.
+
+- 02 Jan 14:34: **Magnets app_w28, three different runs each, as counted / 10 % smaller, red 0: pair at most .37 / .44, lift .60 / .68, opening presses .33 / .44; double speed with two weights .37, .81, .64 (.81): under the limit, over the goal.** app_w29 runs two weights at 1.25; taken if its three runs are at most .7, otherwise 1.5 stays as a known tight case.
+
+- 02 Jan 14:34: **Mandelbrot copy 4, two one-line mends approved.** (1) Zooming out stopped dead at the widest view (2.40 halvings a second to 0 in about one picture); now falls to 0 over about .4 s. (2) The whole figure had other colours after a trip (limits 2.47 / 3.17 when gone to as a place, 1.00 / 1.66 when come out to); now 1.00 / 1.66 always. Hand counts run on copy 4, untouched cases on copy 3. Void: two key counts at the spiral (only 2 halvings deep).
+
+- 02 Jan 14:34: Mandelbrot: control asked by the art director: spiral by wheel with the .15 s blur once more on the same copy (must be red), and two more runs at .25 s; a fall from 48 to 0 needs that before the freeze.
+
+- 02 Jan 14:34: Magnets: about 24 tickets to the freeze, roughly three hours by the builder's estimate (14 page tests to be packed); wider page tests on the frozen files.
+
+- 02 Jan 14:35: **Toy, Small waves from 1.2 finished: twelve runs, four directions, four beds, at most .58 / 7.1.** Comparison with set 5: six of 126 cases differ, all where meant (Spirals with a hand close in, Small waves, Show me swim and halve); show equal. Leftover line removed, truth suite runs again. Spirals: first two front places .15 at most; control of the sweep still waiting.
+
+- 02 Jan 14:37: Toy, Show me swim and halve: cells and report equal in all 2,400 pictures, only the eye differs (halve went in to .76, stays at about 1.2 now). Open: both open at 1.00 and draw out to 1.2 although 1.2 should be the nearest; builder asked.
+
+- 02 Jan 14:39: **Attractors, own pour L4 with the .27 s trail: counted .37 (was 1.52; reported by the builder to the art director, one run), and the art director says yes to the softer folds.** More runs and other places to come; the .42 s trail after a thrown dial will be judged afresh, .27 beside it.
+
+- 02 Jan 14:39: Chaos Game: fullest leaf found (one deep, mirrored side, 31.8 % of the picture lit); 85 s, slow hand, quick hand with keys queued there. Freeze script for app_cg6 ready.
+
+- 02 Jan 14:40: Attractors: L4 on the new trail .37 / 4.5, 1 degree 0, red 0 (builder's log); trail grows over 3 s, no jump. Wheel in and out by turns .15 / 4.7. Known flaw: a pour pressed 100 px from the right edge loses more than 40 % of its cloud out of the window at 7 of 40 moments (app/ 11 of 40): next set, listed as a known failure, the test's edge zone stays 60 px.
+
+- 02 Jan 14:41: Toy, swim and halve: the 1.00 is the old pattern going dark for .33 s; small waves are seen from 1.2 or farther from their first picture on. New check for both from two opening views, passes, planted fault running.
+
+- 02 Jan 14:41: **Toy: the sweep's control shows red (Small waves at .45 by a jump of the eye 13.91 / 80.4; 14.62 / 83.3 in its own run), so the 20-place sweeps count: Spirals at most .19 / 8.5 with six front runs, Tube .06 / 2.1. Both keep .45.** Hodge recording, Eat and NLUKY next.
+
+- 02 Jan 14:41: Toy: 20 tickets left by the builder's count, if nothing is red; engineer begins the recount of finished recordings now.
+
+- 02 Jan 14:42: **Forgeries set4_11: second rain, eye standing 20 s in full light .29 / 12.8, red 0; ridge twice in the show .12 / 0 (was .91 / 8.7). One ticket to the freeze: other rain.**
+
+- 02 Jan 14:46: **Attractors p39, sigma thrown close in: .10 / 2.1, 1 degree 0, red 0 (2.53 / 20.1 on p36, 1.20 on p37); own pour L4 .37 and, 3 s later, .44 (was 1.52).** One run each; R9 at two more moments, beta, other ends, four new pour places still to come; art director judges the .42 s trail.
+
+- 02 Jan 14:49: **Toy, engineer's recount: 24 recordings and Hodge's 20 places agree with the builder, all clean, control 13.91 / 80.4. No yes yet: three Small waves cases reach their highest only in seconds 11 to 12 of 13, one Spirals case is at its highest when the recording ends.** Long runs (60 to 90 s) before the suites: Small waves twice, Spirals, worst places of Hodge, Eat, NLUKY.
+
+- 02 Jan 14:49: Toy, Hodge in the new set from .45: 20 places at most .04, window 0 (recounted by the engineer); keeps its nearest view. 16 to 22 tickets left.
