@@ -4672,3 +4672,23 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 10:58: **Forgeries set4_11, views every 2 s: 12 darks for 12 presses (was 18), 1.2 / .10 (was 9.9 / 1.37), one run.** D fast next, then held, taps, way out at show 4.
 
 - 02 Jan 11:08: Mandelbrot, way out on the chip: the view stood 1.4 s with the next sheet ready, because the new pace never took the last tiny step of a piece; one line, planted fault for exactly that added. Served with the wheel's made-up way; three suites, five planted faults, film, then hand counts, -1.7685 first.
+
+- 02 Jan 11:14: Pushed (0d27d92). **Chaos Game y88 with the lighter dark parts, two fingers coarse, three runs: 36.5 17.7, 17.7, 16.8; 36.75 21.0, 21.0, 20.1 (y85: 21.2, 21.4, 21.4), red 0: not higher than before.** At true size way in, hold, out on the fern 11.3 / .23, triangle 0, wobbling hand 10.4 / .15. Left for the light: slow drag at both sizes, leaf taken and let go, 13 px speed at second 2. Less motion y88 6 of 7: 'Let one grain draw the fern' does not go on after switching back, asked. Attractors p26 and Magnets w18 7 of 7. mv_rec3 had ended, started again; 46 GB free.
+
+- 02 Jan 11:18: **Less motion switched while running, all worlds:** pass: Toy, Magnets, Forgeries, Attractors (app/ and working copies; two Show me cases wait for a control), Mandelbrot mended; fail: Chaos Game in app/ (ignores it), y88 (one Show me stayed dead, mended in y89, queued), old Mandelbrot inside Toy's folder (not reachable on app/). Only three Show me a world tried. Toy link check caught JAZZ carrying Tube's internal name; whole rule compared now. Way back in Small waves: 18 s empty, 37 px/s in the model; six ways being tried.
+
+- 02 Jan 11:20: **Forgeries set4_11, D pressed fast: 0 / .02 (was 37.7 / 3.80), 63 presses in 12 s, one run.** Usual view left alone 34 s: 0. D held next. Toy, 60 s: Random patches in Tube and four of Hodge's five at most 4.3 / .10.
+
+- 02 Jan 11:23: **Toy work28, first way back: Ring in Small waves 100 s, nearest view 3.6 / .33, joint 0 (was 42.2 / 4.55); own start 60 s 3.3 / .08.** To be repeated once the way back is settled. Less motion in the browser stands after 31 ms with Play; starts menu 4 of 4, both planted faults caught. Chaos Game y89: the one-grain Show me goes on after switching back.
+
+- 02 Jan 11:25: Chaos Game y88, triangle leaf taken and let go, true size: 0, red 0; wall brightens when the plant becomes the visitor's and stays level through take and let go. y89: less-motion suite 45 of 45, show bit for bit y88. Slow drag still out; whole show coarse on y89 queued.
+
+- 02 Jan 11:26: **Magnets app_w21, two weights crossing with the calming at .6, in the page .08 (one run; was 1.02).** Art director, from stills of the film: too milky, weights hard to find at 8 to 10 s; yes to .6 withdrawn for two, .4 and .3 with a whiter highlight, weakest under about .5. Three weights not solved yet by the builder's word; report to come.
+
+- 02 Jan 11:32: **Less motion finished for this round: all current working copies pass** (Chaos Game y89 8 of 8, all Show me); app/: only Chaos Game ignores it until y89 is installed. Two Show me that stand after switching back are over, shown by a control. One more run on each world's frozen files, all Show me: rule in BUILD.md.
+
+- 02 Jan 11:33: **Chaos Game y88, slow drag coarse 3.6 / .23, red 0 (limit for the trial 17.5); true size is the last count for the light.** y89 equals y88 in all 21 cases when the switch is not touched, so y88's counts hold; gives 8 of 8 planted faults. If the drag passes, y89 is the final file.
+
+- 02 Jan 11:37: Forgeries set4_11, D held: 0 (was 25.0 / 2.78), 164 repeats counted as one press, one run. Quick taps next, then way out at show 4.
+
+- 02 Jan 11:37: Toy: Eat with Random patches stood still for 86 % of a minute (count void); model, patches of 56 cells: Eat at rest after 20 s in 23 of 30 seeds, NLUKY 8 of 20. Lead: smaller patches (20, 25, 30, only those where none of 40 seeds rests within 120 s), new check, before the freeze. Way back in Small waves built in work28: longest time without a wave 8.3 s (was 23), at most 30.4 px/s, 7 of 7.

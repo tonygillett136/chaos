@@ -1,0 +1,5 @@
+[slot] waited 45 s
+FAIL forgeries NO SWITCH, show me (Show me: Drop two on a ridge., 1 of 6): change before 17.50 | no switch: 801 pictures, 0 with an error, change 4.58 | no switch: 790 pictures, 0 with an error, change 0.06 | page errors 0
+   
+pass forgeries NO SWITCH, show me (Show me: Leave out one drop., 3 of 6): change before 13.56 | no switch: 791 pictures, 0 with an error, change 17.38 | no switch: 791 pictures, 0 with an error, change 12.26 | page errors 0
+forgeries /private/tmp/claude-501/s/596039168403/scratchpad/forgeries2/set4_09: 2 cases ran, 1 bad

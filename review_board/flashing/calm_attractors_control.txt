@@ -1,0 +1,4 @@
+[slot] waited 82 s
+FAIL attractors NO SWITCH, show me (Show me: Turn down the heat., 3 of 4): change before 37.73 | no switch: 792 pictures, 0 with an error, change 1.42 | no switch: 793 pictures, 0 with an error, change 0.07 | page errors 0
+   
+attractors app/tests/attractors/snaps/p26: 1 cases ran, 1 bad

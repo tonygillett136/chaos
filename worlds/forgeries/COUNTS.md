@@ -144,6 +144,9 @@ Limits: window 25 (goal 17.5). 13 px: 1 (goal .7) where the eye stands, under 60
 | 102045 | touch 66 rough sand nearby in new rain | set4_09 | 0.0 / 0.02 / 0, darks 0 | no | ends: near drops larger in 11 |
 | 104202 | touch 66 left alone rough nearest | set4_09 | 0.0 / 0 / 0, darks 0 | no | holds |
 | 105638 | chg views each 2000 told | set4_11 | 1.2 / 0.1 / 0, darks 12 | no | holds |
+| 105819 | touch 66 left alone usual view | set4_09 | 0.0 / 0 / 0, darks 0 | no | holds |
+| 111321 | touch 66 D fast | set4_11 | 0.0 / 0.02 / 0, darks 4 | no | holds |
+| 113440 | touch 66 D held | set4_11 | 0.0 / 0 / 0, darks 1 | no | holds |
 | 235737 | touch 20 planet left alone | before set4_01 (world 5bd16a68c1f1) | 7.3 / 0.12 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 21 planet left alone | before set4_01 (world 5bd16a68c1f1) | 11.6 / 0.17 / 0, darks 1 | no | ends: older copy |
 | 235737 | touch 22 planet left alone | before set4_01 (world 5bd16a68c1f1) | 13.7 / 0.37 / 0, darks 1 | no | ends: older copy |

@@ -503,8 +503,15 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **Checks:** `ONLY=near` in `truth.mjs`, 6. Faults `near_wide`, `quick_start`, `swift_late`, `sink_none`, `press_hard`, all five noticed.
 
-**Set 6, the menu of starting patterns (2 January).** It is renewed or closed the moment the pattern changes: today three quick actions can lay a start of the pattern before.
+## Set 5 opened again (2 January)
 
-**Set 6, less motion switched on while the show runs (lead).** The show comes to the same calm stop as an opening begun that way, at the next quiet moment and at most two seconds later, with Play offered.
+**Why.** Small waves, started from Ring and seen from .45, flashed while the page's camera followed the waves: window 42.2, 17.7 and 32.3 % in three runs, 13 px 4.55, .83 and 2.89 %. With the camera held still: 0, three times. The cause is the half-covered tail of a gold wave near the eye, in full lamplight. In the model of that tail nothing flashes up to 30 px a second, about .5 % at 45, 5 % at 60 and 14 % at 75. The calm pace of 60 px a second is measured at the middle of the picture; near the eye the ground goes up to 1.67 times as fast.
 
-**Set 6, One cell and Ring in Tube (art director, taken over by the lead).** The whole sheet swings from brown to gold every 1.85 s, and close in there is next to nothing else to see (`worlds/progress/tmp_toy/tube_swing.png`). Both leave Tube's menu "Start with" in the modern world, unless the look from farther out shows a clear pattern; then they open at that distance. They stay in the 1991 screen. Random cells, Random patches, Square and Diamond stay. The light is not held back, because the turn to gold shows the height. If set 5 has to be opened for another reason, the two go out then.
+**The camera in Small waves.** Closer than 1.2 the page goes after no wave, and by itself it goes no closer than 1.2. When no wave is left in the lower three quarters of the picture, and at the earliest 20 s after the last touch, the eye draws back to 1.2 and follows again from there. On that way the ground near the eye goes at most 30 px a second, measured at three points of the lower edge. A touch stops it. Setting out only when the whole picture was empty left Ring without a wave for 23 s; now it is 8.3 s in the model. Moving towards the nearest wave on the way did not help, because it is about 120 cells off.
+
+**The menu of starting patterns** is renewed the moment the pattern changes. Before, three quick actions could lay a start of the pattern before.
+
+**Less motion, switched on while the show runs:** the show comes to a calm stop with Play offered.
+
+**Tube keeps two starts, Random cells and Random patches.** From Square, Diamond, Ring and One cell the whole sheet swings from brown to gold about every 1.8 s, and close in there is next to nothing else to see. They stay in the 1991 screen. An old link to one of them opens Random cells. The light is not held back, because the turn to gold shows the height.
+

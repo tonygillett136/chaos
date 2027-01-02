@@ -1,0 +1,9 @@
+[slot] waited 368 s
+pass mandelbrot opening without a switch: change before 0.82 | no switch: 785 pictures, 0 with an error, change 31.62 | no switch: 784 pictures, 0 with an error, change 0.89 | page errors 0
+pass mandelbrot opening: change before 0.82 | less motion: 779 pictures, 0 with an error, change 0.00 | normal: 781 pictures, 0 with an error, change 37.92 | page errors 0 | less motion against no switch at the same second: 0.00
+pass mandelbrot opening begun in less motion: change before 0.00 | normal: 779 pictures, 0 with an error, change 32.18 | less motion: 780 pictures, 0 with an error, change 14.67 | page errors 0
+pass mandelbrot flight: change before 33.02 | less motion: 782 pictures, 0 with an error, change 0.00 | normal: 790 pictures, 0 with an error, change 0.92 | page errors 0
+pass mandelbrot show me (Show me: Visit Seahorse Valley., 1 of 4): change before 0.65 | less motion: 781 pictures, 0 with an error, change 0.00 | normal: 781 pictures, 0 with an error, change 0.65 | page errors 0
+pass mandelbrot show me (Show me: Zoom in from the beginning., 2 of 4): change before 0.81 | less motion: 780 pictures, 0 with an error, change 0.00 | normal: 784 pictures, 0 with an error, change 36.73 | page errors 0
+pass mandelbrot show me (Show me: Find pi., 3 of 4): change before 0.06 | less motion: 783 pictures, 0 with an error, change 0.00 | normal: 786 pictures, 0 with an error, change 0.14 | page errors 0
+mandelbrot app: 7 cases ran, 0 bad

@@ -1,0 +1,9 @@
+[slot] waited 63 s
+pass chaosgame opening without a switch: change before 24.17 | no switch: 791 pictures, 0 with an error, change 26.48 | no switch: 793 pictures, 0 with an error, change 29.47 | page errors 0
+pass chaosgame opening: change before 31.28 | less motion: 796 pictures, 0 with an error, change 0.00 | normal: 786 pictures, 0 with an error, change 11.57 | page errors 0 | less motion against no switch at the same second: 0.00
+pass chaosgame opening begun in less motion: change before 0.00 | normal: 788 pictures, 0 with an error, change 10.58 | less motion: 786 pictures, 0 with an error, change 0.00 | page errors 0
+pass chaosgame flight: change before 24.60 | less motion: 791 pictures, 0 with an error, change 0.00 | normal: 788 pictures, 0 with an error, change 22.41 | page errors 0
+pass chaosgame show me (Show me: Take away one rule., 2 of 5): change before 19.20 | less motion: 793 pictures, 0 with an error, change 0.04 | normal: 800 pictures, 0 with an error, change 10.15 | page errors 0
+pass chaosgame show me (Show me: Throw the sand somewhere else., 4 of 5): change before 14.56 | less motion: 799 pictures, 0 with an error, change 7.46 | normal: 803 pictures, 0 with an error, change 12.21 | page errors 0
+pass chaosgame show me (Show me: Zoom into a leaf., 5 of 5): change before 16.05 | less motion: 797 pictures, 0 with an error, change 0.00 | normal: 798 pictures, 0 with an error, change 9.60 | page errors 0
+chaosgame /private/tmp/claude-501/s/596039168403/scratchpad/chaosgame_pic/y89: 7 cases ran, 0 bad
