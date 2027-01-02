@@ -4692,3 +4692,19 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 11:37: Forgeries set4_11, D held: 0 (was 25.0 / 2.78), 164 repeats counted as one press, one run. Quick taps next, then way out at show 4.
 
 - 02 Jan 11:37: Toy: Eat with Random patches stood still for 86 % of a minute (count void); model, patches of 56 cells: Eat at rest after 20 s in 23 of 30 seeds, NLUKY 8 of 20. Lead: smaller patches (20, 25, 30, only those where none of 40 seeds rests within 120 s), new check, before the freeze. Way back in Small waves built in work28: longest time without a wave 8.3 s (was 23), at most 30.4 px/s, 7 of 7.
+
+- 02 Jan 11:44: Pushed (c71cb88). Queue down to 6 waiting, 46 GB free. **Mandelbrot even pace green on the chip, 5 of 5, all planted faults caught; wheel 6.15 of 6.16 halvings at 8 notches a second;** film in the line. (rests.mjs ran 52 checks where 51 are expected: count to be corrected by its builder.) Toy: NLUKY patches of 12, 16 and 20 cells, none at rest in 40 seeds over 120 s.
+
+- 02 Jan 11:50: **Chaos Game: slow drag at true size in, fern at most 11.3 / .23, triangle 0: the lighter dark parts stay, y89 is the final file; full list running.** Engineer recounted 12 recordings, same figures. Not clear to freeze: pinch coarse 17.7 / 1.37 and 21.0 / 1.50 needs the eye's speed at the places, true-size pinches 36.5, 36.75, 37 and on, and 85 s left alone.
+
+- 02 Jan 11:51: **Magnets app_w22: at most two weights swinging at once in large windows (lead: yes; three were over at .6 too, 1.02 and 1.04 at 1 degree).** White highlight kept; in the page at .4 pair .75 / .68, left-right-back .50 / .62, after the opening .60 / .69; at .3 .62 / .77 and .77 / .91. Strength: weakest of .5 and .6 under .7 / .9 in the worst of three. Crowd 19 of 19 with 17 faults, metal 21 of 21 with 27.
+
+- 02 Jan 11:51: **Attractors p27, quick zoom by two fingers from all three starts: .44 (was 2.14), .19, .73; window at most 10.6: clean.** Wheel .91 / 16.1, over the .9 line, so p28 waits .8 s between its steps; p28 is the candidate. Left alone 95 s, pinches 1 to 4 at most .29. Change one number with the slider moved .81, .85, .27: tightest case, stays. Thirteen points left before the freeze, no-chip ones to start now.
+
+- 02 Jan 11:52: Chaos Game y89: engineer repeated the speeds; at the two tightest coarse pinches the view moves 60 px/s or more where it flashes, but for .04 % of the picture at 36.75, so 1.37 and 1.50 are not over; window 21.0 stays above the goal. Left: true-size pinches 36.5 to 38, 85 s left alone twice.
+
+- 02 Jan 11:57: Magnets app_w22, strength .5: pair worst of three .41 / .52, right-left-front .54 / .58, after the opening .42 / .50, left-right-back .75 / .79, a hair over; .6 there .48 / .56. Now .55, all four cases three times, then pictures to the art director. Same row read .50 at .4, so single counts scatter.
+
+- 02 Jan 12:01: **Toy work28 frozen (4,067 files).** Patches: Eat 8, 10, 12 cells, NLUKY 12, 16, 20: none of 40 seeds at rest in 120 s (at 20 cells Eat 8 of 40, at 56 37). Ring in Small waves 100 s, final camera: 4 / .35, joint 0. Running: Small waves three more, patch starts for a minute, suites, comparison with set 5 by the model for everything else, live run and cost alone.
+
+- 02 Jan 12:10: **RED twice, Attractors, both mended in p31, being counted:** Change one number at twice the speed, third start, 1.83 / 16.7 (the eye came down at the chosen speed, 4.5 s; now always 9 s); wheel zoom on p28 .96, .52 at 1 degree, window 22.4 (picture swelled and shrank by a fifth with each step; now the eye goes in once and stays until the steps stop). Finger counts of p27 to be repeated. Clean: five pinches left alone 95 s at most .41, pours K1, K2 .17. Links 141 of 141, none of 66 sentences hidden by a panel.

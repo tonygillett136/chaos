@@ -247,6 +247,7 @@ ${times} is "one height" or "two different heights". Numbers up to twelve are wr
 | Names of saved entries | rho ${v}, ${n} grains / Its tree, at ${v} / Tree from ${v} / r ${v} | rho ${v}, ${n} grains / Tree at rho ${v} / Logistic map from r ${v} / One value, r ${v} |
 | Entry, spoken | Back to: ${label} | Go back to: ${label} |
 | Link with unknown parts | Part of this link cannot be shown here. | Part of this link could not be opened. |
+| Link beyond what the page can make | | This link asks for something this page cannot make, so you will see the nearest thing it can. |
 | Link outside the tree | This tree goes from 28 to 330 only. | This diagram only covers rho from 28 to 330. |
 
 ## Hidden texts

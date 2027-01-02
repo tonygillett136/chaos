@@ -513,5 +513,14 @@ Three ways besides speed: "0" held, 69 / 27; undo and redo held in turn, 64 / 5;
 
 **Less motion, switched on while the show runs:** the show comes to a calm stop with Play offered.
 
+**Random patches in Eat and NLUKY are smaller.** The menu laid patches of 38, 45 or 56 cells. Run on for 120 s of the page with 40 seeds each, the pattern came to rest, with no cell changing any more, this often:
+
+| cells | 6 | 8 | 10 | 12 | 16 | 18 | 20 | 25 | 30 | 56 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Eat | 0 | 0 | 0 | 0 | 3 | | 8 | 18 | 17 | 37 |
+| NLUKY | | 0 | | 0 | 0 | 0 | 0 | 5 | 3 | 22 |
+
+So Eat now gets 8, 10 or 12 cells and NLUKY 12, 16 or 20. Random cells never came to rest in either (40 seeds, 120 s). `ONLY=alive` in `truth.mjs` runs six seeds of each through the page's own sizes; faults `alive_eat` and `alive_nluky`.
+
 **Tube keeps two starts, Random cells and Random patches.** From Square, Diamond, Ring and One cell the whole sheet swings from brown to gold about every 1.8 s, and close in there is next to nothing else to see. They stay in the 1991 screen. An old link to one of them opens Random cells. The light is not held back, because the turn to gold shows the height.
 
