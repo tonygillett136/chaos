@@ -1,0 +1,6 @@
+// PAGE=... node app/tests/attractors/panel-trail.mjs    Without browser or chip: a panel opened over the closest look. The picture slides aside while the sand flows on, so the long trail must be there almost at once, and go back slowly.
+import { open } from './standin.mjs'; const P = open.parts, L = P.picture.look; let bad = 0, n = 0; const ok = (t, v, m) => { n++; if (!v) bad++; console.log(v ? 'ok  ' : 'FAIL', t, m); }, go = s => { let most = 0, least = 1; for (let i = 0; i < Math.round(60 * s); i++) { const was = L.long; open.frame(1 / 60); most = Math.max(most, Math.abs(L.long - was)); least = Math.min(least, L.long); } return { most, least }; };
+go(36); const before = L.long; ok('without a panel the trail is short in the closest look', before < .05 && P.tour.state.dive > .9, before.toFixed(2));
+open.explain.inset({ right: 380 }); go(.4); const after = L.long, held = go(2.6).least; ok('a panel opens: the long trail within .4 s, and for as long as it is open', after > .95 && held > .95, `${after.toFixed(2)}, at least ${held.toFixed(2)}`);
+open.explain.inset({ right: 0 }); const back = go(1); ok('shut again: back over three seconds, not at once', L.long > .6 && L.long < .75 && back.most < .006, `${L.long.toFixed(2)} after 1 s, at most ${back.most.toFixed(4)} in a picture`);
+console.log(`${n - bad} of ${n}`); process.exit(bad || n !== 3 ? 1 : 0);

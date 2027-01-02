@@ -5045,3 +5045,57 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 15:16: **Chaos Game y90, slow hand close in the fullest leaf .12 / 2.4, red .02.** Only the quick hand with keys there is left before app_cg6. For the next set: dragging close in is heavy (70 px of picture for 400 px of hand).
 
 - 02 Jan 15:20: **RED, Magnets app_w28: 'What's going on here?' opened over the show's opening: window 31.9 (limit 25), 2.95 in small patches (no limit there, ground at 170 px/s), red 0, one run.** With the show stopped .68: step aside and show together. Trials: app_w30 (calming on the show's weights), app_w32 (show eased to a quarter pace while the picture steps aside), last app_w31 (step aside in 8 s instead of 3.5).
+
+- 02 Jan 15:21: Attractors: panels counted only from afar and on older copies; two tickets on the new copy (closest look, flying sand).
+
+- 02 Jan 15:21: **Toy: NLUKY from .45, 20 places .04, window 0. All five sweeps done: Spirals .19, Tube .06, Hodge .04, Eat .02, NLUKY .04.** Long runs of 60 to 90 s and the one red in the truth suite still open.
+
+- 02 Jan 15:21: Attractors: candidate p41 (p40 with the eye no longer coming 22 % nearer before the sweep at the last step). Dials close in: beta to its highest .39 / 4.2, sigma back from 30 to 10 .25 / 3.3; sigma at 40 s stays the weakest, .77. Trail suite had ended with an error code though 26 of 26 passed (it expected 25); corrected.
+
+- 02 Jan 15:23: Mandelbrot: no new counts, control with the old blur and the slow wheel wait for the chip. tools/results_watch.py does not read every form of result line; note in BUILD.md.
+
+- 02 Jan 15:23: Forgeries: panels so far only on older copies (at most 12.3, limit 25), never in the second rain; three tickets on the frozen files. List of presses on the frozen copy 2,904 of 2,933: the 29 come from test moments 4 s too early since the ball stands longer; four tried again pass, all five states running again in full.
+
+- 02 Jan 15:25: **Magnets, the fork mended: .64, .62, .62 as counted, .95 with a 10 % smaller change, red 0 (was 1.22 / 1.35), three different runs on app_w30: the calming of the show's own weights goes in**, named as a tight case; film to the art director. app_w32 built (show eased to a quarter pace while the picture steps aside, 4.7 s in all, captions within .012 s; 8 of 8 checks, 8 of 8 faults caught, show suite 226 of 226); panels ticket compares app_w30 and app_w32.
+
+- 02 Jan 15:28: Magnets, fork: art director says yes to the calmer metal (stills); paler than they would like in the heart of the show. Lead: .95 passes as a tight case (goal .9, limit 1, three different runs). Next set: eye a little further off or lamp lower there, full metal back.
+
+- 02 Jan 15:31: **Toy, long runs: Small waves from 1.2 second start 62 s .66 / 6.9; Spirals from .45 62 s .19 / 8.5.** Left: two 90 s runs of Small waves, 60 s each of Hodge, Eat, NLUKY. Truth suite: the left-out sentence did not come back in 7 repeats; the page catches a bed up within a real-time budget, so the cut falls on other generations on a busy computer; cuts at ten shifted moments with the clock held still in both copies. Lead: if rare (under 1 in 20), in both copies and never wrong: a listed known failure, cure in the next set.
+
+- 02 Jan 15:32: **Mandelbrot copy 4, worst place of the 42 by a slow even wheel at the pace of the peak: 0 / .08, red 0** (search had 10.1). Control with the old blur and the second place in the line.
+
+- 02 Jan 15:35: Attractors p41, way out: art director says yes if the counts pass (old lines draw back, one sweep, table bare for half a second at most); next set: eye keeps drawing back slowly with each step.
+
+- 02 Jan 15:37: **Toy, Small waves from 1.2, third different run (92 s): 1.02 / 10.9, one bout at seconds 4 to 5 as the eye sets off after the waves; the rest at most .44.** The counter passes it (view moving, no 13 px limit there) but it is over the lead's .9: the mend stays out. Queued, same start and place: a copy in which the eye does not follow (test only), and the written fallback. Left-out sentence: nothing missed or wrong at the first two shifted moments.
+
+- 02 Jan 15:38: **RED, Attractors: 'What's going on here?' at 36 s over the closest look, after More at 32 and 34: 1.04 in 13 px (limit 1), window 12.7, 1 degree .69, joint 1, red 0.** Never counted before; found because Magnets had it. Cause being looked for. Toy asked for the same case.
+
+- 02 Jan 15:39: **Chaos Game frozen as app_cg6. Quick hand, quick bend, + and - held inside the fullest leaf 2.6 / .12, red 0 (engineer's recount).** Engineer's less-motion run is the last thing before the yes to the board; turns, throws, Restart, rest of the show at true size follow on the same files; closed on app/ until then.
+
+- 02 Jan 15:40: Toy, panels: counted only over the first picture (0 / 0) and Spirals from far (.08 / 0), on set 5; not over the show in full swing (.73 to .77 without a panel at second 13.5 of its Small waves part). Six cases in two tickets before the freeze. Chaos Game brief, general part, in review_board/chaosgame_r6.
+
+- 02 Jan 15:40: **Mandelbrot, control at the spiral: old blur .15 s 48.3 / 8.14, 1 degree 3.3; new blur .25 s 0 / .02, same copy, hand, tool and flight (35.9 halvings).** So the blur is what mended it. Keys at the spiral and the second place next.
+
+- 02 Jan 15:41: Attractors, red at the explanation: bright folds of the right wing with a short light trail (.16 s close in) while the picture slides. Mend p42: trail .27 s while a panel is open, in .3 s, back over 3 s (recomputed from the recording .17 / 4.9, control 1.04 / 12.7). Accepted by the lead; thrown dials repeated on p42. Toy: NLUKY 62 s .02, done. Asked engineer whether More over Toy's Small waves part on app/ is covered; told Tony to keep the explanation shut there and open More at quiet moments.
+
+- 02 Jan 15:41: **Corrected: Toy on app/ 'cards at any moment of the show' was wider than the check.** More had been pressed at second 1 of the opening, 4 to 5 of the maze, 4 of Small waves (at most .15), card about 1 s later; not in Small waves at second 13.5, nor More left open. Told Tony: open More only in the first seconds after loading and choose a card at once. Not counted on app/; the new set is.
+
+- 02 Jan 15:41: **Magnets, explanation over the opening: app_w30 window 28.5 and 33.3 (over 25); app_w32, show eased to a quarter pace, 22.4 and 21.0, 13 px .98 and 1.02 as the land slows: under the window limit, on the patch limit.** What is left is the grooves of the sand sliding past. app_w33: the same with the step aside at one even pace (107 px/s instead of a peak of 160, stands after 3.3 s). Lead accepts at window ≤ 22.5 and ≤ .9 in three different runs, soft start and stop, shut counted too.
+
+- 02 Jan 15:42: Chaos Game: builder's text for round 6 ready (worlds/chaosgame/ROUND6.md); last third of the show 3.1 / .23 up to second 215. Panels in full swing not counted yet: ticket at 16 s and 53.5 s. Waiting for the engineer's less motion.
+
+- 02 Jan 15:42: Attractors p42 built (longer trail while a panel is open); explanation alone at 36 s and at 31 s, the run that read 1.04, More at 34.5 s, shuts at full moments and all thrown dials queued on it. Not settled: whether the explanation alone was over without the mend.
+
+- 02 Jan 15:43: Engineer, app_cg6 with less motion: opening, opening begun in less motion and flight without errors; Show me buttons running. New case on the list for every world (REPORT.md): panels opened at the fullest moment, left open 10 s. Chaos Game: second 147 added, panels now before Restart.
+
+- 02 Jan 15:45: Magnets: visitor's single press at the fork's place .31 / .29, red 0, three different runs (app_w29). Calming over the show from a dry run (the logged run was void, faster than the real clock): rises once at 74 s, holds to 92 s, so the metal does not clear and dull while the two part; off at 57 to 66 s. Whole show to be counted again on the final copy. app_w33: 107 px/s at most, stands after 3.3 s, show suite 226 of 226; its runs wait.
+
+- 02 Jan 15:46: **RED, Toy, Small waves from 1.2, fourth different run: 1 degree 1.22 (limit 1), 13 px 2.12, window 14.2, joint 0, seconds 6 to 9.** Nearly all of it on the grainy pale rim of one red wave at the bottom of the picture; the eye seems to keep pace with it (inferred). The mend does not go in as it stands. Both places next with the eye not following and with the fallback.
+
+- 02 Jan 15:47: Lead to Toy: first recompute a short light trail (.15 to .25 s, only while the eye follows the Small waves) from the recording at hand; else nearest view 1.5. Hodge and Eat long runs go on.
+
+- 02 Jan 15:47: **Engineer: yes to the freeze of app_cg6** (less motion 8 of 8; zooms 5.7 / .48, hands in the leaf 2.6 / .12). **Chaos Game, board round 6 sent to all six.** Still to be counted before it opens on app/: turns, throws, Restart, rest of the show, panels, left alone in a leaf at the usual distance, 1991 screen, phone.
+
+- 02 Jan 15:49: **Forgeries app_for4, in without red: show from page second 0 13.7 / .50, 37 6.8 / .56, 111 1.7 / .06; shore 27 of 27; press list's moved states 510 of 510.** Fault found by the passer-by's six presses: a second Show me while the first waits for the rain loses one wish (5 of 7 pairs). Mend of four lines in world.js goes into app_for4 before any reviewer opens it (lead's yes); six presses, page tests, one flash count of quick wishes again; part 148 still to come.
+
+- 02 Jan 15:50: **Toy, Small waves: a light trail of .1 s while the eye follows takes both bad runs to 0 / 0 / 0, recomputed from the recordings (control gives 2.12 / 1.22 / 14.2 and 1.02 / 0 / 10.9 exactly).** Eye not following at the third run's place .41 / 4.9, so the following doubles it. Built as work32, no new pass; stills to art director and lead, then both bad starts in full and two new ones. Sentence scan 10 of 20, nothing missed.

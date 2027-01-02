@@ -21,3 +21,11 @@ READ ONLY AS A PICTURE CAPTION, through a reading tool: Hermes and others, Curre
 NOT FOUND: any source that tested random flicker of elements larger than .1 degree, or a guideline that lets it pass. WCAG's exception names white noise, but only for squares under .1 degree.
 CORRECTION of mine: I called the third limit "WCAG's own window". The window is WCAG's; counting places that flash at different moments of the same second, and adding up places that do not touch, is mine and is stricter than the W3C's explanation.
 TRIED, `pattern.mjs` (light only, 13 px): of the places with three flashes in the same second, those whose light over that second goes with that of the places 2 to 3 blocks away, the same or the opposite way (mean r squared). Chosen after seeing these cases, so not proven by them. The results are in the answer to the coordinator; the 100 ms idea does not work, because at 3 to 5 flashes a second nearly everything meets within 100 ms.
+
+## Cases on my list for every world before its freeze (kept here from 2 January 2027)
+1. The longest quick way, widest to nearest and out again (whole notches, two fingers, held key), true size, over the most contrast.
+2. More and "What's going on here?" opened and shut, over the opening picture and at the widest view.
+3. More and "What's going on here?" opened at the FULLEST moment of the show and left open 10 s while the show goes on (coordinator, 2 January: two worlds went over a limit that way). The fullest moment is taken from the count of the whole show, and pressed half a second before and after it too.
+4. Left alone after the last touch for longer than the slowest movement (Chaos Game 85 s, Attractors 90 s, Magnets and Toy 60 s or more, Forgeries 30 s), or until the figures fall.
+5. Less motion switched while the world runs: `calmswitch.mjs`, every Show me.
+6. The 1991 screen and a phone-sized screen, on the final page.

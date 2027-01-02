@@ -72,7 +72,7 @@ Order: lamp trial, the ball's second count, the speed without the lamp as a fall
 
 **A live run before the freeze (2 Jan, copy set4_02, one run, alone, load 9.4 to 5.5, 2560 wide).** 10,112 pictures, none late (over 21 ms), none left out. 168.5 s on a real clock, the show from its start to its second 134.7. Between seconds 33 and 52 the show's own clock is slowed on purpose, by 33.8 s in all. Both repeated rains: 14.3 ms a picture in the middle, slowest twentieth 15.7. To be replaced by the live runs on the final files.
 
-# What the builder says about app_for4 (2 January 2027, state of 15:16)
+# What the builder says about app_for4 (2 January 2027, state of 15:50)
 
 Frozen at 14:55. "One run" means one run. Flash figures come from `worlds/forgeries/COUNTS.md`, which has every row. Counts marked set4_11 ran on the same 35 files of this world, before or after the freeze, served in place of those in `app/`. An older copy is always named.
 
@@ -89,18 +89,18 @@ Frozen at 14:55. "One run" means one run. Flash figures come from `worlds/forger
 ### Referee
 1. **"Changing to a shorter ruler makes a greater difference" on rougher sand.** Mended. It now says "With the same ruler, the shore is usually longer on rougher sand." That held in 96 of 100 comparisons (50 lands, rulers 1/64 and 1/128, 1 January); the old sentence held on 13 of the 50 lands. Not repeated on the frozen files.
 2. **"These are different hills" after a change of roughness.** Mended. The sentence is worked out from the land before and after: "These are the same hills, now rougher, and they get the same rain.", and likewise for smoother, just as rough, one crest moved and the crest put back. "Different hills" is kept for hills that are different.
-3. **The three "Show me" of the shore show no length.** Mended. The sentence over the picture now gives the length, and the one before it when the ruler or the roughness changes. The page test used to read the program's own note; it now reads what stands on the screen. **That test has not run on the frozen files yet; it is in the line.**
+3. **The three "Show me" of the shore show no length.** Mended. The sentence over the picture now gives the length, and the one before it when the ruler or the roughness changes. The page test used to read the program's own note; it now reads what stands on the screen. On the frozen copy all 27 checks of these three buttons passed, pressed at 9 s and at 27 s.
 4. **Limits changed after a result.** The price is now a fixed number (below). The run with 10 late and 9 left-out pictures stays in this brief. **The planted faults have not run on this copy**, so we do not claim that the suites catch them.
 - Wish "its longest shore": done, "The line follows the longest shore." The label over the steel drop at 43 s: not checked again.
 
 ### Passer-by
-1. **A "Show me" must answer at once, or say what I am waiting for.** Mended by saying it, not by hurrying the rain. The same six presses at the same times were played on the real page with an earlier working copy (1 January, 12:55, one run, 1280 x 720). Pressed at 5.5 s, "The rain has to stop first." stood there at once; the two drops came at 20.7 s, so **the wait is still about 15 s**. Pressed during a later rain the same line came at once, and the planet came 7 s after its press. **The same run on the frozen copy is in the line.**
+1. **A "Show me" must answer at once, or say what I am waiting for.** Mended by saying it, not by hurrying the rain. The same six presses at the same times were played on the real page with an earlier working copy (1 January, 12:55, one run, 1280 x 720). Pressed at 5.5 s, "The rain has to stop first." stood there at once; the two drops came at 20.7 s, so **the wait is still about 15 s**. Pressed during a later rain the same line came at once, and the planet came 7 s after its press. **The same run on the frozen copy (15:27, one run, load 16) found a fault.** The first press was answered at once, and the two drops came after 18 s. But when a second wish is pressed while the first still waits for the rain, one of the two is lost, and "The rain has to stop first." stands for about 5 s over rain that has just begun. Seen on the page (Change all the rain, then rougher sand) and played again without a browser with six more pairs: five of the seven go wrong. Pressed one at a time, every button does what it says. A mend is ready, not in this copy.
 - Wish, 4 s of stillness after each rain: not met. After the second rain it is about 14 s from the last drop to the next smoothing (set4_02, one run), with two sentences in it. In the third rain the eye now moves.
 - Sentences called odd: "Only the rivers and streams that moved are marked..." is now "The earlier rain ran along the gold lines, and this rain along the silver ones." "Please wait until the rain stops." is now "The rain has to stop first." The finding after the third rain is now "Most of the rivers stayed in place, but about 4 in 10 of the smaller streams moved."
 - The phone's buttons changing places, and keeping the drops in the picture until the words are read: not checked again.
 
 ### Engineer
-1. **Flashing, on one frozen set.** The set is frozen, and the count is under way. The table below is as far as it goes. The whole show has **not** been counted on these files yet.
+1. **Flashing, on one frozen set.** The set is frozen, and the count is under way. The table below is as far as it goes. Of the whole show three parts are in: page seconds 0 to 40, 37 to 77 and 111 to 151 (opening, drops and the beginning of the bend, second rain).
 2. **The price of the rain.** **Not brought down.** Middle of the repeated rains, 2560 wide, alone: app_for3 13.8 ms, set4_02 14.0 ms; app_for4 not measured yet. The lead's rule: above 14 ms is a fault, 9 is the aim for release. Saving towards 9 is for the next set. At four times the speed: 14.0 ms on set4_02.
 3. **The run with 10 late and 9 left out.** **Still unexplained.** One live run of set4_02, alone, load 9.4 to 5.6, real clock to show 134.7: 10,112 pictures, none late, none left out. "Move one crest" and a pit by hand were not in it. On the frozen files there will be three live runs of the show, one with the crest and the pit by hand, and one at speed 4 with a held hand. None has run yet.
 
@@ -113,6 +113,7 @@ True size (2560 x 1440), even clock. Limits: fullest window 25 % (our goal 17.5)
 |---|---|---|
 | D fast; D held; quick taps | 0; 0; 0 | .02; 0; 0 |
 | A pressed fast, two runs | 9.0; 4.3 | .83, above our goal; .48. One more run to come |
+| the show, page seconds 0 to 40; 37 to 77; 111 to 151 | 13.7; 6.8; 1.7 | 0.5; .56; .06 |
 | A held | 0 | .08 |
 | views, one each 2 s; another order; each .7 s | 1.2; 1.7; 2.1 | .10; .04; .10 |
 | way in at show 66: notches; "+"; fingers | 14.1; 13.4; 7.1 | 1.06 m; 1.23 m; .68 |
@@ -127,12 +128,14 @@ True size (2560 x 1440), even clock. Limits: fullest window 25 % (our goal 17.5)
 
 m: the ground goes by at 60 points a second or more at the flashing places (all of them, or all but 1 in 80), so the window and 1 degree count there, not 13 px. 1 degree was .35 at most.
 
+**Panels while it rains:** not counted on these files yet. On set4_04, More opened at about show 13, 15 and 16 read 11.3, 11.8 and 12.3 in the window; on set4_07, at about 21 and 22, 8.2 and 11.1. The explanation was counted there once, opened at about 7, and that recording read 1.7. Neither panel was counted in the second rain. Three cases are in the line: each of them opened for 6 s at the moment where More read highest, and both in turn in the second rain.
+
 **Counted only on older copies:** 51 more rows that we expect to hold, 43 on set4_07 and 8 on set4_09. Highest window 11.3, highest 13 px .56, 1 degree 0. `world.js`, `show.js` and `scene.wgsl.js` have changed since, so this is a judgement from reading the changes, not a count. The 8 tightest run again; if one of them differs by more than .2 at 13 px or 3 in the window, the rest run too.
 
 ## Page tests
 - On set4_11, served in place of `app/`'s files: views 15, undo and ridge 16, touch 15, link and sea 8, openings 4, words 12. All 70 passed.
 - On the frozen copy without a browser, on made-up lands: the show's sentences, 27 checks, 0 failed.
-- The list of presses, without a browser (chip, picture and worker stood in for): 3,007 of 3,007 on a copy of 1 January, 23:19. Running again on the frozen copy.
+- The list of presses, without a browser (chip, picture and worker stood in for): on the frozen copy 2,904 of 2,933 passed, 29 failed. All 29 come from two states whose moments in the test were 4 s too early: since the show's ball stands 4 s longer, the test tried to make it rain on the ball. With the moments moved, all five states that changed ran again in full: 510 of 510.
 - From the copy's own folder in a browser: openings 4, words 12, views 15. All 31 passed.
 
 ## Known points
@@ -154,14 +157,14 @@ m: the ground goes by at 60 points a second or more at the flashing places (all 
 - **Light on the way out:** the case meant for it did not exercise it. A new case, after a rest of the hand, does. The old one is still counted.
 - **Four light cases:** the wait is 7 s instead of 1.5. That the dimming after the jump was the cause is inferred, not traced.
 - **A tap during Pause:** may take .25 s until time goes on, was .1.
+- **The list of presses:** five of its moments were moved by 4 s, because the show's ball now stands 4 s longer.
 - **Lines on the screen:** the judge of the press list no longer counts lines that have nothing to do with the press; this is stricter.
 - **The copy's own tests:** two files were changed after the copy was made, so that they load from it and not from `app/`.
 
 ## Still running or to come, in this order
-1. The passer-by's six presses and the three lengths of the shore, on the copy.
-2. The show in parts of 40 s: opening, ball, second and third rain. Then one live run.
-3. The rest of block 1: the change into the show's next round, A fast and the way out at show 4 once more each (shifted by part of a picture), nine cases that never ran, the nearest view in new rain, two more live runs and the two special ones, the price.
+1. The show in parts of 40 s: the third rain, then the ball. Then one live run.
+2. The rest of block 1: the change into the show's next round, A fast and the way out at show 4 once more each (shifted by part of a picture), nine cases that never ran, the nearest view in new rain, two more live runs and the two special ones, the price.
    Of the show's next round, which has other rain, block 1 counts the beginning, to about its second 27; the three later parts are in block 2.
-4. Block 2: the three later parts of the show's next round, 14 cases by hand, less motion, the remaining page tests, the 8 spot checks, repeats of everything above 70 % of a limit (in the show the clock then jumps by a third and two thirds of a picture, or the repeat would be the same film), the third rain twice more, planted faults, the real clock.
+3. Block 2: the three later parts of the show's next round, 14 cases by hand, less motion, the remaining page tests, the 8 spot checks, repeats of everything above 70 % of a limit (in the show the clock then jumps by a third and two thirds of a picture, or the repeat would be the same film), the third rain twice more, planted faults, the real clock.
 
 If one of these is red and a file changes, you will be told, and you judge only that.

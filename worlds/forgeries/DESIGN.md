@@ -661,3 +661,9 @@ With 12.5 and 13.5 the slowest twentieth fell from 16.2 to 15.0 ms, but the seco
 **2 Jan 2027, 15:16. Repeats of the show.** New rule (BUILD.md): a repeat of a show that starts by itself is the same film. The count now lets the clock jump by a third or two thirds of a picture once the show has run 3 s, prints it, and calls the run void if it did not. Only parts over .7 of a limit are repeated. The show starts anew at about page second 198 with other rain; only its first 27 s are counted there.
 
 **2 Jan 2027, 15:2x, lead.** The three later parts of the next round of the show (page seconds 222, 259, 296) are counted in block 2. They decide the install, not the start of the board.
+
+**2 Jan 2027, lead: panels while it rains.** Three cases on the frozen files, after the parts the board waits for: the explanation at about show 16 for 6 s; More at the same moment for 6 s; both in turn in the second rain from show 75.
+
+**2 Jan 2027, 15:50. Two wishes while the rain falls.** Found on the frozen copy with the passer-by's six presses: the second wish is pressed while the first still waits, and one of them is lost under "The rain has to stop first." Mend in a scratch copy, set4_12: the latest wish counts, and one that still waits gives way. Only `world.js`. Seven pairs without a browser pass. Whether it goes into the frozen copy is for the lead.
+
+**2 Jan 2027, 15:55. The mend goes into app_for4, by order of the lead.** Only after the press list and all 72 pairs of wishes are clean on set4_12. Then, from app_for4 itself: the six presses on the real clock and the page tests; one flash count of two quick wishes. The parts of the show stay: a counter in every function the mend touched read 0 over two rounds of the show left alone (no browser) and 1 after one press.

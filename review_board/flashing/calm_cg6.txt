@@ -1,0 +1,9 @@
+[slot] waited 103 s
+pass chaosgame opening without a switch: change before 30.44 | no switch: 799 pictures, 0 with an error, change 26.36 | no switch: 798 pictures, 0 with an error, change 24.04 | page errors 0
+pass chaosgame opening: change before 30.94 | less motion: 793 pictures, 0 with an error, change 0.00 | normal: 803 pictures, 0 with an error, change 12.79 | page errors 0 | less motion against no switch at the same second: 0.00
+pass chaosgame opening begun in less motion: change before 0.00 | normal: 802 pictures, 0 with an error, change 9.22 | less motion: 786 pictures, 0 with an error, change 0.00 | page errors 0
+pass chaosgame flight: change before 21.63 | less motion: 799 pictures, 0 with an error, change 0.00 | normal: 796 pictures, 0 with an error, change 21.29 | page errors 0
+pass chaosgame show me (Show me: Take away one rule., 1 of 5): change before 19.60 | less motion: 812 pictures, 0 with an error, change 0.02 | normal: 792 pictures, 0 with an error, change 10.03 | page errors 0
+pass chaosgame show me (Show me: Throw the sand somewhere else., 4 of 5): change before 15.94 | less motion: 797 pictures, 0 with an error, change 7.44 | normal: 792 pictures, 0 with an error, change 11.20 | page errors 0
+pass chaosgame show me (Show me: Zoom into a leaf., 5 of 5): change before 12.06 | less motion: 788 pictures, 0 with an error, change 0.02 | normal: 784 pictures, 0 with an error, change 10.16 | page errors 0
+chaosgame app_cg6: 7 cases ran, 0 bad
