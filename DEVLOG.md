@@ -4550,3 +4550,31 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 09:43: **Disk nearly full again (7.9 GB): a fourth copy of the scratchpad from the Chaos Game lamp suite (31 GB, begun 09:23). Lead checked that all 278,110 names in it were in the original and removed it; 42 GB free.** Guard in that suite before it runs again.
 - 02 Jan 09:43: **Chaos Game y85, show alone from 36 at 1280x720, three starts: resting second at most .41 (was 1.16); quick seconds before it 19.4 / 1.25, moving, accepted.** Leaf skipping under a wobbling hand 33.2 on y80, 10.6 on y81; leaf let go close in at most 4.9. Art director: held leaf too dark (median .23, 29 % nearly black); lamp .16 would give 22.2, .14 gives 8.7. Lead, from the film: agrees; one trial of reflected light in the dark parts before the full list, else today's light stays.
 - 02 Jan 09:43: Less-motion test, run that had to fail did (old Mandelbrot, two cases, picture stays dead). app/ over plain black not answered yet.
+
+- 02 Jan 09:46: **Toy frozen set 5: deciding block through, nothing over.** Highest: Faster in Spirals 20.8 / .52, Tube in the maze 13.7 / .62; quick Restart and New pattern joint 2 (the limit); late start 2.6 / .04; Stop all waves, Undo/Redo 0. 'seen' green with the mended test, 23 of 23; planted delay brings the old time out back. Page fault (late start, 4 of 5 tries) noted for set 6. Before the install: all starting patterns, push and steps with two beds, live run and cost alone, engineer's recount.
+
+- 02 Jan 09:47: Toy starting patterns: the menu offers 76 in 20 patterns; the earlier plan had 11 and began 3 s after the press. All 76 now from the press. Six cards (20 starts) decide the install, the other 56 stay closed until counted, the freeze for the board waits for all.
+
+- 02 Jan 09:48: **Magnets app_w18, one weight until the climb is over: opening row .37 / .41, .42 / .48 and .60 / .83, within; low stand inside the picture still over, 1.56 / 1.66, to the edges .73 / .81.** app_w19: the eye goes up with the first press, stops at about 3.8 after one press, opening over from 4.5; counting; film to the lead and the art director before the freeze, since a visitor sees the difference.
+
+- 02 Jan 09:49: Toy frozen set 5, engineer recounted show, cards, panel, push, Stop all waves, Undo/Redo, late start: same figures, none over; 'seen' accepted. Clear to install once two beds and the starting patterns are in and clean.
+
+- 02 Jan 09:50: **Mandelbrot set 3: all five reds have a cause, four of them in the page:** less motion switched on later, 'only black' missing, key not answered (mended, 5 of 5), pair coming after Undo (Undo now cancels what waits; app/ has the lines too, not tried). app/ over plain black: silent, answers after one turn of the wheel. Panel step 26 of 27.
+- 02 Jan 09:50: Toy two beds with push and steps: Spirals 14.8 / .23, Tube 9.5 / .15, joint 1; Small waves not counted yet (script cut met no wave).
+
+- 02 Jan 09:53: **Chaos Game y85, two fingers into a leaf at 1280x720, first of three runs: 36.5 18.6 (was 36.6), 36.75 21.2 (was 37.3), under the limit, over the goal;** show equals y84 bit for bit outside 37.60 to 42.29 (to second 110). Light trial: 36.75 not higher than y85, no run over 22.5; slow drag under 17.5.
+- 02 Jan 09:53: Magnets app_w18, opening row with one weight, three runs: .37, .41, .46 (10 % smaller .41, .52, .62), window at most 4.7. To be counted again on app_w19.
+
+- 02 Jan 09:53: **Mandelbrot set 3, explanation opened over the opening with the step in one picture: 20.3, 1 degree 0 (sliding eye 64.6), one run;** shut 3.3; More over Seahorse Valley 0. Less motion by a real switch 8 of 8, planted fault 0 of 8; red 2 closed.
+
+- 02 Jan 09:56: Less-motion test: mended Mandelbrot 7 of 7, old copy fails 2 of 7 as it must, Toy in app/ no errors. Toy's show hardly changes when the setting comes on midway (29.8 against 28.4), while an opening begun in less motion stands still: lead decides it pauses at the next quiet moment, set 6, known fault in the brief.
+
+- 02 Jan 09:57: Chaos Game: y86 (less motion read live, gentle arrival in a leaf) equals y85 bit for bit in 19 of 21 cases; y87 is the light trial (reflected light 2.6 times, .01 on shaded sand, lamp .14), stills to come. Lead: final file of this set is y85 + y86, + y87's light if it passes; full list once on that.
+
+- 02 Jan 09:57: Toy frozen set 5, engineer recounted two beds (Spirals 14.8 / .23, Tube 9.5 / .15) and five of Tube's six starts (at most 4.5 / .25): clean. Missing for the install: two beds in Small waves, two Tube beds running by themselves, Tube's last start, 14 starts of the other five cards, late start from the press, live run.
+
+- 02 Jan 10:01: Mandelbrot: lowered ball accepted by the art director for set 3 (stills), no ring; orbits and Compare to be counted again with it. Chaos Game y88 is the candidate: y85 + less motion live + gentle arrival (only cause of the two differing cases, traced) + captions + trial light; trial counts run on it.
+
+- 02 Jan 10:03: **Magnets app_w19 (eye goes up with the first press), one run each: low stand inside the picture .68 / 1.29 (was 1.56), to the edges .66 / .71; opening row .33, .46, .58.** First case not safe (10 % smaller change 1.29). app_w20: climb at 1.2 and 1.35 times the pace, three cases each; the gentler one if both are safe.
+
+- 02 Jan 10:08: Date given to Tony on request: all six worlds open about 5 to 6 January, finished with the board about 9 to 14 January; to be checked against the day's results in the evening.

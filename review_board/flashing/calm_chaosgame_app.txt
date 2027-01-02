@@ -1,0 +1,5 @@
+[slot] waited 98 s
+pass chaosgame opening without a switch: change before 27.04 | no switch: 797 pictures, 0 with an error, change 35.71 | no switch: 805 pictures, 0 with an error, change 25.27 | page errors 0
+FAIL chaosgame opening: change before 27.62 | less motion: 803 pictures, 0 with an error, change 37.90 | normal: 809 pictures, 0 with an error, change 25.72 | page errors 0 | less motion against no switch at the same second: 1.06
+   IT DOES NOT LISTEN: change must fall to 0.6 or less
+   

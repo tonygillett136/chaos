@@ -1,0 +1,10 @@
+[slot] waited 289 s
+pass pendulum opening without a switch: change before 22.16 | no switch: 778 pictures, 0 with an error, change 22.81 | no switch: 776 pictures, 0 with an error, change 41.43 | page errors 0
+pass pendulum opening: change before 20.86 | less motion: 796 pictures, 0 with an error, change 5.35 | normal: 786 pictures, 0 with an error, change 41.38 | page errors 0 | less motion against no switch at the same second: 0.23
+pass pendulum opening begun in less motion: change before 7.79 | normal: 776 pictures, 0 with an error, change 26.43 | less motion: 784 pictures, 0 with an error, change 22.17 | page errors 0
+   no button Show whole map
+pass pendulum flight: change before 37.62 | less motion: 797 pictures, 0 with an error, change 0.03 | normal: 786 pictures, 0 with an error, change 4.26 | page errors 0
+pass pendulum show me (Show me: Let two weights go side by side., 1 of 6): change before 35.31 | less motion: 787 pictures, 0 with an error, change 3.54 | normal: 791 pictures, 0 with an error, change 6.08 | page errors 0
+pass pendulum show me (Show me: Let two weights go side by side., 2 of 6): change before 35.37 | less motion: 799 pictures, 0 with an error, change 3.36 | normal: 790 pictures, 0 with an error, change 4.19 | page errors 0
+pass pendulum show me (Show me: Do the same in a broad patch of the map., 3 of 6): change before 28.73 | less motion: 783 pictures, 0 with an error, change 0.98 | normal: 795 pictures, 0 with an error, change 2.48 | page errors 0
+pendulum app: 7 cases ran, 0 bad
