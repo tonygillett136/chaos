@@ -4640,3 +4640,35 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 02 Jan 10:33: Magnets, calming only while two weights pass close (dry, on the recorded row): strength .7 from 3 diameters, .3 s in and out: 1.10 to .12 at 11 to 12 s, .21 / .42 at 15 to 16; seconds 8 to 9 stay .69 / .85 (the land while the eye moves). .55 is just enough from 2 diameters. Price: highlights mostly gone for about a second while passing; still to come for the art director. Pair alone being counted first.
 
 - 02 Jan 10:36: Toy, Tube from the normal distance: all six starts within the limits; mean light Random cells .120 to .233, Random patches .152 to .254, Square, Diamond, Ring, One cell about .128 to .37 to .39 every 1.8 s. Lead, from the strip: first two stay, other four leave the modern menu (1991 screen keeps them), art director may object. The jump given against a slower camera was an error in the measure.
+
+- 02 Jan 10:39: Pushed (e0055d9). Queue: 3 on the chip, 14 waiting, oldest about 17 min; Toy's live run on set 5 withdrawn, its camera trial goes first. Mandelbrot in app/, less motion: no errors, 3 of 7 cases marked as not listening (.79 against .6; the old opening does not fly, so the measure may not fit): engineer to read.
+
+- 02 Jan 10:42: **RED, Forgeries, D (new drops) pressed fast 37.7 in the window, 3.8 at 13 px with the eye standing; held 25.0 / 2.78 (counted 03:52 and 04:35 on set4_07, read only now).** Each press let the same large drop fall again. Mended in set4_10: a drop falls at most once in 1.5 s, holding counts as one press. Also: view changed every 2 s gives 18 darks for 12 presses, rivers 1.37 at 13 px; cause being logged. Ridge pressed twice 1.04, to be counted again. set4_09 is not frozen.
+
+- 02 Jan 10:42: Forgeries: slower zoom and smaller drops accepted by the lead from stills. All builders asked to read every result of the night; Forgeries gives a table before any freeze.
+
+- 02 Jan 10:43: **Magnets: two weights alone, right then left, usual view, 1.02 / 1.22: over; so a limit of two does not mend it.** Calming by .7 while they pass would (.46 / .73), but the still shows frosted bubbles instead of metal: lead says no. To be tried dry: the whole scene's clock slower while two quick weights are near each other (.9 to .7), paths unchanged; else pace .8 with a mild pull of lightness in each metal's own colour.
+
+- 02 Jan 10:43: Forgeries, art director on the zoom film and drops (stills): zoom good, light on the way out half a second earlier if the count allows; near drops halfway between old and new, first rain too thin now. Both into set4_10, one try each.
+
+- 02 Jan 10:43: Chaos Game, night results read (145 files): two not reported, both y83 coarse, two fingers into a leaf: 37.25 1.41 at 13 px, 37.5 1.02, in second 1; eye speed there not checked. Both starts are on the list for the final file, with the speed.
+
+- 02 Jan 10:43: **Forgeries, whole night read, table to be kept in worlds/forgeries/COUNTS.md.** Open and over: D fast 37.7 / 3.80, D held 25.0 / 2.78, views every 2 s 1.37 and 18 darks for 12 presses; way in from 66 and 82, ruler, map and speed 4 near 1.08 to 1.29 (old pace, to be recounted); ridge twice 1.04, .91 to 1.00 in three more. Eleven cases never ran (cut off at 395 s). About 40 cases clean and valid. set4_11 gets D, one dark a press, and the art director's two wishes; the cases that can overturn it first, then the eleven, then freeze.
+
+- 02 Jan 10:46: Magnets, pair of weights, dry: pace alone needs .65 (.62 / .64); pace .7 with lightness alone drawn together by .25, own colours kept: .58 / .54, but it would run slowly for 9 of 15 s on top of the .6 of large windows. Still at .25 hardly differs from today: lead asks for one more round with .4 to .7 of lightness at pace 1, .9, .85; first that holds is built if the art director agrees. Night results: none unreported (Magnets, Attractors).
+
+- 02 Jan 10:47: Forgeries set4_11 built (D and A once in 1.5 s, one dark a press, near drops halfway, light back half a second sooner on the way out); COUNTS.md has 138 rows. Roughest land left alone 34 s from the nearest view on set4_09: 0. Line: overturning cases first, then those that never ran; longest ways out to be counted anew.
+
+- 02 Jan 10:48: Magnets, two weights passing: lightness alone drawn together by .6, own colours kept, pace untouched: by the builder's reckoning .42 (.56 at .5). Art director says yes (milkier while they pass, brass and steel still told apart), no stronger than .6; highlight nearer to white and a later start if the count leaves room. Film of meeting and parting, and a count in the page with two and three weights to come.
+
+- 02 Jan 10:51: Mandelbrot: 121 recordings of the night recounted, none unreported. **Even pace on the chip 4 of 5: way in even, way out still stands three times (98, 27, 18 pictures), which the run without the chip did not show;** trace in the line. Wheel at 8 notches a second loses a sixth of the way since the top speed is 2.4: lead wants it made up after the last notch, and the test put back as it was.
+
+- 02 Jan 10:53: Mandelbrot, lost way of the wheel made up in the development copy: 16 notches at 8 a second go the full 6.16 halvings, view rests about 1 s after the last notch (at most 1.75 halvings afterwards, lead's 1 was too little), a touch ends it at once; two cases in rests.mjs may now rest within 1.2 s instead of .5. kept.mjs 26 of 26, not on the chip yet.
+
+- 02 Jan 10:53: Magnets app_w21: calming of two quick weights near each other built (.6, lightness only, from 7 diameters, 1.5 s on the way out so that they turn calm twice instead of five times); metal 20 of 20 and 26 planted faults, crowd 18, show 226, eye 15, large 16. Not counted in the page yet.
+
+- 02 Jan 10:58: **Toy, Ring in Small waves, cause proven on the chip: camera held 0 / 0 three times, following 42.2 / 4.55, 32.3 / 2.89, 17.7 / .83.** work28: no following nearer than 1.2, drawing back when empty (27 s by the processor, lead wants a wave in sight within about 10), starts menu at once 4 of 4, less motion midway stands within half a second, Tube keeps two starts, old links to the other four open Random cells. Counts on the chip in the line.
+
+- 02 Jan 10:58: **Forgeries set4_11, views every 2 s: 12 darks for 12 presses (was 18), 1.2 / .10 (was 9.9 / 1.37), one run.** D fast next, then held, taps, way out at show 4.
+
+- 02 Jan 11:08: Mandelbrot, way out on the chip: the view stood 1.4 s with the next sheet ready, because the new pace never took the last tiny step of a piece; one line, planted fault for exactly that added. Served with the wheel's made-up way; three suites, five planted faults, film, then hand counts, -1.7685 first.

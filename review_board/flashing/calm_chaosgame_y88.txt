@@ -1,0 +1,10 @@
+[slot] waited 129 s
+pass chaosgame opening without a switch: change before 24.41 | no switch: 800 pictures, 0 with an error, change 26.51 | no switch: 793 pictures, 0 with an error, change 24.11 | page errors 0
+pass chaosgame opening: change before 25.42 | less motion: 791 pictures, 0 with an error, change 0.00 | normal: 789 pictures, 0 with an error, change 11.57 | page errors 0 | less motion against no switch at the same second: 0.00
+pass chaosgame opening begun in less motion: change before 0.00 | normal: 796 pictures, 0 with an error, change 9.45 | less motion: 795 pictures, 0 with an error, change 0.00 | page errors 0
+pass chaosgame flight: change before 23.26 | less motion: 801 pictures, 0 with an error, change 0.00 | normal: 791 pictures, 0 with an error, change 16.88 | page errors 0
+pass chaosgame show me (Show me: Take away one rule., 1 of 5): change before 19.45 | less motion: 790 pictures, 0 with an error, change 0.05 | normal: 790 pictures, 0 with an error, change 8.17 | page errors 0
+pass chaosgame show me (Show me: Take away one rule., 2 of 5): change before 19.86 | less motion: 791 pictures, 0 with an error, change 0.05 | normal: 798 pictures, 0 with an error, change 8.75 | page errors 0
+FAIL chaosgame show me (Show me: Let one grain draw the fern., 3 of 5): change before 1.73 | less motion: 787 pictures, 0 with an error, change 0.00 | normal: 796 pictures, 0 with an error, change 0.00 | page errors 0
+   
+chaosgame /private/tmp/claude-501/s/596039168403/scratchpad/chaosgame_pic/y88: 7 cases ran, 1 bad

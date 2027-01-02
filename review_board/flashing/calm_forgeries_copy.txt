@@ -1,0 +1,9 @@
+[slot] waited 147 s
+pass forgeries opening without a switch: change before 26.17 | no switch: 799 pictures, 0 with an error, change 31.58 | no switch: 798 pictures, 0 with an error, change 18.12 | page errors 0
+pass forgeries opening: change before 26.63 | less motion: 791 pictures, 0 with an error, change 13.66 | normal: 790 pictures, 0 with an error, change 17.93 | page errors 0 | less motion against no switch at the same second: 0.43
+pass forgeries opening begun in less motion: change before 1.23 | normal: 794 pictures, 0 with an error, change 31.22 | less motion: 790 pictures, 0 with an error, change 1.74 | page errors 0
+pass forgeries flight: change before 10.40 | less motion: 807 pictures, 0 with an error, change 13.78 | normal: 795 pictures, 0 with an error, change 2.56 | page errors 0
+pass forgeries show me (Show me: Drop two on a ridge., 1 of 6): change before 14.12 | less motion: 789 pictures, 0 with an error, change 2.21 | normal: 788 pictures, 0 with an error, change 0.05 | page errors 0
+pass forgeries show me (Show me: Drop two on a ridge., 2 of 6): change before 13.91 | less motion: 779 pictures, 0 with an error, change 0.96 | normal: 787 pictures, 0 with an error, change 0.05 | page errors 0
+pass forgeries show me (Show me: Leave out one drop., 3 of 6): change before 14.87 | less motion: 788 pictures, 0 with an error, change 11.80 | normal: 804 pictures, 0 with an error, change 12.19 | page errors 0
+forgeries /private/tmp/claude-501/s/596039168403/scratchpad/forgeries2/set4_09: 7 cases ran, 0 bad

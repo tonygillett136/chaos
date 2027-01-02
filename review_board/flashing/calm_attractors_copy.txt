@@ -1,0 +1,10 @@
+[slot] waited 115 s
+pass attractors opening without a switch: change before 7.83 | no switch: 782 pictures, 0 with an error, change 18.08 | no switch: 790 pictures, 0 with an error, change 28.36 | page errors 0
+pass attractors opening: change before 7.23 | less motion: 789 pictures, 0 with an error, change 19.55 | normal: 788 pictures, 0 with an error, change 25.35 | page errors 0 | less motion against no switch at the same second: 1.08 (not judged)
+pass attractors opening begun in less motion: change before 0.59 | normal: 793 pictures, 0 with an error, change 17.53 | less motion: 786 pictures, 0 with an error, change 18.70 | page errors 0
+   no button Show the tree
+pass attractors flight: change before 17.83 | less motion: 787 pictures, 0 with an error, change 14.16 | normal: 798 pictures, 0 with an error, change 27.37 | page errors 0
+pass attractors show me (Show me: Compare two grains., 1 of 4): change before 24.41 | less motion: 790 pictures, 0 with an error, change 0.90 | normal: 790 pictures, 0 with an error, change 6.32 | page errors 0
+pass attractors show me (Show me: Compare two grains., 2 of 4): change before 22.30 | less motion: 793 pictures, 0 with an error, change 0.89 | normal: 793 pictures, 0 with an error, change 5.25 | page errors 0
+pass attractors show me (Show me: Turn down the heat., 3 of 4): change before 40.87 | less motion: 725 pictures, 0 with an error, change 6.49 | normal: 787 pictures, 0 with an error, change 0.16 | page errors 0
+attractors app/tests/attractors/snaps/p26: 7 cases ran, 0 bad

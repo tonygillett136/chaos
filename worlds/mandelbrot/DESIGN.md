@@ -336,6 +336,8 @@ Turning out from deep the view stood, went at 2.4 halvings a second, and stood a
 
 The single pictures left are where one piece of the way hands over to the next. In 12 s the way in now gets as deep as before at four of the five places (within .3 of a halving), and one halving less deep at -1.7685 + .0012i. Test: `even.mjs`, two planted faults. All counts of the hand on the map are to be made again on these files.
 
+**A quick wheel gets all it asked for** (`MAKES` in `hand.js`): what it asks beyond 2.4 halvings a second is made up after the last notch. Sixteen notches at 8 a second ask for 6.16 halvings in 1.9 s, which the view can fly in 2.6 s at the earliest; so it comes to rest about 1 s after the last notch (reckoned with `hand.js` alone), not half a second. At most 1.75 halvings are flown after it. A new touch ends it at once, within .12 of a halving.
+
 ### The opening with the explanation opened (2 January 2027)
 Speed of the ground at the very places that flash, from the page's own path: at least 76 points a second in every second (page of 2560), so the limits for a moving picture hold. The same seconds of the same flight without the panel: 15.6 and .58. With it 20.3 and 1.33, so the step aside adds to it. Most of that lies under the panel: what it leaves free reads 15.8 and 1.20.
 
