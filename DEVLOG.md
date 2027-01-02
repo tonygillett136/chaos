@@ -4184,3 +4184,51 @@ Passer-by, art director, referee and explorer: all **NOT YET**. Rival and engine
 - 01 Jan 23:40: Magnets: darker reflections are not enough (65 %: 1.06, 50 %: 1.02, 35 %: 1.04; mirrored sand alone 1.45; unchanged 1.39, 1.08, 1.60). Next: window, glow, mirrored sand and room drawn towards one brightness, three strengths, with a sheet of stills; spot and rim stay.
 
 - 01 Jan 23:43: **Attractors: the .73 was not chance.** By the show's clock, 'More' pressed at 7.3 to 7.7 s gives .64 to .73, before and after that at most .21; 7.7 to 8.2 s has no recording, so the worst may be higher. Found by the engineer's doubt; the lead had accepted it too early. Now pressed by the show's clock at 7.4, 7.65, 7.9, 8.15 ('More') and 8.7, 9.1, 9.5 ('Change one number'). Over 1: the picture steps aside more slowly.
+
+- 01 Jan 23:45: **Toy work26, pressed in the maze at the show's closest (.62), true size, one run each: Tube 13.7 / .62 and 11.8 / .58 (1.16 on app/), all others at most 2.3 / .04, Spirals included.** From the small waves not counted yet (script pressed in the wrong part). Watched at .45: 11 patterns clean, worst 2.6 / .06; eight to go. Truth suite 155 of 156: JAZZ beats .200 after a wipe (limit under .2; unwiped .407); both the old, smaller wipe and the wide one stay in the suite, test change in the brief. Pushed 72a68696. Mandelbrot adds presses in the middle of its flights. Forgeries' finger press running.
+
+- 01 Jan 23:46: Forgeries, press on the turning ball (234304, builder, one run each): flick and stop .04 / 0, single flick .14 / 0, red 0; under usual light. Visitor's way by real clicks running, show from 82 s next.
+
+- 01 Jan 23:47: **Toy, limit changed by the lead after a red check** (to be stated in the brief): JAZZ after a wipe beats .103 to .236 depending on the moment (3 of 8 over .2), unwiped .387 to .423; the wider finger path was not the cause. New rule: .2 for all; a pattern that beats more than .2 by itself: worst of eight moments at most .7 of its own unwiped place. Fault for the wide wipe noticed (.654).
+
+- 01 Jan 23:48: **Forgeries, warning: the finished ball swaying by itself in full light may be over in the window.** A void run (picture drawn at 1536x864) read 18.6, 24.0 and 21.9 in three seconds running, .69 at 13 px. To be counted first, at true size, from several starts, with the show from 82 s. Engineer confirms the two presses (.14 and .04).
+
+- 01 Jan 23:49: Forgeries: sway of the finished ball slowed to .7 (21.4 s to and fro instead of 15) before the count; reckoned from the void recording, window 24.0 to 2.1 (kind: direction only). Count and film follow.
+
+- 01 Jan 23:50: Toy wipe checks green with the new rule: JAZZ worst .56 (narrow) and .49 (wide) of its own unwiped place, limit .7; Tube, NLUKY, LIFE at eight moments at most .132, limit .2. Both planted faults go red for JAZZ and Tube (.65). LIFE would not show this fault: in the brief.
+
+- 01 Jan 23:50: Toy app/, Show me: NLUKY as the Game of Life 10.8 / .37; Tube 'more nervous' 22.9 / .54 and 25.2 / .73, over. Show me stays closed on app/ (NLUKY's third button not counted).
+
+- 01 Jan 23:51: Mandelbrot set 3, changes at true size, one run each: six places, Undo and Redo by turns, Restart four times 0; opening the Julia set 8.5 / .39; Undo inside it after zooming 7.5 / .46. Leaving the Julia set did not run (Escape shut the panel first), and the quick cases in and out of it are void for the same reason; again with the page's own button. Presses in the middle of a flight are being added.
+
+- 01 Jan 23:51: Chaos Game y73: wheel into a leaf at 2 and 38 s 2.1 / .08 and 3.5 / .17 (red .35 at 38 s, full size), close in at 136 s 0. Suite 'close' 9 of 9; its first '8 of 8 faults' void (clean page had a red check); one guessed limit .88 to .85 after a red, stands only if its fault goes red.
+
+- 01 Jan 23:52: Magnets, planted faults on app_w11 finished: 113 of 121 caught. Of the eight, three are fault texts that no longer match the code, one only a renamed check, one fault too weak, one true gap ('a touch ends it early', test waited too long), one weak check or needless line; plus 'no faster than the picture can lay' perhaps unused code. New texts on trial in a scratch copy.
+
+- 01 Jan 23:55: **Magnets: evening out the steps inside the ball removes the flicker: 1.08 to 1.60 down to .04 to .06** (close-up press, true size, one run each). But too flat: more like tinted glass than steel. Milder versions next (a quarter, a third, half; and only the bright parts calmed), each with stills and count.
+
+- 01 Jan 23:55: Lead on the sheet: evened-out balls look like tinted glass, agreed. To be tried beside the milder ones: evening out only with the weight's speed on the screen, steel when slow or at rest.
+
+- 01 Jan 23:57: Chaos Game suite 'close' 9 of 9, eight of eight planted faults caught, the changed limit (.85) goes red with its fault (.49). Magnets: evening out by the weight's speed built as a trial (from 200 points a second, full at 500, .15 s soft), sheet, counts and film queued.
+
+- 01 Jan 23:58: **Forgeries, show 82 to 122 s with the slower ball (.7) and the 4 s more: at most 1.2 / .04, red 0** (235444, builder, one run; engineer recounts). The ball left alone under More recording now; film show_six next.
+
+- 02 Jan 00:01: Toy app/, NLUKY pressed in the maze at 5.0 and 6.5 s: .10 and .10 (.15 at 5.7). Hodge, Eat and NLUKY open at any time, settled. Next on app/: Restart with away and back, then Mandelbrot's map.
+
+- 02 Jan 00:02: **Forgeries, the ball left alone with the slower sway: window 0, 13 px at most .10 in three runs** (235737; 24.0 in the void run with the old sway). .7 stays, full light stays. New: 'More' pressed over the valleys rises with the second of the show (20.6: 7.3 / .12; 21.6: 11.6 / .17; 22.6: 13.7 / .37); 23 to 29 s queued.
+
+- 02 Jan 00:03: **Attractors: a visitor's own sand poured at pinch 1's spot is over on p18 (1.50, 1 degree 1.39)**, at second 35 in the close look where the trail is short; 'More' at 7.4 s .95 on p19. p20: trail stays long over a visitor's sand (reckoned .23), picture sets off gently when a panel opens. Counting on p20: 'More' at four moments, five pours, all pinches, the tree, drags, presses in mid-show. Two dry tests red (eye planning 4.1 ms of 3 under load; 'Two grains start almost together' replaced after 3.4 s).
+
+- 02 Jan 00:05: **Toy work26, all 20 patterns watched at the nearest view .45 clean at true size** (Ripples 6.8 / .17, all others at most 2.6 / .10). All figures for the flatness of a stroke void: the probe does not read the sand shown; one more try, then measured on the pictures. Older wipe fault back_flat goes unnoticed now, perhaps through the changed rule: must be caught before the freeze.
+
+- 02 Jan 00:06: **Chaos Game y73: going close counted in every part of the show, at most 8.5 / .42, red .35**, true size, one run each. y74: first game, second 16, the red .81 case at both sizes, throw close in, plant taken over while rolled; then neighbouring seconds, live run alone, sums to the lead. Next set: the wheel during a change of shape only takes the plant over.
+
+- 02 Jan 00:06: Forgeries show_six (slower ball): yes from the lead, from the sheet and a full still; look of the show closed if the art director agrees.
+
+- 02 Jan 00:06: Toy: back_flat caught again (hidden by the shorter finger path and the single moment, not by the JAZZ rule); Tube's .12 now holds for the wide wipe too. All wipe faults again on the frozen files.
+
+- 02 Jan 00:07: **Look of the Forgeries show closed for this set: art director and lead** (both from stills; nobody has watched show_six in motion yet; the user is asked to).
+
+- 02 Jan 00:07: **Mandelbrot set 3, zooming by hand (top speed 2.8 halvings a second, sharp again .2 s after rest) under .7 of every limit at true size**, one run each: two fingers 6.8 / .17 (8.3 / .81 before), slow out 6.3 / .62, slow in 0 / .04, one notch 0, red 0. Slow out again from other starts on the frozen files. Next: Julia cases.
+
+- 02 Jan 00:07: Magnets: all eight uncaught faults explained; two true gaps in the tests closed, one fault off the list (unused code), 'always something moving' bites with both middle throws left out (2.5 s still, limit 2; .1 s without a fault). Seven run on app_w13 now; the whole list of 120 on the frozen copy.

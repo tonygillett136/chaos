@@ -602,3 +602,9 @@ The sway's rest and return (20:36; dry at 1440, not yet seen in a page): any pre
 - "The two drops reached the sea in different places." stood from 53 to 59, and for part of that time the ball had turned the golden river's mouth away. It comes at 50.7 now, for 6 s, while both mouths are in view (four stills looked at). The ball's sway was left alone.
 - The finished ball stands 4 s longer before the land returns (64.5 instead of 60.5; the coordinator's wish). Everything after it moves by the same 4 s. The change back is a dip to black: .3 s down, about .13 s black, .45 s up (measured in the film).
 - Counted so far on the joined copy, true size, even clock, one run each: the show's page seconds 0 to 86, most .68 % at 13 px and a window of 15.1 % (before the sentences were moved); five turning cases on the ball, most .37 % and 7.8 %. Taking the ball out of the running show while its soft light is on is not counted yet.
+
+### The ball sways more slowly (2 January 2027, 00:07, copy only, not installed)
+
+- The ball's own sway takes 21.4 s to and fro instead of 15 (.7 of the speed), with the same reach, in the show and under More alike. Reason: a run at too small a picture size, void as a count, read 24.0 % in the window with the ball in full light and nobody touching it (limit 25, goal 17.5). The coordinator chose the slower sway rather than less light.
+- Counted with it, true size, even clock: the show's page seconds 82 to 122, window 1.2 %, 13 px .04 % (one run, recounted by the engineer); the ball left alone under More from second 2 to 24, window 0 in three runs (recount still to come). There is no true-size count of the old sway.
+- The coordinator and the art director accepted the show's look from a film and stills. It changes before the freeze only if a count forces it.
